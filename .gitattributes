@@ -1,0 +1,2 @@
+events/*/sources/raw/*.pdf filter=lfs diff=lfs merge=lfs -text
+events/*/sources/raw/*.html filter=lfs diff=lfs merge=lfs -text
