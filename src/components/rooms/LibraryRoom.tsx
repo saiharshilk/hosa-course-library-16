@@ -84,10 +84,10 @@ function Detail({ ev }: { ev: HosaEvent }) {
         <h3 className="display text-[18px]">{ev.name}</h3>
         {ev.placeholder && <Sticker color="#fbe38a" tilt={2} className="!text-[12px]">not converted yet</Sticker>}
       </div>
-      <p className="mt-1 text-[12.5px] font-[750] text-ink/55">
+      <p className="mt-1 text-[12.5px] font-semibold text-muted">
         {ev.category} · Team size: {ev.teamSize}
       </p>
-      <p className="mt-2 text-[14px] font-[600]">{ev.summary}</p>
+      <p className="mt-2 text-[14px] font-medium">{ev.summary}</p>
       <dl className="mt-3 grid gap-2 text-[13.5px]">
         <Row k="Round One">
           {ev.roundOne.questions ?? "?"} questions, {ev.roundOne.minutes ?? "?"} minutes. {ev.roundOne.notes}
@@ -95,9 +95,9 @@ function Detail({ ev }: { ev: HosaEvent }) {
         <Row k="Round Two">{ev.roundTwo.notes}</Row>
         <Row k="Award threshold">{ev.awardThreshold}</Row>
       </dl>
-      <h4 className="mt-3 text-[14px] font-[800]">Skills</h4>
+      <h4 className="mt-3 text-[14px] font-semibold">Skills</h4>
       {ev.skills.length ? (
-        <ul className="mt-1 grid gap-1 text-[13.5px] font-[620]">
+        <ul className="mt-1 grid gap-1 text-[13.5px] font-medium">
           {ev.skills.map((s) => (
             <li key={s.id} className="flex justify-between gap-3">
               <span>{s.name}</span>
@@ -117,8 +117,8 @@ function Detail({ ev }: { ev: HosaEvent }) {
 function Row({ k, children }: { k: string; children: React.ReactNode }) {
   return (
     <div>
-      <dt className="text-[12px] font-[800] uppercase text-ink/50">{k}</dt>
-      <dd className="font-[620]">{children}</dd>
+      <dt className="text-[12px] font-semibold uppercase text-ink/50">{k}</dt>
+      <dd className="font-medium">{children}</dd>
     </div>
   );
 }
@@ -130,9 +130,9 @@ function Chapters({ onBack }: { onBack: () => void }) {
   return (
     <div>
       <SheetHead title="Chapter rack" sub={`Study material for ${ev.name}. Pick a different event on the event shelf.`} onBack={onBack} />
-      <h3 className="text-[14px] font-[800]">Test topics</h3>
+      <h3 className="text-[14px] font-semibold">Test topics</h3>
       {ev.testTopics.length ? (
-        <ul className="mt-1 grid list-disc gap-0.5 pl-5 text-[13.5px] font-[620]">
+        <ul className="mt-1 grid list-disc gap-0.5 pl-5 text-[13.5px] font-medium">
           {ev.testTopics.map((t) => (
             <li key={t}>{t}</li>
           ))}
@@ -140,12 +140,12 @@ function Chapters({ onBack }: { onBack: () => void }) {
       ) : (
         <p className="mt-1 text-[13.5px] font-semibold text-ink/60">The topic list isn&apos;t in yet for this event.</p>
       )}
-      <h3 className="mt-3 text-[14px] font-[800]">Links</h3>
+      <h3 className="mt-3 text-[14px] font-semibold">Links</h3>
       {links.length ? (
         <ul className="mt-1 grid gap-1.5">
           {links.map((l) => (
             <li key={l.url}>
-              <a href={l.url} target="_blank" rel="noopener noreferrer" className="block rounded-[14px] border-2 border-ink bg-white px-3 py-1.5 text-[13.5px] font-[700] underline-offset-2 hover:underline">
+              <a href={l.url} target="_blank" rel="noopener noreferrer" className="block rounded-[8px] border border-line bg-white px-3 py-1.5 text-[13.5px] font-medium underline-offset-2 hover:underline">
                 {l.title}
               </a>
             </li>
@@ -154,7 +154,7 @@ function Chapters({ onBack }: { onBack: () => void }) {
       ) : (
         <p className="mt-1 text-[13.5px] font-semibold text-ink/60">No links saved for this event yet.</p>
       )}
-      <p className="mt-3 text-[12.5px] font-semibold text-ink/55">Guidelines here are summarized. The official PDF on hosa.org is the source of truth.</p>
+      <p className="mt-3 text-[12.5px] font-semibold text-muted">Guidelines here are summarized. The official PDF on hosa.org is the source of truth.</p>
     </div>
   );
 }

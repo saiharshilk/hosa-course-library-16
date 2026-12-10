@@ -16,7 +16,7 @@ export interface CharacterHandle {
 export type Costume = "scrubs" | "labcoat" | "coach" | "patient";
 
 const CREAM = "#fbfaf5";
-const BUTTER = "#fbe38a";
+const BUTTER = "#e9d9a6";
 const STEEL = "#c0c6cf";
 
 let coatGeo: THREE.LatheGeometry | null = null;
@@ -111,7 +111,7 @@ export const Character = forwardRef<
   const L = useMemo(() => lookOf(look), [look]);
   const coat = costume === "labcoat";
   const gown = costume === "patient";
-  const bodyColor = gown ? "#a9d8e6" : costume === "coach" ? "#a6e3d3" : color;
+  const bodyColor = gown ? "#b7d6df" : costume === "coach" ? "#b4dcd0" : color;
   const sleeve = coat ? CREAM : bodyColor;
   const front = coat ? 0.266 : 0.252;
   const holds = clipboard ?? !gown;
@@ -145,7 +145,7 @@ export const Character = forwardRef<
       ].map(([r, x]) => (
         <group key={x as number} ref={r as React.RefObject<THREE.Group>} position={[x as number, 0.32, 0]}>
           {/* scrub trousers in the top's colour, then a clog */}
-          <P color={gown ? "#a9d8e6" : bodyColor} position={[0, -0.15, 0]} line={0}>
+          <P color={gown ? "#b7d6df" : bodyColor} position={[0, -0.15, 0]} line={0}>
             <capsuleGeometry args={[0.055, 0.17, 4, 8]} />
           </P>
           <P color={CREAM} position={[0, -0.25, 0.04]} scale={[1, 0.8, 1.25]} line={0.015}>
@@ -161,13 +161,10 @@ export const Character = forwardRef<
         <group ref={eyes} position={[0, 0.5, 0.225]}>
           {[-0.085, 0.085].map((x) => (
             <mesh key={x} position={[x, 0, 0]} material={toon(INK)} scale={[1, 1.35, 0.6]}>
-              <sphereGeometry args={[0.04, 12, 12]} />
+              <sphereGeometry args={[0.03, 12, 12]} />
             </mesh>
           ))}
         </group>
-        <mesh position={[0, 0.38, 0.245]} material={toon("#f28b82")} scale={[1.6, 0.6, 0.5]}>
-          <sphereGeometry args={[0.03, 10, 10]} />
-        </mesh>
 
         {/* scrubs V-neck */}
         {!gown && (
@@ -261,7 +258,7 @@ export const Character = forwardRef<
       {/* soft blob shadow */}
       <mesh position={[0, 0.015, 0]} rotation={[-Math.PI / 2, 0, 0]}>
         <circleGeometry args={[0.3, 24]} />
-        <meshBasicMaterial color={INK} transparent opacity={0.16} depthWrite={false} />
+        <meshBasicMaterial color={INK} transparent opacity={0.12} depthWrite={false} />
       </mesh>
     </group>
   );

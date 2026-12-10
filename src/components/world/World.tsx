@@ -138,10 +138,10 @@ export function World() {
               <button
                 type="button"
                 onClick={() => walkTo(r.id)}
-                className={`pointer-events-auto whitespace-nowrap rounded-full border-[2.5px] border-ink px-3 py-1 text-[13px] font-[750] text-ink shadow-[0_3px_0_var(--ink)] transition-transform hover:-translate-y-0.5 active:translate-y-0.5 active:shadow-none ${
+                className={`pointer-events-auto whitespace-nowrap rounded-md border border-line px-3 py-1 text-[13px] font-medium text-ink shadow-float transition-transform ${
                   near === r.id ? "scale-110" : ""
                 }`}
-                style={{ background: near === r.id ? r.color : "var(--cream)" }}
+                style={{ background: near === r.id ? "var(--mint)" : "var(--surface)" }}
               >
                 {r.name}
               </button>
@@ -149,22 +149,26 @@ export function World() {
           ))}
           {profile && (
             <div ref={(el) => void (labels.current.me = el)} className="absolute left-0 top-0" style={{ opacity: 0 }}>
-              <span className="rounded-full bg-ink px-2 py-0.5 text-[11px] font-bold text-cream">{profile.name}</span>
+              <span className="rounded-md bg-ink px-2 py-0.5 text-[11px] font-medium text-white">{profile.name}</span>
             </div>
           )}
         </div>
 
         <header className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between gap-3 p-4 md:p-6">
-          <Link href="/" className="pointer-events-auto -rotate-2 rounded-2xl border-[2.5px] border-ink bg-cream px-3.5 py-1.5 shadow-[0_3px_0_var(--ink)]">
-            <span className="font-display text-[19px] font-[800] tracking-[-0.03em] text-ink [font-stretch:118%]">Rounds</span>
-          </Link>
+          <div className="pointer-events-auto flex items-center gap-1 rounded-[10px] border border-line bg-surface px-3.5 py-1.5 shadow-float">
+            <span className="font-display text-[20px] leading-none text-ink">Corridor</span>
+            <span aria-hidden className="mx-2 h-4 w-px bg-line" />
+            <Link href="/app" className="text-[13px] font-medium text-teal hover:underline">
+              Back to study app
+            </Link>
+          </div>
           {profile && (
             <div className="flex flex-col items-end gap-2">
               <Link
                 href="/start"
-                className="pointer-events-auto flex items-center gap-2 rounded-full border-[2.5px] border-ink bg-cream py-1 pl-1 pr-3.5 text-[13px] font-bold text-ink shadow-[0_3px_0_var(--ink)]"
+                className="pointer-events-auto flex items-center gap-2 rounded-md border border-line bg-surface py-1 pl-1 pr-3 text-[13px] font-medium text-ink shadow-float"
               >
-                <span className="h-6 w-6 rounded-full border-2 border-ink" style={{ background: profile.color }} />
+                <span className="h-6 w-6 rounded-[5px] border border-line" style={{ background: profile.color }} />
                 <span className="max-w-[10rem] truncate">{profile.partner ? `${profile.name} & ${profile.partner}` : profile.name}</span>
               </Link>
               <LevelPicker />
@@ -179,10 +183,10 @@ export function World() {
               initial={{ opacity: 0, y: 12, scale: 0.9 }}
               animate={{ opacity: 1, y: 0, scale: 1, transition: { delay: 0.9, type: "spring", stiffness: 400, damping: 22 } }}
               exit={{ opacity: 0, y: -8 }}
-              className="pointer-events-none absolute left-1/2 top-20 w-[min(88vw,360px)] -translate-x-1/2 rounded-[20px] border-[2.5px] border-ink bg-cream px-4 py-3 text-ink shadow-[0_4px_0_var(--ink)] md:top-24"
+              className="pointer-events-none absolute left-1/2 top-20 w-[min(88vw,360px)] -translate-x-1/2 rounded-[10px] border border-line bg-surface px-4 py-3 text-ink shadow-float md:top-24"
             >
-              <div className="text-[15px] font-[750]">Welcome in, {profile.name}.</div>
-              <div className="mt-1 text-[14px] leading-snug text-ink/70">
+              <div className="font-display text-[19px] leading-tight">Welcome in, {profile.name}.</div>
+              <div className="mt-1 text-[14px] leading-snug text-muted">
                 <span className="hidden md:inline">Walk with WASD or the arrow keys, or click a door sign. </span>
                 <span className="md:hidden">Drag anywhere to walk, or tap a door sign. </span>
                 Walk through a door to go in.
@@ -196,7 +200,7 @@ export function World() {
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0 }}
               onAnimationComplete={() => setTimeout(() => setBack(null), 2600)}
-              className="pointer-events-none absolute left-1/2 top-20 -translate-x-1/2 rounded-full border-[2.5px] border-ink bg-cream px-4 py-2 text-[14px] font-[750] text-ink shadow-[0_3px_0_var(--ink)] md:top-24"
+              className="pointer-events-none absolute left-1/2 top-20 -translate-x-1/2 rounded-md border border-line bg-surface px-4 py-2 text-[14px] text-ink shadow-float md:top-24"
             >
               Back from the {backRoom.name}
             </motion.div>
@@ -204,7 +208,7 @@ export function World() {
         </AnimatePresence>
 
         {profile && !entering && (
-          <div className="pointer-events-none absolute inset-x-0 bottom-[5.25rem] flex flex-wrap justify-center gap-1.5 px-3 md:bottom-24">
+          <div className="pointer-events-none absolute bottom-[5.25rem] right-3 flex gap-1.5 md:bottom-24 md:right-6">
             <ViewButton />
           </div>
         )}
@@ -217,21 +221,21 @@ export function World() {
             {nearRoom && !entering ? (
               <motion.div
                 key={nearRoom.id}
-                initial={{ y: 40, opacity: 0, rotate: 2 }}
-                animate={{ y: 0, opacity: 1, rotate: -0.6 }}
+                initial={{ y: 40, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
                 exit={{ y: 40, opacity: 0 }}
                 transition={{ type: "spring", stiffness: 420, damping: 26 }}
-                className="pointer-events-auto mx-auto flex max-w-md items-center gap-3 rounded-[22px] border-[2.5px] border-ink bg-cream p-2.5 pl-3 shadow-[0_5px_0_var(--ink)]"
+                className="pointer-events-auto mx-auto flex max-w-md items-center gap-3 rounded-[10px] border border-line bg-surface p-2.5 pl-3 shadow-float"
               >
-                <span className="h-11 w-11 shrink-0 rounded-[14px] border-[2.5px] border-ink" style={{ background: nearRoom.color }} />
+                <span className="h-11 w-11 shrink-0 rounded-md border border-line" style={{ background: nearRoom.color }} />
                 <div className="min-w-0 flex-1">
-                  <div className="text-[16px] font-[800] leading-tight text-ink">{nearRoom.name}</div>
-                  <div className="truncate text-[13px] text-ink/70">{nearRoom.does}</div>
+                  <div className="font-display text-[19px] leading-tight text-ink">{nearRoom.name}</div>
+                  <div className="truncate text-[13px] text-muted">{nearRoom.does}</div>
                 </div>
                 <button
                   type="button"
                   onClick={() => walkTo(nearRoom.id)}
-                  className="shrink-0 rounded-full border-[2.5px] border-ink bg-coral px-4 py-2 text-[14px] font-[750] text-cream shadow-[0_3px_0_var(--ink)] active:translate-y-0.5 active:shadow-none"
+                  className="shrink-0 rounded-md bg-ink px-4 py-2 text-[14px] font-medium text-white"
                 >
                   Go in
                 </button>
@@ -250,11 +254,11 @@ export function World() {
                     type="button"
                     key={r.id}
                     onClick={() => walkTo(r.id)}
-                    className={`flex shrink-0 items-center gap-2 rounded-full border-[2.5px] border-ink py-1.5 pl-1.5 pr-3.5 text-[13px] font-[750] transition-transform active:translate-y-0.5 ${
-                      walkingTo === r.id ? "bg-ink text-cream" : "bg-cream text-ink shadow-[0_3px_0_var(--ink)]"
+                    className={`flex shrink-0 items-center gap-2 rounded-md border border-line py-1.5 pl-2.5 pr-3.5 text-[13px] font-medium shadow-float ${
+                      walkingTo === r.id ? "bg-ink text-white" : "bg-surface text-ink"
                     }`}
                   >
-                    <span className="h-5 w-5 rounded-full border-2 border-ink" style={{ background: r.color }} />
+                    <span aria-hidden className="h-2.5 w-2.5 rounded-full" style={{ background: r.color }} />
                     {walkingTo === r.id ? `Walking to the ${r.name}` : r.name}
                   </button>
                 ))}
@@ -268,21 +272,21 @@ export function World() {
           {enteringRoom && (
             <motion.div
               className="fixed inset-0 z-50 grid place-items-center"
-              style={{ background: enteringRoom.color }}
-              initial={{ clipPath: "circle(0% at 50% 45%)" }}
-              animate={{ clipPath: "circle(150% at 50% 45%)" }}
-              transition={{ duration: 0.75, ease: [0.65, 0, 0.35, 1] }}
+              style={{ background: "var(--paper)" }}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.45, ease: "easeOut" }}
             >
               <motion.div
-                initial={{ y: 24, opacity: 0, rotate: -4 }}
-                animate={{ y: 0, opacity: 1, rotate: -2 }}
-                transition={{ delay: 0.3, type: "spring", stiffness: 300, damping: 14 }}
+                initial={{ y: 12, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ delay: 0.2, duration: 0.35 }}
                 className="px-6 text-center"
               >
-                <div className="font-display text-[clamp(2.8rem,10vw,6.5rem)] font-[820] leading-none tracking-[-0.04em] text-cream [font-stretch:118%] [-webkit-text-stroke:0.05em_var(--ink)] [paint-order:stroke_fill] [text-shadow:0_0.07em_0_var(--ink)]">
+                <div className="font-display text-[clamp(2.4rem,8vw,4.5rem)] leading-none tracking-[-0.02em] text-ink">
                   {enteringRoom.name}
                 </div>
-                <div className="mt-4 text-[16px] font-semibold text-ink/75">{enteringRoom.does}</div>
+                <div className="mt-4 text-[16px] text-muted">{enteringRoom.does}</div>
               </motion.div>
             </motion.div>
           )}

@@ -6,11 +6,11 @@ import { ROOMS } from "@/lib/rooms";
 import { Cross, Inst, RB, Slab, type Item, type V3 } from "./kit";
 import { BACK_Z, wallSegments } from "./layout";
 
-export const FLOOR = "#dfe9df";
-export const TILE = "#cddbd0";
-export const WALL = "#f3f8f6";
-const WAIN = "#e3efe9";
-const MINT = "#a6e3d3";
+export const FLOOR = "#e9ece8";
+export const TILE = "#dde2de";
+export const WALL = "#f4f6f5";
+const WAIN = "#e8efec";
+const MINT = "#cfe6e1";
 const CREAM = "#fbfaf5";
 
 const Z_LINES: Item[] = Array.from({ length: 27 }, (_, i) => ({ p: [-13 + i, 0.006, 0] as V3 }));

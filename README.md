@@ -1,6 +1,6 @@
 # Rounds: HOSA practice
 
-A walk-in, cel-shaded practice world for HOSA Health Science events. Walk down a hospital corridor, step into a room, and practise Round One (the written test) and Round Two (the skills checklist).
+A professional practice app for HOSA Health Science events: Round One written tests and Round Two skills, practised step by step against the rating sheet. The study app lives at /app; an optional 3D clinic tour (/world) lets you walk to a station to start the same activities. Design: .claude/design/pro-style.md.
 
 An independent study tool, not affiliated with or endorsed by HOSA-Future Health Professionals.
 
@@ -10,7 +10,11 @@ An independent study tool, not affiliated with or endorsed by HOSA-Future Health
     npm run dev        # http://localhost:3100
     npm run check      # no-clipping checks: corridor + all eight rooms (headless)
 
-## Rooms
+## Study app
+
+/app (overview), /app/skills, /app/test, /app/drills, /app/cards, /app/equipment, /app/guide, /app/progress.
+
+## Clinic tour rooms
 
 See `ROOMS.md`. Skills Lab, Exam Hall, Rounds Ward, Terminology Buzzer, Flashcard Nook, Supply Room, Resource Library, Trophy Room.
 

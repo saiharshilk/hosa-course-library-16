@@ -119,37 +119,38 @@ export function WalkShell({
         <RoomStage room={room} walk={walk} onArrive={arrive} talking={talking} reaction={reaction} buzzAt={buzzAt} bubble={bubble} />
       </div>
       <div aria-hidden className="paper-grain pointer-events-none absolute inset-0" />
-      <motion.div aria-hidden className="pointer-events-none absolute inset-0 z-40" style={{ background: r.color }} initial={{ opacity: 1 }} animate={{ opacity: 0 }} transition={{ duration: 0.5 }} />
+      <motion.div aria-hidden className="pointer-events-none absolute inset-0 z-40" style={{ background: "var(--paper)" }} initial={{ opacity: 1 }} animate={{ opacity: 0 }} transition={{ duration: 0.5 }} />
 
       {/* the host's speech bubble, pinned over their head */}
       <div ref={bubble} aria-live="polite" className="pointer-events-none absolute left-0 top-0 z-[5] w-[min(88vw,420px)] opacity-0 transition-opacity duration-200 will-change-transform">
-        <div className="relative mb-4 rounded-[22px] border-[3px] border-ink bg-cream px-4 py-3 text-[14.5px] font-[620] shadow-[0_5px_0_var(--ink)]">
-          <span className="mb-0.5 block text-[12px] font-[800] text-ink/50">{data.host.name}</span>
+        <div className="relative mb-3 rounded-[10px] border border-line bg-surface px-4 py-3 text-[14.5px] leading-snug shadow-float">
+          <span className="mb-0.5 block text-[12px] font-medium text-muted">{data.host.name}</span>
           {says}
-          <span className="absolute -bottom-[13px] left-1/2 h-6 w-6 -translate-x-1/2 rotate-45 border-b-[3px] border-r-[3px] border-ink bg-cream" />
+          <span className="absolute -bottom-[7px] left-1/2 h-3 w-3 -translate-x-1/2 rotate-45 border-b border-r border-line bg-surface" />
         </div>
       </div>
 
       <header className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-center justify-between gap-3 p-4 md:p-6">
         <Link
           href="/world"
-          className="pointer-events-auto flex items-center gap-2 rounded-full border-[2.5px] border-ink bg-cream py-1.5 pl-2 pr-3.5 text-[14px] font-[750] shadow-[0_3px_0_var(--ink)] transition-transform hover:-translate-y-0.5 active:translate-y-0.5 active:shadow-none"
+          className="pointer-events-auto flex items-center gap-2 rounded-md border border-line bg-surface py-1.5 pl-2.5 pr-3.5 text-[14px] font-medium shadow-float"
         >
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden>
-            <path d="M14 8H3M7 3.5 2.5 8 7 12.5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+            <path d="M14 8H3M7 3.5 2.5 8 7 12.5" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
           </svg>
-          Lobby
+          Corridor
         </Link>
         <div className="flex flex-wrap items-center justify-end gap-2">
           {profile?.partner && (
-            <span className="hidden rounded-full border-[2.5px] border-ink bg-white px-3 py-1 text-[13px] font-[750] shadow-[0_3px_0_var(--ink)] sm:inline">With {profile.partner}</span>
+            <span className="hidden rounded-md border border-line bg-surface px-3 py-1 text-[13px] sm:inline">With {profile.partner}</span>
           )}
           {profile && (
-            <Link href="/start?step=event" className="pointer-events-auto hidden rounded-full border-[2.5px] border-ink bg-white px-3 py-1 text-[13px] font-[750] shadow-[0_3px_0_var(--ink)] sm:inline">
+            <Link href="/start?step=event" className="pointer-events-auto hidden rounded-md border border-line bg-surface px-3 py-1 text-[13px] sm:inline">
               {eventBySlug(profile.event).name}
             </Link>
           )}
-          <span className="rounded-full border-[2.5px] border-ink px-3 py-1 text-[14px] font-[800] shadow-[0_3px_0_var(--ink)]" style={{ background: r.color }}>
+          <span className="flex items-center gap-2 rounded-md border border-line bg-surface px-3 py-1.5 font-display text-[18px] leading-none shadow-float">
+            <span aria-hidden className="h-2.5 w-2.5 rounded-full" style={{ background: r.color }} />
             {r.name}
           </span>
         </div>
@@ -171,7 +172,7 @@ export function WalkShell({
               animate={{ y: 0, opacity: 1 }}
               exit={{ y: 60, opacity: 0 }}
               transition={{ type: "spring", stiffness: 380, damping: 30 }}
-              className="pointer-events-auto mx-auto max-h-[60svh] max-w-2xl overflow-y-auto rounded-[26px] border-[3px] border-ink bg-cream p-4 shadow-[0_6px_0_var(--ink)] md:p-5"
+              className="pointer-events-auto mx-auto max-h-[60svh] max-w-2xl overflow-y-auto rounded-[10px] border border-line bg-surface p-4 shadow-float md:p-5"
             >
               {/* eslint-disable-next-line react-hooks/refs -- leave() only touches the walk ref when clicked */}
               {children(at, leave)}
@@ -182,24 +183,24 @@ export function WalkShell({
               initial={{ y: 40, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               exit={{ y: 40, opacity: 0 }}
-              className="pointer-events-auto mx-auto max-w-md rounded-[22px] border-[2.5px] border-ink bg-cream p-3.5 shadow-[0_5px_0_var(--ink)]"
+              className="pointer-events-auto mx-auto max-w-md rounded-[10px] border border-line bg-surface p-3.5 shadow-float"
             >
-              <div className="text-[14px] font-[650]">{hint}</div>
+              <div className="text-[14px]">{hint}</div>
               <div className="mt-2 flex flex-wrap items-center gap-2">
                 {data.spots.map((s) => (
                   <button
                     key={s.id}
                     type="button"
                     onClick={() => goTo(s.id)}
-                    className="flex items-center gap-2 rounded-full border-[2.5px] border-ink bg-white py-1 pl-1 pr-3 text-[13px] font-[750] shadow-[0_3px_0_var(--ink)] active:translate-y-0.5 active:shadow-none"
+                    className="flex items-center gap-2 rounded-md border border-line bg-surface py-1 pl-2 pr-3 text-[13px] font-medium hover:bg-mint"
                   >
-                    <span className="h-5 w-5 rounded-full border-2 border-ink" style={{ background: s.color }} />
+                    <span aria-hidden className="h-2.5 w-2.5 rounded-full" style={{ background: s.color }} />
                     Walk to {s.label}
                   </button>
                 ))}
               </div>
               {!moved && (
-                <p className="mt-2 text-[12.5px] font-semibold text-ink/55">
+                <p className="mt-2 text-[12.5px] text-muted">
                   <span className="hidden md:inline">WASD or arrow keys to walk, or click the floor. Esc steps back.</span>
                   <span className="md:hidden">Drag anywhere to walk, or tap the floor.</span>
                 </p>

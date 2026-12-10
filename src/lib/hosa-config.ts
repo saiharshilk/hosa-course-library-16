@@ -95,8 +95,8 @@ export const PASS_SHARE = 0.7;
 
 /** Score bands for the checklist screen. Labels are ours, not HOSA's. */
 export const BANDS = [
-  { min: 0.9, label: "Excellent", color: "#a6e3d3" },
-  { min: 0.7, label: "Cleared", color: "#fbe38a" },
-  { min: 0, label: "Keep practising", color: "#f6a6a6" },
+  { min: 0.9, label: "Excellent", color: "#1e6b66" },
+  { min: 0.7, label: "Cleared", color: "#e8b04a" },
+  { min: 0, label: "Keep practising", color: "#cc4436" },
 ];
 export const bandOf = (share: number) => BANDS.find((b) => share >= b.min)!;

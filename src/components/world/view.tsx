@@ -24,8 +24,8 @@ export const VIEWS: { id: View; label: string }[] = [
 function CamIcon() {
   return (
     <svg width="16" height="14" viewBox="0 0 16 14" fill="none" aria-hidden>
-      <rect x="1" y="3" width="11" height="9" rx="2" stroke="currentColor" strokeWidth="1.8" />
-      <path d="M12 6.5 15 4.5v6l-3-2" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" />
+      <rect x="1" y="3" width="11" height="9" rx="2" stroke="currentColor" strokeWidth="1.5" />
+      <path d="M12 6.5 15 4.5v6l-3-2" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
     </svg>
   );
 }
@@ -92,7 +92,7 @@ export function ViewButton({ className = "" }: { className?: string }) {
       onClick={nextView}
       title="Switch camera (V)"
       aria-label={`Camera: ${cur.label}. Switch camera`}
-      className={`pointer-events-auto flex items-center gap-1.5 rounded-full border-[2.5px] border-ink bg-cream px-3 py-1.5 text-[13px] font-[780] text-ink shadow-[0_3px_0_var(--ink)] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-ink active:translate-y-0.5 active:shadow-none ${className}`}
+      className={`pointer-events-auto flex items-center gap-1.5 rounded-md border border-line bg-surface px-3 py-1.5 text-[13px] font-medium text-ink shadow-float hover:bg-mint ${className}`}
     >
       <CamIcon />
       {cur.label}
@@ -153,7 +153,7 @@ function Slab({ p, s, c }: { p: [number, number, number]; s: [number, number, nu
 
 /** The fourth wall, taller side walls and a ceiling, only when you're inside (not the overview).
     x0/x1: side wall x, z0: back wall z, z1: front wall z, h: ceiling height. */
-export function Enclosure({ x0, x1, z0, z1, h, sideFrom = 0, wall, wain, trim = "#fbfaf5", ceiling = "#fbfaf5" }: { x0: number; x1: number; z0: number; z1: number; h: number; sideFrom?: number; wall: string; wain: string; trim?: string; ceiling?: string }) {
+export function Enclosure({ x0, x1, z0, z1, h, sideFrom = 0, wall, wain, trim = "#f4f6f5", ceiling = "#f4f6f5" }: { x0: number; x1: number; z0: number; z1: number; h: number; sideFrom?: number; wall: string; wain: string; trim?: string; ceiling?: string }) {
   const view = useView();
   if (view === "top") return null;
   const w = x1 - x0;
@@ -178,7 +178,7 @@ export function Enclosure({ x0, x1, z0, z1, h, sideFrom = 0, wall, wain, trim = 
       {frames.map((x) => (
         <group key={x} position={[x, 2.25, z1 - 0.04]}>
           <Slab p={[0, 0, 0]} s={[1.9, 1.5, 0.08]} c={trim} />
-          <Slab p={[0, 0, -0.03]} s={[1.6, 1.2, 0.04]} c="#bfe3f2" />
+          <Slab p={[0, 0, -0.03]} s={[1.6, 1.2, 0.04]} c="#d6e6ec" />
           <Slab p={[0, 0, -0.06]} s={[0.06, 1.2, 0.03]} c={trim} />
           <Slab p={[0, 0, -0.06]} s={[1.6, 0.06, 0.03]} c={trim} />
         </group>

@@ -3,12 +3,11 @@
 import { useState } from "react";
 import { extend, type ThreeElement } from "@react-three/fiber";
 import { PerformanceMonitor } from "@react-three/drei";
-import { Bloom, EffectComposer, N8AO, SMAA, Vignette } from "@react-three/postprocessing";
+import { EffectComposer, N8AO, SMAA } from "@react-three/postprocessing";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 
 /* The shared look for every 3D space (lobby and rooms): warm key light with soft shadows, a cool
-   fill, ambient occlusion so objects sit IN the room instead of floating, a whisper of bloom on
-   lamps, and a soft vignette. Quality steps down by itself on slow devices (and the effects turn
+   fill, ambient occlusion so objects sit IN the room instead of floating, no bloom or vignette. Quality steps down by itself on slow devices (and the effects turn
    off entirely), so a Chromebook still gets a smooth, good-looking room.
 
    Kit for set builders:
@@ -25,14 +24,14 @@ declare module "@react-three/fiber" {
 export type Quality = "high" | "mid" | "low";
 
 /** Lights for a room of about `half` units across (half-width of the shadow area). */
-export function StageLights({ half = 9, depth = 8, warm = "#fff8ec", sky = "#f2fbff", ground = "#b9d6cc", quality = "high" }: { half?: number; depth?: number; warm?: string; sky?: string; ground?: string; quality?: Quality }) {
+export function StageLights({ half = 9, depth = 8, warm = "#fff4e2", sky = "#f4f8f7", ground = "#cdd8d3", quality = "high" }: { half?: number; depth?: number; warm?: string; sky?: string; ground?: string; quality?: Quality }) {
   const map = quality === "high" ? 2048 : quality === "mid" ? 1024 : 512;
   return (
     <>
-      <hemisphereLight args={[sky, ground, 1.15]} />
+      <hemisphereLight args={[sky, ground, 1.35]} />
       <directionalLight
         position={[6, 11, 8]}
-        intensity={2.1}
+        intensity={1.8}
         color={warm}
         castShadow={quality !== "low"}
         shadow-mapSize={[map, map]}
@@ -42,10 +41,10 @@ export function StageLights({ half = 9, depth = 8, warm = "#fff8ec", sky = "#f2f
         shadow-camera-bottom={-depth}
         shadow-bias={-0.0004}
         shadow-normalBias={0.03}
-        shadow-radius={quality === "high" ? 6 : 3}
+        shadow-radius={quality === "high" ? 8 : 4}
       />
       {/* cool bounce from the other side, so shadow sides aren't flat */}
-      <directionalLight position={[-7, 5, -3]} intensity={0.45} color="#c9d8ff" />
+      <directionalLight position={[-7, 5, -3]} intensity={0.3} color="#dbe6ee" />
     </>
   );
 }
@@ -55,9 +54,7 @@ export function StageFX({ quality }: { quality: Quality }) {
   if (quality === "low") return null;
   return (
     <EffectComposer multisampling={0}>
-      <N8AO aoRadius={quality === "high" ? 1.2 : 0.8} intensity={quality === "high" ? 2.2 : 1.6} distanceFalloff={0.6} halfRes={quality !== "high"} />
-      <Bloom mipmapBlur intensity={0.35} luminanceThreshold={0.85} luminanceSmoothing={0.2} />
-      <Vignette eskil={false} offset={0.25} darkness={0.35} />
+      <N8AO aoRadius={quality === "high" ? 1.4 : 0.9} intensity={quality === "high" ? 1.3 : 1} distanceFalloff={0.6} halfRes={quality !== "high"} />
       <SMAA />
     </EffectComposer>
   );

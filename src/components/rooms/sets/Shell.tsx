@@ -9,10 +9,10 @@ import { ROOM } from "../types";
    Wall faces: back wall inner face at z = ROOM.z0 (-4.6), side wall inner faces at x = +-8.
    Anything mounted on a wall must sit in front of those faces. */
 
-const FLOOR = "#dfe9df";
-const LINE = "#cddbd0";
-const WALL = "#f3f8f6";
-const MINT = "#a6e3d3";
+const FLOOR = "#e9ece8";
+const LINE = "#dde2de";
+const WALL = "#f4f6f5";
+const MINT = "#cfe6e1";
 
 export function Shell({ stripe, wall = WALL }: { stripe: string; wall?: string }) {
   const w = ROOM.x1 - ROOM.x0;

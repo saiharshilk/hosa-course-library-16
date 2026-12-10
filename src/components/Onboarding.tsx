@@ -2,305 +2,197 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { AnimatePresence, MotionConfig, motion } from "motion/react";
-import { Bean } from "./Bean";
-import { Footer } from "./Footer";
 import { EVENTS, LEVELS } from "@/lib/hosa-config";
-import { BADGE_COLORS, CAP_COLORS, DEFAULT_LOOK, SCRUB_COLORS, loadProfile, lookOf, saveProfile, type Look } from "@/lib/profile";
-import { LAST_ROOM } from "./world/corridor/layout";
+import { loadProfile, saveProfile } from "@/lib/profile";
+import { BTN, NOT_AFFILIATED } from "./ui";
+import { Mark } from "./app/Mark";
 
-const STEPS = ["name", "partner", "look", "event"] as const;
-
-const GLASSES: { id: Look["glasses"]; label: string }[] = [
-  { id: "none", label: "None" },
-  { id: "round", label: "Round" },
-  { id: "square", label: "Square" },
-];
-const CAPS: { id: Look["cap"]; label: string }[] = [
-  { id: "none", label: "None" },
-  { id: "surgical", label: "Surgical" },
-  { id: "bouffant", label: "Bouffant" },
-];
-
-function Swatches({ label, colors, value, onPick, size = "h-9 w-9" }: { label: string; colors: string[]; value: string; onPick: (c: string) => void; size?: string }) {
-  return (
-    <div role="radiogroup" aria-label={label} className="flex flex-wrap gap-2">
-      {colors.map((c, i) => (
-        <button
-          type="button"
-          role="radio"
-          aria-checked={c === value}
-          aria-label={`${label} ${i + 1}`}
-          key={c}
-          onClick={() => onPick(c)}
-          className={`${size} rounded-full border-[3px] border-ink transition-transform ${c === value ? "-translate-y-0.5 scale-110 shadow-[0_3px_0_var(--ink)]" : "hover:-translate-y-0.5"}`}
-          style={{ background: c }}
-        />
-      ))}
-    </div>
-  );
-}
-
-function Chips<T extends string>({ label, options, value, onPick }: { label: string; options: { id: T; label: string }[]; value: T; onPick: (v: T) => void }) {
-  return (
-    <div role="radiogroup" aria-label={label} className="flex flex-wrap gap-2">
-      {options.map((o) => (
-        <button
-          type="button"
-          role="radio"
-          aria-checked={o.id === value}
-          key={o.id}
-          onClick={() => onPick(o.id)}
-          className={`rounded-full border-[3px] border-ink px-3.5 py-1.5 text-[14px] font-[750] text-ink transition-transform ${o.id === value ? "-translate-y-0.5 bg-sky shadow-[0_3px_0_var(--ink)]" : "bg-white"}`}
-        >
-          {o.label}
-        </button>
-      ))}
-    </div>
-  );
-}
-
-function Row({ title, children }: { title: string; children: React.ReactNode }) {
-  return (
-    <div>
-      <p className="mb-1.5 text-[13px] font-[750] text-ink/70">{title}</p>
-      {children}
-    </div>
-  );
-}
+const STEPS = ["Your name", "Your event", "Partner"] as const;
 
 export function Onboarding() {
   const router = useRouter();
   const [step, setStep] = useState(0);
   const [name, setName] = useState("");
-  const [partner, setPartner] = useState("");
-  const [color, setColor] = useState(SCRUB_COLORS[0]);
   const [event, setEvent] = useState("");
-  const [level, setLevel] = useState<string>(LEVELS[0].id);
-  const [look, setLook] = useState<Look>(DEFAULT_LOOK);
-  const setL = (patch: Partial<Look>) => setLook((l) => ({ ...l, ...patch }));
-  const [leaving, setLeaving] = useState(false);
-  const input = useRef<HTMLInputElement>(null);
+  const [level, setLevel] = useState<string>("state");
+  const [partner, setPartner] = useState("");
+  const [q, setQ] = useState("");
+  const [returning, setReturning] = useState(false);
+  const seeded = useRef(false);
+  const heading = useRef<HTMLHeadingElement>(null);
 
-  // editing an existing profile: start filled in
   useEffect(() => {
+    if (seeded.current) return;
+    seeded.current = true;
     const p = loadProfile();
-    if (p) {
-      /* eslint-disable react-hooks/set-state-in-effect -- one-time fill from storage */
-      setName(p.name);
-      setPartner(p.partner ?? "");
-      setColor(p.color);
-      setEvent(p.event ?? "");
-      setLevel(p.level ?? LEVELS[0].id);
-      setLook(lookOf(p.look));
-      /* eslint-enable react-hooks/set-state-in-effect */
-    }
+    if (!p) return;
+    /* eslint-disable react-hooks/set-state-in-effect -- prefill once from the saved profile after mount */
+    setName(p.name ?? "");
+    setEvent(p.event ?? "");
+    setLevel(p.level ?? "state");
+    setPartner(p.partner ?? "");
+    setReturning(true);
+    /* eslint-enable react-hooks/set-state-in-effect */
   }, []);
 
   useEffect(() => {
-    const t = setTimeout(() => input.current?.focus(), 350);
-    return () => clearTimeout(t);
+    if (step > 0) heading.current?.focus();
   }, [step]);
 
-  const last = STEPS.length - 1;
-  const canNext = step === 0 ? name.trim().length > 0 : step === last ? event !== "" : true;
-
-  const next = () => {
-    if (!canNext) return;
-    if (step < last) return setStep(step + 1);
-    saveProfile({ name: name.trim(), partner: partner.trim() || undefined, color, level, event, look });
-    sessionStorage.removeItem(LAST_ROOM);
-    setLeaving(true);
-    setTimeout(() => router.push("/world"), 850);
+  const can = step === 0 ? name.trim().length > 0 : step === 1 ? !!event : true;
+  const finish = () => {
+    const old = loadProfile();
+    const p = partner.trim();
+    saveProfile({
+      ...(old ?? {}),
+      name: name.trim(),
+      partner: p || undefined,
+      color: old?.color ?? "#7fb8e6",
+      level,
+      event,
+    });
+    router.push("/app");
   };
+  const next = () => (step < STEPS.length - 1 ? setStep(step + 1) : finish());
 
-  const who = name.trim() || "friend";
-  const prompts = [
-    { q: "What's your name?", sub: "Your first name is plenty." },
-    { q: `Nice to meet you, ${who}. Got a partner?`, sub: "Add their name now, or invite them later. Solo is fine too." },
-    { q: "Pick your scrubs.", sub: "You can change your look any time." },
-    { q: "What are you practicing for?", sub: "Pick your event and the level you compete at next." },
-  ];
+  const shown = EVENTS.filter((e) => !q.trim() || (e.name + " " + e.category).toLowerCase().includes(q.trim().toLowerCase()));
 
   return (
-    <MotionConfig reducedMotion="user">
-      <main className="world-sky relative grid min-h-[100svh] place-items-center overflow-hidden px-5 py-10">
-        <div aria-hidden className="paper-grain pointer-events-none absolute inset-0" />
-
-        <div className="relative w-full max-w-lg">
-          <div className="mb-2 flex items-end justify-center">
-            <motion.div layout transition={{ type: "spring", stiffness: 300, damping: 20 }}>
-              <Bean color={color} look={look} size={step >= 2 ? 118 : 96} wave={step === 0} />
-            </motion.div>
+    <div className="flex min-h-svh flex-col bg-paper text-ink">
+      <div className="mx-auto grid w-full max-w-[1040px] flex-1 gap-10 px-5 py-10 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-16 md:px-10 md:py-20">
+        <div className="md:pt-6">
+          <div className="flex items-center gap-2">
+            <Mark size={26} />
+            <span className="display text-[24px]">Rounds</span>
           </div>
-
-          <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              next();
-            }}
-            className="rounded-[30px] border-[3px] border-ink bg-cream p-6 shadow-[0_7px_0_var(--ink)] md:p-8"
-          >
-            <div className="mb-5 flex gap-1.5" aria-hidden>
-              {STEPS.map((s, i) => (
-                <span key={s} className={`h-2.5 rounded-full border-2 border-ink transition-all ${i <= step ? "w-8 bg-butter" : "w-2.5 bg-white"}`} />
-              ))}
-            </div>
-
-            <AnimatePresence mode="popLayout" initial={false}>
-              <motion.div
-                key={step}
-                initial={{ x: 40, opacity: 0 }}
-                animate={{ x: 0, opacity: 1 }}
-                exit={{ x: -40, opacity: 0 }}
-                transition={{ type: "spring", stiffness: 380, damping: 30 }}
-              >
-                <h1 className="font-display text-[clamp(1.8rem,6vw,2.5rem)] leading-[1] tracking-[-0.03em] text-ink [font-stretch:112%]">{prompts[step].q}</h1>
-                <p className="mt-2.5 text-[15px] text-ink/70">{prompts[step].sub}</p>
-
-                {step === 0 && (
-                  <input
-                    ref={input}
-                    value={name}
-                    onChange={(e) => setName(e.target.value.slice(0, 24))}
-                    placeholder="Your name"
-                    autoComplete="given-name"
-                    aria-label="Your first name"
-                    className="mt-6 w-full rounded-2xl border-[3px] border-ink bg-white px-4 py-3.5 text-[18px] font-semibold text-ink outline-none placeholder:text-ink/40 focus:bg-butter/30 focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-ink"
-                  />
-                )}
-                {step === 1 && (
-                  <div className="mt-6 space-y-3">
-                    <input
-                      ref={input}
-                      value={partner}
-                      onChange={(e) => setPartner(e.target.value.slice(0, 24))}
-                      placeholder="Partner's name (optional)"
-                      aria-label="Your partner's first name, optional"
-                      className="w-full rounded-2xl border-[3px] border-ink bg-white px-4 py-3.5 text-[18px] font-semibold text-ink outline-none placeholder:text-ink/40 focus:bg-butter/30 focus-visible:outline-[3px] focus-visible:outline-offset-2 focus-visible:outline-ink"
-                    />
-                    <button
-                      type="button"
-                      role="checkbox"
-                      aria-checked={partner === ""}
-                      onClick={() => setPartner("")}
-                      className={`rounded-full border-[3px] border-ink px-3.5 py-1.5 text-[14px] font-[750] text-ink transition-transform ${partner === "" ? "-translate-y-0.5 bg-mint shadow-[0_3px_0_var(--ink)]" : "bg-white"}`}
-                    >
-                      Solo for now
-                    </button>
-                  </div>
-                )}
-                {step === 2 && (
-                  <div className="mt-5 max-h-[44svh] space-y-4 overflow-y-auto p-1 pb-2">
-                    <Row title="Scrubs">
-                      <Swatches label="Scrubs colour" colors={SCRUB_COLORS} value={color} onPick={setColor} size="h-10 w-10" />
-                    </Row>
-                    <Row title="Glasses">
-                      <Chips label="Glasses" options={GLASSES} value={look.glasses} onPick={(v) => setL({ glasses: v })} />
-                    </Row>
-                    <Row title="Cap">
-                      <Chips label="Cap" options={CAPS} value={look.cap} onPick={(v) => setL({ cap: v })} />
-                      {look.cap !== "none" && (
-                        <div className="mt-2">
-                          <Swatches label="Cap colour" colors={CAP_COLORS} value={look.capColor} onPick={(c) => setL({ capColor: c })} />
-                        </div>
-                      )}
-                    </Row>
-                    <Row title="Stethoscope">
-                      <Chips
-                        label="Stethoscope"
-                        options={[
-                          { id: "on", label: "Around my neck" },
-                          { id: "off", label: "Left in the drawer" },
-                        ]}
-                        value={look.stethoscope ? "on" : "off"}
-                        onPick={(v) => setL({ stethoscope: v === "on" })}
-                      />
-                    </Row>
-                    <Row title="Badge stripe">
-                      <Swatches label="Badge colour" colors={BADGE_COLORS} value={look.badge} onPick={(c) => setL({ badge: c })} />
-                    </Row>
-                  </div>
-                )}
-                {step === 3 && (
-                  <div className="mt-5 space-y-4">
-                    <Row title="Event">
-                      <div role="radiogroup" aria-label="Event" className="grid max-h-[34svh] grid-cols-1 gap-1.5 overflow-y-auto p-1 sm:grid-cols-2">
-                        {EVENTS.map((e) => (
-                          <button
-                            type="button"
-                            role="radio"
-                            aria-checked={e.slug === event}
-                            key={e.slug}
-                            onClick={() => setEvent(e.slug)}
-                            className={`rounded-xl border-[2.5px] border-ink px-3 py-2 text-left text-[14px] font-[750] leading-tight text-ink transition-transform ${e.slug === event ? "-translate-y-0.5 bg-mint shadow-[0_3px_0_var(--ink)]" : "bg-white hover:-translate-y-0.5"}`}
-                          >
-                            {e.name}
-                          </button>
-                        ))}
-                      </div>
-                    </Row>
-                    <Row title="Level">
-                      <div role="radiogroup" aria-label="Level" className="flex gap-2">
-                        {LEVELS.map((l) => (
-                          <button
-                            type="button"
-                            role="radio"
-                            aria-checked={l.id === level}
-                            key={l.id}
-                            onClick={() => setLevel(l.id)}
-                            className={`flex-1 rounded-2xl border-[3px] border-ink py-2.5 text-[15px] font-[750] text-ink transition-transform ${l.id === level ? "-translate-y-0.5 bg-sky shadow-[0_4px_0_var(--ink)]" : "bg-white"}`}
-                          >
-                            {l.name}
-                          </button>
-                        ))}
-                      </div>
-                    </Row>
-                  </div>
-                )}
-              </motion.div>
-            </AnimatePresence>
-
-            <div className="mt-7 flex items-center justify-between gap-3">
-              {step > 0 ? (
-                <button type="button" onClick={() => setStep(step - 1)} className="rounded-full px-3 py-2 text-[15px] font-semibold text-ink/70 hover:text-ink">
-                  Back
-                </button>
-              ) : (
-                <span />
-              )}
-              <button
-                type="submit"
-                disabled={!canNext}
-                className="rounded-full border-[3px] border-ink bg-coral px-6 py-3 text-[16px] font-[750] text-cream shadow-[0_5px_0_var(--ink)] transition-transform enabled:hover:-translate-y-0.5 enabled:active:translate-y-1 enabled:active:shadow-none disabled:opacity-40"
-              >
-                {step === last ? "Walk in" : "Next"}
-              </button>
-            </div>
-          </form>
-          <Footer className="relative" />
+          <h1 className="display mt-10 text-[40px] md:mt-20 md:text-[56px]">Set up your practice</h1>
+          <p className="mt-4 max-w-[34ch] text-[17px] text-ink/75">Three short questions, then your skills, tests and flashcards follow your event. Everything stays on this device.</p>
         </div>
 
-        <AnimatePresence>
-          {leaving && (
-            <motion.div
-              className="fixed inset-0 z-50 grid place-items-center bg-mint"
-              initial={{ clipPath: "circle(0% at 50% 50%)" }}
-              animate={{ clipPath: "circle(150% at 50% 50%)" }}
-              transition={{ duration: 0.7, ease: [0.65, 0, 0.35, 1] }}
-            >
-              <motion.p
-                initial={{ y: 16, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                transition={{ delay: 0.3 }}
-                className="font-display text-[clamp(2rem,7vw,4rem)] tracking-[-0.03em] text-ink"
-              >
-                Opening the doors...
-              </motion.p>
-            </motion.div>
+        <form
+          className="md:border-l md:border-line md:pl-14"
+          onSubmit={(e) => {
+            e.preventDefault();
+            if (can) next();
+          }}
+        >
+          <ol className="mb-8 flex items-center gap-2 text-[13px]" aria-label="Progress">
+            {STEPS.map((s, i) => (
+              <li key={s} className="flex items-center gap-2" aria-current={i === step ? "step" : undefined}>
+                <span className={`num flex h-6 w-6 items-center justify-center rounded-full border text-[12px] ${i < step ? "border-teal bg-teal text-paper" : i === step ? "border-ink text-ink" : "border-line text-muted"}`}>{i + 1}</span>
+                <span className={i === step ? "font-medium text-ink" : "text-muted"}>{s}</span>
+                {i < STEPS.length - 1 && <span className="mx-1 h-px w-5 bg-line" aria-hidden />}
+              </li>
+            ))}
+          </ol>
+
+          {step === 0 && (
+            <div>
+              <h2 ref={heading} tabIndex={-1} className="display text-[28px] outline-none">
+                What should we call you?
+              </h2>
+              <label className="mt-5 grid gap-1.5 text-[13.5px] text-muted">
+                Your name
+                <input
+                  autoFocus
+                  value={name}
+                  onChange={(e) => setName(e.target.value)}
+                  maxLength={24}
+                  autoComplete="given-name"
+                  className="h-11 rounded-[6px] border border-line bg-surface px-3 text-[16px] text-ink"
+                />
+              </label>
+              {returning && <p className="mt-3 text-[13.5px] text-muted">Your saved profile is filled in. Change anything you like.</p>}
+            </div>
           )}
-        </AnimatePresence>
-      </main>
-    </MotionConfig>
+
+          {step === 1 && (
+            <div>
+              <h2 ref={heading} tabIndex={-1} className="display text-[28px] outline-none">
+                Which event are you practising?
+              </h2>
+              <label className="mt-5 grid gap-1.5 text-[13.5px] text-muted">
+                Search events
+                <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Phlebotomy, EMT, genetics" className="h-10 rounded-[6px] border border-line bg-surface px-3 text-[15px] text-ink placeholder:text-muted/70" />
+              </label>
+              <div role="radiogroup" aria-label="Event" className="mt-3 max-h-[320px] overflow-y-auto rounded-[10px] border border-line bg-surface">
+                {shown.length === 0 && <p className="px-4 py-3 text-[14.5px] text-ink/75">No event matches. Try a shorter word.</p>}
+                {shown.map((e) => {
+                  const on = e.slug === event;
+                  return (
+                    <button
+                      key={e.slug}
+                      type="button"
+                      role="radio"
+                      aria-checked={on}
+                      onClick={() => setEvent(e.slug)}
+                      className={`flex w-full items-center justify-between gap-3 border-b border-line px-4 py-2.5 text-left last:border-b-0 ${on ? "bg-mint" : "hover:bg-paper"}`}
+                    >
+                      <span className="min-w-0">
+                        <span className={`block text-[15px] ${on ? "font-medium text-teal-deep" : ""}`}>{e.name}</span>
+                        <span className="block text-[13px] text-muted">
+                          {e.category}
+                          {e.placeholder ? ", not converted yet" : ""}
+                        </span>
+                      </span>
+                      {on && (
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden className="shrink-0">
+                          <path d="m3 8.5 3.2 3.2L13 4.8" stroke="var(--teal)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                        </svg>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="mt-6">
+                <p id="level-label" className="mb-1.5 text-[13.5px] text-muted">
+                  Level you are preparing for
+                </p>
+                <div role="radiogroup" aria-labelledby="level-label" className="inline-flex gap-px overflow-hidden rounded-[6px] border border-line bg-line">
+                  {LEVELS.map((l) => (
+                    <button
+                      key={l.id}
+                      type="button"
+                      role="radio"
+                      aria-checked={l.id === level}
+                      onClick={() => setLevel(l.id)}
+                      className={`h-10 px-5 text-[15px] ${l.id === level ? "bg-mint font-medium text-teal-deep" : "bg-surface hover:bg-paper"}`}
+                    >
+                      {l.name}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          )}
+
+          {step === 2 && (
+            <div>
+              <h2 ref={heading} tabIndex={-1} className="display text-[28px] outline-none">
+                Competing with a partner?
+              </h2>
+              <p className="mt-2 text-[15px] text-ink/75">Add their name. You can skip this and add it later.</p>
+              <label className="mt-5 grid gap-1.5 text-[13.5px] text-muted">
+                Partner name (optional)
+                <input autoFocus value={partner} onChange={(e) => setPartner(e.target.value)} maxLength={24} className="h-11 rounded-[6px] border border-line bg-surface px-3 text-[16px] text-ink" />
+              </label>
+            </div>
+          )}
+
+          <div className="mt-8 flex items-center gap-3">
+            {step > 0 && (
+              <button type="button" className={BTN.secondary} onClick={() => setStep(step - 1)}>
+                Back
+              </button>
+            )}
+            <button type="submit" className={BTN.primary} disabled={!can}>
+              {step === STEPS.length - 1 ? (partner.trim() ? "Finish" : "Finish without a partner") : "Continue"}
+            </button>
+          </div>
+        </form>
+      </div>
+      <footer className="border-t border-line px-5 py-6 text-center text-[13px] text-muted">{NOT_AFFILIATED}</footer>
+    </div>
   );
 }

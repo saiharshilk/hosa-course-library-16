@@ -14,15 +14,69 @@ export function toonGradient() {
   return gradient;
 }
 
-const cache = new Map<string, THREE.MeshToonMaterial>();
+const cache = new Map<string, THREE.MeshStandardMaterial>();
+
+/** Loud candy colours -> muted, adult clay versions. */
+const MUTED: Record<string, string> = {
+  "#fbe38a": "#e9d9a6",
+  "#ffb27a": "#e6bf9c",
+  "#f7a57a": "#e2b496",
+  "#f6a6a6": "#e3b9b4",
+  "#c9bff0": "#cfcbe3",
+  "#b8a9e8": "#c3bddb",
+  "#d6cdf5": "#dcd8ea",
+  "#a898dc": "#b4abd2",
+  "#d9463f": "#c9564a",
+  "#c9403a": "#c9564a",
+  "#e86f5b": "#cf6a5c",
+  "#f28b82": "#d9948c",
+  "#f7c948": "#dcbf6c",
+  "#f4cf5e": "#dcc47a",
+  "#e8bd45": "#d6b663",
+  "#e0a92b": "#cfae5a",
+  "#c9a227": "#bfa24e",
+  "#a6e3d3": "#b4dcd0",
+  "#a9d8e6": "#b7d6df",
+  "#9fd6e8": "#b2d4df",
+  "#9fd6f5": "#b4d4e6",
+  "#8fb8f5": "#a3bddd",
+  "#5aa9e6": "#7fa9cc",
+  "#6aa2d8": "#86a9ca",
+  "#6fb6e0": "#8db4cc",
+  "#6fbf8f": "#8cb8a0",
+  "#8fd1a6": "#a6c8b4",
+  "#4fa879": "#6d9f86",
+  "#5fae8f": "#7fa896",
+  "#fff4c2": "#f3ead0",
+  "#fff3c4": "#f3ead0",
+  "#fff0b3": "#f1e6c2",
+  "#fff3b0": "#f1e6c2",
+  "#c9a27a": "#c8a27a",
+  "#f3f8f6": "#f4f6f5",
+  "#fbfaf5": "#f4f6f5",
+  "#1f2a3d": "#34444a",
+  "#2b3447": "#3d4b52",
+  "#3a4a63": "#4a5a62",
+};
+
+/** Pull a colour toward grey a little, so nothing reads as candy. */
+function clay(hex: string) {
+  const key = hex.toLowerCase();
+  const mapped = MUTED[key] ?? key;
+  const c = new THREE.Color(mapped);
+  const hsl = { h: 0, s: 0, l: 0 };
+  c.getHSL(hsl);
+  c.setHSL(hsl.h, hsl.s * (MUTED[key] ? 0.95 : 0.8), hsl.l);
+  return c;
+}
 
 export function toon(color: string, emissive?: string) {
   const k = color + (emissive ?? "");
   let m = cache.get(k);
   if (!m) {
-    m = new THREE.MeshToonMaterial({ color, gradientMap: toonGradient() });
+    m = new THREE.MeshStandardMaterial({ color: clay(color), roughness: 0.85, metalness: 0 });
     if (emissive) {
-      m.emissive = new THREE.Color(emissive);
+      m.emissive = clay(emissive);
       m.emissiveIntensity = 0.6;
     }
     cache.set(k, m);

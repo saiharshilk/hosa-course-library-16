@@ -108,12 +108,12 @@ function Bed({ event, leave, say, onAnswer }: { event?: string; leave: () => voi
         <SheetHead title="Patient bed" sub="Pick a topic for a ten-question drill" onBack={leave} />
         <div className="grid gap-2 sm:grid-cols-2">
           {TOPICS.map((t) => (
-            <button key={t.id} type="button" onClick={() => pick(t.id)} className="rounded-[16px] border-[2.5px] border-ink bg-white px-3 py-2 text-left text-[14.5px] font-[750] shadow-[0_3px_0_var(--ink)] active:translate-y-0.5 active:shadow-none">
+            <button key={t.id} type="button" onClick={() => pick(t.id)} className="rounded-[8px] border border-line bg-white px-3 py-2 text-left text-[14.5px] font-semibold">
               {t.name}
             </button>
           ))}
         </div>
-        <p className="mt-3 text-[12.5px] font-semibold text-ink/55">Practice items written for this app, not official HOSA test questions.</p>
+        <p className="mt-3 text-[12.5px] font-semibold text-muted">Practice items written for this app, not official HOSA test questions.</p>
       </div>
     );
   }
@@ -210,7 +210,7 @@ function Charts({ missed, leave, say, onRight, onWrong, onClear }: { missed: Que
         <>
           <ul className="grid gap-2">
             {missed.map((q) => (
-              <li key={q.id} className="rounded-[14px] border-2 border-ink/80 bg-white px-3 py-2 text-[13.5px] font-[620]">
+              <li key={q.id} className="rounded-[8px] border border-line bg-white px-3 py-2 text-[13.5px] font-medium">
                 <b>{q.q}</b>
                 <div className="mt-0.5">Answer: {q.options[q.answer]}</div>
                 <div className="text-ink/65">{q.why}</div>

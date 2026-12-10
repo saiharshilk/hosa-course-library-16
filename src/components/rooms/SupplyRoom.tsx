@@ -116,7 +116,7 @@ function Shelves({ onBack, say }: { onBack: () => void; say: Say }) {
       <div>
         <SheetHead title="Supply shelves" sub="Pick a skill. Your event comes first." onBack={onBack} />
         {ownEmpty && (
-          <p className="mb-3 rounded-[14px] border-2 border-ink/70 bg-butter px-3 py-2 text-[13.5px] font-[650]">
+          <p className="mb-3 rounded-[8px] border border-line bg-butter px-3 py-2 text-[13.5px] font-medium">
             The equipment list for your event&apos;s skills isn&apos;t in yet. These skills have one.
           </p>
         )}
@@ -126,12 +126,12 @@ function Shelves({ onBack, say }: { onBack: () => void; say: Say }) {
           <ul className="grid gap-2">
             {withGear.map((x) => (
               <li key={`${x.event}-${x.skill.id}`}>
-                <button type="button" onClick={() => start(x)} className="flex w-full items-center justify-between gap-3 rounded-[16px] border-[2.5px] border-ink bg-white px-3 py-2 text-left text-[14px] font-[700] shadow-[0_3px_0_var(--ink)] active:translate-y-0.5 active:shadow-none">
+                <button type="button" onClick={() => start(x)} className="flex w-full items-center justify-between gap-3 rounded-[8px] border border-line bg-white px-3 py-2 text-left text-[14px] font-medium">
                   <span>
                     {x.skill.name}
-                    <span className="block text-[12px] font-semibold text-ink/55">{x.eventName}</span>
+                    <span className="block text-[12px] font-semibold text-muted">{x.eventName}</span>
                   </span>
-                  <span className="shrink-0 text-[12.5px] text-ink/55">{x.skill.equipment.length} items</span>
+                  <span className="shrink-0 text-[12.5px] text-muted">{x.skill.equipment.length} items</span>
                 </button>
               </li>
             ))}
@@ -158,7 +158,7 @@ function Shelves({ onBack, say }: { onBack: () => void; say: Say }) {
           <Sticker color={result.wrong === 0 && !result.missed.length ? "#a6e3d3" : "#fbe38a"}>
             {result.right} right, {result.wrong} wrong
           </Sticker>
-          {result.missed.length > 0 && <p className="mt-2 text-[13.5px] font-[650]">You missed: {result.missed.join(", ")}.</p>}
+          {result.missed.length > 0 && <p className="mt-2 text-[13.5px] font-medium">You missed: {result.missed.join(", ")}.</p>}
         </div>
       )}
       <div className="grid grid-cols-2 gap-2">
@@ -166,7 +166,7 @@ function Shelves({ onBack, say }: { onBack: () => void; say: Say }) {
           const on = picked.has(n);
           const state = phase === "result" ? (need.has(norm(n)) ? (on ? "bg-mint" : "bg-butter") : on ? "bg-blush" : "opacity-50") : on ? "bg-sky" : "bg-white";
           return (
-            <button key={n} type="button" disabled={phase === "result"} aria-pressed={on} onClick={() => toggle(n)} className={`rounded-[14px] border-[2.5px] border-ink px-3 py-2 text-left text-[13.5px] font-[650] shadow-[0_3px_0_var(--ink)] active:translate-y-0.5 active:shadow-none disabled:cursor-default ${state}`}>
+            <button key={n} type="button" disabled={phase === "result"} aria-pressed={on} onClick={() => toggle(n)} className={`rounded-[8px] border border-line px-3 py-2 text-left text-[13.5px] font-medium disabled:cursor-default ${state}`}>
               {n}
             </button>
           );
@@ -212,7 +212,7 @@ function Cart({ onBack, say }: { onBack: () => void; say: Say }) {
       </div>
       {card ? (
         <>
-          <p className="mb-2 text-[13px] font-[750] text-ink/60">
+          <p className="mb-2 text-[13px] font-semibold text-ink/60">
             Card {i + 1} of {deck.length}
           </p>
           <Flashcard key={`${card.id}-${i}`} front={card.name} back={card.what} color="#a6e3d3" />

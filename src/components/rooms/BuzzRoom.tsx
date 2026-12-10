@@ -201,18 +201,18 @@ export function BuzzRoom() {
             </div>
           )}
           {phase === "read" && (
-            <button type="button" onClick={buzz} aria-label="Buzz" className="mx-auto mt-4 grid h-24 w-24 place-items-center rounded-full border-[3px] border-ink bg-coral text-[16px] font-[850] text-cream shadow-[0_6px_0_var(--ink)] active:translate-y-1 active:shadow-none">
+            <button type="button" onClick={buzz} aria-label="Buzz" className="mx-auto mt-4 grid h-24 w-24 place-items-center rounded-full border border-line bg-coral text-[16px] font-semibold text-cream active:translate-y-1">
               Buzz
             </button>
           )}
-          {phase === "read" && <p className="mt-2 text-center text-[12.5px] font-semibold text-ink/55">Or press Space</p>}
-          {phase === "botbuzz" && <p className="mt-3 text-[14.5px] font-[800]">{note}</p>}
+          {phase === "read" && <p className="mt-2 text-center text-[12.5px] font-semibold text-muted">Or press Space</p>}
+          {phase === "botbuzz" && <p className="mt-3 text-[14.5px] font-semibold">{note}</p>}
           {phase === "pick" && (
             <div className="mt-3">
-              <p className="text-[14px] font-[800]">{note}</p>
+              <p className="text-[14px] font-semibold">{note}</p>
               <div className="mt-2 grid gap-2 sm:grid-cols-2">
                 {options.map((o) => (
-                  <button key={o} type="button" disabled={o === blocked} onClick={() => choose(o)} className="rounded-[16px] border-[2.5px] border-ink bg-white px-3 py-2 text-left text-[14.5px] font-[700] shadow-[0_3px_0_var(--ink)] disabled:opacity-40">
+                  <button key={o} type="button" disabled={o === blocked} onClick={() => choose(o)} className="rounded-[8px] border border-line bg-white px-3 py-2 text-left text-[14.5px] font-medium disabled:opacity-40">
                     {o}
                   </button>
                 ))}
@@ -221,7 +221,7 @@ export function BuzzRoom() {
           )}
           {phase === "reveal" && (
             <div className="mt-3 flex items-center justify-between gap-3">
-              <p className="text-[14.5px] font-[750]">{note}</p>
+              <p className="text-[14.5px] font-semibold">{note}</p>
               <button type="button" className={BTN.primary} onClick={next} autoFocus>
                 {round + 1 >= deck.length ? "See results" : "Next"}
               </button>
@@ -255,7 +255,7 @@ function Board({ scores }: { scores: Scores }) {
   return (
     <div className="flex flex-wrap gap-2">
       {rows.map(([n, s]) => (
-        <span key={n} className="rounded-full border-[2.5px] border-ink bg-white px-3 py-1 text-[13px] font-[800] tabular-nums shadow-[0_3px_0_var(--ink)]">
+        <span key={n} className="rounded-full border border-line bg-white px-3 py-1 text-[13px] font-semibold tabular-nums">
           {n} {s}
         </span>
       ))}

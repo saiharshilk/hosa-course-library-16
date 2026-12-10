@@ -87,12 +87,12 @@ function Case({ all, earned, onBack }: { all: Attempt[]; earned: number; onBack:
         {TROPHIES.map((t, i) => {
           const on = t.earned(all);
           return (
-            <li key={t.id} className={`flex flex-col items-center rounded-[18px] border-[2.5px] border-ink bg-white p-2.5 text-center shadow-[0_3px_0_var(--ink)] ${on ? "" : "opacity-60 grayscale"}`} style={{ transform: `rotate(${on ? (i % 2 ? 1.5 : -1.5) : 0}deg)` }}>
+            <li key={t.id} className={`flex flex-col items-center rounded-[8px] border border-line bg-white p-2.5 text-center ${on ? "" : "opacity-60 grayscale"}`} style={{ transform: `rotate(${on ? (i % 2 ? 1.5 : -1.5) : 0}deg)` }}>
               <svg width="46" height="46" viewBox="0 0 46 46" aria-hidden>
                 <circle cx="23" cy="23" r="19" fill={on ? t.color : "#d9d6cc"} stroke="#1f2a3d" strokeWidth="3" />
                 <path d="M23 12v22M12 23h22" stroke="#1f2a3d" strokeWidth="5" strokeLinecap="round" opacity={on ? 1 : 0.4} />
               </svg>
-              <span className="mt-1 text-[13px] font-[800] leading-tight">{t.name}</span>
+              <span className="mt-1 text-[13px] font-semibold leading-tight">{t.name}</span>
               <span className="mt-0.5 text-[11.5px] font-semibold leading-tight text-ink/60">{on ? "Earned" : `Locked. ${t.how}`}</span>
             </li>
           );
@@ -110,10 +110,10 @@ function Wall({ all, onBack }: { all: Attempt[]; onBack: () => void }) {
       {groups.length === 0 ? (
         <p className="text-[14px] font-semibold">No scores yet. Finish a skill, test or drill and it shows up here.</p>
       ) : (
-        <div className="rounded-[18px] border-[3px] border-ink bg-[#e6f4ee] p-3">
+        <div className="rounded-[8px] border border-line bg-[#e6f4ee] p-3">
           {groups.map((g) => (
             <section key={g.kind} className="mb-3 last:mb-0">
-              <h3 className="mb-1 flex items-center gap-2 text-[12.5px] font-[800] uppercase tracking-wide text-ink/60">
+              <h3 className="mb-1 flex items-center gap-2 text-[12.5px] font-semibold uppercase tracking-wide text-ink/60">
                 <svg width="28" height="12" viewBox="0 0 28 12" fill="none" aria-hidden>
                   <path d="M0 6h7l2-5 4 10 3-5h12" stroke="#2f8f7a" strokeWidth="1.8" strokeLinejoin="round" />
                 </svg>
@@ -123,7 +123,7 @@ function Wall({ all, onBack }: { all: Attempt[]; onBack: () => void }) {
                 {g.rows.map((a) => {
                   const p = Math.round(share(a) * 100);
                   return (
-                    <li key={`${a.event}${a.label}`} className="text-[13px] font-[650]">
+                    <li key={`${a.event}${a.label}`} className="text-[13px] font-medium">
                       <div className="flex justify-between gap-3">
                         <span>
                           {a.label}
@@ -131,7 +131,7 @@ function Wall({ all, onBack }: { all: Attempt[]; onBack: () => void }) {
                         </span>
                         <span className="tabular-nums">{p}%</span>
                       </div>
-                      <div className="mt-0.5 h-2.5 overflow-hidden rounded-full border-2 border-ink bg-white" role="img" aria-label={`${p} percent`}>
+                      <div className="mt-0.5 h-2.5 overflow-hidden rounded-full border border-line bg-white" role="img" aria-label={`${p} percent`}>
                         <div className="h-full" style={{ width: `${p}%`, background: p >= PASS_SHARE * 100 ? "#2f8f7a" : "#f6a6a6" }} />
                       </div>
                     </li>
@@ -178,8 +178,8 @@ function Block({ title, rows, href, cta }: { title: string; rows: Attempt[]; hre
   if (!rows.length) return null;
   return (
     <div className="mb-3">
-      <h3 className="text-[14px] font-[800]">{title}</h3>
-      <ul className="mt-1 grid gap-1 text-[13.5px] font-[620]">
+      <h3 className="text-[14px] font-semibold">{title}</h3>
+      <ul className="mt-1 grid gap-1 text-[13.5px] font-medium">
         {rows.map((a) => (
           <li key={`${a.event}${a.label}`} className="flex justify-between gap-3">
             <span>{a.label}</span>

@@ -42,8 +42,8 @@ export function Stick({ stick }: { stick: { ox: number; oy: number; x: number; y
   if (!stick) return null;
   return (
     <div className="pointer-events-none fixed z-30" style={{ left: stick.ox - 44, top: stick.oy - 44 }}>
-      <div className="relative h-[88px] w-[88px] rounded-full border-[2.5px] border-ink/60 bg-cream/50">
-        <div className="absolute left-1/2 top-1/2 h-10 w-10 rounded-full border-[2.5px] border-ink bg-cream" style={{ transform: `translate(calc(-50% + ${stick.x}px), calc(-50% + ${stick.y}px))` }} />
+      <div className="relative h-[88px] w-[88px] rounded-full border border-line bg-surface/50">
+        <div className="absolute left-1/2 top-1/2 h-10 w-10 rounded-full border border-line bg-surface" style={{ transform: `translate(calc(-50% + ${stick.x}px), calc(-50% + ${stick.y}px))` }} />
       </div>
     </div>
   );

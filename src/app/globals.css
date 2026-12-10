@@ -1,75 +1,100 @@
 @import "tailwindcss";
 
-/* HOSA practice: drawn on clean linen. Same token names as Verdict, clinical palette. */
+/* Rounds: professional clinical look (see .claude/design/pro-style.md).
+   Legacy token names (cream, butter, blush, sky, coral, steel) are remapped so older screens follow. */
 :root {
-  --ink: #1f2a3d;   /* cool navy ink: outlines, text, hard shadows */
-  --cream: #fbfaf5; /* paper, like clean linen */
-  --mint: #a6e3d3;  /* main clinical colour, "correct" */
-  --sky: #a9d8e6;   /* clinical blue: overlays, secondary cards */
-  --butter: #fbe38a;
-  --blush: #f6a6a6; /* soft red-cross pink: needs review */
-  --coral: #c9403a; /* red-cross red: primary buttons with cream text */
-  --coral-soft: #d9463f;
-  --steel: #c0c6cf;
+  --paper: #f6f8f7;
+  --surface: #ffffff;
+  --ink: #0e2b2f;
+  --teal: #1e6b66;
+  --teal-deep: #164f4b;
+  --mint: #dcefea;
+  --line: #d3dcda;
+  --muted: #5b7275;
+  --signal: #cc4436;
+  --amber: #e8b04a;
+
+  /* legacy names */
+  --cream: #ffffff;
+  --butter: #f5e3b5;
+  --blush: #f4d6d1;
+  --sky: #dbe9ee;
+  --coral: #0e2b2f;
+  --steel: #c9d3d2;
+  --shadow-float: 0 1px 2px rgba(14, 43, 47, 0.06), 0 12px 32px -12px rgba(14, 43, 47, 0.18);
 }
 
 @theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
   --color-ink: var(--ink);
-  --color-cream: var(--cream);
+  --color-teal: var(--teal);
+  --color-teal-deep: var(--teal-deep);
   --color-mint: var(--mint);
-  --color-sky: var(--sky);
+  --color-line: var(--line);
+  --color-muted: var(--muted);
+  --color-signal: var(--signal);
+  --color-amber: var(--amber);
+  --color-cream: var(--cream);
   --color-butter: var(--butter);
   --color-blush: var(--blush);
+  --color-sky: var(--sky);
   --color-coral: var(--coral);
-  --color-coral-soft: var(--coral-soft);
   --color-steel: var(--steel);
-  --font-display: var(--font-archivo);
-  --font-sans: var(--font-archivo);
+  --font-display: var(--font-newsreader);
+  --font-sans: var(--font-plex);
+  --shadow-float: var(--shadow-float);
 }
 
 html {
-  background: var(--cream);
+  background: var(--paper);
   color: var(--ink);
 }
 
 body {
-  font-family: var(--font-archivo), system-ui, sans-serif;
+  font-family: var(--font-plex), system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background: var(--butter);
+  background: var(--mint);
   color: var(--ink);
 }
 
 :focus-visible {
-  outline: 3px solid var(--ink);
-  outline-offset: 3px;
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
 }
 
-/* the sky behind 3D: mint to linen to clinical blue */
+/* journal display face */
+.display {
+  font-family: var(--font-newsreader), Georgia, serif;
+  font-weight: 420;
+  letter-spacing: -0.018em;
+  line-height: 1.04;
+  font-optical-sizing: auto;
+}
+
+/* behind the 3D clinic: a soft daylight wash */
 .world-sky {
-  background: linear-gradient(180deg, #d6f3ea 0%, #fbfaf5 40%, #dbeefa 78%, #e7f6f1 100%);
+  background: linear-gradient(180deg, #eef3f2 0%, #f6f8f7 55%, #e9efee 100%);
 }
 
-/* paper grain, multiplied over 3D and UI */
+/* retired paper grain: kept as a no-op so older markup still renders */
 .paper-grain {
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.12  0 0 0 0 0.16  0 0 0 0 0.24  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-  opacity: 0.2;
-  mix-blend-mode: multiply;
+  display: none;
 }
 
 .paper {
-  background-color: var(--cream);
+  background-color: var(--paper);
   color: var(--ink);
 }
 
-/* display type: widened Archivo */
-.display {
-  font-family: var(--font-archivo);
-  font-variation-settings: "wdth" 125;
-  font-weight: 850;
-  letter-spacing: -0.01em;
+.num {
+  font-variant-numeric: tabular-nums;
 }
 
 @media (prefers-reduced-motion: reduce) {

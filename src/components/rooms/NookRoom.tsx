@@ -101,10 +101,10 @@ function Terms({ onBack, say }: { onBack: () => void; say: Say }) {
       </div>
       {card ? (
         <>
-          <p className="mb-2 text-[13px] font-[750] text-ink/60">
+          <p className="mb-2 text-[13px] font-semibold text-ink/60">
             {known} of {total} got it. {queue.length} left.
           </p>
-          <Flashcard key={`${card.term}-${round}`} front={card.term} back={<span>{card.meaning}<span className="mt-2 block text-[12px] font-[800] uppercase text-ink/45">{card.kind}</span></span>} color="#c9bff0" />
+          <Flashcard key={`${card.term}-${round}`} front={card.term} back={<span>{card.meaning}<span className="mt-2 block text-[12px] font-semibold uppercase text-muted">{card.kind}</span></span>} color="#c9bff0" />
           <div className="mt-3 flex justify-center gap-3">
             <button type="button" className={BTN.secondary} onClick={() => next(false)}>
               Again
@@ -191,9 +191,9 @@ function Steps({ onBack, say }: { onBack: () => void; say: Say }) {
     return (
       <div>
         <SheetHead title="Steps board" sub="Pick a skill. You'll order a run of its checklist steps." onBack={onBack} />
-        <label className="mb-3 flex items-center gap-2 text-[13.5px] font-[750]">
+        <label className="mb-3 flex items-center gap-2 text-[13.5px] font-semibold">
           Event
-          <select value={ev.slug} onChange={(e) => setEvSlug(e.target.value)} className="rounded-full border-[2.5px] border-ink bg-white px-3 py-1 font-[700]">
+          <select value={ev.slug} onChange={(e) => setEvSlug(e.target.value)} className="rounded-full border border-line bg-white px-3 py-1 font-medium">
             {withSkills.map((e) => (
               <option key={e.slug} value={e.slug}>
                 {e.name}
@@ -204,9 +204,9 @@ function Steps({ onBack, say }: { onBack: () => void; say: Say }) {
         <ul className="grid gap-2">
           {skills.map((s) => (
             <li key={s.id}>
-              <button type="button" onClick={() => start(s)} className="flex w-full items-center justify-between gap-3 rounded-[16px] border-[2.5px] border-ink bg-white px-3 py-2 text-left text-[14px] font-[700] shadow-[0_3px_0_var(--ink)] active:translate-y-0.5 active:shadow-none">
+              <button type="button" onClick={() => start(s)} className="flex w-full items-center justify-between gap-3 rounded-[8px] border border-line bg-white px-3 py-2 text-left text-[14px] font-medium">
                 <span>{s.name}</span>
-                <span className="shrink-0 text-[12.5px] text-ink/55">{s.steps.length} steps</span>
+                <span className="shrink-0 text-[12.5px] text-muted">{s.steps.length} steps</span>
               </button>
             </li>
           ))}
@@ -220,7 +220,7 @@ function Steps({ onBack, say }: { onBack: () => void; say: Say }) {
       <SheetHead title={skill.name} sub={`Step ${Math.min(placed.length + 1, pieces.length)} of ${pieces.length}. Slips: ${slips}`} onBack={onBack} />
       <ol className="mb-3 grid gap-1.5">
         {placed.map((i, n) => (
-          <motion.li key={i} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} className="flex gap-2 rounded-[14px] border-2 border-ink bg-mint px-3 py-1.5 text-[13.5px] font-[650]">
+          <motion.li key={i} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} className="flex gap-2 rounded-[8px] border border-line bg-mint px-3 py-1.5 text-[13.5px] font-medium">
             <span className="text-ink/50">{n + 1}.</span>
             {skill.steps[i].text}
           </motion.li>
@@ -231,7 +231,7 @@ function Steps({ onBack, say }: { onBack: () => void; say: Say }) {
           {pieces
             .filter((p) => !placed.includes(p.idx))
             .map((p) => (
-              <button key={p.idx} type="button" onClick={() => tap(p)} className={`rounded-[14px] border-[2.5px] border-ink px-3 py-2 text-left text-[13.5px] font-[650] shadow-[0_3px_0_var(--ink)] active:translate-y-0.5 active:shadow-none ${flash === p.idx ? "bg-blush" : "bg-white"}`}>
+              <button key={p.idx} type="button" onClick={() => tap(p)} className={`rounded-[8px] border border-line px-3 py-2 text-left text-[13.5px] font-medium ${flash === p.idx ? "bg-blush" : "bg-white"}`}>
                 {p.text}
               </button>
             ))}

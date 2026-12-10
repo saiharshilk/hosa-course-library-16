@@ -219,12 +219,12 @@ function Full({
         <Sticker color={band.color}>
           {got} of {qs.length} · {band.label.toLowerCase()}
         </Sticker>
-        <h3 className="mt-3 text-[14px] font-[800]">Review</h3>
+        <h3 className="mt-3 text-[14px] font-semibold">Review</h3>
         <ol className="mt-1 grid gap-2">
           {qs.map((q, k) => {
             const ok = answers[k] === q.answer;
             return (
-              <li key={q.id} className={`rounded-[14px] border-2 border-ink/80 px-3 py-2 text-[13.5px] font-[620] ${ok ? "bg-mint" : "bg-white"}`}>
+              <li key={q.id} className={`rounded-[8px] border border-line px-3 py-2 text-[13.5px] font-medium ${ok ? "bg-mint" : "bg-white"}`}>
                 <b>
                   {k + 1}. {q.q}
                 </b>
@@ -261,14 +261,14 @@ function Full({
             type="button"
             onClick={() => setI(k)}
             aria-label={`Question ${k + 1}${flags.has(k) ? ", flagged" : ""}${answers[k] !== null ? ", answered" : ""}`}
-            className={`relative h-7 w-7 rounded-lg border-2 border-ink text-[12px] font-[800] ${k === i ? "bg-butter" : answers[k] !== null ? "bg-mint" : "bg-white"}`}
+            className={`relative h-7 w-7 rounded-lg border border-line text-[12px] font-semibold ${k === i ? "bg-butter" : answers[k] !== null ? "bg-mint" : "bg-white"}`}
           >
             {k + 1}
-            {flags.has(k) && <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full border-2 border-ink bg-coral" />}
+            {flags.has(k) && <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full border border-line bg-coral" />}
           </button>
         ))}
       </div>
-      <p className="text-[16px] font-[750] leading-snug">
+      <p className="text-[16px] font-semibold leading-snug">
         {i + 1}. {q.q}
       </p>
       <div className="mt-2 grid gap-2">
@@ -277,14 +277,14 @@ function Full({
             key={k}
             type="button"
             onClick={() => setAnswers((a) => a.map((v, j) => (j === i ? k : v)))}
-            className={`flex items-center gap-3 rounded-[16px] border-[2.5px] border-ink px-3 py-2 text-left text-[14.5px] font-[650] shadow-[0_3px_0_var(--ink)] ${answers[i] === k ? "bg-butter" : "bg-white"}`}
+            className={`flex items-center gap-3 rounded-[8px] border border-line px-3 py-2 text-left text-[14.5px] font-medium ${answers[i] === k ? "bg-butter" : "bg-white"}`}
           >
-            <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full border-2 border-ink text-[12px] font-[800]">{"ABCD"[k]}</span>
+            <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full border border-line text-[12px] font-semibold">{"ABCD"[k]}</span>
             {o}
           </button>
         ))}
       </div>
-      <div className="sticky bottom-0 mt-3 flex flex-wrap items-center justify-between gap-2 bg-cream pt-2">
+      <div className="sticky bottom-0 mt-3 flex flex-wrap items-center justify-between gap-2 bg-surface pt-2">
         <div className="flex gap-2">
           <button type="button" className={BTN.soft} disabled={i === 0} onClick={() => setI(i - 1)}>
             Prev
@@ -325,7 +325,7 @@ function Proctor({ event, name, leave }: { event: string; name: string; leave: (
       ) : (
         <ul className="grid gap-1.5">
           {list.map((a) => (
-            <li key={a.label} className="flex justify-between gap-3 rounded-[14px] border-2 border-ink/80 bg-white px-3 py-1.5 text-[13.5px] font-[650]">
+            <li key={a.label} className="flex justify-between gap-3 rounded-[8px] border border-line bg-white px-3 py-1.5 text-[13.5px] font-medium">
               <span>Best {a.label.toLowerCase()}</span>
               <span className="tabular-nums">
                 {a.got}/{a.of} · {Math.round((a.got / a.of) * 100)}%
@@ -334,7 +334,7 @@ function Proctor({ event, name, leave }: { event: string; name: string; leave: (
           ))}
         </ul>
       )}
-      <p className="mt-3 text-[12.5px] font-semibold text-ink/55">{NOTE}</p>
+      <p className="mt-3 text-[12.5px] font-semibold text-muted">{NOTE}</p>
     </div>
   );
 }

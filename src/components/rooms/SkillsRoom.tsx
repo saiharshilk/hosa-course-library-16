@@ -72,9 +72,9 @@ export function SkillsRoom() {
   };
 
   const picker = (
-    <label className="mt-2 flex flex-wrap items-center gap-2 text-[13.5px] font-[700]">
+    <label className="mt-2 flex flex-wrap items-center gap-2 text-[13.5px] font-medium">
       Practise another event
-      <select value={withSkills.some((e) => e.slug === slug) ? slug : ""} onChange={(e) => switchEvent(e.target.value)} className="rounded-full border-[2.5px] border-ink bg-white px-3 py-1 text-[13.5px] font-[700]">
+      <select value={withSkills.some((e) => e.slug === slug) ? slug : ""} onChange={(e) => switchEvent(e.target.value)} className="rounded-full border border-line bg-white px-3 py-1 text-[13.5px] font-medium">
         <option value="" disabled>
           Choose an event
         </option>
@@ -132,9 +132,9 @@ export function SkillsRoom() {
                       setSkillId(s.id);
                       setResult(null);
                     }}
-                    className={`rounded-[16px] border-[2.5px] border-ink px-3 py-2 text-left text-[14px] font-[700] shadow-[0_3px_0_var(--ink)] ${s.id === skillId ? "bg-butter" : "bg-white"}`}
+                    className={`rounded-[8px] border border-line px-3 py-2 text-left text-[14px] font-medium ${s.id === skillId ? "bg-butter" : "bg-white"}`}
                   >
-                    <span className="text-ink/55">{s.code}</span> {s.name}
+                    <span className="text-muted">{s.code}</span> {s.name}
                     <span className="block text-[12.5px] font-semibold text-ink/60">
                       {s.minutes ?? 5} min · {s.totalPoints} points
                     </span>
@@ -143,11 +143,11 @@ export function SkillsRoom() {
               </div>
               {skill && (
                 <div className={`${CARD} mt-3 p-3`}>
-                  <h3 className="text-[14px] font-[800]">Scenario</h3>
+                  <h3 className="text-[14px] font-semibold">Scenario</h3>
                   <p className="mt-1 text-[13.5px] font-semibold">{skill.scenario || "No scenario text for this skill."}</p>
                   {skill.equipment.length > 0 && (
                     <>
-                      <h3 className="mt-2 text-[14px] font-[800]">Equipment</h3>
+                      <h3 className="mt-2 text-[14px] font-semibold">Equipment</h3>
                       <ul className="mt-1 grid list-disc gap-0.5 pl-5 text-[13.5px] font-semibold">
                         {skill.equipment.map((q, i) => (
                           <li key={i}>{q}</li>
@@ -199,7 +199,7 @@ export function SkillsRoom() {
                     Start the clock
                   </button>
                 )}
-                {timeUp && <span className="text-[13.5px] font-[800]">Time is up. Finish ticking and tap done.</span>}
+                {timeUp && <span className="text-[13.5px] font-semibold">Time is up. Finish ticking and tap done.</span>}
               </div>
               <ChecklistForm key={`${skill.id}-${session?.runKey ?? 0}`} skill={skill} onScore={(got, missed) => score(skill, got, missed)} />
             </div>
@@ -223,7 +223,7 @@ function Desk({ event, eventName, last, leave }: { event: string; eventName: str
     <div>
       <SheetHead title="Evaluator's desk" sub={eventName} onBack={leave} />
       {last && (
-        <p className="mb-3 text-[14px] font-[700]">
+        <p className="mb-3 text-[14px] font-medium">
           Last result: {last.label}, {last.got} of {last.of} ({Math.round((last.got / Math.max(1, last.of)) * 100)}%).
         </p>
       )}
@@ -231,10 +231,10 @@ function Desk({ event, eventName, last, leave }: { event: string; eventName: str
         <p className="text-[14px] font-semibold text-ink/70">Nothing here yet. Perform a skill at the exam table and your score lands on this desk.</p>
       ) : (
         <>
-          <h3 className="text-[14px] font-[800]">Your best scores</h3>
+          <h3 className="text-[14px] font-semibold">Your best scores</h3>
           <ul className="mt-1 grid gap-1.5">
             {list.map((a) => (
-              <li key={a.label} className="flex justify-between gap-3 rounded-[14px] border-2 border-ink/80 bg-white px-3 py-1.5 text-[13.5px] font-[650]">
+              <li key={a.label} className="flex justify-between gap-3 rounded-[8px] border border-line bg-white px-3 py-1.5 text-[13.5px] font-medium">
                 <span>{a.label}</span>
                 <span className="tabular-nums">
                   {a.got}/{a.of} · {Math.round((a.got / a.of) * 100)}%{a.got / a.of >= PASS_SHARE ? " cleared" : ""}
