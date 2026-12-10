@@ -1,0 +1,1666 @@
+{
+  "slug": "emergency-medical-technician",
+  "name": "Emergency Medical Technician",
+  "category": "Emergency Preparedness",
+  "teamSize": "2 competitors per team",
+  "summary": "Teams of two apply emergency medical care skills, including patient assessment, airway and ventilation, immobilization, bleeding and shock management, cardiac arrest with AED, oxygen therapy, and emergency medication administration. Round One is a 50-question written test, and the top teams perform skill scenarios in Round Two.",
+  "roundOne": {
+    "questions": 50,
+    "minutes": 60,
+    "notes": "Written multiple-choice test (50 items, maximum 60 minutes). Competitors bring two #2 pencils. No verbal time announcements at ILC. Digital upload: no."
+  },
+  "roundTwo": {
+    "notes": "The top teams from Round One advance; the number depends on scores and space and time. One written scenario is given to all teams at the start of the round, with a 12-minute maximum for reading it and caring for the patient. Teams complete every listed skill step, verbalizing or simulating when equipment is unavailable. Body fluids are simulated. Judges answer patient-condition questions only as directed by the scenario or rating sheet. The event does not include oxygen tank assembly; if oxygen is indicated and no ready tank is available, teams verbalize the steps. Judges withhold points for unsafe actions. A manual watch with a second hand is required for vital signs."
+  },
+  "awardThreshold": "Teams must score 70% or higher on the combined Round Two skills to be award winners. Final rank = Round One test score plus Round Two skill score; ties go to the higher test score.",
+  "testTopics": [
+    "Patient Assessment 20%",
+    "Basic Life Support 20%",
+    "Trauma 16%",
+    "Medical Emergencies 14%",
+    "Pediatrics and Childbirth 16%",
+    "Environmental Emergencies 10%",
+    "Special Situations 4%"
+  ],
+  "skills": [
+    {
+      "id": "patient-assessment-trauma",
+      "code": "Skill I",
+      "name": "Patient Assessment - Trauma",
+      "minutes": 12,
+      "equipment": [
+        "Stethoscope/BP cuff",
+        "Manual watch with second hand",
+        "Penlight",
+        "Cervical collar",
+        "Backboard (spinal motion restriction)"
+      ],
+      "scenario": "Trauma patient. Competitors assess, treat, and report to the Emergency Department judge. Spinal motion restriction is verbalized or performed if trauma is suspected.",
+      "steps": [
+        {
+          "text": "Scene size-up: determined the scene/situation is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Scene size-up: determined the mechanism of injury or nature of illness",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Scene size-up: determined the number of patients",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Scene size-up: requested additional EMS assistance if needed",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "If trauma suspected, verbalized or simulated \"Spinal Motion Restriction performed at this time\"",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Primary survey: verbalized general impression of patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Primary survey: determined responsiveness/level of consciousness (AVPU)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Primary survey: determined chief complaint and apparent life threats",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Airway: opened and assessed the airway",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Airway: maintained the airway",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breathing: assessed breathing (rate, rhythm, and volume)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breathing: assured adequate ventilation",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breathing: initiated appropriate oxygen therapy",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breathing: managed any injury which may compromise breathing/ventilation",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Circulation: checked pulse",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Circulation: assessed skin (color, temperature, or condition)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Circulation: assessed for and controlled major bleeding (if present)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Circulation: initiated shock management (positioned patient properly, conserved body heat and oxygen)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient priority and made treatment/transport decisions",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, head: checked for wounds, tenderness, and deformities plus crepitation",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, face: checked for wounds, tenderness, and deformities",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, ears: checked for wounds, tenderness, and deformities, plus drainage of blood or clear fluid",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, eyes: checked for wounds, tenderness, deformities, discoloration, unequal pupils, foreign bodies, and blood in anterior chamber",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, nose: checked for wounds, tenderness, and deformities, plus drainage of blood or clear fluid",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, mouth: checked for wounds, tenderness, deformities, loose or broken teeth, obstructing objects, swelling or laceration of tongue, unusual breath odor, and discoloration",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, neck: checked for wounds, tenderness, deformities, jugular vein distention, and crepitation",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment: after neck examined, applied cervical collar before backboarding",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, chest: inspected and palpated for wounds, tenderness, deformities, crepitation, paradoxical motion, retractions, and work of breathing",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, chest: auscultated breath sounds (presence, absence, and equality)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, abdomen: checked for wounds, tenderness, deformities, and firm, soft, or distended areas",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, pelvis: checked for wounds, tenderness, and deformities using gentle compression and gentle motion",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, upper extremities: checked for wounds, tenderness, and deformities",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, upper extremities: checked circulation, sensation, and motor function",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, lower extremities: checked for wounds, tenderness, and deformities",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, lower extremities: checked circulation, sensation, and motor function",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rapid trauma assessment, posterior: rolled patient using spinal precautions and checked for wounds, tenderness, and deformities",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History taking: signs and symptoms",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History taking: allergies",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History taking: medications",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History taking: pertinent medical history",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History taking: last oral intake",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History taking: events leading to present illness",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Obtained baseline vital signs (must include BP, pulse, and respirations)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Managed secondary injuries and wounds appropriately",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Demonstrated how and when to reassess the patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Interventions: verbalized proper intervention/treatment and destination",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel, including partner",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): unit identification",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): patient's age and sex",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): chief complaint",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): brief history of current problem",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): treatment in progress",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): brief description of response to treatment",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): estimated time of arrival",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced body substance isolation precautions throughout skill",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 102
+    },
+    {
+      "id": "patient-assessment-medical",
+      "code": "Skill II",
+      "name": "Patient Assessment - Medical",
+      "minutes": 12,
+      "equipment": [
+        "Stethoscope/BP cuff",
+        "Manual watch with second hand"
+      ],
+      "scenario": "Medical patient. Competitors perform a patient assessment, take a history, and report to the Emergency Department judge.",
+      "steps": [
+        {
+          "text": "Scene size-up: determined the scene/situation is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Scene size-up: determined the mechanism of injury or nature of illness",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Scene size-up: determined the number of patients",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Scene size-up: requested additional EMS assistance if needed",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Primary survey: verbalized general impression of patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Primary survey: determined responsiveness/level of consciousness (AVPU)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Primary survey: determined chief complaint and apparent life threats",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed breathing (rate, rhythm, and volume)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assured adequate ventilation",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initiated appropriate oxygen therapy",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed for and controlled major bleeding",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked pulse",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed skin (color, temperature, or condition)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient priority and made treatment/transport decision",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History of present illness: onset",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History of present illness: provokes",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History of present illness: quality",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History of present illness: radiation",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History of present illness: severity",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History of present illness: time",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "History of present illness: clarifying questions of associated signs and symptoms related to OPQRST",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Past medical history: signs and symptoms",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Past medical history: allergies",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Past medical history: medications",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Past medical history: pertinent medical history",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Past medical history: last oral intake",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Past medical history: events leading to present illness",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Secondary assessment of affected body part/system (cardiovascular, neurological, integumentary, reproductive, pulmonary, musculoskeletal, GI/GU, psychological/social)",
+          "points": 8,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Obtained baseline vital signs (must include BP, pulse, and respirations)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Managed secondary injuries and wounds appropriately",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Demonstrated how and when to reassess the patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Interventions: verbalized proper intervention/treatment and destination",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel, including partner",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): unit identification",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): patient's age and sex",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): chief complaint",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): brief history of current problem",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): physical findings including general appearance, vital signs, and level of consciousness",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): treatment in progress",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): brief description of response to treatment",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Report to Emergency Department (judge): estimated time of arrival",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced body substance isolation precautions throughout skill",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 92
+    },
+    {
+      "id": "bvm-apneic-adult",
+      "code": "Skill III",
+      "name": "BVM Ventilation: Apneic Adult Patient",
+      "minutes": 12,
+      "equipment": [
+        "Suction unit (more than 300 mm Hg)",
+        "Suction catheter",
+        "Oropharyngeal airway",
+        "Bag-valve mask (BVM)",
+        "Oxygen tubing and tank at 15 L/min (verbalize if no tank)"
+      ],
+      "scenario": "Apneic adult patient with secretions and vomitus in the mouth. Suctioning is indicated after turning the patient to the side.",
+      "steps": [
+        {
+          "text": "Checked and verbalized the scene is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked responsiveness and level of consciousness",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed breathing and checked pulse simultaneously for no more than 10 seconds and not less than 5 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Requested additional EMS assistance",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"The patient is unresponsive and apneic. You palpate a weak pulse of 60. The mouth is full of secretions and vomitus and after turning to the side, suctioning is indicated.\""
+        },
+        {
+          "text": "Turned on suction unit and tested suction (more than 300 mm Hg)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Measured catheter from corner of mouth to earlobe or angle of jaw",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Turned head to side (unless cervical spine injury suspected) or verbalized reason not to turn",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened mouth using cross-finger technique",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Inserted catheter to pre-measured depth without applying suction",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied suction in a circular motion as catheter was withdrawn",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"The mouth and oropharynx are clear.\""
+        },
+        {
+          "text": "Opened airway using head tilt-chin lift or jaw-thrust maneuver",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized measured oropharyngeal airway from corner of mouth to tip of earlobe on same side, and inserted it",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"No gag reflex is present and the patient accepts the airway adjunct.\""
+        },
+        {
+          "text": "Verbalized correct size oropharyngeal airway with proper technique: used crossed-finger technique to open mouth",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Inserted airway with tip pointing to roof of mouth",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rotated oropharyngeal device 180 degrees into position, with flange resting against patient's mouth",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Ventilated patient immediately using BVM device not attached to oxygen (award if initial ventilation with reservoir and oxygen is delivered within 30 seconds)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Ventilation is being properly performed without difficulty.\""
+        },
+        {
+          "text": "Rechecked pulse for no more than 10 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Attached BVM assembly to oxygen at 15 L/min",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Ventilated adequately: proper volume to make chest rise",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Ventilated adequately: squeezed bag once every 6 seconds for adult patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initiated ventilation within 30 seconds after taking body substance isolation precautions and did not interrupt ventilation for more than 30 seconds at any time",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel, including partner",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced body substance isolation precautions throughout skill",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 48
+    },
+    {
+      "id": "long-bone-joint-immobilization",
+      "code": "Skill IV",
+      "name": "Long Bone or Joint Immobilization",
+      "minutes": 12,
+      "equipment": [
+        "Splint",
+        "Padding",
+        "Cravats (to anchor splint)"
+      ],
+      "scenario": "Suspected long bone or joint injury. Competitors immobilize the injured area and reassess distal neurovascular function.",
+      "steps": [
+        {
+          "text": "Checked and verbalized the scene is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed clothing from the area of suspected injury",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Inspected the area for DCAP-BTLS (deformity, contusion, abrasions, punctures/penetrations, burns, tenderness, lacerations, swelling)",
+          "points": 8,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Noted patient's neurovascular status distal to injury, including pulse, sensation, and movement",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Motor, sensory and circulatory functions are present and normal.\""
+        },
+        {
+          "text": "Stabilized the bone(s) and joint(s) above and below the injury",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Maintained manual stabilization to minimize movement of the limb and support the injury site",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed splint under or alongside the limb",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed padding between limb and splint for even pressure and contact; if arm involved, placed hand in position of function",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reassessed distal nervous and circulatory functions in the injured extremity",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Motor, sensory and circulatory functions are present and normal.\""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel, including partner",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced body substance isolation precautions throughout skill",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 30
+    },
+    {
+      "id": "bleeding-control-shock",
+      "code": "Skill V",
+      "name": "Bleeding Control / Shock Management",
+      "minutes": 12,
+      "equipment": [
+        "Dressing",
+        "Pressure dressing",
+        "Tourniquet",
+        "Blankets",
+        "High-concentration oxygen"
+      ],
+      "scenario": "Patient with a bleeding wound and signs of shock. Direct pressure and a pressure dressing do not control bleeding, so a tourniquet is applied.",
+      "steps": [
+        {
+          "text": "Checked and verbalized the scene is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied direct pressure to the wound",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"The wound continues to bleed.\""
+        },
+        {
+          "text": "Applied pressure dressing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"The wound continues to bleed with direct pressure with a pressure dressing.\""
+        },
+        {
+          "text": "Tourniquet: placed proximal to the elbow or joint related to the injury (not directly on the joint)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Tourniquet: pulled free end through buckle or catch and tightened over the pad",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Tourniquet: engaged tightening mechanism until distal pulses are no longer palpable and bleeding is controlled",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Bleeding is controlled. The patient is exhibiting signs and symptoms of hypo-perfusion.\""
+        },
+        {
+          "text": "Comforted, calmed, and reassured patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Properly positioned the patient in supine position",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Administered high-concentration oxygen",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initiated steps to prevent heat loss by providing blankets to place under and over patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Indicated need for immediate transportation",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel, including partner",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced body substance isolation precautions throughout skill",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 28
+    },
+    {
+      "id": "cardiac-arrest-aed",
+      "code": "Skill VI",
+      "name": "Cardiac Arrest Management / AED",
+      "minutes": 12,
+      "equipment": [
+        "AED",
+        "Oral or nasal airway",
+        "Suction (if needed)",
+        "Bag-valve mask (BVM)"
+      ],
+      "scenario": "Partner 1 initiates CPR and Partner 2 manages the AED and airway. Partners switch roles after about 2 minutes or 5 cycles.",
+      "steps": [
+        {
+          "text": "Checked and verbalized the scene is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Questioned bystanders if present",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Partner 1 initiated CPR: determined unresponsiveness by tapping shoulder and shouting \"Are you OK?\"",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Patient is not responsive.\""
+        },
+        {
+          "text": "Shouted to Partner 2 to initiate AED/defibrillator use",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Requested additional EMS assistance if needed",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breathing: checked for normal breathing and pulse for no less than 5 and no more than 10 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breathing: checked for breathing by scanning patient's chest for rise and fall",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breathing: performed carotid pulse check (2 or 3 fingers in groove between trachea and neck muscles)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"The patient is unresponsive, apneic and pulseless.\""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): positioned self at patient's side",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): removed bulky clothing or moved it out of the way",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): made sure patient lying face up on a firm, flat surface",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): heel of one hand on center of chest, lower half of breastbone",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): heel of other hand on top of first hand",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): arms straight, shoulders directly over hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): 100-120/min, 30 compressions in 15-18 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): depth of at least 2 inches (5 cm)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): counted compressions aloud",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (Partner 1): allowed chest to recoil at end of each compression",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Partner 2: turned on AED power",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Partner 2: followed prompts and correctly attached AED to patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Directed Partner 1 to stop CPR and ensured all individuals were clear of the patient during rhythm analysis",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized \"All clear\"",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Delivered shock from AED",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Immediately directed partner to resume chest compressions",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): positioned self directly above patient's head",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): opened airway using head tilt-chin lift or jaw-thrust maneuver",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): opened mouth, suctioned if needed, and inserted oral or nasal airway (verbalized whether manikin accepts airway, if indicated)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): placed mask on face with narrow portion at bridge of nose",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): thumb and index finger of one hand made a \"C\" on side of mask, pressing edges to face",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): positioned thumbs along sides of mask to press mask downward to face",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): placed mask over patient's face (over nose and down to chin)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): used remaining three fingers to lift angles of jaw (3 fingers form an \"E\") up to mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): opened airway and pressed face to mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Breaths (Partner 2): squeezed bag with other hand until adequate chest rise is seen",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Partner 1 performed chest compressions, counting aloud, with compression-to-breath ratio of 30:2",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Minimal interruption of no more than 5 seconds throughout; assessed patient and switched roles after about 2 minutes or 5 cycles",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel, including partner",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced body substance isolation precautions throughout skill",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized transportation of patient when one of these is met: 6-9 shocks delivered, 3 consecutive \"No Shock Advised,\" or patient regains pulse",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 80
+    },
+    {
+      "id": "oxygen-nonrebreather",
+      "code": "Skill VII",
+      "name": "Oxygen Administration by Non-Rebreather Mask",
+      "minutes": 12,
+      "equipment": [
+        "Oxygen tank (empty; steps simulated)",
+        "Oxygen wrench",
+        "Regulator/flowmeter",
+        "Non-rebreather mask",
+        "Reservoir bag"
+      ],
+      "scenario": "The oxygen tank used for this skill is empty, and steps are simulated as appropriate.",
+      "steps": [
+        {
+          "text": "Checked and verbalized the scene is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gathered appropriate equipment",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized: use an oxygen wrench to turn the valve counterclockwise to slowly crack the valve on the oxygen tank",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gently retightened valve to stop oxygen flow",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assembled regulator to tank: attached regulator/flowmeter to valve stem using the two pin-indexing holes, with washer in place over the larger hole",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assembled regulator to tank: aligned regulator so pins fit snugly into the correct holes, and hand tightened",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assembled regulator to tank: verbalized and simulated using wrench to fully open the tank",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized and simulated checking oxygen tank pressure",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized and simulated checking for leaks",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Attached non-rebreather mask to correct port of regulator",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized and simulated turning on oxygen flow to pre-fill reservoir bag",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized and simulated adjusting regulator to assure oxygen flow rate of at least 10 L per minute",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Attached mask to patient's face and adjusted to fit snugly",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel, including partner",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced body substance isolation precautions throughout skill",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 31
+    },
+    {
+      "id": "epipen",
+      "code": "Skill VIII",
+      "name": "Administer Auto-Inject EpiPen",
+      "minutes": 12,
+      "equipment": [
+        "Auto-injector (EpiPen)"
+      ],
+      "scenario": "Patient has been exposed to an allergen and has an epinephrine pen with them, but requires help with administration.",
+      "steps": [
+        {
+          "text": "Checked and verbalized the scene is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for responsiveness and breathing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Introduced self and asked for permission to help",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge: patient consents to treatment."
+        },
+        {
+          "text": "Quickly assessed the situation (asked what happened)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states the patient has been exposed to an allergen and has an epinephrine pen with them and requires help with administration."
+        },
+        {
+          "text": "Looked for medical information jewelry",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Obtained auto-inject EpiPen from patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verified medication and expiration date",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Read instructions on EpiPen to determine how long the injector is held in place",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Held the EpiPen in fist",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed safety cap",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Held leg firmly in place",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pressed tip of injector hard against side of thigh, about halfway between hip and knee",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Held injector in place for the recommended time per manufacturer's instructions (on side of injector)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pulled EpiPen straight out, not touching the end that was pressed to skin",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to rub for 10 seconds, or rubbed site for 10 seconds if patient unable",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized the time of the injection",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed any change in patient status",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Symptoms have improved\" OR \"Condition has worsened.\""
+        },
+        {
+          "text": "Properly disposed of autoinjector",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel, including partner",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about patient to Emergency Department (judge), including time of injection",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced body substance isolation precautions throughout skill",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 50
+    },
+    {
+      "id": "naloxone",
+      "code": "Skill IX",
+      "name": "Administer Naloxone (Nasal Spray NARCAN)",
+      "minutes": 12,
+      "equipment": [
+        "Naloxone nasal spray (NARCAN trainer)"
+      ],
+      "scenario": "Patient is unresponsive or has agonal respirations, with evidence of opioid use. The judge provides a NARCAN trainer. Further instructions for any change in status are included in the scenario.",
+      "steps": [
+        {
+          "text": "Checked and verbalized the scene is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for responsiveness and breathing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Patient has agonal respirations or is unresponsive.\""
+        },
+        {
+          "text": "Quickly assessed the situation (asked what happened to any others present)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed for choking or gurgling sounds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"There is evidence of opioid usage.\" Judge provides competitor with naloxone (NARCAN trainer)."
+        },
+        {
+          "text": "Opioid overdose assessment: responsive but with altered state of consciousness or drowsiness",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opioid overdose assessment: choking or gurgling sounds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opioid overdose assessment: small, constricted pupils",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opioid overdose assessment: blue skin, lips, or nails",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Administered naloxone: inspected nostril for obstruction",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Administered naloxone: peeled package back and checked medication name and expiration date",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Administered naloxone: held device with thumb on bottom of plunger and two fingers on either side of nozzle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Administered naloxone: placed and held tip of nozzle in either nostril until fingers touched bottom of patient's nose",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Administered naloxone: pressed plunger firmly to release dose into patient's nose",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Recorded the name, dose, route, and time of administration",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Continued to assess responsiveness and breathing; if change in status, initiated rescue breathing or CPR as needed",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Change in status with further instructions (further instructions will be included in the scenario).\""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel, including partner",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about patient to Emergency Department (judge)",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gloves properly without touching the outside with bare hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Maintained body substance isolation throughout; placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 44
+    }
+  ]
+}

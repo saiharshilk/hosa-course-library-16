@@ -1,0 +1,187 @@
+{
+  "slug": "surgical-technologist",
+  "name": "Surgical Technologist",
+  "category": "Health Professions",
+  "teamSize": "Individual",
+  "summary": "Tests surgical technology knowledge with a 50-question written test, then a presentation-style skills round for the top scorers covering instrument identification, sterile technique, gowning and gloving, and instrument passing.",
+  "roundOne": {
+    "questions": 50,
+    "minutes": 60,
+    "notes": "50 multiple-choice items in a maximum of 60 minutes. No verbal time announcements; competitors monitor their own time. Testing is done in the Testing Center. The Round One test focuses on Chapters 1, 4, 7, 10, 11, and 16 of the AST text. Skill I (15 numbered instrument/equipment photos) may be given with the written test; if so, its time is added to the test time. Bring two #2 pencils (not mechanical) and optional neon foam earplugs (not earbuds)."
+  },
+  "roundTwo": {
+    "notes": "Top Round One scorers advance; the number is set by Round One scores and the space and time available at ILC. A written scenario, the same for every competitor, is presented at the start and timing begins then. Scenarios may combine skills, and a task is not repeated if the sheets are combined. Body fluids are simulated. Competitors must complete every listed step, simulating or verbalizing when equipment is unavailable. Judges give information as the rating sheet directs; competitors may ask questions related to the patient's condition. A judge stops a competitor and withholds points for any step that risks harm or equipment damage."
+  },
+  "awardThreshold": "70% or higher on the combined Round Two skill(s), excluding the test and ID equipment (Skill I), to be an award winner; final rank = Round One test score + Round Two skill score, with ties going to the higher test score",
+  "testTopics": [
+    "Profession of CST - 10%",
+    "Physical Environment and Safety Standards - 10%",
+    "Surgical Asepsis and Sterility - 20%",
+    "Instrumentation, Equipment, and Supplies - 30%",
+    "Hemostasis, Wound Healing, and Wound Closure - 10%",
+    "Surgical Anatomy & Physiology - 20%"
+  ],
+  "skills": [
+    {
+      "id": "identify-instruments",
+      "code": "Skill I",
+      "name": "Identify Instruments and Equipment",
+      "minutes": 15,
+      "equipment": [
+        "Electrosurgical Pencil",
+        "No. 7 Knife Handle",
+        "No. 3 Knife Handle",
+        "No. 3 Long Knife Handle",
+        "Beaver Handle",
+        "No. 15 Blade",
+        "No. 10 Blade",
+        "No. 20 Blade",
+        "Harrington Sweetheart Retractor",
+        "Richardson-Eastman Retractor",
+        "Deaver Retractor",
+        "Straight Mayo Scissors",
+        "Curved Mayo Scissors",
+        "Curved Metzenbaum Scissors",
+        "Doyen Bowel Clamp",
+        "Carmalt Forceps",
+        "Adson Tissue Forceps",
+        "Toothed Adson Tissue Forceps",
+        "Brown-Adson Tissue Forceps",
+        "Plain Tissue Forceps",
+        "DeBakey Tissue Forceps",
+        "Bonney Tissue Forceps",
+        "Ferris-Smith Tissue Forceps",
+        "Allis Clamp",
+        "Kocher-Ochsner Clamp",
+        "Halstead Mosquito Forceps",
+        "Crile Forceps",
+        "Kelly Forceps",
+        "Rochester-Pean Forceps",
+        "Mixter Forceps",
+        "Babcock Forceps",
+        "Schmidt Tonsil Clamp"
+      ],
+      "scenario": "Competitor identifies 15 numbered instruments or equipment items (photos or actual items from the list above), giving the name with correct spelling and the purpose of use. 1 point each for name, 1 for spelling, 1 for purpose.",
+      "steps": [
+        { "text": "Item 1: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 2: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 3: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 4: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 5: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 6: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 7: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 8: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 9: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 10: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 11: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 12: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 13: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 14: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Item 15: identified by name and spelling; stated purpose of use.", "points": 3, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 45
+    },
+    {
+      "id": "surgical-scrub",
+      "code": "Skill II",
+      "name": "Surgical Scrub Methods",
+      "minutes": 6,
+      "equipment": ["Surgical scrub brush (no soap)", "Nail cleaner", "Scrub sponge (soap-impregnated, or with soap dispensed)", "Scrub top, surgical cap, surgical tie mask, surgical eye protection"],
+      "scenario": "",
+      "steps": [
+        { "text": "Assembled equipment.", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Donned all PPE: tucked in scrub top (1); rolled sleeves up 2 inches above elbows (2).", "points": 3, "critical": false, "judgeNote": "" },
+        { "text": "Removed any jewelry.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Inspected the integrity of hands and arms to rule out presence of non-intact skin.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Inspected nails and cuticles.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Opened brush package and placed it in a convenient location.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Turned on water to wet hands and arms and lathered 2 inches above elbows.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Used the nail cleaner to carefully clean subungual areas of both hands while holding the hand under running water.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Discarded the nail cleaner in the proper receptacle.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Unwrapped the scrub sponge and dispensed soap unless the sponge is impregnated with soap.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Started timing or counting strokes for scrub technique (2 minutes per arm).", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Began scrub with the nails, passing fingernails back and forth across the sponge: kept hands above elbows with elbows bent to let water run off (2); scrubbed each plane of each finger individually, including between fingers in the web spaces (2); divided arm into three sections with four planes up to 2 inches above the elbow (2).", "points": 8, "critical": false, "judgeNote": "" },
+        { "text": "Transferred brush to the scrubbed hand and repeated the process on the opposite extremity before discarding the brush.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Rinsed one extremity from fingertips to elbow while keeping elbows bent and hands above elbow: avoided touching body, faucet, and sides/edges of sink (2); repeated rinse on opposite extremity (2).", "points": 6, "critical": false, "judgeNote": "" },
+        { "text": "Proceeded to the O.R. with elbows bent and hands between mid-chest and waist: entered O.R. by turning back to the door, pushing it open, and rotating into the room (2); did not touch anything, including scrub suit, one arm to the other, or crossed arms, until gowned and gloved (2); kept elbows flexed and proceeded to gown and glove (2).", "points": 8, "critical": false, "judgeNote": "Judge states: Skill completed." }
+      ],
+      "totalPoints": 46
+    },
+    {
+      "id": "open-gloving",
+      "code": "Skill III",
+      "name": "Open Gloving Technique",
+      "minutes": 3,
+      "equipment": ["Sterile surgical gloves (x2) in inner wrapper", "Outer non-sterile wrapper", "Clean, dry work surface"],
+      "scenario": "",
+      "steps": [
+        { "text": "Assembled equipment.", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Removed any jewelry.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Opened outer non-sterile wrapper and delivered the inner sterile wrapped gloves onto a clean, dry surface.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Opened the inner wrapper to create a small sterile field (up to 2 inches of the perimeter is considered nonsterile): touched only the outer edges of the inside wrapper (2); secured the first glove by pinching the cuffed edge and lifted it up and away from the wrapper (2); oriented fingertips of the glove downward (2).", "points": 8, "critical": false, "judgeNote": "" },
+        { "text": "Applied the glove to the opposite hand by inserting the fingers and pulling the glove over the palm without touching the glove exterior.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Unfolded the cuff of the glove without touching the exterior.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Retrieved the second glove from the wrapper by inserting the fingertips of the already gloved (sterile) hand under the cuffed edge.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Kept the gloved thumb tucked under the cuff or well out of the way.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Lifted the glove up and away from the wrapper.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Applied the glove in the manner previously described, making minor adjustments without touching the nonsterile hand.", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 27
+    },
+    {
+      "id": "gowning-gloving-self",
+      "code": "Skill IV",
+      "name": "Gowning and Gloving (Self)",
+      "minutes": 5,
+      "equipment": ["Level 3 sterile surgical gown", "Sterile surgical gloves (x2)"],
+      "scenario": "The judge acts as the Circulator and receives the gown tab in step 8.",
+      "steps": [
+        { "text": "Approached the sterile field with caution.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Donned gown: grasped the gown at the center neck without touching the glove or wrap (2); lifted gown from the wrapper and stepped back with the gown still folded (2); held the inside of the gown near the shoulders and allowed it to unfold without shaking it open (2); began donning by slipping hands and arms into the sleeves, sliding the gown over the arms with a swimming motion (2).", "points": 8, "critical": false, "judgeNote": "" },
+        { "text": "Kept hands within the cuff of the gown and flexed the elbows to hold the gown in place.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Donned gloves: began closed gloving without protruding fingers outside the knitted cuff of the gown (2); approached the sterile field with caution (2); opened glove wrapper, grasped the two center edges, opened outward and everted package slightly, keeping fingers out of the gown cuff (2); secured first glove without fingers entering the gown cuff (2); aligned glove on the palm of the hand to be gloved first, thumb side toward palm and fingertips toward elbow (2); pulled glove cuff over the gown cuff (2); unfolded glove cuff to completely cover the gown cuff (2); grasped glove and gown at wrist level and worked fingers into the glove as it was pulled into position (2).", "points": 16, "critical": false, "judgeNote": "" },
+        { "text": "Secured the second glove and applied it using closed gloving technique with the other hand.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Checked both gloved hands for any sign of punctures or tears.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Repeated the process to always ensure double gloving.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Pulled tie to release it from the paper tab, passed the gown tab to the Circulator (judge), and turned to secure gown ties.", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 36
+    },
+    {
+      "id": "passing-instruments",
+      "code": "Skill V",
+      "name": "Passing Surgical Instruments",
+      "minutes": 5,
+      "equipment": ["Ringed instruments (hemostat, forceps, scissors)", "Hand-held retractor", "Sponge stick with sponge", "Scalpel with blade"],
+      "scenario": "The judge acts as the Surgeon. Judge states which hand is the Surgeon's dominant hand at step 3.",
+      "steps": [
+        { "text": "Demonstrated hand signals for: hemostat, forceps, scissors, suture, and scalpel.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Properly passed ringed instruments: ensured instruments were in the locked position (2); passed by holding the box lock and placed the rings in the palm of the surgeon's open receiving hand using a quick snap of the wrist (2).", "points": 4, "critical": false, "judgeNote": "" },
+        { "text": "Passed instruments appropriately for the surgeon's position: if the surgeon is on the same side of the table and to the left of the CST, passed to the surgeon's right hand using the right hand and to the left hand using the right hand; if on the same side and to the right of the CST, passed to the left hand using the left hand and to the right hand using the left hand; if across from the CST, passed to the surgeon's right or left hand depending on the surgeon's dominant hand.", "points": 2, "critical": false, "judgeNote": "Judge states which hand is the Surgeon's dominant hand." },
+        { "text": "Properly passed retractors: placed the handle of the hand-held retractor in the surgeon's hand (2); ensured the blade was pointed toward the patient's incision (2).", "points": 4, "critical": false, "judgeNote": "" },
+        { "text": "Properly passed sponge stick: passed the sponge stick with sponge to the surgeon, demonstrating immediate use.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Properly passed scalpel: demonstrated no-hands technique with the scalpel placed in a neutral zone, retrieved, used by the surgeon, and returned to the neutral zone (2); held the scalpel on top above the blade with the blade facing self (2); used thumb and index finger to protect the blade (2); with the palm of the passing hand and blade edge facing the O.R. table, away from the palm, ensured the blade rested in the open area formed by the cupped hand (2); securely placed the knife hand in the surgeon's hand (2); when the surgeon securely grasped the blade, moved the passing hand up and away from the blade (2).", "points": 12, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 26
+    },
+    {
+      "id": "loading-passing-sutures",
+      "code": "Skill VI",
+      "name": "Loading and Passing Surgical Sutures",
+      "minutes": 4,
+      "equipment": ["Needle holder", "Suture"],
+      "scenario": "",
+      "steps": [
+        { "text": "Loaded needle at the tip of the needle holder.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Set at a 90-degree angle to the long line of the needle holder, ensuring the correct direction for left- or right-handed suturing technique.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Made sure the box lock is fully locked before passing.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Treated the needle holder as a ring instrument: passed by grasping the lock box and using a quick snap of the wrist to place the rings in the surgeon's palm.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Prior to passing, draped the suture over the back of the hand so the delivering hand keeps the suture from entering the surgeon's hand with the instrument.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Controlled long sutures until the surgeon has full control of the suture, to prevent suture contamination.", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Ensured a neutral zone was maintained to minimize incidents of sharp injury.", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 14
+    }
+  ]
+}

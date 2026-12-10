@@ -1,0 +1,7 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.env*
+# raw official guideline text copied from the private course library: keep local, don't publish
+data/guidelines/

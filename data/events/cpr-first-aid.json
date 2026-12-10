@@ -1,0 +1,2151 @@
+{
+  "slug": "cpr-first-aid",
+  "name": "CPR/First Aid",
+  "category": "Emergency Preparedness",
+  "teamSize": "2 competitors per team",
+  "summary": "Teams of two build team-based first aid and basic life support skills, including adult, child, and infant CPR, AED use, and treatment for bleeding, choking, fractures, burns, heat emergencies, allergic reactions, and opioid overdose. Round One is a 50-question written test, and the top teams perform skill scenarios in Round Two.",
+  "roundOne": {
+    "questions": 50,
+    "minutes": 60,
+    "notes": "Written multiple-choice test (50 items, maximum 60 minutes). Competitors bring two #2 pencils. No verbal time announcements at ILC. Digital upload: no."
+  },
+  "roundTwo": {
+    "notes": "The top teams from Round One advance; the number depends on scores and space and time. One written scenario is given to all teams at the start of the round, with a 12-minute maximum for reading it and caring for the patient. Teams complete every listed skill step, verbalizing or simulating when equipment is unavailable. Body fluids are simulated. Judges withhold points for unsafe actions. Skills I-III are BLS with Rescuer 1 initiating and Rescuer 2 assisting; skills IV-X are first aid skills with Rescuer 2 initiating and Rescuer 1 doing BLS."
+  },
+  "awardThreshold": "Teams must score 70% or higher on the combined Round Two skills to be award winners. Final rank = averaged Round One test score plus Round Two skill score; ties go to the highest average test score.",
+  "testTopics": [
+    "Basic Life Support 40% (general concepts; BLS/CPR for adults, children, and infants; AED for adults, children, and infants; CPR with advanced airway; mouth-to-mouth/rescue breathing; relief of choking)",
+    "First Aid 60% (basic; medical emergencies; injury emergencies; environmental emergencies)"
+  ],
+  "skills": [
+    {
+      "id": "adult-bls-r1",
+      "code": "Skill I-A",
+      "name": "Adult BLS/CPR - Rescuer 1 Initiates",
+      "minutes": 12,
+      "equipment": [
+        "First aid kit",
+        "Cell phone (simulated 911 call)",
+        "Mouth-to-mask device",
+        "Bag-mask device (adult and infant)"
+      ],
+      "scenario": "Two healthcare providers in an isolated location. Rescuers have a first aid kit and cell phone, but no AED is available. Rescuer 1 starts this skill, and Rescuer 2 assists on skill I-B.",
+      "steps": [
+        {
+          "text": "Verified scene safety and identified which resource is being used (ARC or AHA)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Determined unresponsiveness: tapped shoulder and shouted, \"Are you OK?\"",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Patient is not responsive.\""
+        },
+        {
+          "text": "Shouted to partner to activate the emergency response system and get AED/defibrillator",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"AED is not available.\""
+        },
+        {
+          "text": "Checked for normal breathing and pulse for no less than 5 and no more than 10 seconds: AHA, scanned chest for rise and fall; ARC, opened airway to past-neutral head position with head-tilt/chin-lift (modified jaw-thrust if head, neck, or spine injury suspected) and checked breathing and pulse for no more than 10 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Performed pulse check by locating carotid pulse (2 or 3 fingers in groove between trachea and neck muscles)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Not breathing\" or \"Not breathing normally,\" and \"No pulse.\""
+        },
+        {
+          "text": "Initial chest compressions (30): positioned self at the patient's side",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): removed bulky clothing from chest or moved it out of the way",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): made sure patient is lying face up on a firm, flat surface",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): put heel of one hand on center of chest, lower half of breastbone",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): put heel of other hand on top of the first hand",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): arms straight, shoulders directly over hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): compressions at 100-120/min, 30 compressions in 15-18 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): compression depth at least 2 inches (5 cm)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): counted compressions aloud",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): allowed chest to recoil at end of each compression",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial breaths: placed mouth-to-mask device on patient's face, using bridge of nose as guide",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Sealed mask: used hand closest to top of head, placed index finger and thumb along top edge of mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Sealed mask: placed thumb of other hand along bottom edge of mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Sealed mask: placed remaining fingers of second hand along bony margin of jaw and lifted jaw (head tilt-chin lift)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Sealed mask: while lifting jaw, pressed firmly around outside edge of mask to seal it",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Delivered two breaths over 1 second each to make chest rise",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Continued cycles of 30 compressions and 2 breaths with interruptions under 5 seconds until Rescuer 2 arrives; instructed Rescuer 2 to perform compressions",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Using bag mask, positioned self directly above patient's head",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: performed head tilt",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: placed mask on patient's face using bridge of nose as guide",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: thumb and index finger of one hand formed a \"C\" on side of mask, pressing edges to face",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: remaining fingers lifted angles of jaw (3 fingers form an \"E\"), opened airway, and pressed face to mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Squeezed bag for each breath, 1 second each, after every 30 compressions, watching for chest rise",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Responded to Rescuer 2's call to switch roles after every five cycles, switching in under 5 seconds and resuming compressions",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Continued two-person CPR with compression-to-breath ratio of 30:2, counting aloud",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"EMS has arrived and has taken over care of the patient.\""
+        },
+        {
+          "text": "Summary steps: used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about patient to EMS rescuers (judges)",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gloves without touching the outside with bare hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 74
+    },
+    {
+      "id": "adult-bls-r2",
+      "code": "Skill I-B",
+      "name": "Adult BLS/CPR - Rescuer 2 Assists",
+      "minutes": 12,
+      "equipment": [
+        "First aid kit",
+        "Cell phone (simulated 911 call)",
+        "Mouth-to-mask device",
+        "Bag-mask device (adult and infant)"
+      ],
+      "scenario": "Two healthcare providers in an isolated location; no AED available. Rescuer 2 starts with a first aid skill, then assists Rescuer 1 with BLS/CPR.",
+      "steps": [
+        {
+          "text": "After changing gloves, stated \"I can assist you in CPR\" and responded to Rescuer 1's instructions to take over chest compressions",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: positioned self at patient's side",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: made sure patient is lying face up on a firm, flat surface",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: put heel of one hand on center of chest, lower half of breastbone",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: put heel of other hand on top of first hand",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: arms straight, shoulders directly over hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: rate 100-120/min, 30 compressions in 15-18 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: depth at least 2 inches (5 cm)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: counted compressions aloud",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: allowed chest to recoil completely at end of each compression",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called for Rescuer 1 to switch roles after every five cycles, switching in under 5 seconds and beginning ventilation",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Using bag mask, positioned self directly above patient's head",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: performed head tilt",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: placed mask on patient's face using bridge of nose as guide",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: thumb and index finger of one hand formed a \"C\" on side of mask, pressing edges to face",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: remaining fingers lifted angles of jaw (3 fingers form an \"E\"), opened airway, and pressed face to mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Summary steps: used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about first aid patient to EMS rescuers (judges)",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gloves without touching the outside with bare hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 44
+    },
+    {
+      "id": "adult-bls-aed-r1",
+      "code": "Skill II-A",
+      "name": "Adult BLS with AED - Rescuer 1 Initiates",
+      "minutes": 12,
+      "equipment": [
+        "First aid kit",
+        "Cell phone (simulated 911 call)",
+        "Mouth-to-mask device",
+        "Bag-mask device (adult and infant)",
+        "AED"
+      ],
+      "scenario": "Rescuer 1 starts this skill, and Rescuer 2 provides assistance and brings the AED.",
+      "steps": [
+        {
+          "text": "Verified scene safety and identified which resource is being used (ARC or AHA)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Determined unresponsiveness: tapped shoulder and shouted, \"Are you OK?\"",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Patient is not responsive.\""
+        },
+        {
+          "text": "Shouted to partner to activate the emergency response system and get AED/defibrillator",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for normal breathing and pulse for no less than 5 and no more than 10 seconds: AHA, scanned chest for rise and fall; ARC, opened airway to past-neutral head position with head-tilt/chin-lift (modified jaw-thrust if head, neck, or spine injury suspected) and checked breathing and pulse for no more than 10 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Performed pulse check by locating carotid pulse (2 or more fingers in groove between trachea and neck muscles)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Not breathing,\" OR \"Not breathing normally,\" AND \"No pulse.\""
+        },
+        {
+          "text": "Initial chest compressions (30): positioned self at the patient's side",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): removed bulky clothing from chest or moved it out of the way",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): made sure patient is lying face up on a firm, flat surface",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): put heel of one hand on center of chest, lower half of breastbone",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): put heel of other hand on top of the first hand",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): arms straight, shoulders directly over hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): compressions at 100-120/min, 30 compressions in 15-18 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): compression depth at least 2 inches (5 cm)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): counted compressions aloud",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions (30): allowed chest to recoil at end of each compression",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial breaths: placed mouth-to-mask device on patient's face, using bridge of nose as guide",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Sealed mask: used hand closest to top of head, placed index finger and thumb along top edge of mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Sealed mask: placed thumb of other hand along bottom edge of mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Sealed mask: placed remaining fingers of second hand along bony margin of jaw and lifted jaw (head tilt-chin lift)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Sealed mask: while lifting jaw, pressed firmly around outside edge of mask to seal it",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Delivered two breaths over 1 second each to make chest rise",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Continued cycles of 30 compressions and 2 breaths with interruptions under 5 seconds until Rescuer 2 arrived with AED; continued compressions while Rescuer 2 prepared AED",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Stopped compressions and cleared patient while moving to head to prepare for bag-mask ventilation while shock is delivered",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Remaining steps by Rescuer 1: if no shock advised, or immediately after any shock, waited for Rescuer 2 to complete 30 compressions before delivering 2 breaths with bag mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Using bag mask, positioned self directly above patient's head",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: performed head tilt",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: placed mask on patient's face using bridge of nose as guide",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: thumb and index finger of one hand formed a \"C\" on side of mask, pressing edges to face",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: remaining fingers lifted angles of jaw (3 fingers form an \"E\"), opened airway, and pressed face to mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Squeezed bag to give each breath, 1 second each, after every 30 compressions, watching for chest rise",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Responded to Rescuer 2's call to switch roles after every five cycles, switching in under 5 seconds and resuming compressions",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Continued two-person CPR with compression-to-breath ratio of 30:2, counting aloud",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"EMS has arrived and has taken over care of the patient.\""
+        },
+        {
+          "text": "Summary steps: used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about patient to EMS rescuers (judges)",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gloves without touching the outside with bare hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 78
+    },
+    {
+      "id": "adult-bls-aed-r2",
+      "code": "Skill II-B",
+      "name": "Adult BLS with AED - Rescuer 2 Assists",
+      "minutes": 12,
+      "equipment": [
+        "First aid kit",
+        "Cell phone (simulated 911 call)",
+        "Mouth-to-mask device",
+        "Bag-mask device (adult and infant)",
+        "AED"
+      ],
+      "scenario": "Variations in AED equipment should be considered when using this rating tool; adjustments should support fair and equal treatment of all competitors. Rescuer 2 starts with a first aid skill, then assists Rescuer 1 with BLS/CPR and the AED.",
+      "steps": [
+        {
+          "text": "After treating first aid patient and changing gloves, arrived to assist Rescuer 1 with the AED",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened AED case and powered on AED",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied pads to patient's bare chest, avoiding clothing, medication patches, or implanted devices",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Cleared patient (communicated clearly to all rescuers to stop touching the patient) and allowed AED to analyze",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "If AED advised a shockable rhythm, cleared patient again and delivered shock",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "If no shock advised, or immediately after any shock, began chest compressions: positioned self at patient's side",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: heel of one hand on center of chest, lower half of breastbone",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: heel of other hand on top of first hand",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: arms straight, shoulders directly over hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: rate 100-120/min, 30 compressions in 15-18 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: depth at least 2 inches (5 cm)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: counted compressions aloud",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: allowed chest to recoil completely at end of each compression",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called for Rescuer 1 to switch roles after five cycles, switching in under 5 seconds and beginning ventilation",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Using bag mask, positioned self directly above patient's head",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: performed head tilt",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: placed mask on patient's face using bridge of nose as guide",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: thumb and index finger of one hand formed a \"C\" on side of mask, pressing edges to face",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: remaining fingers lifted angles of jaw (3 fingers form an \"E\"), opened airway, and pressed face to mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Squeezed bag to give two breaths, 1 second each, after every 30 compressions, watching for chest rise",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Summary steps: used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about first aid patient to EMS rescuers (judges)",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gloves without touching the outside with bare hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 52
+    },
+    {
+      "id": "infant-bls-r1",
+      "code": "Skill III-A",
+      "name": "Infant BLS/CPR - Rescuer 1 Initiates",
+      "minutes": 12,
+      "equipment": [
+        "First aid kit",
+        "Cell phone (simulated 911 call)",
+        "Mouth-to-mask device",
+        "Bag-mask device (adult and infant)"
+      ],
+      "scenario": "Two healthcare providers in an isolated location. Rescuers have a first aid kit and cell phone, but no AED is available. Rescuer 1 starts this skill, and Rescuer 2 assists.",
+      "steps": [
+        {
+          "text": "Verified scene safety and identified which resource is being used (ARC or AHA)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Determined unresponsiveness (tapping heel) and shouted for help",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states \"Patient is not responsive.\""
+        },
+        {
+          "text": "Shouted to Rescuer 2 to activate the emergency response system and get AED/defibrillator",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"AED is not available.\""
+        },
+        {
+          "text": "Checked for normal breathing and pulse for no less than 5 and no more than 10 seconds: AHA, scanned chest for rise and fall; ARC, opened airway to past-neutral head position with head-tilt/chin-lift (modified jaw-thrust if head, neck, or spine injury suspected) and checked breathing and pulse for no more than 10 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Performed pulse check by feeling for brachial pulse (2 or 3 fingers on inside of upper arm, midway between elbow and shoulder)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Not breathing,\" OR \"Not breathing normally,\" AND \"No pulse.\""
+        },
+        {
+          "text": "Initial chest compressions: positioned self at patient's side or feet (based on number of responders)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions: made sure patient is lying face up on a firm, flat surface",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions: used heel of one hand or two-thumb encircling technique at center of chest just below nipple line",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions: at least 1/3 the depth of chest (1 1/2 inches or 4 cm), rate 100-120/min, 30 compressions in 15-18 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions: counted compressions aloud",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial chest compressions: allowed chest to recoil at end of each compression",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial breaths: placed mask device on patient's face, using bridge of nose as guide",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial breaths: opened airway adequately by placing infant's head in neutral position",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Initial breaths: delivered two breaths over 1 second each to make chest rise",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Continued cycles of 30 compressions and 2 breaths with interruptions under 5 seconds until Rescuer 2 arrives",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Changed hand position to two-thumb technique (if not already using) and changed compression-to-breath ratio to 15:2",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "After 5 cycles, positioned self directly above patient's head and used appropriately sized bag mask covering mouth and nose without covering eyes or extending below chin",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: placed mask on patient's face using bridge of nose as guide",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: thumb and index finger of one hand formed a \"C\" on side of mask, pressing edges to face",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: remaining fingers lifted angles of jaw (3 fingers form an \"E\"), opened airway, and pressed face to mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed infant's neck in neutral position and pressed mask to face to seal",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Squeezed bag to give 2 breaths, 1 second each, after every 15 compressions, watching for chest rise",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Switched roles after 5 cycles in under 5 seconds until EMS arrives or patient responds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Continued two-person CPR with compression-to-breath ratio of 15:2 until EMS arrives",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"EMS has arrived and has taken over care of the patient.\""
+        },
+        {
+          "text": "Summary steps: used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about patient to EMS rescuers (judges)",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gloves without touching the outside with bare hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 62
+    },
+    {
+      "id": "infant-bls-r2",
+      "code": "Skill III-B",
+      "name": "Infant BLS/CPR - Rescuer 2 Assists",
+      "minutes": 12,
+      "equipment": [
+        "First aid kit",
+        "Cell phone (simulated 911 call)",
+        "Mouth-to-mask device",
+        "Bag-mask device (adult and infant)"
+      ],
+      "scenario": "Two healthcare providers in an isolated location; no AED available. Rescuer 2 starts with a first aid skill, then arrives with a bag-mask device and assists Rescuer 1 with infant BLS/CPR.",
+      "steps": [
+        {
+          "text": "After treating first aid patient and changing gloves, arrived with a bag-mask device",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Positioned self directly above patient's head and used appropriately sized bag mask covering mouth and nose without covering eyes or extending below chin",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: placed mask on patient's face using bridge of nose as guide",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: thumb and index finger of one hand formed a \"C\" on side of mask, pressing edges to face",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "E-C clamp: remaining fingers lifted angles of jaw (3 fingers form an \"E\"), opened airway, and pressed face to mask",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed infant's neck in neutral position and pressed mask to face to seal",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Bag-mask ventilation: placed infant's head in neutral position",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Bag-mask ventilation: each breath given over 1 second",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Bag-mask ventilation: chest rise noted with each breath",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Bag-mask ventilation: gave 2 breaths after 15 compressions",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Bag-mask ventilation: no more than 5 seconds between each set of compressions and breaths",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Responded to Rescuer 1's call to switch roles after every five cycles, switching in under 5 seconds and resuming chest compressions",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: positioned self at patient's feet",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: made sure patient is lying face up on a firm, flat surface",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: used heel of one hand or two-thumb encircling technique at center of chest just below nipple line",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: at least 1/3 the depth of chest (1 1/2 inches or 4 cm), rate 100-120/min, 15 compressions in 7-9 seconds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: counted compressions aloud",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Chest compressions: allowed chest to recoil at end of each compression",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Continued two-person CPR with compression-to-breath ratio of 15:2 until EMS arrives",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Summary steps: used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about first aid patient to EMS rescuers (judges)",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gloves without touching the outside with bare hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 50
+    },
+    {
+      "id": "severe-bleeding-shock",
+      "code": "Skill IV",
+      "name": "Severe Bleeding (Leg or Arm) and Shock",
+      "minutes": 12,
+      "equipment": [
+        "Dressing",
+        "Tourniquet (HOSA-provided or competitor-provided)",
+        "Manikin arm or pool noodle (to demonstrate tourniquet)"
+      ],
+      "scenario": "Rescuer 2 initiates. Patient has severe bleeding to a leg or arm and is treated for shock; Rescuer 2 then assists Rescuer 1 with BLS.",
+      "steps": [
+        {
+          "text": "Verified scene safety",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for responsiveness and breathing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Introduced self and asked for permission to help",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge: patient consents to treatment."
+        },
+        {
+          "text": "Quickly assessed the situation (asked what happened, noted bleeding)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Looked for medical information jewelry",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Responded to Rescuer 1's call for help",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: stated caller's name, location, and phone number",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: stated situation, number, and condition of patient(s)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: hung up when instructed by dispatcher (verbalized that dispatcher said it is OK to hang up)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed dressing on the bleeding area",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied direct pressure over dressing using heel of hand with other hand stacked on top of the first",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Direct pressure was firm",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Direct pressure was steady",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Direct pressure was constant",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Wound is still bleeding and EMS has been delayed.\""
+        },
+        {
+          "text": "Tourniquet: applied 2-3 inches above the bleeding site on arm or leg (not on a joint)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Manikin arm or pool noodle used to demonstrate tourniquet application."
+        },
+        {
+          "text": "Tourniquet: pulled free end as tight as possible and secured it",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Tourniquet: twisted windlass as tight as possible until bleeding stopped",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Tourniquet: secured windlass",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Tourniquet: noted time applied (may be verbalized)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Shock: helped patient lie on their back",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Shock: covered patient to keep them warm",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Changed gloves",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted Rescuer 1 with BLS",
+          "points": 0,
+          "critical": false,
+          "judgeNote": "Judge will continue to evaluate Rescuer 2 using the appropriate BLS rating sheet and complete summary steps for first aid patient."
+        }
+      ],
+      "totalPoints": 45
+    },
+    {
+      "id": "choking",
+      "code": "Skill V",
+      "name": "Choking",
+      "minutes": 12,
+      "equipment": [],
+      "scenario": "The patient is sitting or standing and is NOT pregnant or very large. Rescuer 1 calls for help and Rescuer 2 responds.",
+      "steps": [
+        {
+          "text": "Observed a patient with signs of severe airway obstruction (verbalized the signs observed)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Asked patient if they are choking and asked \"Can I help you?\"",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Patient nods head yes but cannot talk."
+        },
+        {
+          "text": "Responded to Rescuer 1's call for help",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Back blows: positioned self to the side and slightly behind patient",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Back blows: provided support by placing one arm diagonally across patient's chest",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Back blows: bent patient forward at the waist so upper body is as close to parallel with ground as possible",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Back blows: using heel of hand, gave 5 firm back blows between scapulae, each a separate and distinct attempt",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Stood or kneeled behind patient and wrapped arms around patient's waist",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Made a fist with one hand",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed thumb side of fist against patient's abdomen, midline slightly above navel and well below breastbone",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Alternated 5 back blows with 5 abdominal thrusts (simulated)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Object is expelled.\""
+        },
+        {
+          "text": "Called EMS: stated caller's name, location, and phone number",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: stated situation, number, and condition of patient(s)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: hung up when instructed by dispatcher (verbalized that dispatcher said it is OK to hang up)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE (or changed gloves)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted Rescuer 1 with BLS",
+          "points": 0,
+          "critical": false,
+          "judgeNote": "Judge will continue to evaluate Rescuer 2 using the appropriate BLS rating sheet and complete summary steps for first aid patient."
+        }
+      ],
+      "totalPoints": 25
+    },
+    {
+      "id": "open-fracture-splinting",
+      "code": "Skill VI",
+      "name": "Open Fracture and Splinting",
+      "minutes": 12,
+      "equipment": [
+        "Rolled-up towels, magazine, or pieces of wood (to immobilize)",
+        "Clean or sterile cloth",
+        "Splint",
+        "Tape, gauze, or cloth to secure splint"
+      ],
+      "scenario": "Rescuer 2 initiates. Patient has an open fracture; Rescuer 2 then assists Rescuer 1 with BLS.",
+      "steps": [
+        {
+          "text": "Verified scene safety",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for responsiveness and breathing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Introduced self and asked for permission to help",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge: patient consents to treatment."
+        },
+        {
+          "text": "Looked for signs of injury (deformities, limited motion, loss of motion, pain, tenderness, swelling, discoloration, and bone fragments protruding through skin)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for circulation and sensation beyond the injured area",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Looked for medical information jewelry",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Responded to Rescuer 1's call for help",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: stated caller's name, location, and phone number",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: stated situation, number, and condition of patient(s)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: hung up when instructed by dispatcher (verbalized that dispatcher said it is OK to hang up)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Found object that can be used to prevent arm or leg from moving (rolled-up towels, magazine, pieces of wood)",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Covered broken skin with clean or sterile cloth",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied splint: supported the joint above and below the injury",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied splint: splint was longer than the injured area",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied splint: secured splint so it supported the injured area with tape, gauze, or cloth; padded hard splint",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rechecked for circulation and sensation",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Encouraged patient to keep the limb still",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Changed gloves",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted Rescuer 1 with BLS",
+          "points": 0,
+          "critical": false,
+          "judgeNote": "Judge will continue to evaluate Rescuer 2 using the appropriate BLS rating sheet and complete summary steps for first aid patient."
+        }
+      ],
+      "totalPoints": 35
+    },
+    {
+      "id": "severe-burns",
+      "code": "Skill VII",
+      "name": "Severe Burns",
+      "minutes": 12,
+      "equipment": [
+        "Sterile non-stick gauze bandage or clean cloth",
+        "Cool (not freezing) clean compress",
+        "Dry blanket"
+      ],
+      "scenario": "Rescuer 2 initiates. Patient has a severe burn and signs of shock; Rescuer 2 then assists Rescuer 1 with BLS.",
+      "steps": [
+        {
+          "text": "Identified which resource is being used (ARC or AHA)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for responsiveness and breathing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Introduced self and asked for permission to help",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge: patient consents to treatment."
+        },
+        {
+          "text": "Quickly assessed the situation (asked what happened, noted burn)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Looked for medical information jewelry",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Responded to Rescuer 1's call for help",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: stated caller's name, location, and phone number",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: stated situation, number, and condition of patient(s)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: hung up when instructed by dispatcher (verbalized that dispatcher said it is OK to hang up)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Treating burn: cooled the burn area for at least 10 minutes (if no running water, used a cool or cold but not freezing clean compress)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Burn has been cooled for 10 minutes.\""
+        },
+        {
+          "text": "Covered burn loosely with sterile, non-stick gauze bandage or clean cloth",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Patient's skin is grayish, cold and clammy.\""
+        },
+        {
+          "text": "Shock: helped patient lie on their back (may be done earlier in skill)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Shock: covered patient with a dry blanket to keep them warm",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Changed gloves",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted Rescuer 1 with BLS",
+          "points": 0,
+          "critical": false,
+          "judgeNote": "Judge will continue to evaluate Rescuer 2 using the appropriate BLS rating sheet and complete summary steps for first aid patient."
+        }
+      ],
+      "totalPoints": 29
+    },
+    {
+      "id": "heat-related-emergency",
+      "code": "Skill VIII",
+      "name": "Heat-Related Emergency",
+      "minutes": 12,
+      "equipment": [
+        "Cool water",
+        "Ice or cold packs",
+        "Cool, damp cloths",
+        "Juice, sports drink, or water"
+      ],
+      "scenario": "Rescuer 2 initiates. Patient shows signs of heat exposure; competitors determine heat exhaustion or heat stroke and treat accordingly, then Rescuer 2 assists Rescuer 1 with BLS.",
+      "steps": [
+        {
+          "text": "Verified scene safety",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for responsiveness and breathing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Introduced self and asked for permission to help",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge: patient consents to treatment."
+        },
+        {
+          "text": "Quickly assessed the situation (asked what happened)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Looked for medical information jewelry",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Observed patient closely for signs and symptoms of heat exposure (information may be obtained from patient or observers)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Responded to Rescuer 1's call for help",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: stated caller's name, location, and phone number",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: stated situation, number, and condition of patient(s)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called EMS: hung up when instructed by dispatcher (verbalized that dispatcher said it is OK to hang up)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Correctly verbalized to judge whether patient has heat exhaustion or heat stroke",
+          "points": 4,
+          "critical": false,
+          "judgeNote": "Sheet says: if heat exhaustion, move to step #12; if heat stroke, skip to step #13. The heat exhaustion section is labeled 11 and heat stroke is labeled 12 on the sheet, so the sheet numbering appears off by one."
+        },
+        {
+          "text": "Heat exhaustion: moved patient to a cool area (if possible)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Heat exhaustion: helped patient lie down on their back with legs and feet elevated 12 inches",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Heat exhaustion: removed excessive clothing (jackets or sweaters) and loosened tight clothing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Heat exhaustion: placed cool, damp cloths on the face",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Patient is conscious.\""
+        },
+        {
+          "text": "Heat exhaustion: gave small sips of juice, sports drink, or water (4 oz every 15 minutes)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Heat stroke: immediately moved patient to a cool area (if possible)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Heat stroke: removed excessive clothing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Heat stroke: reminded patient to limit physical activity",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Heat stroke: placed in cool water up to neck (if not possible, sponged with cool water or placed ice or cold packs on wrists, ankles, axillary and groin areas)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Heat stroke: observed patient for signs of shock and treated if indicated",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Changed gloves",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted Rescuer 1 with BLS",
+          "points": 0,
+          "critical": false,
+          "judgeNote": "Judge will continue to evaluate Rescuer 2 using the appropriate BLS rating sheet and complete summary steps for first aid patient."
+        }
+      ],
+      "totalPoints": 47
+    },
+    {
+      "id": "epipen",
+      "code": "Skill IX",
+      "name": "Administer Auto-Inject Epinephrine (EpiPen)",
+      "minutes": 12,
+      "equipment": [
+        "Auto-injector (EpiPen)"
+      ],
+      "scenario": "Rescuer 2 initiates. The patient has been exposed to an allergen and has an epinephrine pen with them, but requires help with administration.",
+      "steps": [
+        {
+          "text": "Verbalized the scene is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for responsiveness and breathing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Patient is responsive and breathing.\""
+        },
+        {
+          "text": "Introduced self and asked for permission to help",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge: patient consents to treatment."
+        },
+        {
+          "text": "Quickly assessed the situation (asked what happened)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states the patient has been exposed to an allergen and has an epinephrine pen with them and requires help with administration."
+        },
+        {
+          "text": "Responded to Rescuer 1's call for help",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed bystanders to contact EMS (judge) or contacted EMS themselves",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Looked for medical information jewelry",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Obtained auto-inject EpiPen from patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verified medication and expiration date",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Read instructions on EpiPen to determine how long the injector is held in place",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Held the EpiPen in fist",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed safety cap",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Held leg firmly in place",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pressed tip of injector hard against side of thigh, about halfway between hip and knee",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Held injector in place for the recommended time per manufacturer's instructions (on side of injector)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pulled EpiPen straight out, not touching the end that was pressed to skin",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to rub injection site for 10 seconds, or rubbed site for 10 seconds if patient is unable",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized the time of the injection",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Symptoms have improved\" OR \"EMS has arrived and has taken over care of the patient.\""
+        },
+        {
+          "text": "Assessed any change in patient status",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave used auto-injector to EMS (judge) for proper disposal",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about patient to EMS rescuers (judge), including time of injection",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gloves without touching the outside with bare hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted Rescuer 1 with BLS",
+          "points": 0,
+          "critical": false,
+          "judgeNote": "Judge will continue to evaluate Rescuer 2 using the appropriate BLS rating sheet and complete summary steps for first aid patient."
+        }
+      ],
+      "totalPoints": 53
+    },
+    {
+      "id": "naloxone",
+      "code": "Skill X",
+      "name": "Administer Naloxone (Nasal Spray NARCAN)",
+      "minutes": 12,
+      "equipment": [
+        "Naloxone nasal spray (NARCAN trainer)"
+      ],
+      "scenario": "Rescuer 2 initiates. The patient is unresponsive with slow and shallow breathing.",
+      "steps": [
+        {
+          "text": "Verified the scene is safe",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Opened first aid kit and put on PPE",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked for responsiveness and breathing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Patient is unresponsive and breathing is slow and shallow.\""
+        },
+        {
+          "text": "Responded to Rescuer 1's call for help",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed bystanders to contact EMS (judge) or contacted EMS themselves",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed for signs of opioid overdose: responsive but with altered state of consciousness or drowsiness",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed for signs of opioid overdose: choking or gurgling sounds",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed for signs of opioid overdose: small, constricted pupils",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assessed for signs of opioid overdose: blue skin, lips, or nails",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"There is evidence of opioid usage.\" Judge provides competitor with naloxone (NARCAN trainer)."
+        },
+        {
+          "text": "Obtained naloxone and peeled package back to remove device; checked medication name and expiration date",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Held device with thumb on bottom of plunger and two fingers on either side of nozzle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed and held tip of nozzle in either nostril until fingers touched bottom of patient's nose",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pressed plunger firmly to release dose into patient's nose",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "No response to first dose may give a second dose",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, \"Responsive to first dose of NARCAN.\""
+        },
+        {
+          "text": "Verbalized or simulated continued assessment of responsiveness and breathing",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Gave information about patient to EMS rescuers (judges), including time of naloxone delivery",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gloves without touching the outside with bare hands",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed disposable PPE in biohazard receptacle",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted Rescuer 1 with BLS",
+          "points": 0,
+          "critical": false,
+          "judgeNote": "Judge will continue to evaluate Rescuer 2 using the appropriate BLS rating sheet and complete summary steps for first aid patient."
+        }
+      ],
+      "totalPoints": 41
+    }
+  ]
+}

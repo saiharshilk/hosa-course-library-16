@@ -1,0 +1,55 @@
+// PLACEHOLDER practice equipment list written for this app. Not official HOSA test items. // TODO(backend): replace with the skill-station inventory.
+import type { Equipment } from "./types";
+
+export const EQUIPMENT: Equipment[] = [
+  { id: "gloves", name: "Gloves", what: "Single-use barriers that protect your hands and the patient from contact with body fluids.", shelf: "ppe" },
+  { id: "gown", name: "Gown", what: "A disposable covering that protects clothing and skin from splashes and spills.", shelf: "ppe" },
+  { id: "mask", name: "Mask", what: "A facial barrier that helps block droplets from reaching the nose and mouth.", shelf: "ppe" },
+  { id: "face-shield", name: "Face shield", what: "A clear visor that protects the face and eyes from splashes.", shelf: "ppe" },
+  { id: "hand-sanitizer", name: "Hand sanitizer", what: "An alcohol-based gel used to clean hands when they are not visibly soiled.", shelf: "ppe" },
+  { id: "sphygmomanometer", name: "Sphygmomanometer", what: "A cuff and gauge used to measure blood pressure.", shelf: "vitals" },
+  { id: "stethoscope", name: "Stethoscope", what: "A listening device used to hear heart, lung, and blood flow sounds.", shelf: "vitals" },
+  { id: "thermometer", name: "Thermometer", what: "A device used to measure body temperature.", shelf: "vitals" },
+  { id: "probe-covers", name: "Probe covers", what: "Disposable sleeves that cover a thermometer probe to prevent cross-contamination.", shelf: "vitals" },
+  { id: "pulse-oximeter", name: "Pulse oximeter", what: "A clip-on sensor that estimates oxygen saturation and pulse rate.", shelf: "vitals" },
+  { id: "otoscope", name: "Otoscope", what: "A lighted instrument used to look inside the ear canal.", shelf: "vitals" },
+  { id: "watch-second-hand", name: "Watch with second hand", what: "A timing tool used to count pulse and respiration rates for one full minute or a set count.", shelf: "vitals" },
+  { id: "gait-belt", name: "Gait belt", what: "A fabric belt with a secure grip that helps you support a patient during transfers and walking.", shelf: "mobility" },
+  { id: "wheelchair", name: "Wheelchair", what: "A mobility device with wheels and brakes for moving patients who cannot walk far.", shelf: "mobility" },
+  { id: "goniometer", name: "Goniometer", what: "A protractor-style tool used to measure the angle of a joint.", shelf: "mobility" },
+  { id: "gauze-4x4", name: "Gauze 4x4", what: "A square sterile pad placed over a wound to absorb drainage.", shelf: "wound" },
+  { id: "roller-bandage", name: "Roller bandage", what: "A long strip of wrapping used to hold dressings in place or support a limb.", shelf: "wound" },
+  { id: "triangular-bandage", name: "Triangular bandage", what: "A large fabric triangle used as a sling or to bind a dressing.", shelf: "wound" },
+  { id: "splint", name: "Splint", what: "A rigid support that keeps an injured limb still while it heals or is moved.", shelf: "wound" },
+  { id: "tape", name: "Tape", what: "An adhesive strip used to secure dressings and tubing.", shelf: "wound" },
+  { id: "tourniquet", name: "Tourniquet", what: "A tight band applied above a wound to slow severe bleeding.", shelf: "wound" },
+  { id: "alcohol-prep-pads", name: "Alcohol prep pads", what: "Small alcohol-soaked pads used to clean skin before a needle stick.", shelf: "wound" },
+  { id: "cold-pack", name: "Cold pack", what: "A chilled pack applied to an injury to reduce swelling and pain.", shelf: "wound" },
+  { id: "evacuated-tubes", name: "Evacuated tubes", what: "Vacuum-sealed collection tubes that draw a set amount of blood with a holder.", shelf: "lab" },
+  { id: "needle-holder", name: "Needle holder", what: "A plastic adapter that connects a needle to an evacuated tube.", shelf: "lab" },
+  { id: "lancet", name: "Lancet", what: "A small sharp device used to prick the skin to collect a drop of blood.", shelf: "lab" },
+  { id: "glucometer", name: "Glucometer", what: "A handheld meter that measures blood glucose from a small blood sample.", shelf: "lab" },
+  { id: "specimen-cup", name: "Specimen cup", what: "A sealed container used to collect a urine or stool sample.", shelf: "lab" },
+  { id: "bag-valve-mask", name: "Bag-valve mask", what: "A hand-squeezed bag and face mask that gives breaths during emergency ventilation.", shelf: "airway" },
+  { id: "pocket-mask", name: "Pocket mask", what: "A pocket-sized face shield with a one-way valve used to give rescue breaths safely.", shelf: "airway" },
+  { id: "aed-trainer", name: "AED trainer", what: "A practice defibrillator that talks you through pad placement and shock steps.", shelf: "airway" },
+  { id: "cpr-manikin", name: "CPR manikin", what: "A practice figure used to rehearse chest compressions and rescue breaths.", shelf: "airway" },
+  { id: "epinephrine-trainer", name: "Epinephrine auto-injector trainer", what: "A practice device that shows how to use an epinephrine auto-injector.", shelf: "misc" },
+  { id: "naloxone-trainer", name: "Naloxone nasal trainer", what: "A practice device that shows how to give a nasal spray for suspected opioid overdose.", shelf: "misc" },
+  { id: "sharps-container", name: "Sharps container", what: "A puncture-resistant box for used needles and blades.", shelf: "misc" },
+  { id: "biohazard-bag", name: "Biohazard bag", what: "A red or labeled bag used to hold contaminated waste.", shelf: "misc" },
+  { id: "emesis-basin", name: "Emesis basin", what: "A kidney-shaped container used to catch vomit.", shelf: "misc" },
+  { id: "basin", name: "Basin", what: "A shallow bowl used to hold water for washing or cleaning.", shelf: "misc" },
+  { id: "tongue-depressor", name: "Tongue depressor", what: "A flat wooden or plastic stick used to hold the tongue down for an exam.", shelf: "misc" },
+  { id: "privacy-curtain", name: "Privacy curtain", what: "A movable fabric screen that gives a patient privacy during care.", shelf: "misc" },
+  { id: "reflex-hammer", name: "Reflex hammer", what: "A rubber-headed hammer used to test reflexes.", shelf: "misc" },
+  { id: "pen-and-paper", name: "Pen and paper", what: "Basic tools for writing down findings and notes during a station.", shelf: "misc" },
+  { id: "bed-linens", name: "Bed linens", what: "Sheets, pillowcases, and blankets used to make up a hospital bed.", shelf: "linen" },
+  { id: "towel", name: "Towel", what: "An absorbent cloth used to dry a patient after washing.", shelf: "linen" },
+  { id: "washcloth", name: "Washcloth", what: "A small cloth used to wash a patient's skin gently.", shelf: "linen" },
+];
+
+export const equipmentByName = (name: string) =>
+  EQUIPMENT.find(
+    (e) => name.toLowerCase().includes(e.name.toLowerCase()) || e.name.toLowerCase().includes(name.toLowerCase())
+  );

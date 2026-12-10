@@ -1,0 +1,221 @@
+{
+  "slug": "occupational-therapy",
+  "name": "Occupational Therapy",
+  "category": "Health Professions",
+  "teamSize": "Individual",
+  "summary": "Occupational Therapy covers the knowledge and skills OT professionals use to help people do everyday activities. A written test ranks competitors, and the top scorers then demonstrate patient-instruction skills such as dressing with one hand, floor transfers, and posture.",
+  "roundOne": {
+    "questions": 50,
+    "minutes": 60,
+    "notes": "50 multiple-choice items in a maximum of 60 minutes, taken in the Testing Center. No verbal time announcements; competitors monitor their own time. Bring a photo ID, two #2 pencils (not mechanical) with an eraser, and optional neon foam earplugs."
+  },
+  "roundTwo": {
+    "notes": "Top Round One scorers advance to a skills round. The judges present one written scenario, the same for every competitor, and timing starts when it is read. Competitors must perform every listed step, or simulate and verbalize steps when equipment is missing, and must use equipment safely. Judges give information as the rating sheet directs. Final rank = Round One score plus Round Two score; ties go to the higher test score."
+  },
+  "awardThreshold": "70% or higher on the combined Round Two skill(s) to be an award winner",
+  "testTopics": [
+    "Profession of OT - 10%",
+    "Occupational Therapy Models of Practice - 10%",
+    "Activity Analysis and Occupation-based Activities - 10%",
+    "Occupational Therapy for Physical Conditions - 20%",
+    "Occupational Therapy for Wellness and Mental Health - 20%",
+    "Occupational Therapy Across the Lifespan: Children, Adults, Older Adults - 20%",
+    "Ethical and Safety Considerations - 10%"
+  ],
+  "skills": [
+    {
+      "id": "shirt-one-hand",
+      "code": "Skill I",
+      "name": "Instruct Patient on How to Put on Shirt with One Hand",
+      "minutes": 5,
+      "equipment": [],
+      "scenario": "The scenario identifies the patient's weak side (right sleeve in the rating sheet).",
+      "steps": [
+        { "text": "Obtained needed supplies", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Greeted patient and introduced self", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Identified the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained the skill to the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to find the sleeve for the weak side (right sleeve)", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Had the patient lean forward and hang the right arm between the legs", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Guided the patient to move the sleeve up the right arm with the left hand", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to move the shirt around the shoulder and back", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Coached the patient to grasp the collar and pull the shirt around the left shoulder", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Advised the patient to place the left arm into the left sleeve", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to button the shirt", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Skill completed on the correct side based on the scenario's weak side", "points": 4, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene (end of skill)", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Used appropriate verbal and nonverbal communication with patient and other personnel", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 30
+    },
+    {
+      "id": "sock-aid",
+      "code": "Skill II",
+      "name": "Instruct Patient on How to Use a Sock Aid",
+      "minutes": 5,
+      "equipment": ["Sock aid", "Sock"],
+      "scenario": "",
+      "steps": [
+        { "text": "Obtained needed supplies", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Greeted patient and introduced self", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Identified the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained the skill to the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to gather the sock over the sock aid, bunched at the end of the sock aid", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Had the patient hold the straps of the sock aid and lower it to the floor", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Directed the patient to place the sock aid in front of the foot", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Guided the patient to point the foot and pull the sock aid over the toes", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Ensured the patient pulled the sock onto the foot and removed the sock aid", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene (end of skill)", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Used appropriate verbal and nonverbal communication with patient and other personnel", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 22
+    },
+    {
+      "id": "floor-to-standing",
+      "code": "Skill III",
+      "name": "Instruct Patient on How to Transfer from Floor to Standing",
+      "minutes": 5,
+      "equipment": ["Sturdy chair"],
+      "scenario": "The scenario identifies the patient's weak side.",
+      "steps": [
+        { "text": "Obtained needed supplies", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Greeted patient and introduced self", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Identified the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained the skill to the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to crawl on hands and knees to a sturdy chair", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Had the patient kneel in front of the chair and place hands on the seat", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Directed the patient to lift the stronger leg and place that foot flat on the floor", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Guided the patient to lean into the chair and push up to a stand using legs and arms", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Skill completed on the correct side based on the scenario's weak side", "points": 4, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene (end of skill)", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Used appropriate verbal and nonverbal communication with patient and other personnel", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 24
+    },
+    {
+      "id": "standing-to-floor",
+      "code": "Skill IV",
+      "name": "Instruct Patient on How to Transfer from Standing to Floor",
+      "minutes": 5,
+      "equipment": ["Sturdy chair"],
+      "scenario": "The scenario identifies the patient's weak side.",
+      "steps": [
+        { "text": "Obtained needed supplies", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Greeted patient and introduced self", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Identified the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained the skill to the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to place hands on the seat of a sturdy chair", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Had the patient lower onto the weaker knee", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Directed the patient to place the other knee down", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Guided the patient to reach down to the floor and lower onto one hip", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to sit back on their bottom", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Skill completed on the correct side based on the scenario's weak side", "points": 4, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene (end of skill)", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Used appropriate verbal and nonverbal communication with patient and other personnel", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 26
+    },
+    {
+      "id": "heart-rate",
+      "code": "Skill V",
+      "name": "Instruct Patient on How to Take Heart Rate Before and After Activity",
+      "minutes": 5,
+      "equipment": ["Watch or clock with a second hand"],
+      "scenario": "",
+      "steps": [
+        { "text": "Obtained needed supplies", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Greeted patient and introduced self", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Identified the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained the skill to the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to turn the hand over, palm side up", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Showed the patient how to place 2 fingers at the base of the thumb", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Directed the patient to feel the heart rate by pressing lightly on the groove below the thumb", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Guided the patient to use a watch or clock with a second hand and count beats for one minute before beginning the activity", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to write down the number of beats per minute", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Coached the patient to repeat the measurement after exercise", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene (end of skill)", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Used appropriate verbal and nonverbal communication with patient and other personnel", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 24
+    },
+    {
+      "id": "stretch-break",
+      "code": "Skill VI",
+      "name": "Instruct Patient on Stretch Break Exercises",
+      "minutes": 5,
+      "equipment": ["Wall for lunge stretch"],
+      "scenario": "",
+      "steps": [
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Greeted patient and introduced self", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Identified the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained the skill to the patient, including how many sets of how many stretches", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to look down and then forward", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Directed the patient to look left and look right", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Informed the patient to tilt the ear to the left shoulder and then to the right shoulder", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Taught the patient to shrug the shoulders", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Coached the patient to pull the shoulders back", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to do a wrist and elbow stretch by interlacing hands above the head with elbows extended", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained to the patient how to rotate the hips by lifting the opposite ankle in front of the other knee", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Informed the patient to reach forward toward the toes", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient to lunge forward with a hand on the wall", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene (end of skill)", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Used appropriate verbal and nonverbal communication with patient and other personnel", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 29
+    },
+    {
+      "id": "body-mechanics-lift",
+      "code": "Skill VII",
+      "name": "Demonstrate Good Body Mechanics (Medium Weight Objects)",
+      "minutes": 5,
+      "equipment": ["Two textbooks"],
+      "scenario": "Competitors will be asked to demonstrate lifting two textbooks from the floor.",
+      "steps": [
+        { "text": "Obtained needed supplies", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Greeted patient and introduced self", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Identified the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained the skill to the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Demonstrated the diagonal lift for medium weight objects under 25 lbs: placed one foot forward and to the side of the object (2); kept back straight (2); pushed buttocks out (2); placed hands on opposite corners of the object (2); lifted upward by extending legs (2); breathed out while lifting (2)", "points": 12, "critical": false, "judgeNote": "" },
+        { "text": "Carried the object within mid-thigh to mid-chest", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Showed no bending or twisting, and pivoted on the feet", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Did not carry loads on one shoulder, under an arm, or in one hand", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene (end of skill)", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Used appropriate verbal and nonverbal communication with patient and other personnel", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 30
+    },
+    {
+      "id": "sitting-posture",
+      "code": "Skill VIII",
+      "name": "Instruct Patient on Proper Posture (Sitting in Chair)",
+      "minutes": 5,
+      "equipment": ["Chair"],
+      "scenario": "The patient will be seated in a chair.",
+      "steps": [
+        { "text": "Obtained needed supplies", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Greeted patient and introduced self", "points": 1, "critical": false, "judgeNote": "" },
+        { "text": "Identified the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained the skill to the patient", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Demonstrated that the head is centered and positioned directly above the shoulders and hips", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Instructed the patient that the back is straight and supported by the chair", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Directed the patient to place hips back in the seat", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Explained that knees should be slightly below the hips and slightly extended", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Briefed the patient that feet are flat on the floor or footrest", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Directed the patient to relax shoulders and arms", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Informed the patient to rest arms close to the body or on the armrests", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Asked the patient to straighten the wrists", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Washed hands or used alcohol-based hand-rub for hand hygiene (end of skill)", "points": 2, "critical": false, "judgeNote": "" },
+        { "text": "Used appropriate verbal and nonverbal communication with patient and other personnel", "points": 2, "critical": false, "judgeNote": "" }
+      ],
+      "totalPoints": 28
+    }
+  ]
+}

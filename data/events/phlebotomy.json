@@ -1,0 +1,1255 @@
+{
+  "slug": "phlebotomy",
+  "name": "Phlebotomy",
+  "category": "Health Professions",
+  "teamSize": "Individual",
+  "summary": "Phlebotomy tests written knowledge of blood collection in Round One. The top scorers advance to Round Two, a scenario-based skills assessment covering handwashing, tourniquet use, venipuncture with order of draw, fainting response, heel puncture, glove removal, accidental arterial stick, and 24-hour urine collection.",
+  "roundOne": {
+    "questions": 50,
+    "minutes": 60,
+    "notes": "Written multiple-choice test of 50 items in a maximum of 60 minutes. There are no verbal time announcements, so competitors track their own time. Top-scoring competitors advance to Round Two."
+  },
+  "roundTwo": {
+    "notes": "Skill(s) performance from a written scenario that is the same for every competitor and is presented at the start of the round; timing begins then. A scenario may combine skills, and repeated tasks (such as identifying the patient twice) are not repeated. Competitors must complete every step, verbalizing any step that is simulated."
+  },
+  "awardThreshold": "70% or higher on the combined Round Two skill(s) to be recognized as an award winner. Final rank is the Round One test score plus the Round Two skill score; a tie goes to the higher test score.",
+  "testTopics": [
+    "Obtaining Blood Samples (including which tubes are used for specific tests): 42%",
+    "Specimen Collection & Processing: 16%",
+    "Time Management & Assignment Organization: 8%",
+    "Professional Communications: 4%",
+    "Clerical Skills & Duties: 4%",
+    "Safety Standards & Procedures: 10%",
+    "Legal, Ethical, & Professional Considerations: 8%",
+    "Terminology, Anatomy, & Physiology: 8%"
+  ],
+  "skills": [
+    {
+      "id": "skill-i",
+      "code": "Skill I",
+      "name": "Handwashing",
+      "minutes": 4,
+      "equipment": [],
+      "scenario": "The scenario states whether it is the start of a workday, between patients, or whether hands are soiled, which sets the wash time.",
+      "steps": [
+        {
+          "text": "Removed all jewelry.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Turned on water, and adjusted the water temperature to warm.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Wet hands liberally with fingertips pointing down.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Never allowed clothing to touch the sink, nor touched the inside of the sink with the hands.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied soap and worked up lather using a circular motion with friction.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Interlaced fingers to clean between them and rubbed vigorously to remove microorganisms.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Scratched the nails of one hand against the palm of the other hand to work soap under the nails.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Repeated scratching nails on the other hand.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Thoroughly washed the wrists.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized washed for 2 minutes at the start of workday, 20 seconds between patients and procedures,or 1 to 2 minutes if soiled. Scenario will state if it is the start of a workday, betweenpatients, and if hands are soiled.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rinsed hands with hands pointed down and lower than elbows.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Dried hands and wrists using a patting motion with a clean paper towel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Discarded paper towel without touching receptacle.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "If the sink is not foot operated, used a clean disposable towel to turn off the water faucet.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 28
+    },
+    {
+      "id": "skill-ii",
+      "code": "Skill II",
+      "name": "Tourniquet Application",
+      "minutes": 2,
+      "equipment": [],
+      "scenario": "",
+      "steps": [
+        {
+          "text": "Placed the tourniquet around the arm 3-4 inches above the intended venipuncture site.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Grasped one side of the tourniquet in each hand a few inches from the end.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied a small amount of tension and maintained throughout the process.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Brought the two sides together and grasped them both between the thumb and forefinger of the right hand.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reached over the right hand, and grasped the right side of the tourniquet between the thumb and forefinger of the left hand and released it from thegripof the right hand.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Crossed the left end over the right end near the left index finger, grasped both sides together between the thumb and forefinger of the left hand, close to the patient’s arm.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used either the left middle finger or the right index finger to tuck a portion of the left side under the right side and pulled into a loop.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Ends of tourniquet point toward the shoulder to avoid contamination of the blood collection site.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized to the judge that tourniquet remained on arm no longer than one minute.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed tourniquet.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 20
+    },
+    {
+      "id": "skill-iii-a",
+      "code": "Skill III-A",
+      "name": "Routine ETS Venipuncture, Including Order of Draw",
+      "minutes": 10,
+      "equipment": [],
+      "scenario": "Competitor switches to the venipuncture arm/hand after step 6. The scenario uses all of the colored tubes.",
+      "steps": [
+        {
+          "text": "Reviewed test request/requisition (via the competition scenario).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Approached, greeted patient, and identified self.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Asked patient to state their full name and date of birth and to spell first and last name.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbally matched the patient identification to the requisition.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained the procedure and obtained consent.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verified collection requirements and identified sensitivities and potential problems.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand-rub for hand hygiene and put on gloves",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Competitor switches to the venipuncture arm/venipuncture hand."
+        },
+        {
+          "text": "Positioned the phlebotomy arm for the venipuncture procedure.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied tourniquet 3 to 4 inches above the venipuncture, feeling slightly tight but not rolled or twisted.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized asked patient to clench fist.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Selected the vein in the antecubital area by palpating with the tip of the index finger.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Released tourniquet, verbalized asked patient to release their fist.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Visualized the location of the vein and noted the position in reference to hair, skin creases, scars, or a mole.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Cleaned selected puncture site using back and forth friction with adequate pressure to cleanse site.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Allowed the site to air dry.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Prepared the equipment by selecting appropriate equipment and attaching the needle to an ETS holder.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reapplied the tourniquet.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Uncapped and inspected the needle.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized asked patient to remake a fist.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Drew the skin taut with the thumb by placing it 1 to 2 inches below the puncture site.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Warned the patient of needlestick.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Lined needle up with the vein and inserted needle with the bevel up using a smooth forward motion at a 15-30 degree angle.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Stopped advancing the needle when a decrease in resistance is felt and verbalized “asked patient to release their fist.”",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Grasped the short wings of the tube holder with the index and middle fingers.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pushed the tube into the multi-draw needle with the thumb.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Prevented the device from moving throughout venipuncture.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Established blood flow and filled the tube until the vacuum was exhausted and the blood flow stopped.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Completed the blood draw in the correct order (the scenario will use all of the colored tubes); Light blue; Red, red/gray mottled or gold stopper; Light or dark green top, green/gray mottled d.Lavender/purple, pink, orwhite/pearl top",
+          "points": 8,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed the tourniquet when the last tube starts to fill.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed the needle in a smooth motion and activated needle safety feature.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed clean folded gauze pad over the site with free hand and applied pressure and mixed tubes per manufacturer’s instructions.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to maintain pressure on venipuncture site until bleeding stops.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked the patient’s arm for no additional bleeding and applied bandage.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Discarded blood collection unit in a biohazard Sharps container.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Labeled and prepared tubes for handling and transport in appropriate specimen bag.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to maintain pressure for a minimum of 15 minutes and to protect arm from exertion.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Disposed of used materials appropriately and cleaned up workspace.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Thanked patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed and disposed of gloves, and washed hands or used alcohol-based handrub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced standard precautions throughout skill.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 69
+    },
+    {
+      "id": "skill-iii-b",
+      "code": "Skill III-B",
+      "name": "Venipuncture Using a Butterfly & Evacuated Tube Adaptor, Including Order of Draw",
+      "minutes": 10,
+      "equipment": [],
+      "scenario": "The scenario gives the tube colors; the competitor is responsible for the correct order of draw. Use the venipuncture arm beginning with step 8.",
+      "steps": [
+        {
+          "text": "Reviewed test request/requisition (via the competition scenario)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Approached, greeted patient and identified self.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Asked patient to state their full name and date of birth and to spell first and last name.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbally matched the patient identification to the requisition.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained the procedure and obtained consent.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verified collection requirements and identified sensitivities and potential problems.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand-rub for hand hygiene and put on gloves",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Competitor switches to the venipuncture arm/venipuncture hand."
+        },
+        {
+          "text": "Positioned the phlebotomy arm for the venipuncture procedure.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied tourniquet 3 to 4 inches above the venipuncture, feeling slightly tight but not rolled or twisted.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized asked patient to close the hand.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Selected the vein in the appropriate area by palpating with the tip of the index finger.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Released tourniquet and asked patient to relax their hand.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Visualized the location of the vein and noted the position in reference to hair, skin creases, scars, or a mole.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Cleaned selected puncture site using back and forth friction with adequate pressure to cleanse site.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Allowed the site to air dry.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Prepared the equipment by selecting appropriate equipment and attaching the butterfly to an evacuated tube adaptor.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reapplied the tourniquet.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Uncapped and inspected needle.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized asked patient to close their hand.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Anchored the vein below the puncture site.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Held the butterfly needle with wings upward and bevel up.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Inserted the needle smoothly and at the correct angle.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Maintained placement of the needle by holding or otherwise securing the device throughout the collection.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Grasped the short wings of the tube holder with the index and middle fingers.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pushed the tube into the needle with the thumb.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Established blood flow and filled the tube until the vacuum was exhausted and the blood flow stopped.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "l Completed the blood draw in the correct order (the scenario will use all of the colored tubes); Light blue; Red, red/gray mottled, or gold stopper; Light or dark green top, green/gray mottled; Lavender/purple, pink,or white/pearl top",
+          "points": 8,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Filled, removed, and mixed tubes per manufacturer’s instructions",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed the tourniquet when the last tube starts to fill.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed the needle in a smooth motion and activated needle safety feature.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed clean folded gauze pad over the site with free hand and applied pressure and mixed tubesper manufacturer’s instructions.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to maintain pressure on venipuncture site until bleeding stops.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked the patient’s arm for no additional bleeding and applied bandage.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Discarded blood collection unit in a biohazard Sharps container.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Labeled and prepared tubes for handling and transport in appropriate specimen bag.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Disposed of used materials appropriately and cleaned up workspace.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Thanked patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed and disposed of gloves, and washed hands or used alcohol-based handrub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced standard precautions throughout skill.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 68
+    },
+    {
+      "id": "skill-iv",
+      "code": "Skill IV",
+      "name": "Steps to Follow if Patient Starts to Faint During Venipuncture",
+      "minutes": 5,
+      "equipment": [],
+      "scenario": "May be combined with Skill III-A or III-B, or the venipuncture arm can be set up when the competitor enters the room. A venipuncture arm should be used.",
+      "steps": [
+        {
+          "text": "Verbally recognized a minimum of four signs and symptoms of syncope. (Paleness, perspiration, hyperventilation, vertigo, dizziness, light-headedness, nausea, tunnel vision, fading hearing).",
+          "points": 4,
+          "critical": false,
+          "judgeNote": "Judge states, “Heavy perspiration, pale skin, and shallow orfast breathing are noted.”"
+        },
+        {
+          "text": "Immediately released the tourniquet.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed the needle and activated the safety device and discarded.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Called for help.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied pressure to the site",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Stood in front of the phlebotomy chair or next to the bedside to prevent patient from falling or slipping.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Lower the patient’s head and arms by placing both between the patient’s knees.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to breathe deeply.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Loosened tight clothing.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized to judge that no ammonia inhalant was used.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied a cold compress or wet washcloth to the forehead and back of the neck if available.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Provided the patient with basin, trash can or other container if experiences nausea and vomiting.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Remained with patient until appropriate personnel arrives.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, “Outpatient supervisor OR charge nurse has arrived.”"
+        },
+        {
+          "text": "Documented incident on HOSA chart.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed and disposed of gloves, and washed hands or used alcohol-based handrub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced standard precautions throughout skill.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 36
+    },
+    {
+      "id": "skill-v",
+      "code": "Skill V",
+      "name": "Heel Puncture",
+      "minutes": 5,
+      "equipment": [],
+      "scenario": "Infant patient. The scenario provides the test request and the tube or container requirements.",
+      "steps": [
+        {
+          "text": "Reviewed test request (scenario).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Approached, greeted, and identified patient using two identifiers.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained the procedure and obtained consent from parents if present.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verified collection requirements and identified sensitivities and potential problems.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Prepared needed equipment and supplies.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol based hand-rub for hand hygiene and put on gloves.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Positioned the patient - infant lying face up with the foot lower than the torso.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Select puncture site – medial or lateral plantar surface of the heel (avoiding bruised, swollen areas,orpreviouspuncture site).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized warmed the site for three to five minutes by use of a wet washcloth, towel, or diaper,or a commercial heel-warmingdevice.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": "Judge states, “It has beenfive minutes”."
+        },
+        {
+          "text": "Cleaned site with alcohol pad with back and forth friction and air-dried the site.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Grasped the heel firmly with nondominant hand, encircling the heel by wrapping your index finger around the arch and your thumb around the bottom with other fingers around the foot",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Held the lancet between the thumb and index fingers of the dominant hand.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed the lancet flat against the skin to ensure good contact and activated the release mechanism.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Puncture was no more than 2mm deep in the infant’s heel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed lancet from skin and discarded the lancet in a sharps container immediately after puncture.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Lower the heel and applied gently pressure until blood drop forms",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized “wiped away the first drop of blood with a gauze pad.”",
+          "points": 1,
+          "critical": false,
+          "judgeNote": "Judge places one drop of simulated blood on the heel after competitors verbalized first dr i op of bl i ood is w i iped away."
+        },
+        {
+          "text": "Formed a drop of blood and scooped it into the blood collection tube to collect blood for the requested laboratorytest.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Filled and mixed tubes/containers in order of draw (per scenario).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed gauze, elevated the heel and applied pressure until bleeding stops.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Labeled and prepared the specimen for handling and transport.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked the site to ensure bleeding has stopped. (no bandage is applied due to risk of choking).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Discarded used materials.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Thanked the patient, and parent or guardian.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed and disposed of gloves, and washed hands or used alcohol-based handrub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Documented procedure on HOSA chart.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced standard precautions throughout skill.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 47
+    },
+    {
+      "id": "skill-vi",
+      "code": "Skill VI",
+      "name": "Removing Contaminated Gloves",
+      "minutes": 3,
+      "equipment": [],
+      "scenario": "Venipuncture has been completed and the soiled gloves must be removed.",
+      "steps": [
+        {
+          "text": "Grasped the outside of one glove below the wrist with the opposite gloved hand.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pulled the glove inside out, over the hand.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pulled the glove off the hand and held in the gloved hand.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Slipped fingers of non-gloved hand under the wrist of the gloved hand.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Pulled the glove inside out over the hand so that the glove ended up inside the second glove,with no exteriorglove surfaces exposed.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed contaminated gloves into the proper waste receptacle.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based handrub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "No contact was made with the contaminated area throughout the procedure.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 16
+    },
+    {
+      "id": "skill-vii",
+      "code": "Skill VII",
+      "name": "Accidental Arterial Stick",
+      "minutes": 5,
+      "equipment": [],
+      "scenario": "May be combined with Skill III-A or III-B, or the venipuncture arm can be set up when the competitor enters the room. A venipuncture arm should be used.",
+      "steps": [
+        {
+          "text": "Verbalized indications of accidental arterial stick- rapidly forming hematoma, bright red bloodpulsinginto the collection tube.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Released the tourniquet.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed the needle, activated the safety device, and discarded the needle in the sharps container.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied pressure to the puncture site for minimum of 5 minutes, or until the bleeding stopped.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge reports, “bleeding has stopped.”"
+        },
+        {
+          "text": "When the bleeding stopped, applied a taut gauze dressing.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to keep arm relatively still for short period of time.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Informed charge nurse (judge) of the occurrence.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized checked with laboratory supervisor (judge) to determine if blood is usable.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": "Judge states, “bloodwork is acceptable.”"
+        },
+        {
+          "text": "Labeled the tube with patient name and date of birth, and “arterial blood.”",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed and disposed of gloves, and washed hands or used alcohol-based handrub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Documented incident on HOSA chart.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced standard precautions throughout skill.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 24
+    },
+    {
+      "id": "skill-viii",
+      "code": "Skill VIII",
+      "name": "24- Hour Urine Collection",
+      "minutes": 5,
+      "equipment": [],
+      "scenario": "The scenario specifies the preservative and any precautions, and whether the specimen must be refrigerated.",
+      "steps": [
+        {
+          "text": "Reviewed test request (scenario)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Approached, greeted patient, and identified self.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient by asking patient to state their full name and date of birth and to spell first and last name.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained the procedure and obtained consent.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Labeled the container with patient name and date of birth.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Labeled urine container with specific preservative and any precautions (per scenario).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient not to urinate directly into the container due to risk of splashing.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to void upon awakening and to discard urine",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to note the time and date on the specimen label for first urination and place it on the container.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to collect all urine voided for the next 24 hours.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to refrigerate the specimen throughout the collection period if required (per scenario). Specimen placed in refrigerator or in chest placed in the bathtub.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to collect urine prior to bowel movement not after.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to drink a normal amount of fluid unless directed otherwise.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient on second morning to void at the same time and add to collection container, note time on the label, and seal container.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to inform staff when test is complete for transport to the laboratory.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Practiced standard precautions throughout skill.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 31
+    }
+  ]
+}

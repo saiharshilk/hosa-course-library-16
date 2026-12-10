@@ -1,0 +1,1165 @@
+{
+  "slug": "physical-therapy",
+  "name": "Physical Therapy",
+  "category": "Health Professions",
+  "teamSize": "Individual",
+  "summary": "Physical Therapy tests written knowledge of the profession and its patient-care areas in Round One. The top scorers advance to Round Two, where they perform scenario-based skills such as gait-belt ambulation, walker, cane, and crutch gait, passive range of motion, ice application, supine-to-sitting transfers, and isolation garment use.",
+  "roundOne": {
+    "questions": 50,
+    "minutes": 60,
+    "notes": "Written multiple-choice test of 50 items in a maximum of 60 minutes. There are no verbal time announcements, so competitors track their own time. Top-scoring competitors advance to Round Two."
+  },
+  "roundTwo": {
+    "notes": "Skill(s) performance from a written scenario that is the same for every competitor and is presented at the start of the round; timing begins then. A scenario may combine skills, and repeated tasks are not repeated. Competitors must complete every step, verbalizing any step that is simulated. Skill videos are available at apta.org/PTMovesMe."
+  },
+  "awardThreshold": "70% or higher on the combined Round Two skill(s) to be recognized as an award winner. Final rank is the Round One test score plus the Round Two skill score; a tie goes to the higher test score.",
+  "testTopics": [
+    "Profession of PT: 14%",
+    "Legal and Ethical Considerations: 10%",
+    "Physical Therapy for Musculoskeletal Conditions: 16%",
+    "Physical Therapy for Neuromuscular Conditions: 16%",
+    "Physical Therapy for Cardiopulmonary Conditions: 14%",
+    "Physical Therapy for Integumentary Conditions: 14%",
+    "Physical Therapy for Pediatrics and Older Adults: 16%"
+  ],
+  "skills": [
+    {
+      "id": "skill-i",
+      "code": "Skill I",
+      "name": "Ambulating with a Transfer (Gait) Belt",
+      "minutes": 5,
+      "equipment": [],
+      "scenario": "The scenario decides whether the patient falls and whether the patient is in a bed or a chair. Steps 9-10 apply only to a bed (omit if the patient is sitting in a chair and fully clothed). Step 20 applies only if the patient falls. Sheet totals: fell in bed 56, did not fall in bed 48, fell in chair 54, did not fall in chair 46.",
+      "steps": [
+        {
+          "text": "Obtained instructions from the physical therapist (judge).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assembled equipment.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Knocked on door or requested permission to enter from behind the curtain, and paused before entering.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Closed the door or screened the unit to provide privacy (if applicable).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Greeted patient and introduced self.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained skill and obtained consent from patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Locked the bed and lowered the near siderail.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": "If the patient is sitting in a chair and fully clothed, omit steps 9-10 and do not award their points."
+        },
+        {
+          "text": "Assisted patient into a sitting position and put a robe on the patient if needed to cover bedclothes.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked to be sure the gait belt is the correct size, then positioned the belt around the patient’s waist and on top of the clothing.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Positioned the buckle or clasp so that it is slightly off center in the front, smooth and free of wrinkles.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Tightened the belt so that it fits snugly, secured the clasp or buckle, and placed fingers under the belt to make sure it is not too tight.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Put shoes or slippers with non-skid soles on the patient, or check that existing footwear is sufficient for preventing slipping",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Made sure the patient’s feet were on the floor and moved closer to side of the bed or edge of chair if not.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assist the Patient to Standing Position; Faced the patient with a broad base of support and grasped the loops on the side of the belt or placed hands under the sides of the belt; Asked the patient to stand by pushing against the bed or chair with their hands at a given signal; Bent knees, gave the signal to stand and kept back straight and straightened knees as the patient stood.",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Supported the patient in a standing position. Kept one hand on one side of the belt while moving the other hand to the loops or the back of the belt.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Moved the second hand from the side to the loops or the back of the belt while moving behind the patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Ambulate the Patient; Encouraged patient to walk slowly and use handrails if available; Walked slightly behind the patient at all times and kept a firm, underhand grip on the belt or kept hands firmly in the loops; If patient has a weak side, positioned self on weak side.",
+          "points": 6,
+          "critical": false,
+          "judgeNote": "Note to Judge: If scenario calls for the patient to fall, evaluate item #20. If the patient does not fa ll, skip #2 0."
+        },
+        {
+          "text": "If the patient started to fall; Kept a firm grip on the belt; Used body to brace the patient, kept back straight, and gently eased the patient to the floor, taking care to protect the head; Stayed with the patient and called for help; Did not attempt to stand the patient up until help arrived.",
+          "points": 8,
+          "critical": false,
+          "judgeNote": "Note to Judge: If the patient falls, verbalized that help has arrived and that the patient has and can be returned to bed/chair. been e xamined b y a physician"
+        },
+        {
+          "text": "Assisted the patient back to the bed (or chair) after ambulating for the distance/time directed by the therapist (judge) or if fell - back to bed without ambulating directed distance.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gait belt.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Elevated siderail (if indicated) and observed all checkpoints before leaving the patient. (bed)",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reported skill and observations to the physical therapist (judge)",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 56
+    },
+    {
+      "id": "skill-ii",
+      "code": "Skill II",
+      "name": "Ambulating with a Standard Walker",
+      "minutes": 9,
+      "equipment": [],
+      "scenario": "",
+      "steps": [
+        {
+          "text": "Obtained instructions from physical therapist (judge-to include distance/time for ambulation).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assembled equipment.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked walker to assure rubber suction cups are secure on all needed legs, no rough or damaged edges on hand rests.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Knocked on door or requested permission to enter from behind the curtain and paused before entering.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Greeted patient and introduced self.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained skill and obtained consent from the patient",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked to be sure the gait belt is the correct size, then positioned the belt around the patient’s waist and on top of the clothing.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Positioned the buckle or clasp so that it is slightly off center in the front, smooth and free of wrinkles.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Put shoes or slippers with non-skid soles on the patient, or check that existing footwear is sufficient for preventing slipping.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted to the edge of the bed, ensured patient’s feet were on the floor.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Tightened the belt so that it fits snugly, secured the clasp or buckle, and placed fingers under the belt to make sure it is not too tight.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used an underhand grasp on the belt and assisted the patient to a standing position.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Position the walker correctly and asked patient to grasp the hand rests securely.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Height of the Walker; Verified that the hand rests are level with the radial styloid process of relaxed arm; Verified the elbows are flexed at 25- to 30-degree angles; If the height of the walker needs adjustment, notified the physical therapist (judge).",
+          "points": 4,
+          "critical": false,
+          "judgeNote": "Note tojudge: Adjust the walker, if required."
+        },
+        {
+          "text": "Started with the walker in position with patient standing “inside” the walker.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Provided verbal directions for mobility task and/or demonstration; Instructed the patient to lift the walker and place it forward so that the back legs of the walker are even with the patient’s toes; Informed patient to ensure all four legs are firmly on the floor before advancing; Instructed the patient to avoid sliding the walker to prevent falls; Instructed the patient to transfer their weight forward slightly to walker; Instructed the patient to use the walker for support and to walk “into” the walker. Do not shuffle feet.",
+          "points": 6,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Walked to the side and slightly behind the patient on the weak side.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Was alert and ready to or caught the patient if any signs of falling.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted the patient back to the chair after ambulating for the distance/time directed by the physical therapist (judge).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gait belt and replaced equipment.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reported skill and observations to the physical therapist (judge).",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 51
+    },
+    {
+      "id": "skill-iii",
+      "code": "Skill III",
+      "name": "Ambulating with a Cane",
+      "minutes": 8,
+      "equipment": [],
+      "scenario": "The scenario designates either the three-point or the two-point gait, which is scored in step 17.",
+      "steps": [
+        {
+          "text": "Obtained instructions from physical therapist (judge) and ascertained which gait the physical therapist (judge) taught the patient.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assembled equipment.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked cane to assure the bottom has a rubber suction tip.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Knocked on door or requested permission to enter from behind the curtain and paused before entering.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Greeted patient and introduced self.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained skill and obtained consent from the patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Put shoes or slippers with non-skid soles on the patient or check that existing footwear is sufficient for preventing slipping.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted to the edge of the bed, and ensured patient’s feet are on the floor.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked to be sure the gait belt is the correct size, then positioned the belt around the patient’s waist and on top of the clothing.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Positioned the buckle or clasp so that it is slightly off center in the front, smooth and free of wrinkles.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Tightened the belt so that it fits snugly, secured the clasp or buckle, and placed fingers under the belt to make sure it is not too tight.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used an underhanded grasp on the belt to help patient to standing position.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed patient to bear their weight on the unaffected leg.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked the height off the cane; Positioned cane on the unaffected side approximately 6-8 inches from the foot; Verified that the top of the cane is level with the radial styloid process of the relaxed arm; Verified that the patient’s elbow is flexed at a 25-to 30-degree angle; If the height of the cane needs adjustment, notified the physical therapist (judge).",
+          "points": 5,
+          "critical": false,
+          "judgeNote": "Note to judge: adjust the cane, if required."
+        },
+        {
+          "text": "Gait (scenario designates one). Three-point gait: balanced body weight on the strong or unaffected foot; moved cane forward 12-18 inches; instructed patient to move weak or affected leg forward; transfer weight to affected leg and cane; bring unaffected leg forward. OR two-point gait: instructed patient to balance weight on the strong or unaffected foot; move cane and weak or affected leg forward at the same time; keep cane close to body to avoid leaning; transfer body weight forward to cane; move strong or unaffected leg forward",
+          "points": 5,
+          "critical": false,
+          "judgeNote": "For step 17, evaluate the competitor on ONE of the two gaits designated in the event scenario."
+        },
+        {
+          "text": "Walked to the side and slightly behind the patient on the weak side",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Was alert and ready to catch the patient if any signs of falling",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted the patient back to the chair after ambulating for the distance/time directed by the physical therapist (judge or scenario)",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gait belt and replaced equipment",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand-rub for hand hygiene",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reported skill and observations to the physical therapist (judge)",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 51
+    },
+    {
+      "id": "skill-iv",
+      "code": "Skill IV",
+      "name": "Ambulating with Crutches",
+      "minutes": 7,
+      "equipment": [],
+      "scenario": "The scenario designates the four-point, three-point, or two-point gait, which is scored in step 16.",
+      "steps": [
+        {
+          "text": "Obtained instructions from physical therapist (judge) and ascertained which gait the physical therapist (judge) taught the patient.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assembled equipment.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked crutches to assure the rubber suction tips on the bottom ends are not worn down or torn and the axillary bars and hand rests are covered with padding.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Knocked on door or requested permission to enter from behind the curtain and paused before entering.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Greeted patient and introduced self.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained skill and obtained consent from the patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Put shoes or slippers with non-skid soles on the patient or check that existing footwear is sufficient for preventing slipping.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted to the edge of the bed, ensured patient’s feet were on the floor.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked to be sure the gait belt is the correct size, then positioned the belt around the patient’s waist and on top of the clothing.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Positioned the buckle or clasp so that it is slightly off center in the front, smooth and free of wrinkles.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Tightened the belt so that it fits snugly, secured the clasp or buckle, and placed fingers under the belt to make sure it is not too tight.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Provided verbal directions for mobility task and/or demonstration; Instructed patient to not move crutches too far forward at one time and to avoid resting weight on axillary rest.",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked the fit of the crutches; Positioned the crutches 4-6 inches in front of thepatient’s feet; Moved the crutches 2-4 inches to the sides of the feet; Ensured there is a 11/2 - 2 inch gap or 2 to 3 finger widths gap between the axilla and the axillarybar; Ensured each elbow is flexed at a 25Oto 30Oangle; If any adjustments needed, notified physical therapist (judge) who will make the necessaryadjustments.",
+          "points": 5,
+          "critical": false,
+          "judgeNote": "Note to judge: adjust crutches as necessary."
+        },
+        {
+          "text": "Assisted patient with the required gait (scenario designates one). Four-point gait: move right crutch forward, left foot forward, left crutch forward, right foot forward. OR three-point gait: advance both crutches, advance weak or affected leg, transfer body weight forward to crutches, advance unaffected or strong leg. OR two-point gait: move right foot and left crutch forward at the same time, then left foot and right crutch forward at the same time",
+          "points": 4,
+          "critical": false,
+          "judgeNote": "Evaluate the competitor on ONE of the three gaits designated in the scenario."
+        },
+        {
+          "text": "Used an underhand grasp on the belt and assisted the patient to a standing position.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reminded the patient to bear their weight on the unaffected leg and positioned the crutches on the stronger or uninvolved side of the patient.",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reminded patient of gait sequence (including not advancing crutches too far forward or leaning on axillary rests) and/or corrected incorrect technique throughout session.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Walked to the side and slightly behind the patient on the weak side.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Was alert and ready to or caught the patient if any signs of falling.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assisted the patient back to the chair after ambulating for the distance/time directed by the physical therapist (judge or scenario).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removed gait belt and replaced equipment.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reported skill and observations to physical therapist (judge).",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 58
+    },
+    {
+      "id": "skill-v",
+      "code": "Skill V",
+      "name": "Passive Range of Motion (One Side)",
+      "minutes": 10,
+      "equipment": [],
+      "scenario": "Competitor performs full range of motion unless the patient complains of pain. May be performed in a hospital bed or an outpatient clinic; adjust steps to the setting and scenario.",
+      "steps": [
+        {
+          "text": "Obtained instructions from physical therapist (judge) to include the number of repetitions for each movement and any specific instructions regarding joints for range of motion (3-5 repetitions).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Knocked on door or requested permission to enter from behind the curtain, closed the door or screened the unit toprovideprivacy (if applicable).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Greeted patient and introduced self.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained skill to patient and obtained consent from patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Locked wheels of bed or mat table to prevent movement (if appropriate).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Elevated the bed to a comfortable working height (if appropriate).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Lowered the siderail on the side where you are working (if appropriate).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Positioned patient in supine position in good body alignment.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Draped patient using existing bed linen or bath blanket.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Exercised the correct body side as indicated in the scenario.",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Exercised the shoulder joint: Abduction/Adduction; Grasped the wrist and elbow; Abducted the shoulder by moving the extremity away from the trunk; Adducted the shoulder by returning to the patient’s side. Flexion/Extension; Patient supine with shoulder at the edge of the support surface; For left shoulder – grasped left wrist with left hand and grasped elbow with the right hand. Alternated for right shoulder; Flexed the shoulder by raising arm above the head; Extended the shoulder by bringing the arm back down to the side from above the head.",
+          "points": 7,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Exercised the elbow joint: Flexion/Extension; Supported the patient’s arm by placing one hand on the elbow and the other hand on the wrist; Flexed the elbow by bending the forearm and hand up toward the shoulder; Extended the elbow by moving the forearm and hand down to the side or straighteningthe arm. Supination/ Pronation; Pronated by turning the forearm and hand so that the palm of the hand is facing down; Supinated by turning the forearm and hand so that the palm of the hand is facing up",
+          "points": 5,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Exercised the wrist: Flexion/Extension; Grasped patient’s hand over palmar & dorsal surfaces with one hand and supported and stabilized forearm with the other hand; Flexed the wrist by bending the hand down toward the forearm; Extended the wrist by straightening the hand. Ulnar/Radial/Deviation; Deviated the wrist in an ulnar direction by moving the hand toward the little finger side; Deviated the wrist in a radial direction by moving the hand toward the thumb side.",
+          "points": 5,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Exercised the fingers and thumb: Flexion/Extension; Supported thepatient’s hand by placingone hand at the wrist; Flexed the thumb and fingers by bending them toward the palm; Extended the thumb and fingers by straightening them. Abduction/Adduction; Abducted the thumb and fingers byspreadingthem apart; Adducted the thumb and fingers by moving them together. Opposition/Circumduction; Performed opposition bytouchingthe thumb to the tipof each finger; Circumducted the thumb by moving it in a circular motion.",
+          "points": 7,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Exercised the hip: Abduction/Adduction; Supported the patient’s leg by placing one hand under the knee and the other hand under the ankle; Abducted the hip by moving the entire leg out to the side; Adducted the hip by moving the entire leg back toward the body. Flexion/Extension; Flexed the hipbybendingthe knee and movingthe thigh uptoward the abdomen; Extended the hip by straightening the knee and moving the leg away from the abdomen. Medial/Lateral Rotation; With one hand grasped distal area of thigh proximal to the knee and the other hand grasped proximally to the ankle to roll the extremity inward and outward.",
+          "points": 6,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Exercised the knee: Flexion/Extension; Supported the patient’s leg by placing one hand under the knee and the other hand under the ankle; Flexed the knee by bending the lower leg back toward the thigh; Extended the knee by straightening the leg.",
+          "points": 3,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Exercised the ankle: Dorsiflexion/Plantar Flexion; Supported the patient’s foot by placing one hand under the foot and the other hand behind the ankle; Dorsiflexed the ankle by moving the toes and foot up toward the knee; Plantar flexed the ankle by moving the toes and foot down away from the knee. Invert/Evert Ankle; Inverted the foot by gentlyturningit inward; Everted the foot by gently turning it outward",
+          "points": 5,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Exercised the toes: Abduction/Adduction; Rested thepatient’s legand foot on the bed for support; Abducted the toes by separating them or moving them away from each other; Adducted the toes by moving them together. Flexion/Extension; Flexed the toes bybendingthem down toward the bottom of the foot; Extended the toes by straightening them.",
+          "points": 5,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Made effort to ensure consistent draping to protect patient modesty during ROM exercise (though still allowingfor visualization of the limb).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Checked in with patient during exercise to ensure comfort.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used proper body mechanics while administering all ROM exercises.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Straightened the top bed linens and removed the bath blanket (if appropriate).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Elevated the siderail (if appropriate).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand-rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized to judge what action would be taken if patient complained of pain, exhibited profuse perspiration or difficulty breathing- [competitor would stop the exercise and report to thephysical therapist(judge)].",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reported treatment and observations to physical therapist (judge).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 82
+    },
+    {
+      "id": "skill-vi",
+      "code": "Skill VI",
+      "name": "Cold Pack Application with Ice Bag",
+      "minutes": 6,
+      "equipment": [],
+      "scenario": "The scenario designates either an ice bag or a disposable ice pack; the judge scores only the one used.",
+      "steps": [
+        {
+          "text": "Obtained instructions from physical therapist (judge).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assembled equipment.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Greeted patient and introduced self.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained skill to patient and obtained consent.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Applied gloves if area to be treated has any drainage.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Provided for privacy (if appropriate).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Ice bag: filled with water to check for leaks and emptied; filled half full with ice using a scoop; placed on a flat surface to expel air and sealed; outside wiped dry. OR disposable ice pack: activated chemicals by squeezing or striking against a solid surface; covered or wrapped in a towel and taped in place",
+          "points": 4,
+          "critical": false,
+          "judgeNote": "Judge note: evaluate competitor using either the ice bag or the disposable ice pack, per the scenario."
+        },
+        {
+          "text": "Placed the ice bag/pack on the correct area as indicated in the scenario.",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assured patient is comfortable and ice bag/pack is positioned correctly.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized would recheck every 5-7 minutes for uncharacteristic changes in hue compared to untreated regions or complaints indicating poor tolerance to ice application.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, “ice application has been inplacefor the ordered time”."
+        },
+        {
+          "text": "Removed the ice bag/pack, noting the condition of the skin and patient reaction to the skill.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Cleaned and/or replaced equipment used. Discarded disposables and placed linen in hamper(if appropriate).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reported skill and observations to the physical therapist (judge).",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 36
+    },
+    {
+      "id": "skill-vii",
+      "code": "Skill VII",
+      "name": "Transfer from Supine to Sitting Position",
+      "minutes": 5,
+      "equipment": [],
+      "scenario": "",
+      "steps": [
+        {
+          "text": "Obtained instructions from physical therapist (judge).",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Assembled equipment.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Knocked on door or requested permission to enter from behind the curtain and paused before entering.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Greeted patient and introduced self.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Identified patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Explained skill and obtained consent from the patient.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Moved the patient close to the edge of the bed or mat (using the length of the patient’s thigh asguide to where thepatient’s buttock should be)",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed the patient to look in the direction of the movement when rolling.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Rolled the patient to a side-lying position while the lower extremities are partially flexed.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Placed one arm under the patients bottom shoulder reaching towards scapula and the other behind thepatient’s bent knees.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Instructed the patient that during the lift on the count of 3 to push up with one or both upper extremities.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Positioned feet in an anteroposterior position to widen base of support and to avoid twisting back.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "On the count of 3 elevated the trunk by lifting under the shoulders while moving the legs off the bed or mat.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Supported the patient’s pelvis when placed in a sitting position.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Did not leave patient in a sitting position unattended or unsupported throughout skill.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states“skill completed”."
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Used appropriate verbal and nonverbal communication with patient and other personnel.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Reported skill and observations to the physical therapist (judge).",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 29
+    },
+    {
+      "id": "skill-viii",
+      "code": "Skill VIII",
+      "name": "Donning & Removing Transmission-Based Isolation Garments",
+      "minutes": 5,
+      "equipment": [],
+      "scenario": "",
+      "steps": [
+        {
+          "text": "Assembled equipment.",
+          "points": 1,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Verbalized “hands have been washed & jewelry removed”.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Donning Gown; If sleeves are longrolled upabove elbows before applying gown; Lifted thegown by placingthe hands inside the shoulders; Worked arms into the sleeves ofgown by gentlytwisting; Placed hands inside the neckband and adjusted until in position and tied the bands at the back of the neck; Reached behind and folded the edges of the gown so that uniform is completely covered and tied the waistband.",
+          "points": 10,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Donning Mask; Secured mask under the chin and covered mouth and nose; Either placed elastic bands behind ears or tied mask securely behind head and neck bytyingtopties first and bottom ties second.",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Donning Gloves: Put gloves on and make sure gloves cover the top cuff of the gown.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": "Judge states, skill is completed, remove PPE."
+        },
+        {
+          "text": "Removing Gloves; Removed first glove by grasping the outside of the cuff with the opposite gloved hand andplaced theglove over the hand so it is inside out; Removed the second glove by placing the bare hand inside the cuff and pulled glove off so it is inside out; Placed thegloves in the infectious waste container; Washed hands or used alcohol-based hand-rub for hand hygiene,",
+          "points": 8,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removing Gown; Untied the waist ties and loosened thegown at the waist; Untied the neck ties and loosened the gown at the shoulders handling only the inside of thegown; Slipped the fingers of one hand inside the opposite cuff without touching the outside ofgown andpulled the sleeve down over the hand; Used thegown-covered hand andpulled sleeve down over the opposite hand; Eased arms and hands out of the gown, keeping the gown in front of the body and avoided outside ofgown with hands; With hands inside the gown, brought the shoulders together and turned so the gown is inside out; Folded thegown in half and rolled together; Placed gown in infectious waste container.",
+          "points": 16,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Removing Mask; Untied bottom ties first followed by the top ties or removed from behind ears; Held mask by top ties only and dropped into infectious waste container.",
+          "points": 4,
+          "critical": false,
+          "judgeNote": ""
+        },
+        {
+          "text": "Washed hands or used alcohol-based hand-rub for hand hygiene.",
+          "points": 2,
+          "critical": false,
+          "judgeNote": ""
+        }
+      ],
+      "totalPoints": 49
+    }
+  ]
+}

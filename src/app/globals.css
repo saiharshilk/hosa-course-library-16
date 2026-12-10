@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+/* HOSA practice: drawn on clean linen. Same token names as Verdict, clinical palette. */
+:root {
+  --ink: #1f2a3d;   /* cool navy ink: outlines, text, hard shadows */
+  --cream: #fbfaf5; /* paper, like clean linen */
+  --mint: #a6e3d3;  /* main clinical colour, "correct" */
+  --sky: #a9d8e6;   /* clinical blue: overlays, secondary cards */
+  --butter: #fbe38a;
+  --blush: #f6a6a6; /* soft red-cross pink: needs review */
+  --coral: #c9403a; /* red-cross red: primary buttons with cream text */
+  --coral-soft: #d9463f;
+  --steel: #c0c6cf;
+}
+
+@theme inline {
+  --color-ink: var(--ink);
+  --color-cream: var(--cream);
+  --color-mint: var(--mint);
+  --color-sky: var(--sky);
+  --color-butter: var(--butter);
+  --color-blush: var(--blush);
+  --color-coral: var(--coral);
+  --color-coral-soft: var(--coral-soft);
+  --color-steel: var(--steel);
+  --font-display: var(--font-archivo);
+  --font-sans: var(--font-archivo);
+}
+
+html {
+  background: var(--cream);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-archivo), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--butter);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+/* the sky behind 3D: mint to linen to clinical blue */
+.world-sky {
+  background: linear-gradient(180deg, #d6f3ea 0%, #fbfaf5 40%, #dbeefa 78%, #e7f6f1 100%);
+}
+
+/* paper grain, multiplied over 3D and UI */
+.paper-grain {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.12  0 0 0 0 0.16  0 0 0 0 0.24  0 0 0 .5 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  opacity: 0.2;
+  mix-blend-mode: multiply;
+}
+
+.paper {
+  background-color: var(--cream);
+  color: var(--ink);
+}
+
+/* display type: widened Archivo */
+.display {
+  font-family: var(--font-archivo);
+  font-variation-settings: "wdth" 125;
+  font-weight: 850;
+  letter-spacing: -0.01em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
