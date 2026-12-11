@@ -20,9 +20,9 @@ C|2|term|o-dna|What does DNA ligase do?|Permanently joins DNA fragments by formi
 C|2|fact|o-dna|How is a restriction digestion reaction set up in Skill II?|10 µl DNA plus 10 µl enzyme mix per tube, mixed and collected at the bottom|GL|Skill II: Restriction Digestion Reaction
 C|2|fact|o-dna|How are restriction digests incubated in Skill II?|At 37 °C for 45 minutes, or at room temperature overnight|GL|Skill II: Restriction Digestion Reaction
 C|3|abbreviation|o-dna|What is EcoRI?|A restriction enzyme from E. coli that cuts at the sequence GAATTC|K|Restriction enzymes
-C|2|term|o-dna|What does RFLP stand for?|Restriction fragment length polymorphism|c17|17.2 Mapping Genomes
-C|2|fact|o-dna|What is an RFLP pattern used for?|A unique banding pattern from restriction digestion that acts as a DNA fingerprint|c17|17.2 Mapping Genomes
-C|2|term|o-dna|What does SNP stand for?|Single nucleotide polymorphism|c17|17.2 Mapping Genomes
+C|2|term|o-dna|What does RFLP stand for?|Restriction fragment length polymorphism|c17|Genetic Maps
+C|2|fact|o-dna|What is an RFLP pattern used for?|A unique banding pattern from restriction digestion that acts as a DNA fingerprint|c17|Genetic Maps
+C|2|term|o-dna|What does SNP stand for?|Single nucleotide polymorphism|c17|Genetic Maps
 C|2|term|o-dna|What is genomics?|The study of an organism's entire set of DNA (its genome)|c17|17.5 Genomics and Proteomics
 C|3|term|o-dna|What is the Sanger (chain termination) method?|A sequencing method that uses a primer, DNA polymerase, dNTPs and a few chain-ending dideoxynucleotides|c14|DNA Sequencing Techniques
 C|2|fact|o-dna|In which direction does DNA polymerase add nucleotides?|5' to 3'|c14|14.3 Basics of DNA Replication
@@ -41,7 +41,7 @@ Q|2|o-dna|Which enzyme joins DNA fragments with phosphodiester bonds?|DNA ligase
 Q|2|o-dna|What are sticky ends?|Single-stranded overhangs from staggered cuts|Blunt ends with no overhang|Ends joined by hydrogen peroxide|Ends with extra phosphate|Staggered cuts leave short complementary overhangs that can pair with other fragments cut by the same enzyme.|c17|17.1 Biotechnology
 Q|2|o-dna|A restriction digest in the HOSA skill is incubated how?|37 °C for 45 minutes|95 °C for 45 minutes|4 °C for 45 seconds|72 °C for 3 minutes|Skill II allows 37 °C for 45 minutes or room temperature overnight.|GL|Skill II: Restriction Digestion Reaction
 Q|2|o-dna|In Skill III, how much sample is loaded per well after SLB is added?|20 µl|5 µl|1,000 µl|2 µl|The rating sheet specifies 20 µl of each sample and 10 µl of standard.|GL|Skill III: DNA Gel Electrophoresis
-Q|2|o-dna|A scientist wants a unique pattern of bands to identify an individual by cutting DNA with restriction enzymes. What is this called?|RFLP analysis|PCR primer design|Gram staining|ELISA|RFLPs create a DNA fingerprint after electrophoresis.|c17|17.2 Mapping Genomes
+Q|2|o-dna|A scientist wants a unique pattern of bands to identify an individual by cutting DNA with restriction enzymes. What is this called?|RFLP analysis|PCR primer design|Gram staining|ELISA|RFLPs create a DNA fingerprint after electrophoresis.|c17|Genetic Maps
 Q|2|o-dna|Which discipline studies the full complement of DNA in a cell?|Genomics|Proteomics|Metabolomics|Microbiomics|Genomics examines the whole genome, as in the HOSA sample question.|c17|17.5 Genomics and Proteomics
 Q|2|o-dna|In which direction does DNA polymerase add new nucleotides?|5' to 3'|3' to 5'|Both directions at once|Randomly|DNA polymerase extends a growing strand only at its 3' end.|c14|14.3 Basics of DNA Replication
 Q|3|o-dna|A DNA polymerase cannot start a new strand on its own. What does it need?|A primer with a free 3'-OH|A ligase|A ribosome|A restriction site|DNA polymerase adds nucleotides to an existing 3'-OH end supplied by a primer.|c14|14.3 Basics of DNA Replication

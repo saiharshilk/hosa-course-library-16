@@ -1610,7 +1610,7 @@
   "objective_id": "o-dna",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
-   "heading": "17.2 Mapping Genomes"
+   "heading": "Genetic Maps"
   },
   "support": "source"
  },
@@ -1629,7 +1629,7 @@
   "objective_id": "o-dna",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
-   "heading": "17.2 Mapping Genomes"
+   "heading": "Genetic Maps"
   },
   "support": "source"
  },
@@ -1648,7 +1648,7 @@
   "objective_id": "o-dna",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
-   "heading": "17.2 Mapping Genomes"
+   "heading": "Genetic Maps"
   },
   "support": "source"
  },
@@ -4180,6 +4180,101 @@
   "support": "general-knowledge"
  },
  {
+  "id": "bt-u7-c031",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is mass spectrometry in proteomics?",
+  "back": "The basic technique for identifying proteins and determining their characteristics, analogous to DNA sequencing for genomes",
+  "tags": [
+   "o-protein",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-protein",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-c032",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What does X-ray crystallography reveal about a protein?",
+  "back": "The protein's three-dimensional structure at atomic resolution, from a protein crystal",
+  "tags": [
+   "o-protein",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-protein",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-c033",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What does NMR do in protein analysis?",
+  "back": "Uses the magnetic properties of atoms to determine a protein's 3D structure in aqueous solution",
+  "tags": [
+   "o-protein",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-protein",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-c034",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What does two-hybrid screening test?",
+  "back": "Whether two proteins interact (the bait protein catches the prey and turns on transcription)",
+  "tags": [
+   "o-protein",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-protein",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-c035",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What is systems biology?",
+  "back": "The study of whole biological systems (genomes and proteomes) based on interactions within the system",
+  "tags": [
+   "o-protein",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-protein",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.5 Genomics and Proteomics"
+  },
+  "support": "source"
+ },
+ {
   "id": "bt-u8-c001",
   "event_id": "biotechnology",
   "unit_id": "u8",
@@ -5049,7 +5144,7 @@
   "objective_id": "o-health",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
-   "heading": "17.4 Applying Genomics"
+   "heading": "Pharmacogenomics and Toxicogenomics"
   },
   "support": "source"
  },

@@ -981,7 +981,7 @@
   "explanation": "RFLPs create a DNA fingerprint after electrophoresis.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
-   "heading": "17.2 Mapping Genomes"
+   "heading": "Genetic Maps"
   },
   "objective_id": "o-dna",
   "support": "source"
@@ -1245,19 +1245,19 @@
   "level": 2,
   "stem": "Why are plates stacked with the agar side up and lids down during incubation?",
   "choices": [
-   "To save space inside the incubator",
+   "To save space inside the incubator shelf",
    "To keep the bacteria cold and slow",
    "To stop outside air from getting in",
-   "To keep condensation from dripping on the bacteria"
+   "To keep condensation from dripping onto the agar"
   ],
   "correct_index": 3,
-  "explanation": "This inverted position keeps moisture from dripping on the agar. The rating sheet requires agar side up with lids down.",
+  "explanation": "Inverted plates keep condensation from dripping onto the colonies. The HOSA sheet requires agar side up with lids down; the reason is general knowledge.",
   "source": {
-   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
-   "heading": "Skill VI: Bacterial Transformation"
+   "file": "general-knowledge",
+   "heading": "Culture plates"
   },
   "objective_id": "o-micro",
-  "support": "guidelines"
+  "support": "general-knowledge"
  },
  {
   "id": "bt-u4-q006",
@@ -2835,6 +2835,69 @@
   "support": "general-knowledge"
  },
  {
+  "id": "bt-u7-q020",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which technique is described as the basic method of protein analysis, analogous to DNA sequencing?",
+  "choices": [
+   "Polymerase chain reaction",
+   "Gel electrophoresis of DNA",
+   "Gram staining",
+   "Mass spectrometry"
+  ],
+  "correct_index": 3,
+  "explanation": "Mass spectrometry identifies proteins and their characteristics. PCR and DNA gels work on nucleic acids.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q021",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which technique determines a protein's 3D structure at atomic resolution from a crystal?",
+  "choices": [
+   "X-ray crystallography",
+   "Two-hybrid screening",
+   "Bradford assay",
+   "Mass spectrometry"
+  ],
+  "correct_index": 0,
+  "explanation": "Crystals diffract X-rays, revealing atom positions. Two-hybrid screening tests interactions, not structure.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q022",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Transcription turns on only if the prey protein catches the bait protein. Which method is this?",
+  "choices": [
+   "X-ray crystallography",
+   "Two-hybrid screening",
+   "Western blot",
+   "Sanger sequencing"
+  ],
+  "correct_index": 1,
+  "explanation": "The two-hybrid screen reconstitutes a transcription factor only when two proteins interact.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
   "id": "bt-u8-q001",
   "event_id": "biotechnology",
   "unit_id": "u8",
@@ -2843,10 +2906,10 @@
   "choices": [
    "X",
    "O",
-   "S",
-   "Y"
+   "Y",
+   "S"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "Antibodies are Y-shaped, with antigen-binding sites at the tips.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
@@ -2862,12 +2925,12 @@
   "level": 1,
   "stem": "Which cells secrete antibodies?",
   "choices": [
-   "Plasma cells",
    "Red blood cells",
    "Platelets",
-   "Neurons"
+   "Neurons",
+   "Plasma cells"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "Activated B lymphocytes differentiate into antibody-secreting plasma cells.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
@@ -2883,12 +2946,12 @@
   "level": 2,
   "stem": "Which part of an antibody determines its binding specificity?",
   "choices": [
-   "The cell membrane",
    "Variable region",
+   "The cell membrane",
    "The J chain",
    "Constant region of the heavy chain"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The variable domain forms the antigen-binding site. The constant region determines the class and function.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
@@ -2905,11 +2968,11 @@
   "stem": "Which class of antibody makes up about 80% of antibodies in serum?",
   "choices": [
    "IgE",
-   "IgD",
    "IgG",
+   "IgD",
    "IgM"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "IgG is the most abundant class.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
@@ -2927,10 +2990,10 @@
   "choices": [
    "IgE",
    "IgA",
-   "IgG",
-   "IgM"
+   "IgM",
+   "IgG"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "IgM pentamers are released early in the response.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
@@ -2946,12 +3009,12 @@
   "level": 1,
   "stem": "What does ELISA stand for?",
   "choices": [
-   "Enzyme-linked immunosorbent assay",
    "Electrophoretic lysis immune sequencing assay",
    "Enzymatic ligase immunosorbent analysis",
-   "Enzyme-linked immunoglobulin sequence array"
+   "Enzyme-linked immunoglobulin sequence array",
+   "Enzyme-linked immunosorbent assay"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "ELISA is an enzyme-linked immunosorbent assay.",
   "source": {
    "file": "general-knowledge",
@@ -2967,12 +3030,12 @@
   "level": 2,
   "stem": "In the HOSA ELISA, which reagent produces the color?",
   "choices": [
-   "The pipet tip used for transfers",
-   "Enzyme substrate after the enzyme-linked antibody binds",
-   "The purified antigen added alone",
-   "The wash buffer used between steps"
+   "Enzyme substrate after enzyme-linked antibody binds",
+   "A fresh pipet tip used for transfers",
+   "Purified antigen added by itself to wells",
+   "Wash buffer applied between the steps"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The enzyme on the secondary antibody converts substrate into a colored product.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
@@ -2989,11 +3052,11 @@
   "stem": "A well in the HOSA ELISA turns blue. What does that mean?",
   "choices": [
    "Antigen is missing from the well",
-   "The wash step failed completely",
    "Antibody was present and bound",
+   "The wash step failed completely",
    "The strip was left empty"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Blue color results from the enzyme reaction, so antibody bound the antigen and the enzyme-linked antibody bound it.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
@@ -3009,12 +3072,12 @@
   "level": 2,
   "stem": "In the HOSA ELISA, the negative control wells should be:",
   "choices": [
-   "Blue",
-   "Black",
-   "Green",
-   "Colorless"
+   "Pale blue",
+   "Dark purple",
+   "Colorless",
+   "Light green"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "Negative controls contain no target antibody, so no color forms.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
@@ -3030,12 +3093,12 @@
   "level": 2,
   "stem": "Why are washes done between ELISA steps?",
   "choices": [
-   "To remove unbound proteins",
    "To label each of the wells",
    "To add substrate to the wells",
-   "To warm the wells for reactions"
+   "To warm the wells for reactions",
+   "To remove unbound proteins"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "Without washing, unbound reagents would create false color.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
@@ -3051,12 +3114,12 @@
   "level": 2,
   "stem": "How many wells are used in the HOSA ELISA?",
   "choices": [
-   "96",
    "9",
+   "96",
    "3",
    "12"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "Three positive, three negative and three sample wells are labeled on a 12-well strip.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
@@ -3073,11 +3136,11 @@
   "stem": "In the HOSA ELISA, which step comes first?",
   "choices": [
    "Reading the color",
-   "Adding substrate",
    "Adding purified antigen to the wells",
+   "Adding substrate",
    "Adding enzyme-linked antibody"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The wells are first coated with antigen, then primary antibody, then secondary antibody, then substrate.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
@@ -3095,10 +3158,10 @@
   "choices": [
    "The sample is negative",
    "The sample is contaminated",
-   "The test is invalid",
-   "The sample is positive"
+   "The sample is positive",
+   "The test is invalid"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "If the controls behave properly and the sample is blue, the sample contains the antibody.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
@@ -3114,12 +3177,12 @@
   "level": 3,
   "stem": "All wells including the negative control turn blue. What is most likely?",
   "choices": [
-   "A false positive from poor washing or contamination",
    "A perfect result for the test",
    "An enzyme that is no longer active",
-   "A weak positive signal from the sample"
+   "A weak positive signal from the sample",
+   "A false positive from poor washing or contamination"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "A blue negative control means the test is not specific, often from poor washing.",
   "source": {
    "file": "general-knowledge",
@@ -3135,12 +3198,12 @@
   "level": 2,
   "stem": "Which test uses radioactive-tagged antigen in competitive binding?",
   "choices": [
-   "ELISA",
    "Radioimmunoassay",
-   "Gram stain",
-   "PCR"
+   "Enzyme-linked assay",
+   "Gram staining",
+   "Polymerase chain reaction"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "RIA measures displacement of tagged antigen by antigen in a sample.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
@@ -3157,11 +3220,11 @@
   "stem": "What is a vaccine's purpose?",
   "choices": [
    "To cure an infection already active",
-   "To kill all bacteria",
    "To prepare immune memory without causing disease",
+   "To kill all bacteria",
    "To make antibiotics"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Vaccines train the immune system to respond quickly on later exposure.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch21-chapter-21-viruses.md",
@@ -3179,10 +3242,10 @@
   "choices": [
    "Mixed antibodies from many cell lines",
    "Enzymes that cut antigens",
-   "Antibiotics from bacteria",
-   "Identical antibodies that bind one specific antigen"
+   "Identical antibodies that bind one specific antigen",
+   "Antibiotics from bacteria"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "They are produced from one clone of cells, so all have the same specificity.",
   "source": {
    "file": "general-knowledge",
@@ -3198,12 +3261,12 @@
   "level": 1,
   "stem": "Which is an example of traditional biotechnology?",
   "choices": [
-   "Making yogurt with bacteria",
    "Running a gel",
    "Writing computer code",
-   "Using a thermal cycler"
+   "Using a thermal cycler",
+   "Making yogurt with bacteria"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "Yogurt, bread, cheese, beer and wine rely on microbes.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch22-chapter-22-prokaryotes-bacteria-and-archaea.md",
@@ -3219,12 +3282,12 @@
   "level": 1,
   "stem": "What is bioremediation?",
   "choices": [
-   "Making human insulin in bacteria",
    "Using microbes to clean up pollution",
+   "Making human insulin in bacteria",
    "Counting colonies on an agar plate",
    "Sequencing the genome of a cell"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "Bioremediation uses organisms to break down contaminants.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch22-chapter-22-prokaryotes-bacteria-and-archaea.md",
@@ -3241,11 +3304,11 @@
   "stem": "Which biotechnology sector involves medical products?",
   "choices": [
    "White",
-   "Gray",
    "Red",
+   "Gray",
    "Green"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Red biotechnology focuses on health and medicine.",
   "source": {
    "file": "general-knowledge",
@@ -3263,10 +3326,10 @@
   "choices": [
    "Sequencing",
    "Marketing",
-   "Bioremediation",
-   "Quality control"
+   "Quality control",
+   "Bioremediation"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "QC testing checks that products meet standards.",
   "source": {
    "file": "general-knowledge",
@@ -3282,12 +3345,12 @@
   "level": 2,
   "stem": "Which career uses computers to analyze DNA sequence data?",
   "choices": [
-   "Bioinformatician",
    "Pharmacy technician",
    "Lab animal caretaker",
-   "Phlebotomist"
+   "Phlebotomist",
+   "Bioinformatician"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "Bioinformaticians process and analyze large biological data sets.",
   "source": {
    "file": "general-knowledge",
@@ -3303,12 +3366,12 @@
   "level": 2,
   "stem": "Why is a lab notebook important?",
   "choices": [
-   "It sterilizes tools used on the bench",
    "It records data so work can be verified",
+   "It sterilizes tools used on the bench",
    "It replaces the need for wearing PPE",
    "It speeds up the incubation of cultures"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "Accurate records show what was done and support repeatability.",
   "source": {
    "file": "general-knowledge",
@@ -3325,11 +3388,11 @@
   "stem": "What is an SOP?",
   "choices": [
    "A type of circular plasmid",
-   "A kind of micropipet tip",
    "A written step-by-step procedure",
+   "A kind of micropipet tip",
    "A protein concentration standard"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "SOPs keep procedures consistent across workers.",
   "source": {
    "file": "general-knowledge",
@@ -3347,10 +3410,10 @@
   "choices": [
    "By PCR",
    "By grinding human pancreas tissue",
-   "By autoclaving",
-   "By engineered bacteria or yeast"
+   "By engineered bacteria or yeast",
+   "By autoclaving"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "Genes for human insulin are inserted into microbes.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
@@ -3366,12 +3429,12 @@
   "level": 2,
   "stem": "Which describes gene therapy?",
   "choices": [
-   "Adding or correcting genes in a patient's cells",
-   "Sequencing a patient's proteins",
+   "Sequencing a patient's proteins only",
    "Counting colonies on agar plates",
-   "Taking a course of antibiotics"
+   "Taking a long course of antibiotics",
+   "Adding or correcting genes in a patient's cells"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "Gene therapy aims to treat genetic disease at the DNA level.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
@@ -3387,16 +3450,16 @@
   "level": 2,
   "stem": "Using a person's genetic profile to choose the best drug is called:",
   "choices": [
-   "Sterilization",
    "Pharmacogenomics",
+   "Sterilization",
    "Fermentation",
    "Bioremediation"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "Pharmacogenomics tailors medicine to a person's genome.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
-   "heading": "17.4 Applying Genomics"
+   "heading": "Pharmacogenomics and Toxicogenomics"
   },
   "objective_id": "o-health",
   "support": "source"
@@ -3409,11 +3472,11 @@
   "stem": "How do vaccines protect against disease?",
   "choices": [
    "They are antibiotics",
-   "They kill all viruses in the body",
    "They build immune memory before exposure",
+   "They kill all viruses in the body",
    "They replace antibodies"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Vaccination primes B and T cells for a fast response.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch21-chapter-21-viruses.md",
@@ -3431,10 +3494,10 @@
   "choices": [
    "Balance and scissors",
    "Autoclave and ruler",
-   "Gloves and goggles",
-   "PCR and ELISA"
+   "PCR and ELISA",
+   "Gloves and goggles"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "Both detect pathogens or antibodies.",
   "source": {
    "file": "general-knowledge",
@@ -3450,12 +3513,12 @@
   "level": 3,
   "stem": "What is CRISPR used for?",
   "choices": [
-   "Precise editing of DNA",
    "Weighing cells",
    "Staining proteins",
-   "Growing agar"
+   "Growing agar",
+   "Precise editing of DNA"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "CRISPR is a genome-editing system.",
   "source": {
    "file": "general-knowledge",
@@ -3471,12 +3534,12 @@
   "level": 2,
   "stem": "A biologic drug is best described as a medicine made:",
   "choices": [
-   "By autoclave",
    "From living cells",
+   "By autoclave",
    "From metals",
    "From petroleum only"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "Biologics include antibodies and vaccines made using living systems.",
   "source": {
    "file": "general-knowledge",
@@ -3493,11 +3556,11 @@
   "stem": "Which condition is treated with recombinant human insulin?",
   "choices": [
    "Tuberculosis",
-   "Anemia",
    "Diabetes",
+   "Anemia",
    "Asthma"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Insulin replaces what diabetics cannot make or use properly.",
   "source": {
    "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
@@ -3515,10 +3578,10 @@
   "choices": [
    "OSHA",
    "USDA",
-   "EPA",
-   "FDA"
+   "FDA",
+   "EPA"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The FDA reviews drugs, biologics and devices for safety and effectiveness.",
   "source": {
    "file": "general-knowledge",
@@ -3534,12 +3597,12 @@
   "level": 2,
   "stem": "Which agency regulates pesticides?",
   "choices": [
-   "EPA",
    "FDA",
    "CDC",
-   "NIH"
+   "NIH",
+   "EPA"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The EPA registers and regulates pesticides.",
   "source": {
    "file": "general-knowledge",
@@ -3555,12 +3618,12 @@
   "level": 2,
   "stem": "Which agency oversees plant and animal health issues for agriculture?",
   "choices": [
-   "CMS",
    "USDA",
+   "CMS",
    "OSHA",
    "FDA"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "USDA, including APHIS, oversees ag health and many engineered crops.",
   "source": {
    "file": "general-knowledge",
@@ -3577,11 +3640,11 @@
   "stem": "Which clinical trial phase mainly tests safety and dosage?",
   "choices": [
    "Phase II",
-   "Phase III",
    "Phase I",
+   "Phase III",
    "Phase IV"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Phase I uses a small group to determine safety and dose.",
   "source": {
    "file": "general-knowledge",
@@ -3599,10 +3662,10 @@
   "choices": [
    "Phase I",
    "Phase 0",
-   "Preclinical",
-   "Phase III"
+   "Phase III",
+   "Preclinical"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "Phase III confirms benefit and monitors side effects at scale.",
   "source": {
    "file": "general-knowledge",
@@ -3618,12 +3681,12 @@
   "level": 2,
   "stem": "What does informed consent require?",
   "choices": [
-   "Participants understand risks and agree voluntarily",
    "A signature collected after the study",
    "Wearing a lab coat during the study",
-   "Payment for taking part in research"
+   "Payment for taking part in research",
+   "Participants understand risks and agree voluntarily"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "Consent must be informed and voluntary.",
   "source": {
    "file": "general-knowledge",
@@ -3639,12 +3702,12 @@
   "level": 2,
   "stem": "What does GMP stand for?",
   "choices": [
-   "Genetic modification permit",
    "Good manufacturing practice",
+   "Genetic modification permit",
    "General microbe protocol",
    "Gel mixing procedure"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "GMP ensures consistent, safe production.",
   "source": {
    "file": "general-knowledge",
@@ -3661,11 +3724,11 @@
   "stem": "Which group reviews studies involving human participants?",
   "choices": [
    "Institutional biosafety committee",
-   "Quality control lab",
    "Institutional review board",
+   "Quality control lab",
    "Safety data sheet"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "An IRB protects the rights and welfare of participants.",
   "source": {
    "file": "general-knowledge",
@@ -3683,10 +3746,10 @@
   "choices": [
    "Quality assurance team on the floor",
    "Institutional review board for people",
-   "Marketing department of the company",
-   "Institutional biosafety committee"
+   "Institutional biosafety committee",
+   "Marketing department of the company"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "IBCs evaluate the biosafety of recombinant DNA research. IRBs, in contrast, review research involving human participants.",
   "source": {
    "file": "general-knowledge",
