@@ -1008,6 +1008,90 @@
   "support": "source"
  },
  {
+  "id": "pt-u3-q018",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "The ADA is a federal law that:",
+  "choices": [
+   "Prohibits discrimination based on disability",
+   "Defines the scope of PT practice",
+   "Regulates how insurers pay claims",
+   "Sets the rules for PT licensure"
+  ],
+  "correct_index": 0,
+  "explanation": "It is a federal antidiscrimination law.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q019",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The ADA was signed in:",
+  "choices": [
+   "1975",
+   "1990",
+   "2008",
+   "1950"
+  ],
+  "correct_index": 1,
+  "explanation": "It was signed July 26, 1990.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q020",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "How many primary Titles does the ADA contain?",
+  "choices": [
+   "Ten",
+   "Two",
+   "Four",
+   "Seven"
+  ],
+  "correct_index": 2,
+  "explanation": "Each addresses a protected category.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "GENERAL ASPECTS OF THE AMERICANS WITH DISABILITIES ACT"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q021",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "ADA Title I applies to private employers with at least:",
+  "choices": [
+   "1,000 employees",
+   "2 employees",
+   "100 employees",
+   "15 employees"
+  ],
+  "correct_index": 3,
+  "explanation": "Fifteen or more employees for 20 weeks.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "GENERAL ASPECTS OF THE AMERICANS WITH DISABILITIES ACT"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
   "id": "pt-u4-q001",
   "event_id": "physical-therapy",
   "unit_id": "u4",
@@ -3087,18 +3171,39 @@
   "support": "source"
  },
  {
+  "id": "pt-u9-q024",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A BP of 130/85 mm Hg falls in the:",
+  "choices": [
+   "Hypotension",
+   "Normal range",
+   "Stage 1 hypertension",
+   "Prehypertension range"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists 120-139 or 80-89 as prehypertension.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "BLOOD PRESSURE"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
   "id": "pt-u10-q001",
   "event_id": "physical-therapy",
   "unit_id": "u10",
   "level": 1,
   "stem": "Venous insufficiency wounds are most common on the:",
   "choices": [
+   "Lower leg",
    "Sacrum",
    "Iliac crest",
-   "Elbow",
-   "Lower leg"
+   "Elbow"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "They occur in the lower leg.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3114,12 +3219,12 @@
   "level": 1,
   "stem": "Pressure ulcers are found over:",
   "choices": [
-   "Bony prominences",
    "The heart",
+   "Bony prominences",
    "Fatty tissue",
    "Nails"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "They form where bone is near skin.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3136,11 +3241,11 @@
   "stem": "The main epidermal cell is the:",
   "choices": [
    "Osteocyte",
-   "Keratinocyte",
    "Neuron",
+   "Keratinocyte",
    "Fibroblast"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Keratinocytes form the epidermis.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3158,10 +3263,10 @@
   "choices": [
    "Produces melanin",
    "Holds hair roots",
-   "Limits fluid loss",
-   "Makes collagen"
+   "Makes collagen",
+   "Limits fluid loss"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "It forms the barrier layer.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3177,12 +3282,12 @@
   "level": 2,
   "stem": "Collagen is produced mainly by:",
   "choices": [
+   "Fibroblasts",
    "Neutrophils",
    "Melanocytes",
-   "Keratinocytes",
-   "Fibroblasts"
+   "Keratinocytes"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Fibroblasts make collagen.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3198,12 +3303,12 @@
   "level": 2,
   "stem": "Neuropathic ulcers are usually:",
   "choices": [
-   "Painless",
    "Very painful",
+   "Painless",
    "Dry only",
    "Bleeding heavily"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Sensation is lost.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3220,11 +3325,11 @@
   "stem": "Arterial wound skin is typically:",
   "choices": [
    "Warm and moist",
-   "Cool, shiny and hairless",
    "Red and itchy",
+   "Cool, shiny and hairless",
    "Normal"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Poor perfusion changes skin.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3242,10 +3347,10 @@
   "choices": [
    "It is renamed",
    "It is restaged weekly downward",
-   "The stage is not changed as it heals",
-   "It is deleted"
+   "It is deleted",
+   "The stage is not changed as it heals"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Staging remains.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3261,12 +3366,12 @@
   "level": 2,
   "stem": "A full-thickness burn is typically:",
   "choices": [
+   "Not painful and leathery",
    "Cold",
    "Very painful and moist",
-   "Pink and blistered",
-   "Not painful and leathery"
+   "Pink and blistered"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Nerves are destroyed.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3282,12 +3387,12 @@
   "level": 2,
   "stem": "%TBSA describes:",
   "choices": [
-   "Burned body surface area",
    "Skin thickness",
+   "Burned body surface area",
    "Blood pressure",
    "Scar size"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It sizes burns.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3304,11 +3409,11 @@
   "stem": "Infection risk is greater when a wound:",
   "choices": [
    "Closes fast",
-   "Stays open longer",
    "Is small",
+   "Stays open longer",
    "Is dry"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Time open raises risk.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3326,10 +3431,10 @@
   "choices": [
    "Dry",
    "Hot",
-   "Moist",
-   "Open to air"
+   "Open to air",
+   "Moist"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Moist healing is preferred.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3345,12 +3450,12 @@
   "level": 3,
   "stem": "Raised scars that extend past the wound are:",
   "choices": [
+   "Keloids",
    "Hypertrophic scars only",
    "Normal skin",
-   "Calluses",
-   "Keloids"
+   "Calluses"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Keloids extend beyond borders.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3366,12 +3471,12 @@
   "level": 3,
   "stem": "A moist pink, hypersensitive wound level with skin is probably:",
   "choices": [
-   "Partial-thickness",
    "Arterial",
+   "Partial-thickness",
    "Healed",
    "Full-thickness"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It is superficial.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3388,11 +3493,11 @@
   "stem": "Silver sulfadiazine is used on:",
   "choices": [
    "Muscle tears",
-   "Partial-thickness burns",
    "Fractures",
+   "Partial-thickness burns",
    "Nerve injuries"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "It is a burn topical.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
@@ -3410,10 +3515,10 @@
   "choices": [
    "Dry, wet and healed",
    "Acute, chronic and final",
-   "Inflammatory, proliferative, maturation",
-   "Red, white and blue"
+   "Red, white and blue",
+   "Inflammatory, proliferative, maturation"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "These are standard phases.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3429,12 +3534,12 @@
   "level": 1,
   "stem": "Wounds should be cleaned with:",
   "choices": [
+   "Sterile saline",
    "Alcohol",
    "Hot water",
-   "Hydrogen peroxide",
-   "Sterile saline"
+   "Hydrogen peroxide"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Saline is gentle.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3450,12 +3555,12 @@
   "level": 2,
   "stem": "The fastest débridement method is:",
   "choices": [
-   "Sharp débridement",
    "Autolytic",
+   "Sharp débridement",
    "Enzymatic",
    "Wet-to-dry"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Scalpel removal is most rapid.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3472,11 +3577,11 @@
   "stem": "Pink shiny wound tissue indicates:",
   "choices": [
    "Necrosis",
-   "Epithelialization",
    "Slough",
+   "Epithelialization",
    "Infection"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "New skin is forming.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3494,10 +3599,10 @@
   "choices": [
    "Falls",
    "Infection",
-   "Pressure ulcers",
-   "Fractures"
+   "Fractures",
+   "Pressure ulcers"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "It scores pressure ulcer risk.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3513,12 +3618,12 @@
   "level": 2,
   "stem": "A bandage:",
   "choices": [
+   "Holds a dressing in place",
    "Covers the wound directly",
    "Debrides",
-   "Cleans",
-   "Holds a dressing in place"
+   "Cleans"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Dressing covers; bandage secures.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3534,12 +3639,12 @@
   "level": 2,
   "stem": "Secondary lymphedema follows:",
   "choices": [
-   "Node removal, radiation or infection",
    "Too much sleep",
+   "Node removal, radiation or infection",
    "Being born with it",
    "Regular exercise"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It is acquired.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3556,11 +3661,11 @@
   "stem": "Primary lymphedema is:",
   "choices": [
    "Acquired after surgery",
-   "Congenital",
    "Due to burns",
+   "Congenital",
    "Due to casts"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "It arises from malformation.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3578,10 +3683,10 @@
   "choices": [
    "Girth only",
    "Weight",
-   "Volumetry",
-   "BP"
+   "BP",
+   "Volumetry"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Volumeters suit irregular areas.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3597,12 +3702,12 @@
   "level": 2,
   "stem": "When measuring girth, a baseline is gotten from:",
   "choices": [
+   "The unaffected limb",
    "The therapist",
    "A cast",
-   "A chart",
-   "The unaffected limb"
+   "A chart"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Compare to the other side.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3618,12 +3723,12 @@
   "level": 2,
   "stem": "Which compression device helps chronic edema?",
   "choices": [
-   "Intermittent pneumatic pump",
    "TENS electrical stimulation",
+   "Intermittent pneumatic pump",
    "A hot pack on the area",
    "Therapeutic ultrasound"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It compresses in cycles.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3640,11 +3745,11 @@
   "stem": "Shrinker socks are used for:",
   "choices": [
    "Foot odor",
-   "Residual limb edema",
    "Blisters",
+   "Residual limb edema",
    "Fractures"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "They shape the stump.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3662,10 +3767,10 @@
   "choices": [
    "Muscles contract too much",
    "Bones are healing",
-   "Venous or lymphatic vessels are impaired",
-   "The skin becomes thicker"
+   "The skin becomes thicker",
+   "Venous or lymphatic vessels are impaired"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Drainage fails.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3681,12 +3786,12 @@
   "level": 3,
   "stem": "Dressings under compression should be:",
   "choices": [
+   "Not bulky",
    "Very thick",
    "Wet",
-   "Absent",
-   "Not bulky"
+   "Absent"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Bulky dressings defeat compression.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3702,12 +3807,12 @@
   "level": 3,
   "stem": "Carpal tunnel syndrome is more common in:",
   "choices": [
-   "Women",
    "Infants",
+   "Women",
    "Children",
    "Athletes only"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source notes women are three times more likely.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
@@ -3724,11 +3829,11 @@
   "stem": "Children in PT are best described as:",
   "choices": [
    "The same as seniors",
-   "Not scaled-down adults",
    "Small adults",
+   "Not scaled-down adults",
    "Always athletes"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "They follow developmental milestones.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3746,10 +3851,10 @@
   "choices": [
    "Medication",
    "Lectures",
-   "Play",
-   "Surgery"
+   "Surgery",
+   "Play"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Play promotes activity.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3765,12 +3870,12 @@
   "level": 1,
   "stem": "Down syndrome is caused by:",
   "choices": [
+   "An extra copy of chromosome 21",
    "A virus",
    "Birth trauma only",
-   "Missing chromosome X",
-   "An extra copy of chromosome 21"
+   "Missing chromosome X"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "It is trisomy 21.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3786,12 +3891,12 @@
   "level": 2,
   "stem": "Clubfoot is a foot that is:",
   "choices": [
-   "Turned inward and slanted up",
    "Missing several toes",
+   "Turned inward and slanted up",
    "Flat with no arch",
    "Longer than the other foot"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Description from the text.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3808,11 +3913,11 @@
   "stem": "Cerebral palsy is caused by:",
   "choices": [
    "A progressive spinal disease",
-   "A nonprogressive brain lesion",
    "A fracture",
+   "A nonprogressive brain lesion",
    "A skin infection"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The lesion does not worsen.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3830,10 +3935,10 @@
   "choices": [
    "Only females show symptoms",
    "It is acquired after birth",
-   "Males show symptoms and females are carriers",
-   "It is cured in childhood"
+   "It is cured in childhood",
+   "Males show symptoms and females are carriers"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "DMD is X-linked.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3849,12 +3954,12 @@
   "level": 2,
   "stem": "Dyskinesia means:",
   "choices": [
+   "Involuntary movements",
    "Weakness",
    "Lack of reflexes",
-   "Rigidity",
-   "Involuntary movements"
+   "Rigidity"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Dyskinesia is abnormal involuntary movement.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3870,12 +3975,12 @@
   "level": 2,
   "stem": "Spinal muscular atrophy in infancy causes:",
   "choices": [
-   "Severe weakness and breathing failure",
    "Fractures of long bones",
+   "Severe weakness and breathing failure",
    "Fevers and chills",
    "Burns on the skin"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Progressive respiratory failure is typical.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3892,11 +3997,11 @@
   "stem": "An IFSP describes:",
   "choices": [
    "A planned surgery",
-   "The child's total plan of care and family services",
    "Billing information only",
+   "The child's total plan of care and family services",
    "The child's school grades"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "It includes services and family needs.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3914,10 +4019,10 @@
   "choices": [
    "Only a physical therapist",
    "Only a physician",
-   "Interdisciplinary with parents",
-   "Only a teacher"
+   "Only a teacher",
+   "Interdisciplinary with parents"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Parents and professionals coordinate care.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3933,12 +4038,12 @@
   "level": 2,
   "stem": "Joint laxity in Down syndrome can cause:",
   "choices": [
+   "Instability",
    "Bone growth",
    "Stiffness only",
-   "No problems",
-   "Instability"
+   "No problems"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Loose ligaments increase mobility and risk.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3954,12 +4059,12 @@
   "level": 2,
   "stem": "Developmental milestones are used to:",
   "choices": [
-   "Compare function with age",
    "Replace the examination",
+   "Compare function with age",
    "Bill the insurance company",
    "Choose the child's shoes"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "PTs observe them.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3976,11 +4081,11 @@
   "stem": "A meningomyelocele often causes:",
   "choices": [
    "Hearing loss in both ears",
-   "Lower body weakness and bowel/bladder problems",
    "A skin rash on the legs",
+   "Lower body weakness and bowel/bladder problems",
    "Hair loss on the scalp"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Nerve roots are exposed.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -3998,10 +4103,10 @@
   "choices": [
    "Only one approach is ever used",
    "It leaves out the family",
-   "It is often eclectic, combining approaches",
-   "It is only done in hospitals"
+   "It is only done in hospitals",
+   "It is often eclectic, combining approaches"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text says most use multiple methods.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
@@ -4017,13 +4122,34 @@
   "level": 3,
   "stem": "Cerebral palsy risks include:",
   "choices": [
+   "Hypoxia and birth trauma",
    "Sunlight exposure",
    "Too much exercise",
-   "Overeating in infancy",
-   "Hypoxia and birth trauma"
+   "Overeating in infancy"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text lists these.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q016",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Scoliosis is a:",
+  "choices": [
+   "Bowed leg",
+   "Lateral curvature of the spine",
+   "Flat foot",
+   "Forward curve of the neck"
+  ],
+  "correct_index": 1,
+  "explanation": "Scoliosis curves sideways.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
    "heading": "COMMON CONDITIONS"
@@ -4038,12 +4164,12 @@
   "level": 1,
   "stem": "The main PT goal for a healthy older adult is to:",
   "choices": [
-   "Maintain function and independence",
    "Reduce all daily activity",
    "Avoid all exercise",
+   "Maintain function and independence",
    "Increase long periods of bed rest"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "Preventing decline is central.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4060,11 +4186,11 @@
   "stem": "Falls occur in more than what share of those over 65?",
   "choices": [
    "10%",
-   "35%",
    "1%",
-   "5%"
+   "5%",
+   "35%"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text cites more than 35%.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4080,12 +4206,12 @@
   "level": 2,
   "stem": "With aging the lens becomes:",
   "choices": [
+   "Less elastic",
    "Thicker and clearer",
    "Absent",
-   "Less elastic",
    "More elastic"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "Accommodation slows.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4102,11 +4228,11 @@
   "stem": "Difficulty hearing high pitches is called:",
   "choices": [
    "Tinnitus",
+   "Presbycusis",
    "Vertigo",
-   "Ataxia",
-   "Presbycusis"
+   "Ataxia"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "Presbycusis is age-related.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4122,12 +4248,12 @@
   "level": 2,
   "stem": "Osteoarthritis commonly affects:",
   "choices": [
-   "Hands, spine, knees and hips",
    "The liver and kidneys",
    "The heart muscle only",
+   "Hands, spine, knees and hips",
    "The skin of the arms"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "Those joints are most common.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4144,11 +4270,11 @@
   "stem": "Typical arthritis goals include:",
   "choices": [
    "Higher body temperature",
-   "Pain relief and assistive devices",
    "Less sleep at night",
-   "Complete bed rest"
+   "Complete bed rest",
+   "Pain relief and assistive devices"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "Goals support independence.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4164,12 +4290,12 @@
   "level": 2,
   "stem": "ROM norms for people over 65 are:",
   "choices": [
+   "Not universally established",
    "Always equal to adults",
    "Fixed at 180 degrees",
-   "Not universally established",
    "Banned"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "Limits are set with the person.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4186,11 +4312,11 @@
   "stem": "Balance training for older adults should include:",
   "choices": [
    "Only a static stance",
+   "Transitional movements and uneven surfaces",
    "No balance work at all",
-   "Only seated tasks",
-   "Transitional movements and uneven surfaces"
+   "Only seated tasks"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "Functional balance matters.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4206,12 +4332,12 @@
   "level": 2,
   "stem": "When an older adult stands up quickly, watch for:",
   "choices": [
-   "Dizziness",
    "Thirst",
    "Rash",
+   "Dizziness",
    "Hunger"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "Orthostatic hypotension can occur.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4228,11 +4354,11 @@
   "stem": "Bed rails and straps should be:",
   "choices": [
    "Never removed",
-   "Used as infrequently as possible",
    "Ignored",
-   "Used on every patient"
+   "Used on every patient",
+   "Used as infrequently as possible"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "Restraint use should be minimal.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4248,12 +4374,12 @@
   "level": 2,
   "stem": "Home evaluation should consider:",
   "choices": [
+   "Lighting, doorways and space",
    "Only the condition of the roof",
    "The color of the car",
-   "Lighting, doorways and space",
    "Nothing about the setting"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "Environmental safety matters.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4270,11 +4396,11 @@
   "stem": "Which cognitive changes occur in normal aging?",
   "choices": [
    "Loss of the ability to speak",
+   "Slight changes in memory and abstract thinking",
    "Complete loss of memory",
-   "Severe dementia in all",
-   "Slight changes in memory and abstract thinking"
+   "Severe dementia in all"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "Other declines indicate disease.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4290,12 +4416,12 @@
   "level": 3,
   "stem": "When pain is assessed in older adults, the PT should ask:",
   "choices": [
-   "How much discomfort they will tolerate to stay independent",
    "Nothing, since pain is normal",
    "Only a number from 0 to 10",
+   "How much discomfort they will tolerate to stay independent",
    "What the weather is like"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "Tolerance guides goals.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4312,11 +4438,11 @@
   "stem": "Medicare primarily covers:",
   "choices": [
    "Infants",
-   "Older adults",
    "Soldiers",
-   "Athletes"
+   "Athletes",
+   "Older adults"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "It is the federal program for older adults.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4332,12 +4458,12 @@
   "level": 3,
   "stem": "One-legged standing is often:",
   "choices": [
+   "Not meaningful for most older adults",
    "Always required for every patient",
    "Dangerous only for young people",
-   "Not meaningful for most older adults",
    "The only valid balance test"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "Functional tasks are preferred.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
@@ -4354,11 +4480,11 @@
   "stem": "The primary responsibility of a caregiver is to:",
   "choices": [
    "Avoid documentation",
+   "Do no harm",
    "Save money",
-   "Finish quickly",
-   "Do no harm"
+   "Finish quickly"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states \"do no harm\".",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4374,12 +4500,12 @@
   "level": 1,
   "stem": "An emergency cart contains:",
   "choices": [
-   "Emergency medications and supplies",
    "Staff lunches and drinks",
    "Clean linens only",
+   "Emergency medications and supplies",
    "Patient records and charts"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "It holds emergency items.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4396,11 +4522,11 @@
   "stem": "Life-threatening allergic reaction is called:",
   "choices": [
    "Fatigue",
-   "Anaphylaxis",
    "Syncope",
-   "Hypoglycemia"
+   "Hypoglycemia",
+   "Anaphylaxis"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "Anaphylaxis requires prompt care.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4416,12 +4542,12 @@
   "level": 2,
   "stem": "Heat illnesses include:",
   "choices": [
+   "Heat exhaustion and heat stroke",
    "Frostbite and hypothermia",
    "Sprain and strain",
-   "Heat exhaustion and heat stroke",
    "Fracture and dislocation"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "These are the two forms.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4438,11 +4564,11 @@
   "stem": "Autonomous hyperreflexia occurs with injuries at or above:",
   "choices": [
    "C8 only",
+   "T6",
    "S1",
-   "L5",
-   "T6"
+   "L5"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "T6 and above is the risk level.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4458,12 +4584,12 @@
   "level": 2,
   "stem": "A trigger of autonomic hyperreflexia is:",
   "choices": [
-   "Urine retention",
    "Bright light",
    "Cold air",
+   "Urine retention",
    "Hunger"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "Noxious stimuli like retention trigger it.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4480,11 +4606,11 @@
   "stem": "For a laceration you should:",
   "choices": [
    "Remove any object left in the wound",
-   "Control bleeding and prevent contamination",
    "Apply a tourniquet for a long time",
-   "Ignore the wound if small"
+   "Ignore the wound if small",
+   "Control bleeding and prevent contamination"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "Objectives are control and protect.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4500,12 +4626,12 @@
   "level": 2,
   "stem": "If a referral is improper, you should:",
   "choices": [
+   "Discuss with the referral source before treating",
    "Ignore the problem entirely",
    "Alter the order yourself",
-   "Discuss with the referral source before treating",
    "Treat the patient anyway"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "Clarify first.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4522,11 +4648,11 @@
   "stem": "Patients with diabetes should:",
   "choices": [
    "Skip meals before therapy",
+   "Adjust food or insulin to activity",
    "Stop taking insulin completely",
-   "Never exercise at all",
-   "Adjust food or insulin to activity"
+   "Never exercise at all"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "Planning matters.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4542,12 +4668,12 @@
   "level": 2,
   "stem": "Orthostatic hypotension is:",
   "choices": [
-   "A drop in BP on standing",
    "A seizure that begins suddenly",
    "A rise in blood pressure",
+   "A drop in BP on standing",
    "A fast resting pulse"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "It occurs with position change.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4564,11 +4690,11 @@
   "stem": "Burn clothing that is stuck to the wound should be:",
   "choices": [
    "Pulled off",
-   "Left in place",
    "Cut open",
-   "Soaked in oil"
+   "Soaked in oil",
+   "Left in place"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "Do not remove clothing that is part of the wound.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4584,12 +4710,12 @@
   "level": 2,
   "stem": "An AED:",
   "choices": [
+   "Analyzes heart rhythm and can shock",
    "Measures blood pressure only",
    "Cleans and dresses wounds",
-   "Analyzes heart rhythm and can shock",
    "Delivers oxygen to the lungs"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "It is a defibrillator.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4606,11 +4732,11 @@
   "stem": "Heat stroke after heat exhaustion happens if:",
   "choices": [
    "Patient rests",
+   "Not treated properly",
    "Treated quickly",
-   "Fluids are given",
-   "Not treated properly"
+   "Fluids are given"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "Untreated exhaustion can progress.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4626,12 +4752,12 @@
   "level": 3,
   "stem": "Choking management aims to:",
   "choices": [
-   "Restore an open airway",
    "Give water",
    "Wait",
+   "Restore an open airway",
    "Lay the person flat"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "Airway first.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
@@ -4648,11 +4774,11 @@
   "stem": "Safety education programs are developed by:",
   "choices": [
    "The patients themselves",
-   "The unit director or manager",
    "Visitors to the clinic",
-   "The insurance companies"
+   "The insurance companies",
+   "The unit director or manager"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "Managers are responsible.",
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",

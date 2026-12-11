@@ -1273,6 +1273,120 @@
   "support": "source"
  },
  {
+  "id": "pt-u3-c028",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What is the ADA?",
+  "back": "The Americans with Disabilities Act, a federal antidiscrimination law protecting persons with disabilities",
+  "tags": [
+   "o-legal",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "GENERAL ASPECTS OF THE AMERICANS WITH DISABILITIES ACT"
+  },
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-c029",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "When was the ADA signed and amended?",
+  "back": "Signed July 26, 1990; amended by the ADA Amendments Act of 2008 (and 2010 revisions)",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "SUMMARY"
+  },
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-c030",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How many primary Titles does the ADA have?",
+  "back": "Four, each covering a protected category with its own requirements",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "GENERAL ASPECTS OF THE AMERICANS WITH DISABILITIES ACT"
+  },
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-c031",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Which employers must comply with ADA Title I?",
+  "back": "Private employers with 15 or more employees for at least 20 weeks in a calendar year",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "GENERAL ASPECTS OF THE AMERICANS WITH DISABILITIES ACT"
+  },
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-c032",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is the purpose of the ADA?",
+  "back": "To eliminate discrimination based on disability through clear, enforceable prohibitions",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "SUMMARY"
+  },
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-c033",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Which part of the ADA changed most in 2008?",
+  "back": "The definition of the term \"disability\"",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
+   "heading": "GENERAL ASPECTS OF THE AMERICANS WITH DISABILITIES ACT"
+  },
+  "support": "source"
+ },
+ {
   "id": "pt-u4-c001",
   "event_id": "physical-therapy",
   "unit_id": "u4",
@@ -3743,6 +3857,25 @@
   "support": "source"
  },
  {
+  "id": "pt-u9-c032",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What BP range is prehypertension (per this text)?",
+  "back": "120-139 mm Hg systolic or 80-89 mm Hg diastolic",
+  "tags": [
+   "o-cardio",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cardio",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "BLOOD PRESSURE"
+  },
+  "support": "source"
+ },
+ {
   "id": "pt-u10-c001",
   "event_id": "physical-therapy",
   "unit_id": "u10",
@@ -4898,6 +5031,25 @@
   "source": {
    "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
    "heading": "PHYSICAL THERAPY INTERVENTION"
+  },
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-c021",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is scoliosis?",
+  "back": "A lateral (sideways) curvature of the spine that may be idiopathic, neuromuscular or congenital",
+  "tags": [
+   "o-peds",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-peds",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "COMMON CONDITIONS"
   },
   "support": "source"
  },

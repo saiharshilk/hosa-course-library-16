@@ -34,6 +34,7 @@ CODES = {
     "F09": MD + "ch09-patient-care-assistive-devices-patterns-and-activities.md",
     "F11": MD + "ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
     "F12": MD + "ch12-patient-care-incidents-and-emergencies.md",
+    "F13": MD + "ch13-patient-care-americans-with-disabilities-act-and-environmental-asses.md",
     "K": "general-knowledge",
 }
 SUPPORT = {"GL": "guidelines", "SC": "guidelines", "K": "general-knowledge"}
