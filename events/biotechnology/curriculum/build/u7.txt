@@ -1,0 +1,50 @@
+# Unit 7: protein structure, function and analysis. Objective o-protein
+C|1|term|o-protein|What is the central dogma?|DNA is transcribed to RNA, and RNA is translated into protein|c15|15.1 The Genetic Code
+C|1|term|o-protein|What is transcription?|Copying a gene's DNA sequence into messenger RNA|c15|15.1 The Genetic Code
+C|1|term|o-protein|What is translation?|Using the mRNA sequence to build a polypeptide at the ribosome|c15|15.5 Ribosomes and Protein Synthesis
+C|1|term|o-protein|What is a codon?|A set of three mRNA bases that codes for one amino acid or a stop signal|c15|15.1 The Genetic Code
+C|2|fact|o-protein|What is the start codon?|AUG, which codes for methionine|c15|15.5 Ribosomes and Protein Synthesis
+C|2|fact|o-protein|Which RNA carries amino acids to the ribosome?|Transfer RNA (tRNA)|c15|15.5 Ribosomes and Protein Synthesis
+C|2|term|o-protein|What is the anticodon?|The three-base sequence on tRNA that pairs with a complementary mRNA codon|c15|15.5 Ribosomes and Protein Synthesis
+C|1|fact|o-protein|Where does translation occur?|At ribosomes|c15|15.5 Ribosomes and Protein Synthesis
+C|1|fact|o-protein|What are enzymes?|Proteins that speed up chemical reactions in cells|c03|Types and Functions of Proteins
+C|2|term|o-protein|What is the active site of an enzyme?|The region where the substrate binds and the reaction occurs|c03|Types and Functions of Proteins
+C|1|fact|o-protein|Give four functions that proteins perform in the body.|Enzymes, hormones, transport, structure, defense (antibodies), and movement|c03|Types and Functions of Proteins
+C|2|fact|o-protein|What determines a protein's shape and function?|The sequence of amino acids|c03|Protein Structure
+C|3|fact|o-protein|Which bonds stabilize alpha helices and beta sheets?|Hydrogen bonds between backbone groups|c03|Secondary Structure
+C|3|fact|o-protein|Which interaction between cysteines can stabilize tertiary structure?|Disulfide bonds|c03|Tertiary Structure
+C|2|fact|o-protein|Name one example of a protein with quaternary structure.|Hemoglobin (four subunits)|c03|Quaternary Structure
+C|3|fact|o-protein|What can denature a protein besides heat?|A change in pH or exposure to chemicals|c03|Denaturation and Protein Folding
+C|2|term|o-protein|What is proteomics?|The study of all the proteins an organism or cell makes|c17|17.5 Genomics and Proteomics
+C|1|term|o-protein|What does the Bradford assay measure?|The total protein concentration in a sample|GL|Skill V: Bradford Protein Quantitation Assay
+C|2|fact|o-protein|What happens to Bradford reagent when protein is present?|It changes color (turns blue), more intensely with more protein|K|Bradford assay
+C|2|fact|o-protein|What are protein standards used for in the Bradford assay?|Known concentrations to compare against the unknown sample|GL|Skill V: Bradford Protein Quantitation Assay
+C|2|fact|o-protein|Which protein concentrations are the HOSA standards?|0.125, 0.250, 0.500, 0.750, 1.000, 1.500 and 2.000 mg/ml|SC|Protocol details
+C|2|fact|o-protein|What is the blank in the Bradford assay?|1x PBS with no protein, mixed with the reagent|GL|Skill V: Bradford Protein Quantitation Assay
+C|2|fact|o-protein|How much sample or standard and how much reagent per cuvette in the HOSA assay?|20 µl of sample, standard or blank and 1.0 ml of 1x Bradford reagent|SC|Protocol details
+C|2|fact|o-protein|How long are Bradford cuvettes incubated?|5 minutes at room temperature|SC|Protocol details
+C|2|fact|o-protein|How are results read in the HOSA Bradford skill?|By visual comparison of sample color with the standards (no spectrophotometer)|SC|Protocol details
+C|2|calc|o-protein|How do you find the original concentration after a 1:50 dilution?|Multiply the estimated value of the diluted sample by 50|SC|Protocol details
+C|3|term|o-protein|What does SDS-PAGE separate?|Proteins by size (mass) in a polyacrylamide gel|K|Protein analysis
+C|3|term|o-protein|What is a Western blot?|A technique that transfers separated proteins to a membrane and detects a specific one with antibodies|K|Protein analysis
+C|3|term|o-protein|What is chromatography used for in protein work?|To separate and purify proteins by properties such as size, charge or binding|K|Protein analysis
+C|3|fact|o-protein|What does a spectrophotometer measure?|How much light a sample absorbs at a given wavelength|K|Protein analysis
+Q|1|o-protein|Which process makes mRNA from DNA?|Transcription|Translation|Replication|Denaturation|Transcription copies a gene into mRNA.|c15|15.1 The Genetic Code
+Q|1|o-protein|Where does translation occur?|Ribosome|Nucleolus only|Cell wall|Golgi membrane|Ribosomes read mRNA codons and assemble amino acids.|c15|15.5 Ribosomes and Protein Synthesis
+Q|2|o-protein|How many bases make up one codon?|Three|One|Two|Four|A codon is a triplet of bases specifying one amino acid.|c15|15.1 The Genetic Code
+Q|2|o-protein|Which molecule brings amino acids to the ribosome?|tRNA|mRNA|DNA polymerase|Ligase|tRNA carries amino acids matched by anticodon to mRNA codons.|c15|15.5 Ribosomes and Protein Synthesis
+Q|2|o-protein|Which codon starts translation?|AUG|UAA|UGA|GGG|AUG signals the start and codes for methionine. UAA and UGA are stop codons.|c15|15.5 Ribosomes and Protein Synthesis
+Q|1|o-protein|Which protein type speeds up chemical reactions?|Enzyme|Hormone|Antibody|Structural protein|Enzymes act as biological catalysts.|c03|Types and Functions of Proteins
+Q|2|o-protein|What is the active site of an enzyme?|Where the substrate binds|The DNA coding region|The cell membrane|The cell wall|The active site fits the substrate and carries out the reaction.|c03|Types and Functions of Proteins
+Q|2|o-protein|Which technique determines total protein concentration with a color change?|Bradford assay|Gel electrophoresis of DNA|PCR|Gram stain|Bradford reagent changes color in proportion to protein.|GL|Skill V: Bradford Protein Quantitation Assay
+Q|2|o-protein|In the Bradford assay, what does the blank contain?|1x PBS and Bradford reagent|Protein standard|Sample A|Sample B|The blank has no protein, so it shows the reagent's baseline color.|GL|Skill V: Bradford Protein Quantitation Assay
+Q|2|o-protein|How much Bradford reagent is added to each cuvette in the HOSA scenario?|1.0 ml|20 µl|2 µl|98 µl|The scenario uses 20 µl sample or standard plus 1.0 ml reagent.|SC|Protocol details
+Q|2|o-protein|A 1:50 dilution of sample is made in the HOSA Bradford scenario. How much sample goes into 100 µl?|2 µl|20 µl|50 µl|98 µl|One part in fifty of 100 µl is 2 µl, with 98 µl of PBS.|SC|Protocol details
+Q|3|o-protein|A 1:50 dilution of a sample looks like the 0.500 mg/ml standard. What was the original concentration?|25 mg/ml|0.01 mg/ml|0.5 mg/ml|50 mg/ml|The diluted sample is 0.5 mg/ml, so the original is 0.5 x 50 = 25 mg/ml.|SC|Protocol details
+Q|2|o-protein|How are Bradford results evaluated in the HOSA skill?|Visual comparison with standards|Using a spectrophotometer|Weighing the cuvettes|Counting colonies|The scenario states that no spectrophotometric quantitation is performed.|SC|Protocol details
+Q|2|o-protein|How long do the cuvettes incubate at room temperature?|5 minutes|45 minutes|16 hours|50 seconds|The protocol lists a 5-minute room temperature incubation.|SC|Protocol details
+Q|3|o-protein|Which technique uses antibodies to detect a specific protein after gel separation?|Western blot|Southern blot|PCR|Bradford assay|A Western blot transfers proteins to a membrane and probes with antibodies.|K|Protein analysis
+Q|3|o-protein|What does SDS-PAGE separate by?|Size of the protein|Color of the protein|Source organism|Charge of the sugar|SDS gives proteins a uniform negative charge so they separate mainly by mass.|K|Protein analysis
+Q|2|o-protein|What is proteomics?|The study of all proteins in a cell or organism|The study of all DNA|The study of metabolites|The study of microbes|Proteomics is protein-level analysis, in contrast to genomics.|c17|17.5 Genomics and Proteomics
+Q|3|o-protein|Which bonds between cysteine residues stabilize tertiary structure?|Disulfide bonds|Peptide bonds|Phosphodiester bonds|Glycosidic bonds|Cysteine side chains can form covalent S-S links.|c03|Tertiary Structure
+Q|3|o-protein|Which is an example of a protein with quaternary structure?|Hemoglobin|A single polypeptide of insulin's A chain|Glucose|A fatty acid|Hemoglobin has four subunits.|c03|Quaternary Structure

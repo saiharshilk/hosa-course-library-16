@@ -1,0 +1,48 @@
+# Unit 5: plasmids and bacterial transformation. Objective o-transform
+C|1|term|o-transform|What is a plasmid?|A small circular piece of DNA in bacteria, separate from the main chromosome, that can carry useful genes such as antibiotic resistance|c17|17.1 Biotechnology
+C|1|term|o-transform|What is a vector in molecular cloning?|A DNA molecule (often a plasmid) used to carry foreign DNA into a host cell|c17|17.1 Biotechnology
+C|2|term|o-transform|What is a multiple cloning site (MCS)?|A short stretch of a plasmid with several restriction sites where foreign DNA can be inserted|c17|17.1 Biotechnology
+C|2|term|o-transform|What is recombinant DNA?|DNA made by joining pieces from different sources, such as a plasmid containing foreign DNA|c17|17.1 Biotechnology
+C|2|term|o-transform|What is molecular cloning?|Making many copies of a DNA fragment, usually by placing it in a plasmid and growing it in bacteria|c17|17.1 Biotechnology
+C|1|term|o-transform|What is bacterial transformation?|Uptake and expression of foreign DNA by a bacterial cell|c22|Reproduction
+C|2|fact|o-transform|What is a recombinant protein?|A protein made from a gene that was cloned into another organism|c17|17.1 Biotechnology
+C|1|fact|o-transform|Which bacterium first produced genetically engineered human insulin commercially?|E. coli|GL|Sample Test Questions
+C|1|term|o-transform|What does pGLO contain that makes cells glow?|A gene for green fluorescent protein (GFP)|K|pGLO plasmid
+C|2|fact|o-transform|What does the pGLO ampicillin resistance gene do?|It lets transformed cells survive on plates containing ampicillin|K|pGLO plasmid
+C|2|fact|o-transform|What sugar turns on the GFP gene in pGLO?|Arabinose (ara)|K|pGLO plasmid
+C|1|fact|o-transform|What solution is added to the tubes before adding bacteria in the HOSA skill?|250 µl of transformation solution (0.05 M CaCl2)|GL|Skill VI: Bacterial Transformation
+C|2|fact|o-transform|Why is CaCl2 used in transformation?|It helps make cells competent so DNA can enter|K|Transformation method
+C|1|fact|o-transform|How much pGLO plasmid is added to the +pGLO tube?|10 µl (none to the -pGLO tube)|GL|Skill VI: Bacterial Transformation
+C|1|fact|o-transform|Why is there a -pGLO tube?|It is the negative control with no plasmid DNA|GL|Skill VI: Bacterial Transformation
+C|2|fact|o-transform|How long do tubes sit on ice before heat shock?|10 minutes|GL|Skill VI: Bacterial Transformation
+C|2|fact|o-transform|What are the heat shock conditions in the HOSA skill?|42 °C for exactly 50 seconds|GL|Skill VI: Bacterial Transformation
+C|2|fact|o-transform|What happens immediately after heat shock?|Tubes go back on ice for 2 minutes|GL|Skill VI: Bacterial Transformation
+C|2|fact|o-transform|What is added after the ice recovery, and how much?|250 µl of LB broth, then 10 minutes at room temperature|GL|Skill VI: Bacterial Transformation
+C|2|fact|o-transform|How much transformation mixture is spread on each plate?|100 µl|GL|Skill VI: Bacterial Transformation
+C|2|fact|o-transform|Name the four plates in the HOSA transformation skill.|LB/amp +pGLO, LB/amp/ara +pGLO, LB/amp -pGLO, and LB -pGLO|GL|Skill VI: Bacterial Transformation
+C|2|fact|o-transform|Which plate should show green glowing colonies?|LB/amp/ara +pGLO|K|pGLO plasmid
+C|2|fact|o-transform|Which plate should show a lawn of bacteria?|LB -pGLO (no antibiotic, no plasmid needed)|K|pGLO plasmid
+C|2|fact|o-transform|Which plate should show no growth?|LB/amp -pGLO (no resistance gene, so ampicillin stops growth)|K|pGLO plasmid
+C|2|term|o-transform|What is transformation efficiency?|The number of transformed colonies per microgram of plasmid DNA spread on the plate|GL|Skill VII: Calculation of Transformation Efficiency
+C|2|calc|o-transform|What is the formula for transformation efficiency?|Efficiency = number of colonies / µg of DNA spread on the plate|GL|Skill VII: Calculation of Transformation Efficiency
+C|2|fact|o-transform|What units are used for transformation efficiency?|CFU/µg or colonies/µg|GL|Skill VII: Calculation of Transformation Efficiency
+C|2|calc|o-transform|How is the µg of DNA on a plate found?|Total µg of DNA x (volume plated / total volume in the tube)|K|Transformation efficiency
+C|2|fact|o-transform|What can be done if a plate has more than about 50 colonies?|Count the colonies in one quadrant and estimate|GL|Skill VII: Calculation of Transformation Efficiency
+C|2|fact|o-transform|In what units is the amount of DNA spread on the plate expressed?|Micrograms (µg)|GL|Skill VII: Calculation of Transformation Efficiency
+Q|1|o-transform|What is a plasmid?|A small circular DNA molecule in bacteria|A bacterial ribosome|A protein that cuts DNA|A type of agar|Plasmids are small circular DNAs that replicate independently of the chromosome.|c17|17.1 Biotechnology
+Q|1|o-transform|Which was the first bacterium used commercially to make genetically engineered human insulin?|E. coli|Saccharomyces|Epstein-Barr|Staphylococci|The HOSA sample question names E. coli. Saccharomyces is a yeast.|GL|Sample Test Questions
+Q|2|o-transform|What is the purpose of the -pGLO tube?|Serve as a negative control with no plasmid|Provide extra DNA|Test heat shock only|Make the cells glow|It receives bacteria but no plasmid to show what growth looks like without transformation.|GL|Skill VI: Bacterial Transformation
+Q|2|o-transform|What heat shock is used in the HOSA skill?|42 °C for 50 seconds|37 °C for 5 minutes|95 °C for 10 seconds|4 °C for 50 minutes|The rating sheet specifies exactly 50 seconds at 42 °C, followed by ice.|GL|Skill VI: Bacterial Transformation
+Q|2|o-transform|After heat shock, what is added to each tube?|250 µl of LB broth|250 µl of CaCl2|10 µl of pGLO|Agar|LB broth gives cells nutrients to recover and begin expressing the new gene.|GL|Skill VI: Bacterial Transformation
+Q|2|o-transform|Which plate shows growth only if the cells took up the plasmid and have ampicillin resistance?|LB/amp +pGLO|LB -pGLO|LB/amp -pGLO|Starter plate|Cells without the plasmid cannot grow with ampicillin, so growth on LB/amp +pGLO marks transformed cells.|GL|Skill VI: Bacterial Transformation
+Q|2|o-transform|Which plate should have no growth if the experiment worked?|LB/amp -pGLO|LB/amp +pGLO|LB -pGLO|LB/amp/ara +pGLO|Nontransformed cells lack the resistance gene and are killed by ampicillin.|K|pGLO plasmid
+Q|2|o-transform|What causes colonies on the LB/amp/ara +pGLO plate to glow green?|Arabinose turns on the GFP gene|Ampicillin makes GFP|CaCl2 makes light|Heat shock creates GFP|The ara sugar switches on GFP expression from the plasmid.|K|pGLO plasmid
+Q|2|o-transform|Which solution makes cells competent for DNA uptake in the HOSA skill?|0.05 M CaCl2 transformation solution|1x TAE|1x PBS|Bradford reagent|The transformation solution contains calcium chloride and is kept cold with the cells and DNA.|GL|Skill VI: Bacterial Transformation
+Q|2|o-transform|Which is the formula for transformation efficiency?|Colonies divided by µg DNA on the plate|µg DNA divided by colonies|Colonies multiplied by volume|µg DNA divided by volume plated|Efficiency is expressed as colonies per µg of DNA.|GL|Skill VII: Calculation of Transformation Efficiency
+Q|2|o-transform|Which units are correct for transformation efficiency?|CFU/µg|µg/CFU|ml/µg|g/L|Colony-forming units per microgram of DNA.|GL|Skill VII: Calculation of Transformation Efficiency
+Q|3|o-transform|A tube holds 500 µl total and 0.5 µg of plasmid. If 100 µl is plated, how much DNA is on the plate?|0.1 µg|0.5 µg|0.25 µg|5 µg|The plated fraction is 100/500 = 0.2, and 0.2 x 0.5 µg = 0.1 µg.|K|Transformation efficiency
+Q|3|o-transform|If 300 colonies grow after 0.1 µg DNA was spread, what is the transformation efficiency?|3,000 CFU/µg|30 CFU/µg|300 CFU/µg|0.0003 CFU/µg|300 colonies divided by 0.1 µg is 3,000 CFU/µg.|GL|Skill VII: Calculation of Transformation Efficiency
+Q|3|o-transform|A plate has too many colonies to count. What does the guideline allow?|Counting one quadrant and estimating|Guessing from the lid|Restarting the incubation|Discarding the plate|If there are more than about 50 colonies, an estimate from a quadrant is acceptable.|GL|Skill VII: Calculation of Transformation Efficiency
+Q|2|o-transform|What enzyme joins foreign DNA into a cut plasmid?|DNA ligase|Taq polymerase|Protease|Amylase|Ligase seals the backbone between the plasmid and the inserted fragment.|c17|17.1 Biotechnology
+Q|2|o-transform|What does the multiple cloning site allow?|Insertion of foreign DNA at several restriction sites|Growth on agar|Binding of ribosomes|Entry of antibiotics|The MCS contains sites cut by common restriction enzymes.|c17|17.1 Biotechnology
+Q|3|o-transform|A student forgets to add plasmid DNA to the +pGLO tube. What result is most likely on LB/amp?|No colonies|Many green colonies|A lawn|Colonies of any color|Without plasmid, no cells are resistant to ampicillin.|K|pGLO plasmid

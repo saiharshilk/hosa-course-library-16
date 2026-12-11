@@ -1,0 +1,52 @@
+# Unit 3: DNA structure and analysis. Objective o-dna
+C|1|term|o-dna|What is gel electrophoresis?|A technique that separates molecules by size using an electric field and a gel matrix|c17|Gel Electrophoresis
+C|1|fact|o-dna|Why does DNA move through a gel in an electric field?|DNA is negatively charged (phosphate backbone), so it is pulled toward the positive electrode|c17|Gel Electrophoresis
+C|1|fact|o-dna|Toward which electrode do DNA fragments migrate?|The positive electrode (anode, red)|c17|Gel Electrophoresis
+C|1|fact|o-dna|Near which electrode are the wells placed?|The black negative electrode (cathode)|GL|Skill III: DNA Gel Electrophoresis
+C|1|fact|o-dna|Which DNA fragments travel farthest in a gel?|The smallest fragments|c17|Gel Electrophoresis
+C|2|fact|o-dna|What is the role of the DNA size standard (ladder)?|Provides fragments of known size to estimate sizes of unknown bands|c17|Gel Electrophoresis
+C|2|fact|o-dna|Why are dyes or stains used with a gel?|To make nucleic acid bands visible|c17|Gel Electrophoresis
+C|2|fact|o-dna|What buffer is used to run the HOSA DNA gel?|1x TAE buffer covering the gel and wells|GL|Skill III: DNA Gel Electrophoresis
+C|2|fact|o-dna|At what voltage is the HOSA gel run?|100 V (about 30 minutes)|GL|Skill III: DNA Gel Electrophoresis
+C|2|fact|o-dna|How should electrical leads be connected to the power supply?|Red to red and black to black|GL|Skill III: DNA Gel Electrophoresis
+C|2|fact|o-dna|What is added to each DNA sample before loading?|Sample loading buffer (SLB), 5 µl in the HOSA skill|GL|Skill III: DNA Gel Electrophoresis
+C|2|fact|o-dna|How much DNA size standard and how much of each sample is loaded in Skill III?|10 µl standard and 20 µl of each sample|GL|Skill III: DNA Gel Electrophoresis
+C|2|fact|o-dna|What must be avoided when loading wells?|Piercing the bottom of the well, gel breakage, and overflow into nearby wells|GL|Skill III: DNA Gel Electrophoresis
+C|2|fact|o-dna|What must the competitor record after loading the gel?|The order in which samples were loaded|GL|Skill III: DNA Gel Electrophoresis
+C|1|term|o-dna|What is a restriction endonuclease?|An enzyme that recognizes a specific DNA sequence and cuts the DNA there|c17|17.1 Biotechnology
+C|1|fact|o-dna|What do bacteria use restriction enzymes for naturally?|Defense against foreign DNA|c17|17.1 Biotechnology
+C|2|term|o-dna|What are sticky ends?|Short single-stranded overhangs left by staggered cuts that can anneal to complementary overhangs|c17|17.1 Biotechnology
+C|2|term|o-dna|What does DNA ligase do?|Permanently joins DNA fragments by forming phosphodiester bonds|c17|17.1 Biotechnology
+C|2|fact|o-dna|How is a restriction digestion reaction set up in Skill II?|10 µl DNA plus 10 µl enzyme mix per tube, mixed and collected at the bottom|GL|Skill II: Restriction Digestion Reaction
+C|2|fact|o-dna|How are restriction digests incubated in Skill II?|At 37 °C for 45 minutes, or at room temperature overnight|GL|Skill II: Restriction Digestion Reaction
+C|3|abbreviation|o-dna|What is EcoRI?|A restriction enzyme from E. coli that cuts at the sequence GAATTC|K|Restriction enzymes
+C|2|term|o-dna|What does RFLP stand for?|Restriction fragment length polymorphism|c17|17.2 Mapping Genomes
+C|2|fact|o-dna|What is an RFLP pattern used for?|A unique banding pattern from restriction digestion that acts as a DNA fingerprint|c17|17.2 Mapping Genomes
+C|2|term|o-dna|What does SNP stand for?|Single nucleotide polymorphism|c17|17.2 Mapping Genomes
+C|2|term|o-dna|What is genomics?|The study of an organism's entire set of DNA (its genome)|c17|17.5 Genomics and Proteomics
+C|3|term|o-dna|What is the Sanger (chain termination) method?|A sequencing method that uses a primer, DNA polymerase, dNTPs and a few chain-ending dideoxynucleotides|c14|DNA Sequencing Techniques
+C|2|fact|o-dna|In which direction does DNA polymerase add nucleotides?|5' to 3'|c14|14.3 Basics of DNA Replication
+C|2|fact|o-dna|What does DNA polymerase need to start adding nucleotides?|A primer providing a free 3'-OH group|c14|14.3 Basics of DNA Replication
+C|2|calc|o-dna|Skill IV: what two measurements are plotted on semilog paper for a gel?|Distance migrated (mm) versus fragment size for the standard bands|GL|Skill IV: DNA Gel Interpretation
+C|2|fact|o-dna|How is an unknown band's size estimated from the graph?|Find its distance on the best-fit line drawn through the standard points and read the size|GL|Skill IV: DNA Gel Interpretation
+C|2|fact|o-dna|From where is the migration distance of a band measured?|From the well to the band, in mm|GL|Skill IV: DNA Gel Interpretation
+C|3|fact|o-dna|What is a common chemical step to precipitate DNA during extraction?|Adding cold ethanol (alcohol) so DNA clumps out of solution|K|DNA extraction
+C|2|wordpart|o-dna|What does the suffix -ase mean in names like ligase and polymerase?|It marks an enzyme|K|Word parts
+Q|1|o-dna|Toward which electrode do DNA fragments move during gel electrophoresis?|Positive electrode|Negative electrode|Both electrodes equally|Neither electrode|DNA is negatively charged, so it migrates toward the positive pole.|c17|Gel Electrophoresis
+Q|1|o-dna|After a gel run, which fragments are nearest the bottom (far from the wells)?|The smallest fragments|The largest fragments|The single-stranded fragments|The newest fragments|Small fragments move through the pores faster and farther.|c17|Gel Electrophoresis
+Q|2|o-dna|Why are the wells placed near the black electrode?|DNA moves from the negative toward the positive end|DNA is positively charged|The black electrode heats the gel|The red electrode erases bands|Wells go near the cathode so negatively charged DNA runs across the gel toward the anode.|GL|Skill III: DNA Gel Electrophoresis
+Q|2|o-dna|What is the purpose of the DNA size standard?|To compare band sizes of unknown fragments|To add color to the gel|To increase the voltage|To cut the DNA|A standard has fragments of known sizes, which allows estimates of other bands.|c17|Gel Electrophoresis
+Q|2|o-dna|Which enzyme recognizes a specific DNA sequence and cuts there?|Restriction endonuclease|DNA ligase|Taq polymerase|Reverse transcriptase|Restriction endonucleases are sequence-specific cutters. Ligase joins DNA and Taq copies it.|c17|17.1 Biotechnology
+Q|2|o-dna|Which enzyme joins DNA fragments with phosphodiester bonds?|DNA ligase|Restriction endonuclease|Helicase|Protease|Ligase seals the sugar-phosphate backbone of two pieces of DNA.|c17|17.1 Biotechnology
+Q|2|o-dna|What are sticky ends?|Single-stranded overhangs from staggered cuts|Blunt ends with no overhang|Ends joined by hydrogen peroxide|Ends with extra phosphate|Staggered cuts leave short complementary overhangs that can pair with other fragments cut by the same enzyme.|c17|17.1 Biotechnology
+Q|2|o-dna|A restriction digest in the HOSA skill is incubated how?|37 °C for 45 minutes|95 °C for 45 minutes|4 °C for 45 seconds|72 °C for 3 minutes|Skill II allows 37 °C for 45 minutes or room temperature overnight.|GL|Skill II: Restriction Digestion Reaction
+Q|2|o-dna|In Skill III, how much sample is loaded per well after SLB is added?|20 µl|5 µl|1,000 µl|2 µl|The rating sheet specifies 20 µl of each sample and 10 µl of standard.|GL|Skill III: DNA Gel Electrophoresis
+Q|2|o-dna|A scientist wants a unique pattern of bands to identify an individual by cutting DNA with restriction enzymes. What is this called?|RFLP analysis|PCR primer design|Gram staining|ELISA|RFLPs create a DNA fingerprint after electrophoresis.|c17|17.2 Mapping Genomes
+Q|2|o-dna|Which discipline studies the full complement of DNA in a cell?|Genomics|Proteomics|Metabolomics|Microbiomics|Genomics examines the whole genome, as in the HOSA sample question.|c17|17.5 Genomics and Proteomics
+Q|2|o-dna|In which direction does DNA polymerase add new nucleotides?|5' to 3'|3' to 5'|Both directions at once|Randomly|DNA polymerase extends a growing strand only at its 3' end.|c14|14.3 Basics of DNA Replication
+Q|3|o-dna|A DNA polymerase cannot start a new strand on its own. What does it need?|A primer with a free 3'-OH|A ligase|A ribosome|A restriction site|DNA polymerase adds nucleotides to an existing 3'-OH end supplied by a primer.|c14|14.3 Basics of DNA Replication
+Q|2|o-dna|In Skill IV, what is plotted for the standard on semilog paper?|Distance traveled versus fragment size|Time versus voltage|Mass versus volume|Temperature versus time|The standard curve links distance migrated to fragment size so unknowns can be estimated.|GL|Skill IV: DNA Gel Interpretation
+Q|2|o-dna|A band of unknown size migrated 30 mm. What should the competitor do?|Find 30 mm on the best-fit line and read the size|Guess the size from the voltage|Divide 30 by 100|Use the size of the nearest well|The line of best fit through the standards converts distance to size.|GL|Skill IV: DNA Gel Interpretation
+Q|3|o-dna|Which method sequences DNA using primer, polymerase, dNTPs, and chain-ending nucleotides?|Sanger method|Western blot|Bradford assay|Gram stain|The chain termination (dideoxy) method is the Sanger technique.|c14|DNA Sequencing Techniques
+Q|3|o-dna|Two gel lanes show bands at different positions. Fragment X is closer to the well than fragment Y. Which statement is correct?|X is larger than Y|X is smaller than Y|X and Y are the same size|X is negatively charged and Y is not|Larger fragments move more slowly, so they stay nearer the wells.|c17|Gel Electrophoresis
+Q|2|o-dna|If a competitor connects the electrodes so the wells are near the red end, what happens?|DNA runs off the wrong side of the gel|DNA runs correctly|DNA is cut|The gel melts|DNA moves toward the positive pole. If wells are by the positive pole, samples would move out of the gel backwards.|GL|Skill III: DNA Gel Electrophoresis

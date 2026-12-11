@@ -1,0 +1,121 @@
+[
+ {
+  "id": "rf01",
+  "category": "unsupported",
+  "severity": "high",
+  "issue": "About 138 cards and questions (support = general-knowledge) have no supplied source: aseptic technique, autoclave, growth phases, cell culture conditions, BSL levels, solution math (molarity, w/v, C1V1=C2V2), micropipet stops, PCR temperatures/yield/controls/troubleshooting, SDS-PAGE, Western blot, ELISA acronym and controls, EcoRI site, Kary Mullis, CRISPR. Added at the user's request to fill source gaps; need review by a biotechnology instructor. Their source field says 'general-knowledge'.",
+  "affects": "support=general-knowledge"
+ },
+ {
+  "id": "rf02",
+  "category": "unsupported",
+  "severity": "high",
+  "issue": "Unit 9 (careers, health, regulation: 12% of the test) is almost entirely general knowledge. No supplied source covers FDA/EPA/USDA roles, clinical trial phases, GMP, IRB/IBC, or careers. Details must be checked against current official sources (FDA, USDA, EPA, NIH) and the Bio-Rad text.",
+  "affects": "unit u9"
+ },
+ {
+  "id": "rf03",
+  "category": "missing-source",
+  "severity": "high",
+  "issue": "The official HOSA references (Bio-Rad 'Biotechnology: A Laboratory Skills Course' and Starr/Taggart) were not available (needs-manual). Page-referenced test questions cannot be matched to them; depth and wording of the real test may differ.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf04",
+  "category": "missing-source",
+  "severity": "medium",
+  "issue": "Skill-sheet tables were converted from PDF with garbled cells (Skills II-III judge notes). Volumes and temperatures used here were cross-read across the sheet but should be rechecked against the original PDF in sources/raw/.",
+  "affects": "u1, u3, u5, u8"
+ },
+ {
+  "id": "rf05",
+  "category": "possibly-outdated",
+  "severity": "medium",
+  "issue": "Guidelines are for 2026-2027. HOSA changes skill steps yearly (this year added gloves). Recheck before each competition season.",
+  "affects": "u1, u3, u5, u7, u8"
+ },
+ {
+  "id": "rf06",
+  "category": "conflict",
+  "severity": "medium",
+  "issue": "Sources differ in depth, not fact: OpenStax gives PCR without temperatures; typical lab values (94-95/50-65/72 C) are general knowledge. Bio-Rad may use slightly different times or values.",
+  "affects": "u6"
+ },
+ {
+  "id": "rf07",
+  "category": "conflict",
+  "severity": "low",
+  "issue": "OpenStax (ch. 22) discusses E. coli transformation generally; HOSA sheets use pGLO with CaCl2 and 42 C for 50 s. HOSA sheets were treated as the authority for the skill protocol.",
+  "affects": "u5"
+ },
+ {
+  "id": "rf08",
+  "category": "unsupported",
+  "severity": "medium",
+  "issue": "pGLO plate/tube details: meaning of 'amp' (ampicillin), 'ara' (arabinose) and GFP is inferred from the labels on the sheet and general knowledge. The sheet itself does not spell them out.",
+  "affects": "u5"
+ },
+ {
+  "id": "rf09",
+  "category": "unsupported",
+  "severity": "medium",
+  "issue": "Transformation efficiency fraction method (DNA concentration, total volume 510 vs 500 µl) is not specified in the sheets; questions give all numbers so they do not rely on kit constants. Bio-Rad constants not verified.",
+  "affects": "u5"
+ },
+ {
+  "id": "rf10",
+  "category": "unsupported",
+  "severity": "medium",
+  "issue": "Bradford reagent turning blue (Coomassie dye) and the BSA-type standards are general knowledge; the scenario only says 'visual comparison'.",
+  "affects": "u7"
+ },
+ {
+  "id": "rf11",
+  "category": "unsupported",
+  "severity": "low",
+  "issue": "ELISA: the guideline states steps and expected colors but does not define ELISA, nor the roles of controls; those cards are general knowledge. The sheet's 'positive sample' interpretation depends on the judge script.",
+  "affects": "u8"
+ },
+ {
+  "id": "rf12",
+  "category": "unsupported",
+  "severity": "medium",
+  "issue": "Sector colors (red/green/white biotechnology) and the job-role descriptions are common but not universal terminology.",
+  "affects": "u9"
+ },
+ {
+  "id": "rf13",
+  "category": "license",
+  "severity": "medium",
+  "issue": "Manifest lists OpenStax Biology 2e as 'copyrighted'. OpenStax normally publishes under CC BY 4.0; the manifest value was not verified and CREDITS.md follows the manifest.",
+  "affects": "CREDITS.md"
+ },
+ {
+  "id": "rf14",
+  "category": "scope",
+  "severity": "medium",
+  "issue": "Only chapters 3, 10, 14, 15, 17, 21, 22, 42 of OpenStax were used. Chapters 1-2, 4-9, 11-13, 16, 18-20, 23-41, 43-47 were not read (not tied to the test plan). No chapter notes (notes/chNN.md) were written because this step was skipped when scope was reduced; source headings were checked by script, but fact-by-fact verification was only done on spot checks (antibody classes, base pairing, PCR/Taq, electrophoresis, protein structure).",
+  "affects": "process"
+ },
+ {
+  "id": "rf15",
+  "category": "process",
+  "severity": "medium",
+  "issue": "The repo's schema/ and validate.py were missing. File formats are my own (documented in the field names and enforced by build/validate_curriculum.py). If a schema is added later, the JSON may need renaming of fields.",
+  "affects": "all files"
+ },
+ {
+  "id": "rf16",
+  "category": "process",
+  "severity": "low",
+  "issue": "Question count is 176 (target was about 310) and card count 280 (target about 450), reduced to fit the session; mocks use 150 distinct questions (no reuse) and 26 remain for practice only.",
+  "affects": "counts"
+ },
+ {
+  "id": "rf17",
+  "category": "ocr",
+  "severity": "low",
+  "issue": "No source is flagged OCR-derived in the manifest, but the guideline PDF tables contain scrambled text, so numbers there were treated as unreliable until cross-checked.",
+  "affects": "u1, u3, u5, u8"
+ }
+]
