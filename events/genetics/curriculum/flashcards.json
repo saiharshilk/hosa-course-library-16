@@ -1,0 +1,6652 @@
+[
+ {
+  "id": "gen-u1-c001",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is the cell cycle?",
+  "back": "The ongoing set of processes by which a cell grows, prepares for division, and divides",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c002",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What happens during G1?",
+  "back": "Rapid cell growth and metabolic activity (centrioles replicate in animal cells)",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c003",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What happens during the S phase?",
+  "back": "DNA synthesis: the chromosomes are replicated",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c004",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What happens during G2?",
+  "back": "Further growth and final preparation for division, including checking replicated DNA",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c005",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Which phases make up interphase?",
+  "back": "G1, S and G2",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c006",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is mitosis?",
+  "back": "Nuclear division that produces two genetically identical cells",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c007",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Name the phases of mitosis in order.",
+  "back": "Prophase, metaphase, anaphase, telophase (then cytokinesis)",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "MITOSIS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c008",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What happens in metaphase of mitosis?",
+  "back": "Chromosomes line up at the center of the cell (metaphase plate)",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "MITOSIS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c009",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What happens in anaphase of mitosis?",
+  "back": "Sister chromatids separate at the centromere and move to opposite poles",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "MITOSIS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c010",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is a chromatid?",
+  "back": "Half of a replicated chromosome",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c011",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is a centromere?",
+  "back": "The region where sister chromatids are joined",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c012",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is a centriole?",
+  "back": "A paired animal-cell structure that helps organize cell division (absent in plant and fungal cells)",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c013",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is a somatic cell?",
+  "back": "A diploid body cell that is not involved in reproduction",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c014",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What does diploid (2n) mean?",
+  "back": "A cell with two sets of homologous chromosomes",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c015",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What are homologous chromosomes?",
+  "back": "A pair of chromosomes with the same genes, one from each parent",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c016",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What are cell cycle checkpoints?",
+  "back": "Control points where proteins decide whether the cell may move to the next phase",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cell Cycle Checkpoints"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c017",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Where are the three main checkpoints?",
+  "back": "G1/S transition, G2/M transition, and metaphase (spindle attachment)",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cell Cycle Checkpoints"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c018",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What does the G2/M checkpoint check?",
+  "back": "Whether DNA was damaged or improperly copied before mitosis starts",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cell Cycle Checkpoints"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c019",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is G0?",
+  "back": "A resting stage a cell may enter instead of dividing",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cell Cycle Checkpoints"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c020",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What are CDKs?",
+  "back": "Cyclin-dependent kinases, enzymes that add phosphate groups to proteins to drive the cell cycle",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cyclins and Cyclin-Dependent Kinases"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c021",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What does a CDK need to be active?",
+  "back": "A partner cyclin (CDKs are inactive without cyclin)",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cyclins and Cyclin-Dependent Kinases"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-c022",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "How are cyclin levels regulated?",
+  "back": "Cyclins are made and rapidly broken down at precise times in the cell cycle",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cyclins and Cyclin-Dependent Kinases"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c001",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What is meiosis?",
+  "back": "Cell division that produces four haploid cells from one diploid cell",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c002",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What does haploid (1n) mean?",
+  "back": "A cell with one set of chromosomes",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c003",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What are gametes?",
+  "back": "Haploid sex cells (egg and sperm in animals)",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c004",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What are haploid reproductive cells called in plants?",
+  "back": "Spores",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c005",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "How many divisions occur in meiosis?",
+  "back": "Two: meiosis I and meiosis II",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c006",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "How many cells does meiosis produce?",
+  "back": "Four haploid daughter cells",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c007",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Why does meiosis matter for sexual reproduction?",
+  "back": "It halves the chromosome number so fertilization restores the diploid number",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c008",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is a tetrad?",
+  "back": "A grouping of four chromatids formed when homologous chromosomes pair in prophase I",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c009",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What is crossing over?",
+  "back": "Exchange of genetic material between non-sister chromatids of homologs in prophase I",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "CROSSING-OVER"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c010",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What is the effect of crossing over?",
+  "back": "It mixes alleles and increases genetic variation",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "CROSSING-OVER"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c011",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What separates in anaphase I?",
+  "back": "Homologous chromosomes (each still made of two sister chromatids)",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c012",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What separates in anaphase II?",
+  "back": "Sister chromatids, at the centromere",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c013",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Is there interphase between meiosis I and II?",
+  "back": "No, because no further chromosome replication occurs",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c014",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "How does metaphase I differ from metaphase of mitosis?",
+  "back": "Tetrads (homolog pairs) line up, and spindle fibers pull homologs rather than sister chromatids apart",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c015",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is synapsis?",
+  "back": "The pairing of homologous chromosomes in prophase I",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "MEIOSIS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c016",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Why does meiosis count cytokinesis as a stage?",
+  "back": "The cytoplasm must divide completely before meiosis II begins",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c017",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is independent assortment at the chromosome level?",
+  "back": "Random alignment of homolog pairs at metaphase I, so chromosomes sort into gametes independently",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is independent assortment?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c018",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is nondisjunction?",
+  "back": "Failure of chromosomes to separate properly in meiosis, giving gametes with extra or missing chromosomes",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is segregation?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c019",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is trisomy?",
+  "back": "Having three copies of a chromosome instead of two",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is segregation?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c020",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is monosomy?",
+  "back": "Having only one copy of a chromosome instead of two",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is segregation?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c021",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Is a person's grandmother's chromosomes inherited as a block?",
+  "back": "No, maternal and paternal chromosomes are shuffled by independent assortment, so they do not stay together",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is independent assortment?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-c022",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Name three differences between mitosis and meiosis.",
+  "back": "Meiosis has two divisions, makes four haploid cells, and includes crossing over",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mitosis and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c001",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What is cancer?",
+  "back": "A group of diseases with uncontrolled cell growth and spread to neighboring tissues",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is cancer?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c002",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is metastasis?",
+  "back": "Spread of cancer cells to other parts of the body",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c003",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Is cancer mostly inherited or acquired?",
+  "back": "Mostly acquired through mutations during life; about 5-8% of certain cancers are inherited",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What does it mean to inherit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c004",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is a proto-oncogene?",
+  "back": "A normal gene that stimulates cell division; its mutation can make an oncogene",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c005",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is an oncogene?",
+  "back": "A mutated proto-oncogene whose protein acts as if the growth signal is always on",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c006",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How many mutated copies make an oncogene effective?",
+  "back": "One copy is enough (a dominant-type change)",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c007",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What are tumor suppressor genes?",
+  "back": "Genes whose proteins block cell division until conditions are right",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c008",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How many tumor suppressor copies must be mutated to remove the block?",
+  "back": "Both copies",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c009",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Why are DNA repair gene mutations dangerous?",
+  "back": "Errors accumulate across the genome, including in proto-oncogenes and tumor suppressors",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c010",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Name two genes that raise breast and ovarian cancer risk when mutated.",
+  "back": "BRCA1 and BRCA2",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What does it mean to inherit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c011",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What does HNPCC stand for?",
+  "back": "Hereditary nonpolyposis colorectal cancer (Lynch syndrome)",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is HNPCC?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c012",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How is HNPCC inherited?",
+  "back": "Autosomal dominant",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is HNPCC?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c013",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "How many mutations are typically needed for a metastatic tumor?",
+  "back": "About two to eight, accumulating over years",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c014",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is an epigenetic cancer change?",
+  "back": "Silencing a gene by adding methyl groups to cytosines without changing the DNA sequence",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c015",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What is a bacteriophage?",
+  "back": "A virus that infects bacteria",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacteriophage Life Cycles"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c016",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What happens in a lytic infection?",
+  "back": "The phage takes over the cell, makes new phages, and the host cell dies and releases them",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacteriophage Life Cycles"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c017",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What happens in a latent infection?",
+  "back": "Phage DNA integrates into the host chromosome and stays dormant as a prophage",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacteriophage Life Cycles"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c018",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is a lysogen?",
+  "back": "A bacterium carrying a dormant prophage",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacteriophage Life Cycles"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c019",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is transduction?",
+  "back": "Transfer of bacterial DNA between bacteria by a phage, due to an error in phage packaging",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transduction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c020",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "How do generalized and specialized transduction differ?",
+  "back": "Generalized packages random host DNA; specialized carries host DNA next to an integrated prophage",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transduction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c021",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is bacterial conjugation?",
+  "back": "Direct transfer of DNA (such as a plasmid) from one bacterial cell to another",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacterial Conjugation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c022",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is a plasmid?",
+  "back": "A small circular extrachromosomal DNA that can carry genes such as antibiotic resistance",
+  "tags": [
+   "o-repro",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacterial Conjugation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c023",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is the role of the pilus in conjugation?",
+  "back": "It bridges two cells and pulls them together for DNA transfer",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacterial Conjugation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c024",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is the F factor?",
+  "back": "The fertility plasmid of E. coli that carries genes regulating conjugation",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacterial Conjugation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-c025",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "How do bacteria reproduce?",
+  "back": "Asexually, with one parent copying its chromosome and dividing into two identical cells",
+  "tags": [
+   "o-repro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-repro",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Acquiring Antibiotic-Resistance Genes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c001",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is a gene?",
+  "back": "An area of a chromosome that codes for a trait",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c002",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is an allele?",
+  "back": "One of the different forms of a gene",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c003",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is a genotype?",
+  "back": "The genetic makeup of an organism, written as a pair of alleles (for example Bb)",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What are genotype and phenotype?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c004",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is a phenotype?",
+  "back": "The observable outward expression of the genotype",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What are genotype and phenotype?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c005",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What does homozygous mean?",
+  "back": "Having two identical alleles for a gene (BB or bb)",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c006",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What does heterozygous mean?",
+  "back": "Having two different alleles for a gene (Bb)",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c007",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is a dominant allele?",
+  "back": "An allele that shows in the phenotype when at least one copy is present",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is dominance?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c008",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is a recessive allele?",
+  "back": "An allele expressed only when no dominant allele is present",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is dominance?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c009",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "State Mendel's law of dominance.",
+  "back": "Some alleles are dominant and some recessive; at least one dominant allele gives the dominant trait",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is dominance?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c010",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "State Mendel's law of segregation.",
+  "back": "During gamete formation the alleles for each gene separate, so each gamete carries one allele",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is segregation?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c011",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "State Mendel's law of independent assortment.",
+  "back": "Genes for different traits can segregate independently during gamete formation",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is independent assortment?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c012",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What do P, F1 and F2 stand for?",
+  "back": "Parental generation, first filial generation, second filial generation",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "How to Set Up Punnett Squares"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c013",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is a Punnett square?",
+  "back": "A grid that shows possible gamete combinations and offspring genotypes of a cross",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "How to Set Up Punnett Squares"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c014",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is a monohybrid cross?",
+  "back": "A cross that follows one gene with two alleles",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c015",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is the expected F2 phenotype ratio of a monohybrid cross?",
+  "back": "3 dominant : 1 recessive",
+  "tags": [
+   "o-classical",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c016",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is the F2 genotype ratio of Aa x Aa?",
+  "back": "1 AA : 2 Aa : 1 aa",
+  "tags": [
+   "o-classical",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c017",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What offspring result from AA x aa?",
+  "back": "All Aa (100% heterozygous, showing the dominant phenotype)",
+  "tags": [
+   "o-classical",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c018",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is the chance of brown hair (bb) if both parents are Bb?",
+  "back": "1 in 4 (25%)",
+  "tags": [
+   "o-classical",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c019",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is a testcross (backcross)?",
+  "back": "A cross of an unknown dominant-phenotype individual with a homozygous recessive to reveal its genotype",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Testcross (Backcross)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c020",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What does a 1:1 testcross result show?",
+  "back": "The tested individual was heterozygous",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Testcross (Backcross)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c021",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What does an all-dominant testcross result show?",
+  "back": "The tested individual was homozygous dominant",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Testcross (Backcross)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c022",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "Why connect Mendel's laws to meiosis?",
+  "back": "Alleles on a Punnett square axis are the haploid gametes made when homologs separate in meiosis I",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Why meiosis and Mendel?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c023",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "In corn, which kernel color is dominant?",
+  "back": "Purple aleurone is dominant to clear",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is dominance?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c024",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "How many gametes can a heterozygote Bb produce?",
+  "back": "Two types: B and b",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-c025",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What does ploidy mean?",
+  "back": "The number of sets of chromosomes in a cell",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c001",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is a dihybrid cross?",
+  "back": "A cross that follows two genes (two traits) at once",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Dihybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c002",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is the expected F2 phenotype ratio of a dihybrid cross of two unlinked genes?",
+  "back": "9:3:3:1",
+  "tags": [
+   "o-classical",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Dihybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c003",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What gametes does a BbTt parent make?",
+  "back": "BT, Bt, bT and bt",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Creating a Punnett Square"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c004",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What does FOIL stand for in gamete counting?",
+  "back": "First, Outer, Inner, Last",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Dihybrid Cross"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c005",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "How many boxes does a dihybrid Punnett square have?",
+  "back": "16 (4 x 4)",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Dihybrid Cross: Predicting possible offspring"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c006",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What genes are used in the Fast Plants dihybrid cross?",
+  "back": "ANL (anthocyanin, purple stem) and ROS (rosette dwarf, stem length)",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Crosses"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c007",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is a sex-linked gene?",
+  "back": "A gene on the X chromosome (with no copy on the Y), so inheritance differs by sex",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linkage"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c008",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What are the sex chromosomes of females and males?",
+  "back": "Females XX, males XY",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c009",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Why are X-linked recessive traits more common in males?",
+  "back": "Males have one X, so one recessive allele is enough to show the trait",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linkage"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c010",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Which trait did Morgan show to be sex-linked recessive in Drosophila?",
+  "back": "White eyes (Xr)",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c011",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What results from XrXr (white-eyed female) x XRY (red-eyed male)?",
+  "back": "All daughters red-eyed and all sons white-eyed",
+  "tags": [
+   "o-classical",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c012",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "In XRXr x XrY, what are the expected F2 eye colors?",
+  "back": "Half of females red and half white; half of males red and half white",
+  "tags": [
+   "o-classical",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c013",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "In a cross description, which sex is listed first?",
+  "back": "The female",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c014",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is complete dominance?",
+  "back": "Only one allele (the dominant one) is expressed in the heterozygote",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Incomplete Dominance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c015",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is incomplete dominance?",
+  "back": "The heterozygote phenotype is intermediate between the parents (red x white snapdragons give pink)",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Incomplete Dominance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c016",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is the F2 ratio for incomplete dominance?",
+  "back": "1:2:1 (red : pink : white)",
+  "tags": [
+   "o-classical",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Incomplete Dominance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c017",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is codominance?",
+  "back": "Both alleles are fully expressed in the heterozygote",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Incomplete Dominance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c018",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What are multiple alleles?",
+  "back": "More than two allele forms of a gene in a population (ABO has A, B and o)",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Multiple Alleles and Codominance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c019",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Which genotypes give blood type A?",
+  "back": "AA or Ao",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Multiple Alleles and Codominance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c020",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Which genotypes give blood type B?",
+  "back": "BB or Bo",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Multiple Alleles and Codominance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c021",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Which genotype gives blood type AB?",
+  "back": "AB (A and B are codominant)",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Multiple Alleles and Codominance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c022",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Which genotype gives blood type O?",
+  "back": "oo (no surface antigen)",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Multiple Alleles and Codominance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c023",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Which Rh allele is dominant?",
+  "back": "Rh positive (+) is dominant; Rh negative needs two negative alleles",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Rh Factor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c024",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "When can Rh incompatibility harm a later pregnancy?",
+  "back": "An Rh-negative mother exposed to Rh+ fetal blood makes antibodies that can cross the placenta in a later pregnancy",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Rh Factor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c025",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What is epistasis?",
+  "back": "One gene interfering with or suppressing the expression of another gene",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Epistasis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c026",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is a pedigree?",
+  "back": "A diagram of family history and relationships that shows how a trait is inherited",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a pedigree?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c027",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is a proband?",
+  "back": "The individual in a family through whom the pedigree is first identified",
+  "tags": [
+   "o-classical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a pedigree?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c028",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Why can an X-linked carrier female show symptoms?",
+  "back": "One X is randomly inactivated in each cell, so some cells may express the variant allele",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Expert Opinion"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-c029",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is the chance a carrier mother passes an X-linked variant to each child?",
+  "back": "50%",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Expert Opinion"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c001",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is a karyotype?",
+  "back": "An organized, stained profile of an individual's chromosomes arranged in homologous pairs",
+  "tags": [
+   "o-chrom",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a karyotype?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c002",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "How many chromosomes are in a normal human somatic cell?",
+  "back": "46: 22 pairs of autosomes plus one pair of sex chromosomes",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Human Chromosomes and Cytogenetics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c003",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "How many chromosomes are in a human gamete?",
+  "back": "23",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Human Chromosomes and Cytogenetics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c004",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What are autosomes?",
+  "back": "The 22 pairs of chromosomes that are not sex chromosomes",
+  "tags": [
+   "o-chrom",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Human Chromosomes and Cytogenetics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c005",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "How is a normal female written?",
+  "back": "46,XX",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Creating a Karyotype"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c006",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "How is a normal male written?",
+  "back": "46,XY",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Creating a Karyotype"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c007",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "At what stage are chromosomes arrested for a karyotype?",
+  "back": "Metaphase of mitosis, when chromosomes are most condensed",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Creating a Karyotype"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c008",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What does colchicine do in karyotype preparation?",
+  "back": "It inhibits mitosis so cells stop in metaphase",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Creating a Karyotype"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c009",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Which stain gives chromosome banding in karyotypes?",
+  "back": "Giemsa stain (G-banding)",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Chromosome Morphology"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c010",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "How are chromosomes arranged in a karyotype?",
+  "back": "By size from largest (1) to smallest (22), with short arms (p) up",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Chromosome Morphology"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c011",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Name the three chromosome types by centromere position.",
+  "back": "Metacentric, submetacentric, acrocentric",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Chromosome Morphology"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c012",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Which arm is p and which is q?",
+  "back": "p is the short arm; q is the long arm",
+  "tags": [
+   "o-chrom",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is the relationship between DNA, genes, and chromosomes?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c013",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "When is amniocentesis done and what is its risk?",
+  "back": "At 14-20 weeks of gestation, with about 1% or less risk of miscarriage",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What types of samples are often obtained for karyotyping?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c014",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "When is chorionic villus sampling (CVS) done?",
+  "back": "At 10-13 weeks, with about 1-2% risk of miscarriage",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What types of samples are often obtained for karyotyping?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c015",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What are numerical chromosomal abnormalities?",
+  "back": "Loss or gain of a whole chromosome",
+  "tags": [
+   "o-chrom",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Chromosomal Abnormalities"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c016",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What are structural chromosomal abnormalities?",
+  "back": "Partial deletions, duplications, inversions or translocations",
+  "tags": [
+   "o-chrom",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Chromosomal Abnormalities"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c017",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What chromosome change causes Down syndrome?",
+  "back": "Trisomy 21 (47,XX,+21 or 47,XY,+21)",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Autosomal Trisomies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c018",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What chromosome change causes Edwards syndrome?",
+  "back": "Trisomy 18",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Autosomal Trisomies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c019",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What chromosome change causes Patau syndrome?",
+  "back": "Trisomy 13",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Autosomal Trisomies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c020",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What karyotype is Klinefelter syndrome?",
+  "back": "47,XXY (a male with an extra X)",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex Chromosome Trisomies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c021",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What karyotype is Turner syndrome?",
+  "back": "45,X (monosomy X in a female)",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monosomies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c022",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Why can sex chromosome trisomies survive?",
+  "back": "The Y carries few genes and extra X chromosomes are inactivated",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex Chromosome Trisomies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c023",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Which chromosome change causes cri-du-chat syndrome?",
+  "back": "Deletion of part of the short arm of chromosome 5 (5p)",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Partial Deletions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c024",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What is a translocation?",
+  "back": "Parts of two non-homologous chromosomes are exchanged or joined",
+  "tags": [
+   "o-chrom",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translocations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c025",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What is a balanced translocation carrier?",
+  "back": "A person with no net loss of genetic material who is normal but can pass the translocation on",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translocations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c026",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Which translocation causes some Down syndrome?",
+  "back": "Chromosome 21 attached to chromosome 14 (14/21)",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translocations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c027",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "Which translocation is linked to chronic myelogenous leukemia?",
+  "back": "9/22 translocation",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Examples of Findings Commonly Identified by Karyotyping"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c028",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What are linked genes?",
+  "back": "Genes on the same chromosome that tend to be inherited together",
+  "tags": [
+   "o-chrom",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Linked Genes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c029",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "How does distance affect linkage?",
+  "back": "The farther apart two genes are, the more often crossing over separates them",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Linkage and Crossing-Over"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c030",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "How is map distance calculated?",
+  "back": "Percent recombinant (crossover) offspring = map units",
+  "tags": [
+   "o-chrom",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Three-Point Linkage with Drosophila"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c031",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "How do double crossovers identify the middle gene?",
+  "back": "The gene that switches position relative to the flanking genes in double crossovers is in the middle",
+  "tags": [
+   "o-chrom",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Three-Point Linkage with Drosophila"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c032",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "In Sordaria, how is gene-to-centromere distance found?",
+  "back": "Percent of MII asci divided by 2 (56% MII asci = 28 map units)",
+  "tags": [
+   "o-chrom",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "GENETIC RECOMBINATION IN SORDARIA"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-c033",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What does a pericentric inversion mean?",
+  "back": "The inverted segment includes the centromere",
+  "tags": [
+   "o-chrom",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-chrom",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "CHROMOSOMAL ABERRATIONS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c001",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the mean?",
+  "back": "The sum of all data values divided by the number of values",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c002",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the median?",
+  "back": "The middle value of ordered data (average of the two middle values if the count is even)",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c003",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the mode?",
+  "back": "The value that occurs most often in a data set",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c004",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the range?",
+  "back": "The largest value minus the smallest value",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c005",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What does standard deviation measure?",
+  "back": "How spread out the data values are around the mean",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c006",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the formula for standard deviation?",
+  "back": "s = square root of [sum of (x - mean)^2 divided by (n - 1)]",
+  "tags": [
+   "o-exp",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Formulas"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c007",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the standard error of the mean (SEM)?",
+  "back": "The standard deviation divided by the square root of n; shows how well the sample mean represents the population mean",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Calculating the Standard Error of the Mean in a sample data set"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c008",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the formula for SEM?",
+  "back": "SEM = s / square root of n",
+  "tags": [
+   "o-exp",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Calculating the Standard Error of the Mean in a sample data set"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c009",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is a 95% confidence interval (approximately)?",
+  "back": "The sample mean plus or minus 2 standard errors",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Calculating the Standard Error of the Mean in a sample data set"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c010",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Radish heights have a sum of 74 for 10 plants. What is the mean?",
+  "back": "7.4 cm",
+  "tags": [
+   "o-exp",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c011",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What does the t-test compare?",
+  "back": "Whether two sample means differ significantly",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c012",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is probability?",
+  "back": "The chance that a given event will occur",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c013",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the chi-square test used for?",
+  "back": "To judge whether observed categorical data fit the ratios expected from a hypothesis such as a pattern of inheritance",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c014",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the chi-square formula?",
+  "back": "Chi-square = sum of (observed - expected)^2 / expected",
+  "tags": [
+   "o-exp",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c015",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the null hypothesis in chi-square?",
+  "back": "Any difference between observed and expected data is due to chance",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c016",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "How are degrees of freedom found for chi-square?",
+  "back": "Number of categories (phenotypes) minus 1",
+  "tags": [
+   "o-exp",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c017",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What p value is the usual cutoff for significance?",
+  "back": "0.05 (5%)",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c018",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What does p greater than 0.05 mean?",
+  "back": "The difference could be due to chance, so the expected ratio is supported (null not rejected)",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c019",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What does p less than 0.05 mean?",
+  "back": "The difference is significant; reject the null hypothesis",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c020",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What kind of data can chi-square test?",
+  "back": "Categorical counts, not continuous measurements like height",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c021",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Should chi-square use ratios or real counts?",
+  "back": "Real counts, not ratios or percentages",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c022",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What chi-square results from 290 white and 110 pink observed with 300 and 100 expected?",
+  "back": "1.33 (not significant)",
+  "tags": [
+   "o-exp",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c023",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What chi-square results from 280 white and 120 pink with 300 and 100 expected?",
+  "back": "5.33 (p between 0.01 and 0.05, significant)",
+  "tags": [
+   "o-exp",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c024",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "How many degrees of freedom does a dihybrid cross with four phenotypes have?",
+  "back": "3",
+  "tags": [
+   "o-exp",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c025",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What critical chi-square at 1 df corresponds to p = 0.05?",
+  "back": "3.841",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-c026",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "How are expected values found for two generations of data?",
+  "back": "Treat the generations as one population and multiply each total by the combined ratio",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Using Chi-Square to Analyze the Data Typical of this Experiment"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c001",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Why is Drosophila a good model organism?",
+  "back": "It is small, cheap, has a short generation time (about 2 weeks), only 4 chromosomes, and is easy to anesthetize",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c002",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Who used Drosophila to support the chromosome theory of inheritance?",
+  "back": "Thomas Hunt Morgan",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c003",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What are the four stages of the Drosophila life cycle?",
+  "back": "Egg, larva, pupa, adult",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Life Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c004",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How long is the Drosophila life cycle at 21 C?",
+  "back": "About 2 weeks (8 days egg/larva and 6 days pupa)",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Life Cycle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c005",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "At what temperature should Drosophila cultures be kept?",
+  "back": "About 21 C (20-25 C)",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Initial Care of Cultures"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c006",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Why use virgin females in a cross?",
+  "back": "To be sure which male fathered the offspring",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Virgin Flies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c007",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What does wild type mean?",
+  "back": "The normal phenotype or allele found in natural populations, shown with +",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Notation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c008",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What does the vg allele cause in Drosophila?",
+  "back": "Vestigial (greatly reduced) wings when homozygous",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Notation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c009",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "When should parent flies be removed from a cross vial?",
+  "back": "7-10 days after setting up the cross, to avoid mixing generations",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mating and Counting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c010",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How long should F2 flies be counted?",
+  "back": "Every other day for about 10 days",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mating and Counting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c011",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is FlyNap used for?",
+  "back": "Anesthetizing flies so they can be sorted and scored",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "FlyNap"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c012",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "How many chromosomes does Drosophila have?",
+  "back": "Four chromosomes (haploid set)",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c013",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is the life cycle length of Wisconsin Fast Plants?",
+  "back": "About 35-40 days",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Variation, Selection, and Evolution with Wisconsin Fast Plants"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c014",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which species are Wisconsin Fast Plants?",
+  "back": "Rapid-cycling Brassica rapa",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Wisconsin Fast Plants"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c015",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How is pollen transferred in Fast Plants, and why?",
+  "back": "Bees carry pollen; the plants are self-incompatible, so cross-pollination is needed",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Pollination:"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c016",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is double fertilization in plants?",
+  "back": "One sperm fuses with the egg (zygote 2n) and the other with two polar nuclei (endosperm 3n)",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Pollination:"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c017",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What are the genes in the Fast Plants dihybrid kit?",
+  "back": "ANL (purple stem) and ROS (rosette dwarf, linked to gibberellic acid)",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Stem Length"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c018",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How many pairs of chromosomes does corn have?",
+  "back": "10",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Corn"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c019",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Which aleurone color allele is dominant in corn?",
+  "back": "Purple (R is dominant; rr gives colorless)",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetics of Corn"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c020",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What does the su/su genotype do in corn?",
+  "back": "Produces sweet (sugary) wrinkled kernels",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetics of Corn"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c021",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What did Barbara McClintock discover in corn?",
+  "back": "Transposable elements (\"jumping genes\") that move on chromosomes",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transposable Elements"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c022",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which organism is common bread yeast?",
+  "back": "Saccharomyces cerevisiae",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Yeast Life Cycle and Cell Communication"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c023",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What cell types do yeast have in mating?",
+  "back": "a and alpha types, each secreting a pheromone (a-factor or alpha-factor)",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Yeast Life Cycle and Cell Communication"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c024",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is a shmoo?",
+  "back": "The pear-like shape yeast cells take when responding to a mating pheromone",
+  "tags": [
+   "o-exp",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Observing Shmoo Formation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c025",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Why is yeast a good model for human DNA repair studies?",
+  "back": "It is a single-celled, easy-to-culture eukaryote with DNA organized and repaired like mammalian DNA",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Yeast as a Model Organism"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c026",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is Sordaria used to study?",
+  "back": "Segregation and crossing over using the order of ascospores in asci",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "GENETIC RECOMBINATION IN SORDARIA"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c027",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Why is the zebra fish useful for development studies?",
+  "back": "Its embryos are transparent and develop quickly outside the mother",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetics of the Casper Fish Kit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c028",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How long do zebra fish embryos take to hatch?",
+  "back": "About 3-5 days (the guide lists hatching during the third day, 48-72 hours)",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Breeding"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c029",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is the Casper fish?",
+  "back": "A cross of two zebra fish mutants (nacre and roy) that stays transparent as an adult, useful for tumor studies",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Casper Fish"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c030",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Which E. coli antibiotic-resistance enzyme destroys ampicillin?",
+  "back": "Beta-lactamase",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Lab"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c031",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How does ampicillin act on bacteria?",
+  "back": "It blocks formation of the bacterial cell wall",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Lab"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-c032",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "Does ampicillin kill bacteria?",
+  "back": "It prevents non-resistant bacteria from replicating rather than directly killing them",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Lab"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c001",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is the central dogma?",
+  "back": "Information flows from DNA to RNA to protein (transcription then translation)",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is the central dogma?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c002",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is transcription?",
+  "back": "Making an RNA copy of a gene from the DNA template, in the nucleus in eukaryotes",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcription"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c003",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is translation?",
+  "back": "Using mRNA at the ribosome to build a polypeptide",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c004",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Name three differences between RNA and DNA.",
+  "back": "RNA has ribose, uses uracil instead of thymine, and is single-stranded",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcription"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c005",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is a promoter?",
+  "back": "A DNA sequence at the front of a gene where RNA polymerase binds to start transcription",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Background"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c006",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "In what direction is RNA built?",
+  "back": "5' to 3', reading the template strand 3' to 5'",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcription"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c007",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What are transcription factors?",
+  "back": "Proteins that help recruit RNA polymerase to the promoter",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcription"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c008",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What processing does eukaryotic mRNA undergo?",
+  "back": "A 5' cap, a 3' poly-A tail, removal of introns and joining of exons",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcript Processing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c009",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What are introns and exons?",
+  "back": "Introns are noncoding regions removed from RNA; exons are coding regions that are joined",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcript Processing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c010",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "How do prokaryotes differ in transcription and translation timing?",
+  "back": "Translation starts on the transcript as it is made (no nucleus)",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcript Processing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c011",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is a codon?",
+  "back": "Three mRNA bases that code for one amino acid",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c012",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is the start codon?",
+  "back": "AUG (methionine)",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Steps of Translation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c013",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What are the three stop codons?",
+  "back": "UAA, UAG and UGA",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c014",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is an anticodon?",
+  "back": "The three tRNA bases complementary to an mRNA codon",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c015",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What are the three ribosome sites?",
+  "back": "A (aminoacyl), P (peptidyl) and E (exit) sites",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Ribosomes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c016",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What ends translation?",
+  "back": "A stop codon in the A site; a release factor frees the polypeptide",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Steps of Translation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c017",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "How many amino acids are there, and how many codons?",
+  "back": "20 amino acids, 64 codons (so the code is redundant)",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Using the Codon Chart to Identify Amino Acids"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c018",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "Which bases are used with a codon chart?",
+  "back": "mRNA bases (not DNA)",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "How to Use the Codon Chart"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c019",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What are the coding (sense) and template (antisense) strands?",
+  "back": "The coding strand matches the mRNA sequence; the template strand is read by RNA polymerase",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is the central dogma?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c020",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is a mutation?",
+  "back": "Any change in the nucleotide sequence of the genome",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c021",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is a silent (synonymous) mutation?",
+  "back": "A base change that still codes for the same amino acid",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c022",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is a missense mutation?",
+  "back": "A base change that changes one amino acid",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c023",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is a nonsense mutation?",
+  "back": "A base change that creates a premature stop codon",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c024",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is a frameshift mutation?",
+  "back": "An insertion or deletion not in multiples of three, shifting the reading frame",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c025",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What happens if three bases are deleted?",
+  "back": "The reading frame is kept; one amino acid is lost",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c026",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is a point mutation?",
+  "back": "A change of a single nucleotide base",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c027",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is a gene duplication?",
+  "back": "A section of DNA coding for a protein is copied twice, allowing one copy to change",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Activity 1 Background"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c028",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is an operon?",
+  "back": "A group of genes regulated as a single transcriptional unit",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction to Gene Regulation: The Lac Operon BioKit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c029",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "Which genes make up the lac operon?",
+  "back": "lacZ, lacY and lacA with a promoter and operator",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction to Gene Regulation: The Lac Operon BioKit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c030",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What does beta-galactosidase (lacZ) do?",
+  "back": "Breaks lactose into glucose and galactose",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction to Gene Regulation: The Lac Operon BioKit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c031",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What does the lac repressor do without lactose?",
+  "back": "It binds the operator and blocks transcription",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction to Gene Regulation: The Lac Operon BioKit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c032",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "How does lactose turn on the lac operon?",
+  "back": "Allolactose binds the repressor, which then cannot bind the operator",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction to Gene Regulation: The Lac Operon BioKit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c033",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What role does CAP-cAMP play at the lac promoter?",
+  "back": "It helps RNA polymerase bind when glucose is low",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction to Gene Regulation: The Lac Operon BioKit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c034",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is epigenetics?",
+  "back": "Changes in gene expression not caused by changes in the DNA sequence",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "INTRODUCTION"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c035",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "Name three epigenetic mechanisms.",
+  "back": "DNA methylation, histone modification and regulatory RNAs",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "INTRODUCTION"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-c036",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What does methylation of a promoter usually do?",
+  "back": "Prevents transcription factor binding and silences the gene",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "INTRODUCTION"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c001",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What are restriction enzymes?",
+  "back": "Proteins made by bacteria that cut foreign DNA at specific recognition sequences",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c002",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What is a restriction site?",
+  "back": "The specific DNA sequence a restriction enzyme recognizes and cuts",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c003",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is the EcoRI recognition sequence?",
+  "back": "5'-GAATTC-3' (a palindrome)",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c004",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is a DNA palindrome?",
+  "back": "A sequence that reads the same 5' to 3' on both strands (GAATTC / CTTAAG)",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c005",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How did EcoRI get its name?",
+  "back": "From Escherichia coli strain RY13 and being the first enzyme (I) found there",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c006",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What are sticky ends?",
+  "back": "Single-stranded overhangs left by a staggered cut, which can pair with complementary ends",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c007",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is a blunt end?",
+  "back": "A straight cut across both strands with no overhang",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c008",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "Name three restriction enzymes used on lambda DNA.",
+  "back": "BamHI, EcoRI and HindIII",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c009",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How large is the lambda phage genome?",
+  "back": "About 48,502 base pairs",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Lambda DNA"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c010",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What is gel electrophoresis?",
+  "back": "A technique that separates charged molecules such as DNA by size in a gel",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c011",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What gel is commonly used for DNA?",
+  "back": "Agarose, a polysaccharide gel",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c012",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Which DNA fragments move fastest in a gel?",
+  "back": "Shorter fragments",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c013",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "Why must the voltage not be too high?",
+  "back": "The gel can overheat and melt, and band separation worsens",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c014",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is the role of the electrophoresis buffer?",
+  "back": "It conducts current and keeps the right pH and temperature",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c015",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is the negative control in a restriction digest?",
+  "back": "DNA incubated without enzyme",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c016",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What is PCR used for?",
+  "back": "To make many copies of a defined DNA segment",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The polymerase chain reaction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c017",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What do the two PCR primers do?",
+  "back": "They are short single-stranded DNAs complementary to the ends of the target segment",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The polymerase chain reaction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c018",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What are the three steps in each PCR cycle?",
+  "back": "Denaturation, annealing (hybridization of primers), extension (DNA synthesis)",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The polymerase chain reaction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c019",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "Where does DNA polymerase add nucleotides in PCR?",
+  "back": "To the 3' end of each primer",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The polymerase chain reaction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c020",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How many copies after about 30 PCR cycles?",
+  "back": "More than a billion copies of the target region",
+  "tags": [
+   "o-mol",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The polymerase chain reaction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c021",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What are short tandem repeats (STRs)?",
+  "back": "Short DNA sequences repeated end to end, whose repeat number varies between individuals",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "PCR and DNA fingerprinting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c022",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How does PCR give a DNA fingerprint?",
+  "back": "Primers flank a repeat region; fragment size depends on the number of repeats",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "PCR and DNA fingerprinting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c023",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "Why must several loci be analyzed for identification?",
+  "back": "One locus might match by chance; multiple loci make a match reliable",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Notes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c024",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What is Sanger sequencing?",
+  "back": "Copying a template with primer, polymerase and a few fluorescent dideoxynucleotides that stop chains",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is DNA sequencing?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c025",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What was the Human Genome Project?",
+  "back": "A 1990-2003 effort to sequence the roughly 3 billion base pairs of human DNA",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is the Human Genome Project?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c026",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is bioinformatics?",
+  "back": "A field combining biology and computer science to analyze biological data",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is bioinformatics?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c027",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is BLAST?",
+  "back": "A tool at NCBI that compares a sequence with stored sequences to find matches",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a biological database?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c028",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What is bacterial transformation?",
+  "back": "Uptake of free DNA from the environment by a bacterial cell",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Natural Transformation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c029",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What did Griffith discover in 1928?",
+  "back": "Heat-killed smooth S. pneumoniae passed a virulence trait to living rough cells (transformation)",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Discovery of Transformation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c030",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What are competent cells?",
+  "back": "Cells in a receptive state able to take up DNA",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Artificial Transformation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c031",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How are cells made competent in the lab?",
+  "back": "By changing ionic strength and heating them in the presence of positive ions, usually calcium",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Artificial Transformation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c032",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "About what fraction of bacteria take up the plasmid?",
+  "back": "Roughly 1 in 1000",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Selecting for Transformed Bacteria"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c033",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How are transformed bacteria selected?",
+  "back": "By growing them on antibiotic plates; only those with the resistance-gene plasmid survive",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Selecting for Transformed Bacteria"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c034",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is recombinant DNA?",
+  "back": "DNA made by joining genetic material from different sources",
+  "tags": [
+   "o-mol",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes and Gel Electrophoresis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c035",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "Which gene was inserted into bacteria in 1978?",
+  "back": "The human insulin gene",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacterial Transformations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-c036",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How is plant DNA collected in the HOSA extraction skill?",
+  "back": "Mash the DNA source in a bag with buffer, filter through cheesecloth, then add chilled 95% ethanol",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: DNA Extraction"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u10-c037",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How much chilled 95% ethanol is added in the HOSA DNA extraction?",
+  "back": "5 ml, added to 2 ml of filtered extract",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: DNA Extraction"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u10-c038",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How is DNA collected from the ethanol layer?",
+  "back": "Wind (spool) it on a wooden stick or transfer pipette",
+  "tags": [
+   "o-mol",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mol",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: DNA Extraction"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u11-c001",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is a gene pool?",
+  "back": "The total collection of genes (alleles) in a population",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c002",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is allele frequency?",
+  "back": "The relative proportion of an allele in the gene pool",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c003",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is the Hardy-Weinberg allele equation?",
+  "back": "p + q = 1",
+  "tags": [
+   "o-pop",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c004",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is the Hardy-Weinberg genotype equation?",
+  "back": "p^2 + 2pq + q^2 = 1",
+  "tags": [
+   "o-pop",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c005",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What does p^2 represent?",
+  "back": "Frequency of the homozygous dominant genotype",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c006",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What does 2pq represent?",
+  "back": "Frequency of heterozygotes",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c007",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What does q^2 represent?",
+  "back": "Frequency of the homozygous recessive genotype",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c008",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "How do you start a Hardy-Weinberg problem when only phenotypes are known?",
+  "back": "Find q^2 from the recessive phenotype, take its square root for q, then p = 1 - q",
+  "tags": [
+   "o-pop",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Population Genetics and Evolution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c009",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "If 25% of flowers are white (pp), what is q?",
+  "back": "0.5",
+  "tags": [
+   "o-pop",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c010",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "In 6000 people, 1320 are Rh-negative. What is q^2?",
+  "back": "0.22 (so q is about 0.47 and p about 0.53)",
+  "tags": [
+   "o-pop",
+   "calc"
+  ],
+  "type": "calc",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Results of Testing for Human Rh Blood Type"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c011",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "State the five Hardy-Weinberg conditions.",
+  "back": "Very large population, random mating, no mutation, no gene flow, no selection",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Principle and Natural Selection"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c012",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What does a population in Hardy-Weinberg equilibrium show?",
+  "back": "Allele and genotype frequencies stay constant (no evolution)",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Population Genetics and Evolution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c013",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is genetic drift?",
+  "back": "Chance change in allele frequencies due to finite population size",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Drift"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c014",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is the bottleneck effect?",
+  "back": "A sharp drop in population size changes allele frequencies by chance",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Drift"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c015",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is the founder effect?",
+  "back": "An isolated small subpopulation has allele frequencies that differ from the source population",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Drift"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c016",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is gene flow?",
+  "back": "Allele frequencies change as individuals immigrate or emigrate",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gene Flow"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c017",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is natural selection?",
+  "back": "Differential reproductive success of phenotypes because of their interaction with the environment",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Evolution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c018",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is artificial selection?",
+  "back": "Human choice of organisms with desired traits for breeding",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Artificial Selection Using Plant Populations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c019",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is directional selection?",
+  "back": "An extreme phenotype is favored (peppered moth darkening)",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Artificial Selection Using Plant Populations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c020",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is stabilizing selection?",
+  "back": "Intermediate phenotypes are favored (human birth weight)",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Artificial Selection Using Plant Populations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c021",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is disruptive selection?",
+  "back": "Extreme phenotypes are favored over intermediates (African swallowtail mimicry)",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Artificial Selection Using Plant Populations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c022",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is the sickle cell mutation?",
+  "back": "A point mutation (A to T) that changes glutamic acid to valine in beta hemoglobin",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sickle-Cell Mutation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c023",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What are the sickle cell genotypes AA, AS and SS?",
+  "back": "AA normal, AS carrier, SS sickle cell disease",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sickle-Cell Mutation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c024",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "Why is the sickle allele common in malaria regions?",
+  "back": "Carriers (AS) are partly protected from malaria",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sickle-Cell Mutation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c025",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is lactase persistence?",
+  "back": "A dominant trait letting adults keep producing lactase to digest milk",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Making Lactose-Free Milk"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c026",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "Why did lactase persistence spread?",
+  "back": "Dairying began about 9,000 years ago, giving a selective advantage to those who could digest fresh milk",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Making Lactose-Free Milk"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c027",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What proportion of humans are lactose intolerant as adults?",
+  "back": "About three-fourths",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Making Lactose-Free Milk"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c028",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is mating selection (nonrandom mating)?",
+  "back": "Some genotypes are preferred as mates, changing allele frequencies",
+  "tags": [
+   "o-pop",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mating Selection"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-c029",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "How does antibiotic use drive evolution?",
+  "back": "It selects for resistant bacteria, which survive and multiply",
+  "tags": [
+   "o-pop",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pop",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Evolution of Antibiotic Resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c001",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Why is antibiotic resistance increasing?",
+  "back": "Overuse of antibiotics selects for resistant bacteria that survive and reproduce",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Evolution of Antibiotic Resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c002",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Name three ways bacteria resist antibiotics.",
+  "back": "Modify the target, keep the drug out or pump it out, and destroy it with enzymes such as beta-lactamase",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mechanisms of Antibiotic Resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c003",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "How can bacteria acquire resistance genes?",
+  "back": "By mutation, transformation, conjugation of plasmids, or transduction",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Acquiring Antibiotic Resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c004",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Why are antibiotics added to livestock feed a concern?",
+  "back": "Sustained low use selects for resistant bacteria",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Evolution of Antibiotic Resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c005",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Why do hospitals favor resistant bacteria?",
+  "back": "Constant antibiotic use creates strong selective pressure and resistant bacteria spread between patients",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Evolution of Antibiotic Resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c006",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What are the four main antibiotic mechanisms of action?",
+  "back": "Block cell wall formation (penicillin), protein synthesis (tetracycline), DNA/RNA synthesis (ciprofloxacin), and membrane function (daptomycin)",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Characterizing antibiotics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c007",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What does UV-B radiation do to DNA?",
+  "back": "Causes adjacent thymines to bond together (pyrimidine dimers)",
+  "tags": [
+   "o-apps",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "DNA Damage"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c008",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "How do cells repair thymine dimers?",
+  "back": "Enzymes excise the damaged DNA, fill the gap with new nucleotides, and ligate the strand",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "DNA Repair"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c009",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What can happen if UV damage is extensive or repair enzymes fail?",
+  "back": "The cell may die or become cancerous",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "DNA Repair"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c010",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is a polygenic risk score (PRS)?",
+  "back": "A measure that combines the small effects of many genetic changes to estimate disease risk",
+  "tags": [
+   "o-apps",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a polygenic risk score?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c011",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is a genome-wide association study (GWAS)?",
+  "back": "A study that looks for genetic variants found more often in people with a disease",
+  "tags": [
+   "o-apps",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a genome-wide association study?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c012",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Why is diversity in PRS research important?",
+  "back": "Most GWAS participants have been of European ancestry, so scores may be less accurate for other groups",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What can/should be done to diversify the research into PRS?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c013",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is the NIH All of Us program?",
+  "back": "A research program recruiting diverse participants to learn disease risk factors",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What can/should be done to diversify the research into PRS?"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c014",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What does a genetic counselor do?",
+  "back": "Helps patients and families understand genetic conditions, risks and test results, using family history",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Counselor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c015",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What education does a genetic counselor need?",
+  "back": "A master's degree from an ABGC-accredited 2-year genetic counseling program",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Counselor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c016",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What does a cytogenetic technologist do?",
+  "back": "Cultures, harvests and analyzes chromosomes (karyotypes, FISH, arrays) in a clinical lab",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Laboratory Technologist"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c017",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What degree is preferred for cytogenetic technologists?",
+  "back": "A bachelor of science degree",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Laboratory Technologist"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c018",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is a medical (clinical) laboratory scientist's role?",
+  "back": "Runs clinical tests such as PCR to diagnose and track disease",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Career Connections"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c019",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What are transgenes?",
+  "back": "Genes transferred from another organism into a crop or other organism",
+  "tags": [
+   "o-apps",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c020",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Name two widely used crop transgenes.",
+  "back": "Bt (insect resistance) and glyphosate (herbicide) resistance",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c021",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is the 35S promoter used for in GMO detection?",
+  "back": "PCR for 35S promoter DNA indicates a transgene is present",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c022",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is the purpose of amplifying tubulin in GMO detection?",
+  "back": "It shows the DNA prep is amplifiable (a plant DNA control)",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "NOTES"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c023",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is selective breeding?",
+  "back": "Choosing parents with desired traits over generations (Brassica oleracea gave kale, broccoli, cabbage, kohlrabi)",
+  "tags": [
+   "o-apps",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Variation, Selection, and Evolution with Wisconsin Fast Plants"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c024",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Which bacterium is used to transfer genes into plants?",
+  "back": "Agrobacterium tumefaciens (using a plasmid)",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Historical Perspective"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c025",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What was the Flavr Savr tomato?",
+  "back": "The first genetically modified plant approved by the FDA for human consumption",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Historical Perspective"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c026",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What gene-editing tool was used to raise corn kernel yield?",
+  "back": "CRISPR, editing the ZmCLE7 promoter",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Scientist Profile"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c027",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is DNA fingerprinting (profiling)?",
+  "back": "Comparing variable DNA regions of individuals, as in forensic identification",
+  "tags": [
+   "o-apps",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Use of DNA in Forensics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c028",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Which DNA marker largely replaced RFLP and VNTR in forensics?",
+  "back": "Short tandem repeats (STRs)",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Use of DNA in Forensics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c029",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Who developed DNA fingerprinting?",
+  "back": "Alec Jeffreys, in 1984",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Historical Perspectives"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c030",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is a major concern when analyzing forensic DNA?",
+  "back": "Contamination with extraneous DNA, because PCR amplifies even tiny amounts",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Forensics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c031",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is a DNA barcode?",
+  "back": "A short standardized DNA sequence (about 700 nucleotides) that identifies a species",
+  "tags": [
+   "o-apps",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Using DNA Barcodes to Identify and Classify Living Things"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c032",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Which genes are used as DNA barcodes in animals and plants?",
+  "back": "COI in animals and rbcL in plants",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Using DNA Barcodes to Identify and Classify Living Things"
+  },
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-c033",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Name one use of DNA barcoding.",
+  "back": "Detecting food fraud and mislabeled seafood, or identifying protected species",
+  "tags": [
+   "o-apps",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-apps",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Using DNA Barcodes to Identify and Classify Living Things"
+  },
+  "support": "source"
+ }
+]

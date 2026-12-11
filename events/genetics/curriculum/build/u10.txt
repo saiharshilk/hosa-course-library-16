@@ -1,0 +1,58 @@
+# Unit 10: molecular tools. Objective o-mol
+C|1|term|o-mol|What are restriction enzymes?|Proteins made by bacteria that cut foreign DNA at specific recognition sequences|GB|Restriction Enzymes
+C|1|term|o-mol|What is a restriction site?|The specific DNA sequence a restriction enzyme recognizes and cuts|GB|Restriction Enzymes
+C|2|fact|o-mol|What is the EcoRI recognition sequence?|5'-GAATTC-3' (a palindrome)|GB|Restriction Enzymes
+C|2|term|o-mol|What is a DNA palindrome?|A sequence that reads the same 5' to 3' on both strands (GAATTC / CTTAAG)|GB|Restriction Enzymes
+C|2|fact|o-mol|How did EcoRI get its name?|From Escherichia coli strain RY13 and being the first enzyme (I) found there|GB|Restriction Enzymes
+C|1|term|o-mol|What are sticky ends?|Single-stranded overhangs left by a staggered cut, which can pair with complementary ends|GB|Restriction Enzymes
+C|2|term|o-mol|What is a blunt end?|A straight cut across both strands with no overhang|GB|Restriction Enzymes
+C|2|fact|o-mol|Name three restriction enzymes used on lambda DNA.|BamHI, EcoRI and HindIII|GB|Gel Electrophoresis
+C|2|fact|o-mol|How large is the lambda phage genome?|About 48,502 base pairs|GB|Lambda DNA
+C|1|term|o-mol|What is gel electrophoresis?|A technique that separates charged molecules such as DNA by size in a gel|GB|Gel Electrophoresis
+C|1|fact|o-mol|What gel is commonly used for DNA?|Agarose, a polysaccharide gel|GB|Gel Electrophoresis
+C|1|fact|o-mol|Which DNA fragments move fastest in a gel?|Shorter fragments|GB|Gel Electrophoresis
+C|2|fact|o-mol|Why must the voltage not be too high?|The gel can overheat and melt, and band separation worsens|GB|Gel Electrophoresis
+C|2|fact|o-mol|What is the role of the electrophoresis buffer?|It conducts current and keeps the right pH and temperature|GB|Gel Electrophoresis
+C|2|fact|o-mol|What is the negative control in a restriction digest?|DNA incubated without enzyme|GB|Gel Electrophoresis
+C|1|term|o-mol|What is PCR used for?|To make many copies of a defined DNA segment|GB|The polymerase chain reaction
+C|1|fact|o-mol|What do the two PCR primers do?|They are short single-stranded DNAs complementary to the ends of the target segment|GB|The polymerase chain reaction
+C|2|fact|o-mol|What are the three steps in each PCR cycle?|Denaturation, annealing (hybridization of primers), extension (DNA synthesis)|GB|The polymerase chain reaction
+C|2|fact|o-mol|Where does DNA polymerase add nucleotides in PCR?|To the 3' end of each primer|GB|The polymerase chain reaction
+C|2|calc|o-mol|How many copies after about 30 PCR cycles?|More than a billion copies of the target region|GB|The polymerase chain reaction
+C|2|term|o-mol|What are short tandem repeats (STRs)?|Short DNA sequences repeated end to end, whose repeat number varies between individuals|GB|PCR and DNA fingerprinting
+C|2|fact|o-mol|How does PCR give a DNA fingerprint?|Primers flank a repeat region; fragment size depends on the number of repeats|GB|PCR and DNA fingerprinting
+C|3|fact|o-mol|Why must several loci be analyzed for identification?|One locus might match by chance; multiple loci make a match reliable|GB|Notes
+C|3|term|o-mol|What is Sanger sequencing?|Copying a template with primer, polymerase and a few fluorescent dideoxynucleotides that stop chains|GB|What is DNA sequencing?
+C|2|term|o-mol|What was the Human Genome Project?|A 1990-2003 effort to sequence the roughly 3 billion base pairs of human DNA|GB|What is the Human Genome Project?
+C|2|term|o-mol|What is bioinformatics?|A field combining biology and computer science to analyze biological data|GB|What is bioinformatics?
+C|2|fact|o-mol|What is BLAST?|A tool at NCBI that compares a sequence with stored sequences to find matches|GB|What is a biological database?
+C|1|term|o-mol|What is bacterial transformation?|Uptake of free DNA from the environment by a bacterial cell|GB|Natural Transformation
+C|2|fact|o-mol|What did Griffith discover in 1928?|Heat-killed smooth S. pneumoniae passed a virulence trait to living rough cells (transformation)|GB|Discovery of Transformation
+C|2|term|o-mol|What are competent cells?|Cells in a receptive state able to take up DNA|GB|Artificial Transformation
+C|2|fact|o-mol|How are cells made competent in the lab?|By changing ionic strength and heating them in the presence of positive ions, usually calcium|GB|Artificial Transformation
+C|2|fact|o-mol|About what fraction of bacteria take up the plasmid?|Roughly 1 in 1000|GB|Selecting for Transformed Bacteria
+C|2|fact|o-mol|How are transformed bacteria selected?|By growing them on antibiotic plates; only those with the resistance-gene plasmid survive|GB|Selecting for Transformed Bacteria
+C|2|term|o-mol|What is recombinant DNA?|DNA made by joining genetic material from different sources|GB|Restriction Enzymes and Gel Electrophoresis
+C|2|fact|o-mol|Which gene was inserted into bacteria in 1978?|The human insulin gene|GB|Bacterial Transformations
+C|2|fact|o-mol|How is plant DNA collected in the HOSA extraction skill?|Mash the DNA source in a bag with buffer, filter through cheesecloth, then add chilled 95% ethanol|GL|Skill I: DNA Extraction
+C|2|fact|o-mol|How much chilled 95% ethanol is added in the HOSA DNA extraction?|5 ml, added to 2 ml of filtered extract|GL|Skill I: DNA Extraction
+C|2|fact|o-mol|How is DNA collected from the ethanol layer?|Wind (spool) it on a wooden stick or transfer pipette|GL|Skill I: DNA Extraction
+Q|1|o-mol|What is the function of a restriction enzyme?|Cut DNA at specific sequences|Join DNA fragments|Copy RNA|Make proteins|Restriction enzymes recognize sites and cut there.|GB|Restriction Enzymes
+Q|1|o-mol|Which sequence is a recognition site of EcoRI?|GAATTC|ATGCAT|UAAUAA|TATATA|EcoRI cuts the palindrome GAATTC.|GB|Restriction Enzymes
+Q|2|o-mol|Why is GAATTC / CTTAAG called a palindrome?|Both strands read the same from 5' to 3'|It contains only one base|It reads the same forward in one strand only|It has no hydrogen bonds|Reading the bottom strand 5' to 3' also gives GAATTC.|GB|Restriction Enzymes
+Q|2|o-mol|Single-stranded overhangs left after a staggered cut are called:|Sticky ends|Blunt ends|Palindromes|Primers|Sticky ends can anneal with complementary ends.|GB|Restriction Enzymes
+Q|1|o-mol|Which fragments travel fastest in an agarose gel?|Shorter fragments|Longer fragments|Circular plasmids only|Single-stranded RNA only|Small fragments move through pores more quickly.|GB|Gel Electrophoresis
+Q|2|o-mol|Why is DNA run to the positive electrode?|It is negatively charged|It is positively charged|It is heavy|It is neutral|DNA phosphate groups give it a negative charge.|GB|Gel Electrophoresis
+Q|2|o-mol|Too high a voltage in gel electrophoresis can cause:|The gel to overheat and melt|Faster, sharper bands|DNA to turn positive|Enzyme cutting|High voltage lowers resolution and can melt the gel.|GB|Gel Electrophoresis
+Q|1|o-mol|What is the main purpose of PCR?|Amplify a specific DNA segment|Separate DNA by size|Cut DNA|Sequence RNA|PCR makes many copies of a region between two primers.|GB|The polymerase chain reaction
+Q|2|o-mol|What is the order of one PCR cycle?|Denaturation, annealing, extension|Extension, denaturation, annealing|Annealing, extension, denaturation|Denaturation, extension, annealing|Strands separate, primers bind, then polymerase extends.|GB|The polymerase chain reaction
+Q|2|o-mol|About how many copies are made after 30 PCR cycles?|More than a billion|About 30|About 1,000|About 60|Each cycle doubles the product.|GB|The polymerase chain reaction
+Q|2|o-mol|A forensic PCR compares the number of repeats at a locus. These repeats are called:|STRs|Introns|Operons|Promoters|Short tandem repeats vary in number between people.|GB|PCR and DNA fingerprinting
+Q|3|o-mol|Why do forensic labs compare many loci?|A single locus may match by chance|PCR works only on many loci|Primers bind only to one site|Gel size is too small|Using several loci makes a false match very unlikely.|GB|Notes
+Q|2|o-mol|Which method uses fluorescent dideoxynucleotides?|Sanger sequencing|Gel electrophoresis|Western blot|Transformation|Chain-terminating dideoxy bases are labeled for reading the sequence.|GB|What is DNA sequencing?
+Q|2|o-mol|The Human Genome Project aimed to determine:|The sequence of about 3 billion base pairs|The proteins of the cell|The age of fossils|The number of chromosomes|It sequenced the human genome and identified genes.|GB|What is the Human Genome Project?
+Q|2|o-mol|Taking up free DNA from the surroundings is called:|Transformation|Conjugation|Transduction|Replication|Transformation involves environmental DNA.|GB|Natural Transformation
+Q|2|o-mol|In Griffith's experiment, mice died after receiving:|Heat-killed S cells plus living R cells|Living R cells only|Heat-killed S cells only|Heat-killed R cells only|The living R cells were transformed into virulent S cells.|GB|Discovery of Transformation
+Q|2|o-mol|Which ion is commonly used to make bacterial cells competent?|Calcium|Sodium only|Iron|Potassium only|Calcium and heat help DNA enter.|GB|Artificial Transformation
+Q|2|o-mol|Only about 1 in 1000 bacteria take up a plasmid. How are they identified?|Growth on antibiotic medium|Gram staining|Gel electrophoresis|Counting under UV|Only plasmid carriers resistant to the antibiotic grow.|GB|Selecting for Transformed Bacteria
+Q|2|o-mol|In the HOSA DNA extraction skill, what is added to precipitate DNA?|Chilled 95% ethanol|Hot water|Cheesecloth|Sodium hydroxide|Cold ethanol makes DNA clump so it can be spooled.|GL|Skill I: DNA Extraction

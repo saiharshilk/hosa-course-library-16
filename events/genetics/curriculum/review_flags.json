@@ -1,0 +1,114 @@
+[
+ {
+  "id": "rf01",
+  "category": "verified",
+  "severity": "info",
+  "status": "info",
+  "issue": "Review by script and grep: every cited heading exists in its source file; key facts spot-checked against the Guidebook text (Hardy-Weinberg Rh example 1320/6000, chi-square examples 1.33/5.33/4.973, Sordaria 56% -> 28, 19.9 map units, EcoRI GAATTC, 48,502 bp lambda, STR/PCR 30 cycles).",
+  "affects": "all units"
+ },
+ {
+  "id": "rf02",
+  "category": "source-inaccuracy",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The Guidebook says there are 64 different tRNA molecules (one per codon). In cells, there are fewer tRNA types than 64 codons because some tRNAs read more than one codon. Cards and questions use the safer fact (64 codons, 20 amino acids, redundant code).",
+  "affects": "u9"
+ },
+ {
+  "id": "rf03",
+  "category": "source-inaccuracy",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The Guidebook says ampicillin does not kill bacteria, only stops non-resistant bacteria from replicating. Ampicillin is generally described as bactericidal (it kills growing cells). The card gen-u8 about this follows the source; check with an instructor before relying on it.",
+  "affects": "u8"
+ },
+ {
+  "id": "rf04",
+  "category": "conflict",
+  "severity": "low",
+  "status": "open",
+  "issue": "Drosophila generation time: the Guidebook says about 12 days in one place and about 2 weeks (8 + 6 days at 21 C) in another. Cards use about 2 weeks.",
+  "affects": "u8"
+ },
+ {
+  "id": "rf05",
+  "category": "conflict",
+  "severity": "low",
+  "status": "open",
+  "issue": "Zebrafish hatching: the Guidebook says embryos hatch in 3-5 days in one place and during the third day (48-72 h) in the development table.",
+  "affects": "u8"
+ },
+ {
+  "id": "rf06",
+  "category": "outdated-wording",
+  "severity": "low",
+  "status": "open",
+  "issue": "Guidebook uses outdated terms (for example 'mental retardation' for Down, Edwards and Patau syndromes). Cards avoid the term. Statistics such as salaries, GM crop percentages and program counts reflect the Guidebook's 2015-2024 sources and may be out of date.",
+  "affects": "u6, u12"
+ },
+ {
+  "id": "rf07",
+  "category": "scope",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Guidelines list Skills I-V (DNA extraction, conjugation/transduction, fly or Fast Plants cross, cross interpretation, chi-square). Only the Skill I and Skill II sheets were read; Skills III-V sheets were not read in detail, and Round Two is not covered by the written test. Skill cards (DNA extraction, chi-square) come from the Guidelines/Guidebook only.",
+  "affects": "u7, u8, u10"
+ },
+ {
+  "id": "rf08",
+  "category": "scope",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The 26-chapter alternative university Genetics textbook was not read or used. Topics beyond the Guidebook (eukaryotic gene regulation, quantitative genetics, immunogenetics, developmental genetics) are not covered and may appear on the real test.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf09",
+  "category": "scope",
+  "severity": "low",
+  "status": "open",
+  "issue": "Guidebook sections on product catalogs, Drosophila husbandry (anesthetics, media) and zebrafish staging were only lightly used because they are unlikely to be tested.",
+  "affects": "u8"
+ },
+ {
+  "id": "rf10",
+  "category": "process",
+  "severity": "medium",
+  "status": "open",
+  "issue": "No general-knowledge cards or questions were added: every item cites a Guidebook or Guidelines heading. Some Guidebook sections were read as truncated text; facts were kept to what the read text states.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf11",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "Counts are 350 cards and 195 questions (at least 15 per unit); mocks use 150 distinct questions with no reuse.",
+  "affects": "counts"
+ },
+ {
+  "id": "rf12",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "Local validator used (repo has no schema/ or validate.py). Blueprint approval was not requested: the user asked for the full build in one pass.",
+  "affects": "process"
+ },
+ {
+  "id": "rf13",
+  "category": "license",
+  "severity": "medium",
+  "status": "open",
+  "issue": "OpenStax intro page (ch01-03) has license 'unknown' in manifest.csv; it was not used for any card, lesson or question. Other sources are listed as 'copyrighted'.",
+  "affects": "CREDITS.md"
+ },
+ {
+  "id": "rf14",
+  "category": "ocr",
+  "severity": "low",
+  "status": "open",
+  "issue": "Converted tables (karyotype findings, chi-square table, three-point cross, Hardy-Weinberg figures) had garbled cells. Numbers used were cross-checked against surrounding text; Rh data (4680/1320/6000) and chi-square examples were recomputed.",
+  "affects": "u6, u7, u11"
+ }
+]

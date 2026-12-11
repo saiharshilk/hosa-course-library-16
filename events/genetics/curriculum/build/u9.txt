@@ -1,0 +1,54 @@
+# Unit 9: DNA to protein, mutations, gene regulation. Objective o-mol
+C|1|term|o-mol|What is the central dogma?|Information flows from DNA to RNA to protein (transcription then translation)|GB|What is the central dogma?
+C|1|term|o-mol|What is transcription?|Making an RNA copy of a gene from the DNA template, in the nucleus in eukaryotes|GB|Transcription
+C|1|term|o-mol|What is translation?|Using mRNA at the ribosome to build a polypeptide|GB|Translation
+C|1|fact|o-mol|Name three differences between RNA and DNA.|RNA has ribose, uses uracil instead of thymine, and is single-stranded|GB|Transcription
+C|1|term|o-mol|What is a promoter?|A DNA sequence at the front of a gene where RNA polymerase binds to start transcription|GB|Background
+C|2|fact|o-mol|In what direction is RNA built?|5' to 3', reading the template strand 3' to 5'|GB|Transcription
+C|2|term|o-mol|What are transcription factors?|Proteins that help recruit RNA polymerase to the promoter|GB|Transcription
+C|2|fact|o-mol|What processing does eukaryotic mRNA undergo?|A 5' cap, a 3' poly-A tail, removal of introns and joining of exons|GB|Transcript Processing
+C|2|term|o-mol|What are introns and exons?|Introns are noncoding regions removed from RNA; exons are coding regions that are joined|GB|Transcript Processing
+C|2|fact|o-mol|How do prokaryotes differ in transcription and translation timing?|Translation starts on the transcript as it is made (no nucleus)|GB|Transcript Processing
+C|1|term|o-mol|What is a codon?|Three mRNA bases that code for one amino acid|GB|Translation
+C|1|fact|o-mol|What is the start codon?|AUG (methionine)|GB|Steps of Translation
+C|1|fact|o-mol|What are the three stop codons?|UAA, UAG and UGA|GB|Translation
+C|1|term|o-mol|What is an anticodon?|The three tRNA bases complementary to an mRNA codon|GB|Translation
+C|2|fact|o-mol|What are the three ribosome sites?|A (aminoacyl), P (peptidyl) and E (exit) sites|GB|Ribosomes
+C|2|fact|o-mol|What ends translation?|A stop codon in the A site; a release factor frees the polypeptide|GB|Steps of Translation
+C|2|fact|o-mol|How many amino acids are there, and how many codons?|20 amino acids, 64 codons (so the code is redundant)|GB|Using the Codon Chart to Identify Amino Acids
+C|2|fact|o-mol|Which bases are used with a codon chart?|mRNA bases (not DNA)|GB|How to Use the Codon Chart
+C|2|term|o-mol|What are the coding (sense) and template (antisense) strands?|The coding strand matches the mRNA sequence; the template strand is read by RNA polymerase|GB|What is the central dogma?
+C|1|term|o-mol|What is a mutation?|Any change in the nucleotide sequence of the genome|GB|Mutations
+C|2|term|o-mol|What is a silent (synonymous) mutation?|A base change that still codes for the same amino acid|GB|Mutations
+C|2|term|o-mol|What is a missense mutation?|A base change that changes one amino acid|GB|Mutations
+C|2|term|o-mol|What is a nonsense mutation?|A base change that creates a premature stop codon|GB|Mutations
+C|2|term|o-mol|What is a frameshift mutation?|An insertion or deletion not in multiples of three, shifting the reading frame|GB|Mutations
+C|2|fact|o-mol|What happens if three bases are deleted?|The reading frame is kept; one amino acid is lost|GB|Mutations
+C|2|term|o-mol|What is a point mutation?|A change of a single nucleotide base|GB|Mutations
+C|2|term|o-mol|What is a gene duplication?|A section of DNA coding for a protein is copied twice, allowing one copy to change|GB|Activity 1 Background
+C|2|term|o-mol|What is an operon?|A group of genes regulated as a single transcriptional unit|GB|Introduction to Gene Regulation: The Lac Operon BioKit
+C|2|fact|o-mol|Which genes make up the lac operon?|lacZ, lacY and lacA with a promoter and operator|GB|Introduction to Gene Regulation: The Lac Operon BioKit
+C|2|fact|o-mol|What does beta-galactosidase (lacZ) do?|Breaks lactose into glucose and galactose|GB|Introduction to Gene Regulation: The Lac Operon BioKit
+C|2|fact|o-mol|What does the lac repressor do without lactose?|It binds the operator and blocks transcription|GB|Introduction to Gene Regulation: The Lac Operon BioKit
+C|2|fact|o-mol|How does lactose turn on the lac operon?|Allolactose binds the repressor, which then cannot bind the operator|GB|Introduction to Gene Regulation: The Lac Operon BioKit
+C|3|fact|o-mol|What role does CAP-cAMP play at the lac promoter?|It helps RNA polymerase bind when glucose is low|GB|Introduction to Gene Regulation: The Lac Operon BioKit
+C|2|term|o-mol|What is epigenetics?|Changes in gene expression not caused by changes in the DNA sequence|GB|INTRODUCTION
+C|2|fact|o-mol|Name three epigenetic mechanisms.|DNA methylation, histone modification and regulatory RNAs|GB|INTRODUCTION
+C|2|fact|o-mol|What does methylation of a promoter usually do?|Prevents transcription factor binding and silences the gene|GB|INTRODUCTION
+Q|1|o-mol|What is the correct flow of information in the central dogma?|DNA to RNA to protein|Protein to RNA to DNA|RNA to DNA to protein|DNA to protein to RNA|Genes are transcribed to mRNA, then translated into protein.|GB|What is the central dogma?
+Q|1|o-mol|Which base replaces thymine in RNA?|Uracil|Cytosine|Adenine|Guanine|RNA uses uracil in place of thymine.|GB|Transcription
+Q|1|o-mol|Where does eukaryotic transcription take place?|Nucleus|Ribosome|Golgi|Cell wall|RNA is made in the nucleus and then exported.|GB|Transcription
+Q|2|o-mol|Which enzyme builds RNA from a DNA template?|RNA polymerase|DNA ligase|Restriction enzyme|Helicase|RNA polymerase reads the template strand and makes RNA.|GB|Transcription
+Q|2|o-mol|In which direction does RNA polymerase read the template?|3' to 5'|5' to 3'|Both directions at once|Randomly|It reads 3' to 5' and builds RNA 5' to 3'.|GB|Transcription
+Q|2|o-mol|Which is added to eukaryotic mRNA during processing?|A 5' cap and 3' poly-A tail|A second promoter|Extra introns|Ribosomal proteins|Capping and a poly-A tail protect and prepare mRNA.|GB|Transcript Processing
+Q|1|o-mol|What does the start codon AUG code for?|Methionine|Valine|Glutamine|Serine|AUG initiates translation and codes for methionine.|GB|Steps of Translation
+Q|2|o-mol|Which codon is a stop codon?|UAA|AUG|GGG|CUC|UAA, UAG and UGA stop translation.|GB|Translation
+Q|2|o-mol|The anticodon is found on:|tRNA|mRNA|DNA|rRNA|tRNA's anticodon pairs with the mRNA codon.|GB|Translation
+Q|2|o-mol|The template strand reads 3'-GAG TTC-5'. What is the mRNA?|5'-CUC AAG-3'|5'-GAG TTC-3'|3'-CUC AAG-5'|5'-GUC AAG-3'|RNA is complementary and antiparallel, with U for T.|GB|Translation
+Q|2|o-mol|A base substitution changes CAA (Gln) to UAA. This is a:|Nonsense mutation|Silent mutation|Missense mutation|Frameshift mutation|A new stop codon makes it nonsense.|GB|Mutations
+Q|2|o-mol|A change in the third base of a codon still codes for the same amino acid. This is a:|Silent mutation|Missense mutation|Nonsense mutation|Frameshift|Because the code is redundant, the protein is unchanged.|GB|Mutations
+Q|2|o-mol|One extra base is inserted in a gene. Which mutation results?|Frameshift|Silent|Missense|Transcription|Inserting a base that is not a multiple of three shifts the reading frame.|GB|Mutations
+Q|1|o-mol|On the HOSA sample question, a base is added to a DNA strand. Which type of mutation is that?|Frameshift - addition|Substitution|Translocation|Frameshift - deletion|Adding a single base shifts the frame.|GL|Written Test Plan
+Q|3|o-mol|In the lac operon without lactose, transcription is blocked because:|The repressor binds the operator|CAP binds the promoter|Allolactose binds the operator|RNA polymerase is absent|The repressor blocks RNA polymerase.|GB|Introduction to Gene Regulation: The Lac Operon BioKit
+Q|3|o-mol|E. coli grows on lactose and no glucose. What happens to the lac operon?|It is strongly expressed|It is blocked|It is deleted|It makes glucose|Allolactose releases the repressor and CAP-cAMP helps polymerase bind.|GB|Introduction to Gene Regulation: The Lac Operon BioKit
+Q|2|o-mol|Adding methyl groups to cytosines in a promoter usually:|Silences the gene|Activates the gene|Deletes the gene|Changes the amino acid|DNA methylation is an epigenetic mark that blocks transcription.|GB|INTRODUCTION

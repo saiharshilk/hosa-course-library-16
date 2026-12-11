@@ -1,0 +1,4097 @@
+[
+ {
+  "id": "gen-u1-q001",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "During which phase of the cell cycle is DNA replicated?",
+  "choices": [
+   "S phase",
+   "M phase",
+   "G1 phase",
+   "G2 phase"
+  ],
+  "correct_index": 0,
+  "explanation": "DNA synthesis happens in S. This matches the HOSA sample question.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Cell Cycle"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q002",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Mitosis produces which kind of cells?",
+  "choices": [
+   "Two different gametes",
+   "Two genetically identical cells",
+   "Four haploid cells",
+   "Four identical spores"
+  ],
+  "correct_index": 1,
+  "explanation": "Mitosis divides the nucleus once to give two identical daughter cells.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q003",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which phases make up interphase?",
+  "choices": [
+   "G1, S and M",
+   "S, G2 and telophase",
+   "G1, S and G2",
+   "Prophase and anaphase"
+  ],
+  "correct_index": 2,
+  "explanation": "Interphase is the growth and DNA-copying period between divisions.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Cell Cycle"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q004",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "In which stage of mitosis do sister chromatids separate?",
+  "choices": [
+   "Telophase",
+   "Metaphase",
+   "Prophase",
+   "Anaphase"
+  ],
+  "correct_index": 3,
+  "explanation": "Chromatids split at the centromere and move to the poles in anaphase.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "MITOSIS"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q005",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "In which stage of mitosis do chromosomes line up at the center?",
+  "choices": [
+   "Metaphase",
+   "Prophase",
+   "Anaphase",
+   "Telophase"
+  ],
+  "correct_index": 0,
+  "explanation": "Chromosomes align on the metaphase plate before separating.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "MITOSIS"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q006",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is a centromere?",
+  "choices": [
+   "A paired structure that makes spindle fibers",
+   "The region joining sister chromatids",
+   "The end cap of a chromosome",
+   "A gene for cell division"
+  ],
+  "correct_index": 1,
+  "explanation": "Centrioles organize the spindle; the centromere joins chromatids.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q007",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which cells lack centrioles?",
+  "choices": [
+   "Animal cells",
+   "Human cells",
+   "Plant and fungal cells",
+   "Fruit fly cells"
+  ],
+  "correct_index": 2,
+  "explanation": "The guidebook notes centrioles occur in animal cells but not plant or fungal cells.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q008",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What do cyclin-dependent kinases do?",
+  "choices": [
+   "Copy the DNA during S phase of the cycle",
+   "Cut chromosomes apart at the centromere",
+   "Carry amino acids to the ribosomes",
+   "Add phosphates to proteins that drive the cycle"
+  ],
+  "correct_index": 3,
+  "explanation": "CDKs transfer phosphate groups from ATP to target proteins, changing their function.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cyclins and Cyclin-Dependent Kinases"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q009",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What happens to a CDK in the absence of cyclin?",
+  "choices": [
+   "It stays inactive",
+   "It is copied twice",
+   "It moves to the nucleus",
+   "It becomes permanently active"
+  ],
+  "correct_index": 0,
+  "explanation": "Cyclin binding is required to activate the kinase.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cyclins and Cyclin-Dependent Kinases"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q010",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which checkpoint prevents mitosis if DNA is damaged?",
+  "choices": [
+   "Cytokinesis checkpoint",
+   "G2/M checkpoint",
+   "G1/S checkpoint",
+   "Anaphase checkpoint"
+  ],
+  "correct_index": 1,
+  "explanation": "The G2/M transition checks that DNA was copied correctly before mitosis.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cell Cycle Checkpoints"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q011",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What is checked at the metaphase checkpoint?",
+  "choices": [
+   "Whether the cell is large enough to divide",
+   "Whether nutrients are available for growth",
+   "Whether chromosomes are attached to the spindle",
+   "Whether the DNA has been fully replicated"
+  ],
+  "correct_index": 2,
+  "explanation": "The cell pauses if a chromosome is not correctly joined to the spindle.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cell Cycle Checkpoints"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q012",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A cell enters a resting stage and stops dividing. What is this stage called?",
+  "choices": [
+   "S",
+   "M",
+   "Prophase",
+   "G0"
+  ],
+  "correct_index": 3,
+  "explanation": "G0 is a non-dividing resting stage.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cell Cycle Checkpoints"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q013",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A cell at metaphase has 46 chromosomes, each with two chromatids. How many chromatids are present?",
+  "choices": [
+   "92",
+   "23",
+   "46",
+   "184"
+  ],
+  "correct_index": 0,
+  "explanation": "Each of the 46 replicated chromosomes has two sister chromatids, so 92 chromatids.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q014",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "After mitosis of a diploid human cell, how many chromosomes are in each daughter cell?",
+  "choices": [
+   "92",
+   "46",
+   "23",
+   "12"
+  ],
+  "correct_index": 1,
+  "explanation": "Daughter cells are genetically identical and stay diploid (46).",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u1-q015",
+  "event_id": "genetics",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A diploid cell with 2n = 6 divides by mitosis. How many chromosomes are in each daughter cell?",
+  "choices": [
+   "9",
+   "3",
+   "6",
+   "12"
+  ],
+  "correct_index": 2,
+  "explanation": "Mitosis keeps the chromosome number the same.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q001",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "How many cells are produced by one complete meiosis of a diploid cell?",
+  "choices": [
+   "Two diploid cells",
+   "Two haploid cells",
+   "Four diploid cells",
+   "Four haploid cells"
+  ],
+  "correct_index": 3,
+  "explanation": "Meiosis I and II yield four haploid cells.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q002",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What process in prophase I exchanges material between homologous chromosomes?",
+  "choices": [
+   "Crossing over",
+   "Cytokinesis",
+   "Translation",
+   "Replication"
+  ],
+  "correct_index": 0,
+  "explanation": "Crossing over mixes alleles between non-sister chromatids.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "CROSSING-OVER"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q003",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the haploid number in humans?",
+  "choices": [
+   "46",
+   "23",
+   "92",
+   "22"
+  ],
+  "correct_index": 1,
+  "explanation": "Humans have 46 chromosomes in body cells, so gametes carry 23.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Creating a Karyotype"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q004",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which event separates homologous chromosomes?",
+  "choices": [
+   "Anaphase II",
+   "Telophase II",
+   "Anaphase I",
+   "Prophase II"
+  ],
+  "correct_index": 2,
+  "explanation": "Homologs separate at anaphase I; sister chromatids at anaphase II.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q005",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which event separates sister chromatids in meiosis?",
+  "choices": [
+   "Prophase I",
+   "Anaphase I",
+   "Metaphase I",
+   "Anaphase II"
+  ],
+  "correct_index": 3,
+  "explanation": "Sister chromatids split at the centromere in anaphase II.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q006",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What forms when homologs pair up in prophase I?",
+  "choices": [
+   "A tetrad",
+   "A nucleolus",
+   "A centriole",
+   "A spindle"
+  ],
+  "correct_index": 0,
+  "explanation": "A tetrad is four chromatids grouped together.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q007",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which statement about meiosis II is correct?",
+  "choices": [
+   "It separates homologs",
+   "There is no DNA replication before it",
+   "It begins with interphase and S phase",
+   "It produces diploid cells"
+  ],
+  "correct_index": 1,
+  "explanation": "No further replication occurs between meiosis I and II.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q008",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Why do tetrads line up in metaphase I rather than single chromosomes?",
+  "choices": [
+   "Sister chromatids have already separated",
+   "DNA has not replicated",
+   "Homologs have paired during prophase I",
+   "Centromeres have split"
+  ],
+  "correct_index": 2,
+  "explanation": "Homologous pairs align together so homologs can be separated.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q009",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A gamete gets an extra chromosome 21 after fertilization. The zygote has:",
+  "choices": [
+   "A translocation",
+   "A deletion",
+   "Monosomy 21",
+   "Trisomy 21"
+  ],
+  "correct_index": 3,
+  "explanation": "Three copies of a chromosome is trisomy.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is segregation?"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q010",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Failure of homologs to separate in meiosis I is called:",
+  "choices": [
+   "Nondisjunction",
+   "Segregation",
+   "Crossing over",
+   "Transduction"
+  ],
+  "correct_index": 0,
+  "explanation": "Nondisjunction produces gametes with too many or too few chromosomes.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is segregation?"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q011",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which process gives the most variation in the gametes of one parent?",
+  "choices": [
+   "Replication of DNA before meiosis I",
+   "Crossing over plus independent assortment",
+   "Division of the cytoplasm at cytokinesis",
+   "Growth of the cell during interphase"
+  ],
+  "correct_index": 1,
+  "explanation": "Both shuffle alleles in new combinations.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "CROSSING-OVER"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q012",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What are haploid reproductive cells in animals called?",
+  "choices": [
+   "Somatic cells",
+   "Spores",
+   "Gametes",
+   "Zygotes"
+  ],
+  "correct_index": 2,
+  "explanation": "In animals they are gametes; in plants they are spores.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q013",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A cell has 2n = 8. How many chromosomes are in each cell after meiosis?",
+  "choices": [
+   "8",
+   "16",
+   "2",
+   "4"
+  ],
+  "correct_index": 3,
+  "explanation": "Meiosis halves the number, so 4 chromosomes per gamete.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q014",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "A cell with 2n = 8 has completed meiosis I only. How many chromosomes does each daughter cell have?",
+  "choices": [
+   "4 (each with two chromatids)",
+   "2",
+   "8 single chromosomes",
+   "16 chromatids in each"
+  ],
+  "correct_index": 0,
+  "explanation": "Homologs separated, halving the chromosome number to 4, but each still has two chromatids.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u2-q015",
+  "event_id": "genetics",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which stage of meiosis is most like mitosis?",
+  "choices": [
+   "Prophase I",
+   "Meiosis II",
+   "Anaphase I",
+   "Metaphase I"
+  ],
+  "correct_index": 1,
+  "explanation": "Meiosis II separates sister chromatids as mitosis does.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Reproduction and Meiosis"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q001",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which description best fits cancer?",
+  "choices": [
+   "Failure of gametes to form normally",
+   "Programmed cell death of damaged cells",
+   "Uncontrolled cell growth that can spread",
+   "A decrease in the rate of cell division"
+  ],
+  "correct_index": 2,
+  "explanation": "Cancer cells divide regardless of the normal controls and can invade tissues.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is cancer?"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q002",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A mutation changes a proto-oncogene into an oncogene. What is the effect?",
+  "choices": [
+   "Cells stop dividing",
+   "DNA repair increases",
+   "The cell cycle is blocked",
+   "The growth signal is always on"
+  ],
+  "correct_index": 3,
+  "explanation": "The mutated protein behaves as if growth signals are present.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q003",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "How many mutated copies of a tumor suppressor are needed to remove its block on division?",
+  "choices": [
+   "Both copies",
+   "Only one copy",
+   "None; it acts only when normal",
+   "Three copies"
+  ],
+  "correct_index": 0,
+  "explanation": "The unmutated copy keeps the block in place, so both must be lost.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q004",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which gene type produces proteins that find and fix damaged DNA?",
+  "choices": [
+   "Oncogenes",
+   "DNA repair genes",
+   "Proto-oncogenes",
+   "Cyclin genes"
+  ],
+  "correct_index": 1,
+  "explanation": "If repair genes fail, mutations accumulate across the genome.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Cancer and the Cell Cycle"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q005",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "About what share of certain breast, ovarian and colorectal cancers is due to inherited mutations?",
+  "choices": [
+   "Nearly 100%",
+   "50%",
+   "5-8%",
+   "80%"
+  ],
+  "correct_index": 2,
+  "explanation": "Most cancers are acquired; inherited mutations account for a small percent.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What does it mean to inherit"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q006",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "BRCA1 and BRCA2 are best described as:",
+  "choices": [
+   "Genes for hemoglobin",
+   "Genes for bacterial plasmids",
+   "Oncogenes that speed cell division",
+   "Tumor suppressor genes involved in DNA repair"
+  ],
+  "correct_index": 3,
+  "explanation": "BRCA mutations raise breast and ovarian cancer risk.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What does it mean to inherit"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q007",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "In a lytic phage infection, the host cell:",
+  "choices": [
+   "Dies and releases new phages",
+   "Becomes a lysogen",
+   "Stores phage DNA for generations",
+   "Keeps dividing normally"
+  ],
+  "correct_index": 0,
+  "explanation": "Lytic phages take over metabolism and burst the cell.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacteriophage Life Cycles"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q008",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A phage DNA integrated into the host chromosome is called a:",
+  "choices": [
+   "Capsid",
+   "Prophage",
+   "Plasmid",
+   "Operon"
+  ],
+  "correct_index": 1,
+  "explanation": "A dormant integrated phage genome is a prophage.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacteriophage Life Cycles"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q009",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Transduction moves bacterial DNA between cells using:",
+  "choices": [
+   "A restriction enzyme",
+   "A pilus",
+   "A bacteriophage",
+   "Heat shock"
+  ],
+  "correct_index": 2,
+  "explanation": "Phages occasionally package host DNA and deliver it to a new cell.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transduction"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q010",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which process requires direct contact between two bacterial cells?",
+  "choices": [
+   "Transduction",
+   "Natural transformation",
+   "Binary fission",
+   "Conjugation"
+  ],
+  "correct_index": 3,
+  "explanation": "A pilus links the donor and recipient during conjugation.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacterial Conjugation"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q011",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which structure acts as a bridge in bacterial conjugation?",
+  "choices": [
+   "Pilus",
+   "Ribosome",
+   "Capsid",
+   "Centriole"
+  ],
+  "correct_index": 0,
+  "explanation": "Pili bring the cells together for DNA transfer.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacterial Conjugation"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q012",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which gene type is commonly spread between bacteria on plasmids?",
+  "choices": [
+   "Hemoglobin genes",
+   "Antibiotic resistance genes",
+   "Histone genes",
+   "Centromere genes"
+  ],
+  "correct_index": 1,
+  "explanation": "Conjugation of plasmids can rapidly spread resistance.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Bacterial Conjugation"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q013",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "A phage carries random bacterial DNA to a new host. Which process is this?",
+  "choices": [
+   "Binary fission",
+   "Conjugation",
+   "Generalized transduction",
+   "Specialized transduction"
+  ],
+  "correct_index": 2,
+  "explanation": "Random packaging of host DNA is generalized transduction.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transduction"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q014",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "A prophage excises and takes adjacent host genes with it. Which process may follow?",
+  "choices": [
+   "Mitosis",
+   "Generalized transduction",
+   "Conjugation",
+   "Specialized transduction"
+  ],
+  "correct_index": 3,
+  "explanation": "Carrying neighboring host DNA from an integrated prophage defines specialized transduction.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transduction"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u3-q015",
+  "event_id": "genetics",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "How do bacteria normally reproduce?",
+  "choices": [
+   "Asexually, one parent copies its chromosome and divides",
+   "By forming haploid gametes that fuse",
+   "By transduction with a phage only",
+   "Sexually, through meiosis and fertilization"
+  ],
+  "correct_index": 0,
+  "explanation": "Daughter cells are genetically identical unless a mutation occurs.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Acquiring Antibiotic-Resistance Genes"
+  },
+  "objective_id": "o-repro",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q001",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What is the phenotype ratio in the F2 of a monohybrid cross with complete dominance?",
+  "choices": [
+   "1:1",
+   "3:1",
+   "9:3:3:1",
+   "1:2:1"
+  ],
+  "correct_index": 1,
+  "explanation": "Aa x Aa gives three dominant phenotypes to one recessive.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q002",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which is the genotype of an organism with two different alleles?",
+  "choices": [
+   "Haploid",
+   "Homozygous",
+   "Heterozygous",
+   "Hemizygous"
+  ],
+  "correct_index": 2,
+  "explanation": "Different alleles at a gene make a heterozygote.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q003",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "A cross of BB x bb produces F1 offspring that are:",
+  "choices": [
+   "All BB",
+   "Half BB, half bb",
+   "All bb",
+   "All Bb"
+  ],
+  "correct_index": 3,
+  "explanation": "Each parent gives only one type of allele.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q004",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The observable trait of an organism is its:",
+  "choices": [
+   "Phenotype",
+   "Allele",
+   "Genotype",
+   "Karyotype"
+  ],
+  "correct_index": 0,
+  "explanation": "Phenotype is what is seen; genotype is the alleles.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What are genotype and phenotype?"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q005",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which Mendelian law says gametes carry only one allele for each gene?",
+  "choices": [
+   "Dominance",
+   "Segregation",
+   "Linkage",
+   "Independent assortment"
+  ],
+  "correct_index": 1,
+  "explanation": "Alleles separate in gamete formation.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is segregation?"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q006",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Two black rats (Bb) are crossed. What chance does a pup have of being white (bb)?",
+  "choices": [
+   "75%",
+   "100%",
+   "25%",
+   "50%"
+  ],
+  "correct_index": 2,
+  "explanation": "The Punnett square gives 1 bb out of 4 boxes.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q007",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A heterozygous tall pea plant is self-pollinated (Tt x Tt). What fraction of the offspring are tall?",
+  "choices": [
+   "1/4",
+   "1/2",
+   "All",
+   "3/4"
+  ],
+  "correct_index": 3,
+  "explanation": "TT and Tt (3 of 4) are tall.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "How to Set Up Punnett Squares"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q008",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A purple corn plant is crossed with a plant showing the recessive trait and gives all purple offspring. The purple parent was likely:",
+  "choices": [
+   "Homozygous dominant",
+   "Homozygous recessive",
+   "Heterozygous",
+   "Haploid"
+  ],
+  "correct_index": 0,
+  "explanation": "All offspring showing the dominant trait points to a homozygous dominant parent.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Testcross (Backcross)"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q009",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A testcross of a purple corn plant gives about half purple and half yellow offspring. The purple plant was:",
+  "choices": [
+   "Homozygous recessive",
+   "Heterozygous",
+   "Hemizygous",
+   "Homozygous dominant"
+  ],
+  "correct_index": 1,
+  "explanation": "A 1:1 ratio shows the tested parent carried a recessive allele.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Testcross (Backcross)"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q010",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "In the notation P, F1, F2, what does F1 stand for?",
+  "choices": [
+   "First female",
+   "First fertilized egg",
+   "First filial generation",
+   "Founding strain"
+  ],
+  "correct_index": 2,
+  "explanation": "F1 is the offspring of the parental cross.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "How to Set Up Punnett Squares"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q011",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What gametes can a plant with genotype Dd make?",
+  "choices": [
+   "Only D",
+   "DD and dd",
+   "Only d",
+   "D and d"
+  ],
+  "correct_index": 3,
+  "explanation": "Segregation puts one allele into each gamete.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q012",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Why does a Punnett square show alleles on its edges?",
+  "choices": [
+   "They are the possible alleles in each parent's gametes",
+   "They are the chromosomes of the offspring",
+   "They show the phenotype ratios of the offspring",
+   "They are the phenotypes of the two parents"
+  ],
+  "correct_index": 0,
+  "explanation": "The axes list gamete alleles; the boxes show offspring genotypes.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Why meiosis and Mendel?"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q013",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which step of meiosis explains Mendel's law of segregation?",
+  "choices": [
+   "Replication in S phase",
+   "Separation of homologs in meiosis I",
+   "Cytokinesis",
+   "Spindle formation in prophase II"
+  ],
+  "correct_index": 1,
+  "explanation": "Homologs carrying different alleles go to different cells.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is segregation?"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q014",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Both parents have black fur and a pup has brown fur. Which genotypes are the parents?",
+  "choices": [
+   "One BB and one bb",
+   "One BB and one Bb",
+   "Both Bb",
+   "Both BB"
+  ],
+  "correct_index": 2,
+  "explanation": "A recessive pup needs a b from each parent, so both are heterozygous.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u4-q015",
+  "event_id": "genetics",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "From a cross Aa x Aa, what fraction of dominant-phenotype offspring are heterozygous?",
+  "choices": [
+   "3/4",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "correct_index": 3,
+  "explanation": "The dominant class has AA (1) and Aa (2), so 2 of 3.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monohybrid Cross"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q001",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is the expected F2 phenotype ratio for a dihybrid cross of two unlinked genes?",
+  "choices": [
+   "9:3:3:1",
+   "1:1:1:1",
+   "1:2:1",
+   "3:1"
+  ],
+  "correct_index": 0,
+  "explanation": "Two independent genes give 9 double dominant, 3, 3 and 1 double recessive.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Dihybrid Cross"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q002",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which gametes can a BbTt individual produce?",
+  "choices": [
+   "BB, bb, TT and tt",
+   "BT, Bt, bT and bt",
+   "Bb and Tt",
+   "Only BT and bt"
+  ],
+  "correct_index": 1,
+  "explanation": "Each gamete gets one allele of each gene.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Creating a Punnett Square"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q003",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Hybrid purple-stem, standard-height Fast Plants are crossed. What fraction of the F2 is non-purple and rosette-dwarf?",
+  "choices": [
+   "3/16",
+   "9/16",
+   "1/16",
+   "1/4"
+  ],
+  "correct_index": 2,
+  "explanation": "The double recessive class is 1 of 16.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Crosses"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q004",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "In a sex-linked cross, a white-eyed female fly mates with a red-eyed male. What do the F1 sons look like?",
+  "choices": [
+   "Not predictable",
+   "Half red, half white",
+   "All red-eyed",
+   "All white-eyed"
+  ],
+  "correct_index": 3,
+  "explanation": "Sons get their only X from the mother (Xr), so they are white-eyed.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q005",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "In the same cross, what do the F1 daughters look like?",
+  "choices": [
+   "All red-eyed",
+   "Red-eyed with white spots",
+   "Half red, half white",
+   "All white-eyed"
+  ],
+  "correct_index": 0,
+  "explanation": "Daughters get XR from the father and Xr from the mother.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q006",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Why is a recessive X-linked trait more common in males?",
+  "choices": [
+   "Males have two Y chromosomes",
+   "Males have only one X chromosome",
+   "The Y carries the dominant allele",
+   "The X is smaller in males"
+  ],
+  "correct_index": 1,
+  "explanation": "One recessive allele on the single X is expressed in males.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linkage"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q007",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "A cross of white-eyed female and red-eyed male gives only white-eyed sons and red-eyed daughters, then F2 results split evenly. Which pattern fits?",
+  "choices": [
+   "Simple dominance",
+   "Incomplete dominance",
+   "X-linked trait",
+   "Codominance"
+  ],
+  "correct_index": 2,
+  "explanation": "The sex-dependent F1 pattern indicates an X-linked recessive gene (HOSA sample question).",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q008",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Red snapdragons crossed with white give pink F1. What is this pattern?",
+  "choices": [
+   "Complete dominance",
+   "Codominance",
+   "Epistasis",
+   "Incomplete dominance"
+  ],
+  "correct_index": 3,
+  "explanation": "The intermediate phenotype indicates incomplete dominance.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Incomplete Dominance"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q009",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What is the F2 phenotype ratio when two pink snapdragons are crossed?",
+  "choices": [
+   "1 red : 2 pink : 1 white",
+   "9 : 3 : 3 : 1",
+   "All pink",
+   "3 red : 1 white"
+  ],
+  "correct_index": 0,
+  "explanation": "Incomplete dominance gives 1:2:1.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Incomplete Dominance"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q010",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "A person with blood type AB shows which pattern?",
+  "choices": [
+   "Epistasis",
+   "Codominance",
+   "Recessive inheritance",
+   "Incomplete dominance"
+  ],
+  "correct_index": 1,
+  "explanation": "Both A and B antigens are expressed.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Multiple Alleles and Codominance"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q011",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which genotype corresponds to blood type O?",
+  "choices": [
+   "AB",
+   "Ao",
+   "oo",
+   "Bo"
+  ],
+  "correct_index": 2,
+  "explanation": "Type O is homozygous for the o allele.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Multiple Alleles and Codominance"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q012",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A type A (Ao) person and a type B (Bo) person have a child. Which blood type is impossible?",
+  "choices": [
+   "Type O cannot occur in the child",
+   "Type AB cannot occur in the child",
+   "Type A cannot occur in the child",
+   "None; A, B, AB and O are all possible"
+  ],
+  "correct_index": 3,
+  "explanation": "Ao x Bo can give AB, Ao, Bo or oo.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Multiple Alleles and Codominance"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q013",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "An Rh-negative mother and an Rh-positive heterozygous father may have a child who is:",
+  "choices": [
+   "Rh-positive or Rh-negative",
+   "Always heterozygous",
+   "Always Rh-positive",
+   "Always Rh-negative"
+  ],
+  "correct_index": 0,
+  "explanation": "The father can pass + or -, so both types are possible.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Rh Factor"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q014",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What does a pedigree show?",
+  "choices": [
+   "The cell cycle of a person",
+   "Inheritance of a trait through a family",
+   "A list of alleles in a population",
+   "A map of chromosomes"
+  ],
+  "correct_index": 1,
+  "explanation": "Pedigrees help determine patterns of inheritance.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a pedigree?"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q015",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "In a pedigree, the person first identified through whom the family is studied is the:",
+  "choices": [
+   "Zygote",
+   "Carrier",
+   "Proband",
+   "Founder"
+  ],
+  "correct_index": 2,
+  "explanation": "The proband is the affected individual who brings the family to attention.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a pedigree?"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q016",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A carrier mother and unaffected father have a son. What is the chance the son has an X-linked recessive condition?",
+  "choices": [
+   "100%",
+   "25%",
+   "0%",
+   "50%"
+  ],
+  "correct_index": 3,
+  "explanation": "The son gets the mother's variant X half of the time.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Expert Opinion"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q017",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Sex-linked white eyes block pigment expression of another gene on chromosome 3 (sepia). This relationship is called:",
+  "choices": [
+   "Epistasis",
+   "Codominance",
+   "Segregation",
+   "Linkage"
+  ],
+  "correct_index": 0,
+  "explanation": "One gene hiding the effect of another is epistasis.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Epistasis"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u5-q018",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "How is HNPCC inherited?",
+  "choices": [
+   "Autosomal recessive",
+   "Autosomal dominant",
+   "Mitochondrial",
+   "X-linked recessive"
+  ],
+  "correct_index": 1,
+  "explanation": "Family studies show HNPCC follows an autosomal dominant pattern.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is HNPCC?"
+  },
+  "objective_id": "o-classical",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q001",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "How many chromosomes are in a normal human body cell?",
+  "choices": [
+   "48",
+   "44",
+   "46",
+   "23"
+  ],
+  "correct_index": 2,
+  "explanation": "Humans have 22 autosome pairs plus two sex chromosomes.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Human Chromosomes and Cytogenetics"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q002",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is the karyotype of a typical human male?",
+  "choices": [
+   "45,X",
+   "46,XX",
+   "47,XXY",
+   "46,XY"
+  ],
+  "correct_index": 3,
+  "explanation": "Normal male chromosome complement.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Creating a Karyotype"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q003",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Down syndrome is typically caused by:",
+  "choices": [
+   "Trisomy 21",
+   "A deletion on chromosome 5",
+   "Monosomy X",
+   "Trisomy 13"
+  ],
+  "correct_index": 0,
+  "explanation": "Three copies of chromosome 21.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Autosomal Trisomies"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q004",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A person with karyotype 45,X has:",
+  "choices": [
+   "Klinefelter syndrome",
+   "Turner syndrome",
+   "Patau syndrome",
+   "Down syndrome"
+  ],
+  "correct_index": 1,
+  "explanation": "Monosomy X is Turner syndrome.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Monosomies"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q005",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A person with karyotype 47,XXY has:",
+  "choices": [
+   "Cri-du-chat syndrome",
+   "Edwards syndrome",
+   "Klinefelter syndrome",
+   "Turner syndrome"
+  ],
+  "correct_index": 2,
+  "explanation": "An extra X in a male is Klinefelter.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex Chromosome Trisomies"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q006",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Why is colchicine used when making a karyotype?",
+  "choices": [
+   "It stains the DNA",
+   "It removes proteins",
+   "It breaks red blood cells",
+   "It stops mitosis in metaphase"
+  ],
+  "correct_index": 3,
+  "explanation": "Metaphase chromosomes are condensed and visible.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Creating a Karyotype"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q007",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which test removes amniotic fluid for fetal chromosome analysis?",
+  "choices": [
+   "Amniocentesis",
+   "Maternal blood screening",
+   "Chorionic villus sampling",
+   "Ultrasound"
+  ],
+  "correct_index": 0,
+  "explanation": "Amniotic fluid contains fetal cells that can be cultured and karyotyped.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Counseling"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q008",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A maternal blood screening test is:",
+  "choices": [
+   "A chromosome count of the mother's cells",
+   "A screen that measures proteins, not a karyotype",
+   "A full karyotype of the fetus itself",
+   "A DNA fingerprint of the fetal cells"
+  ],
+  "correct_index": 1,
+  "explanation": "Screening identifies who should be offered more invasive tests.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What benefits are provided by karyotyping?"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q009",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What type of change is a deletion of part of the short arm of chromosome 5?",
+  "choices": [
+   "Monosomy",
+   "Trisomy",
+   "Structural abnormality",
+   "Numerical abnormality"
+  ],
+  "correct_index": 2,
+  "explanation": "A partial deletion is structural and causes cri-du-chat.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Partial Deletions"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q010",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A balanced translocation carrier is usually:",
+  "choices": [
+   "Always severely affected",
+   "Infertile",
+   "Trisomic",
+   "Phenotypically normal"
+  ],
+  "correct_index": 3,
+  "explanation": "No genetic material is lost, but gametes may be unbalanced.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translocations"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q011",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which feature of a karyotype helps arrange chromosome pairs?",
+  "choices": [
+   "Size, centromere position, and banding",
+   "The color of the stain used only",
+   "The number of genes on each one",
+   "The age of the person donating"
+  ],
+  "correct_index": 0,
+  "explanation": "Homologs match in size, centromere position and bands.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Chromosome Morphology"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q012",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Genes that are close together on one chromosome tend to:",
+  "choices": [
+   "Be sex-linked",
+   "Be inherited together",
+   "Be on different homologs",
+   "Assort independently"
+  ],
+  "correct_index": 1,
+  "explanation": "Close linkage means fewer crossovers between them.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Linked Genes"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q013",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "If 15% of testcross offspring are recombinant, the map distance is:",
+  "choices": [
+   "85 map units",
+   "150 map units",
+   "15 map units",
+   "1.5 map units"
+  ],
+  "correct_index": 2,
+  "explanation": "Percent recombinants equals map units.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Three-Point Linkage with Drosophila"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q014",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Counts of 84 crossover classes between two genes out of 421 total flies give a map distance of about:",
+  "choices": [
+   "5 map units",
+   "42 map units",
+   "8.4 map units",
+   "20 map units"
+  ],
+  "correct_index": 3,
+  "explanation": "84/421 is about 0.20, or 19.9 map units.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Three-Point Linkage with Drosophila"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q015",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "In a three-point cross, the rarest class (double crossovers) shows which gene switched?",
+  "choices": [
+   "The middle gene",
+   "The sex gene",
+   "The outer genes",
+   "None of the genes"
+  ],
+  "correct_index": 0,
+  "explanation": "The gene that changes relative to the flanking genes is in the middle.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Three-Point Linkage with Drosophila"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q016",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "In Sordaria, 56% of the asci are MII. What is the gene-to-centromere distance?",
+  "choices": [
+   "112 map units",
+   "28 map units",
+   "14 map units",
+   "56 map units"
+  ],
+  "correct_index": 1,
+  "explanation": "Percent MII asci is divided by two.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "GENETIC RECOMBINATION IN SORDARIA"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u6-q017",
+  "event_id": "genetics",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A child has Down syndrome but 46 chromosomes. Which cause is likely?",
+  "choices": [
+   "Trisomy 18",
+   "Monosomy X",
+   "A 14/21 translocation",
+   "A 5p deletion"
+  ],
+  "correct_index": 2,
+  "explanation": "The translocation attaches chromosome 21 material to 14, giving the genetic equivalent of trisomy 21.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translocations"
+  },
+  "objective_id": "o-chrom",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q001",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which statistic is the sum of values divided by their number?",
+  "choices": [
+   "Median",
+   "Range",
+   "Mode",
+   "Mean"
+  ],
+  "correct_index": 3,
+  "explanation": "That is the definition of the mean.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q002",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "For the data 1, 2, 2, 2, 2, 3, the mode is:",
+  "choices": [
+   "2",
+   "1",
+   "3",
+   "2.0 and 3"
+  ],
+  "correct_index": 0,
+  "explanation": "The value 2 appears most often.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q003",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What is the median of 4.9, 5.4, 5.4, 7.2, 7.2, 7.8, 8.1, 8.5, 9.3, 10.2?",
+  "choices": [
+   "7.4",
+   "7.5",
+   "7.2",
+   "8.1"
+  ],
+  "correct_index": 1,
+  "explanation": "The two middle values 7.2 and 7.8 average to 7.5.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q004",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What is the range of 4.9 to 10.2 data?",
+  "choices": [
+   "7.4",
+   "14.1",
+   "5.3",
+   "1.75"
+  ],
+  "correct_index": 2,
+  "explanation": "10.2 minus 4.9 is 5.3.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q005",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A bigger standard deviation means:",
+  "choices": [
+   "The data are more accurate",
+   "The mean is higher",
+   "The sample is larger",
+   "The data are more spread out"
+  ],
+  "correct_index": 3,
+  "explanation": "SD measures spread around the mean.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Definitions"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q006",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A sample has s = 1.75 and n = 10. About what is the SEM?",
+  "choices": [
+   "0.55",
+   "0.175",
+   "5.5",
+   "1.75"
+  ],
+  "correct_index": 0,
+  "explanation": "1.75 divided by the square root of 10 is about 0.55.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Calculating the Standard Error of the Mean in a sample data set"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q007",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which test is used to compare observed offspring counts to expected genetic ratios?",
+  "choices": [
+   "t-test",
+   "Chi-square",
+   "Mean",
+   "Median"
+  ],
+  "correct_index": 1,
+  "explanation": "Chi-square tests categorical data against expectations.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q008",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What does the chi-square null hypothesis state?",
+  "choices": [
+   "The sample is too small",
+   "The genes are linked",
+   "Differences from expected are due to chance",
+   "The observed data are exactly the expected data"
+  ],
+  "correct_index": 2,
+  "explanation": "The null says any variation is due to chance.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q009",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A monohybrid F2 has two phenotypes. How many degrees of freedom are used?",
+  "choices": [
+   "3",
+   "2",
+   "4",
+   "1"
+  ],
+  "correct_index": 3,
+  "explanation": "Degrees of freedom equal categories minus 1.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q010",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A p value of 0.30 in a chi-square test means:",
+  "choices": [
+   "The difference is not significant",
+   "The null must be rejected",
+   "The data are invalid",
+   "The difference is significant"
+  ],
+  "correct_index": 0,
+  "explanation": "P greater than 0.05 means chance could explain it.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q011",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Observed 82:19:17:10 and expected 72:24:24:8 give chi-square 4.973. What is the conclusion at 3 df?",
+  "choices": [
+   "The null is rejected",
+   "Not significant (p above 0.05)",
+   "The cross is linked",
+   "Significant (p below 0.05)"
+  ],
+  "correct_index": 1,
+  "explanation": "The critical value at 3 df and p = 0.05 is 7.815, so 4.973 is not significant.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q012",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "F2 results are 70 wild-type and 19 mutant, with expected 75:25. What is chi-square?",
+  "choices": [
+   "0.33",
+   "5.33",
+   "1.77",
+   "15.12"
+  ],
+  "correct_index": 2,
+  "explanation": "(70-75)^2/75 + (19-25)^2/25 = 0.333 + 1.44 = 1.77.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q013",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Can chi-square be used for plant heights in centimeters?",
+  "choices": [
+   "Only if n is 10",
+   "Yes, it needs measurements",
+   "Yes, with percentages",
+   "No, it needs categorical counts"
+  ],
+  "correct_index": 3,
+  "explanation": "Chi-square is for categorical data, not continuous data.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Statistical Analysis: Using Chi-Square"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q014",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which values must be entered in the chi-square equation?",
+  "choices": [
+   "Actual counts, not percentages or ratios",
+   "Ratios such as 3:1 for each class",
+   "Probabilities calculated from the counts",
+   "Percentages of each phenotype only"
+  ],
+  "correct_index": 0,
+  "explanation": "Using ratios or percentages gives wrong results.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Appendix A: Chi-square Analysis"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u7-q015",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A sample mean of 7.4 with SE 0.6 gives an approximate 95% interval of:",
+  "choices": [
+   "5.0 to 9.8",
+   "6.2 to 8.6",
+   "6.8 to 8.0",
+   "7.4 to 8.0"
+  ],
+  "correct_index": 1,
+  "explanation": "Mean plus or minus 2 SE is 7.4 plus or minus 1.2.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Calculating the Standard Error of the Mean in a sample data set"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q001",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which feature makes Drosophila a useful model organism?",
+  "choices": [
+   "Long life span",
+   "Need for large space",
+   "Short generation time and few chromosomes",
+   "Large genome with many chromosomes"
+  ],
+  "correct_index": 2,
+  "explanation": "Fruit flies are small, easily cultured and have four chromosomes.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q002",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Who used fruit flies to show that genes are on chromosomes?",
+  "choices": [
+   "Alexander Fleming",
+   "Barbara McClintock",
+   "Gregor Mendel",
+   "Thomas Hunt Morgan"
+  ],
+  "correct_index": 3,
+  "explanation": "Morgan studied white-eyed flies.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sex-Linked Traits"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q003",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What are the Drosophila life cycle stages?",
+  "choices": [
+   "Egg, larva, pupa, adult",
+   "Egg, larva, adult only",
+   "Egg, embryo, adult",
+   "Larva, nymph, adult"
+  ],
+  "correct_index": 0,
+  "explanation": "Flies undergo complete metamorphosis.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Life Cycle"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q004",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Why are virgin females chosen for a cross?",
+  "choices": [
+   "They are larger than mated females",
+   "The father of the offspring is known",
+   "They are easier to find in the vial",
+   "They lay more eggs than other females"
+  ],
+  "correct_index": 1,
+  "explanation": "Mated females store sperm and could confuse the cross.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Virgin Flies"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q005",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "When should parent flies be removed from a vial after a cross?",
+  "choices": [
+   "After 30 days",
+   "After 1 day",
+   "After 7-10 days",
+   "Never"
+  ],
+  "correct_index": 2,
+  "explanation": "Removing parents prevents mixing generations.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mating and Counting"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q006",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Counting F2 flies for much longer than 10 days risks:",
+  "choices": [
+   "Missing vestigial flies",
+   "Killing the culture",
+   "Mixing sexes",
+   "Counting the next generation"
+  ],
+  "correct_index": 3,
+  "explanation": "Flies beyond 10 days may belong to the next generation.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mating and Counting"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q007",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A fly is labeled +/vg. What does this mean?",
+  "choices": [
+   "Heterozygous for vestigial wings",
+   "Wild type for all genes",
+   "Homozygous vestigial",
+   "Sex-linked"
+  ],
+  "correct_index": 0,
+  "explanation": "One wild-type and one vestigial allele.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Notation"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q008",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "How long is the life cycle of Wisconsin Fast Plants?",
+  "choices": [
+   "2 years",
+   "35-40 days",
+   "2 weeks",
+   "6 months"
+  ],
+  "correct_index": 1,
+  "explanation": "They are bred for rapid cycling.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Variation, Selection, and Evolution with Wisconsin Fast Plants"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q009",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "In plant double fertilization, the second sperm unites with:",
+  "choices": [
+   "A pollen tube nucleus",
+   "The egg to make a zygote",
+   "Two polar nuclei to form endosperm",
+   "The seed coat"
+  ],
+  "correct_index": 2,
+  "explanation": "One sperm makes the zygote and the other forms endosperm (3n).",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Pollination:"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q010",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "In corn, which aleurone genotype gives purple?",
+  "choices": [
+   "r/r",
+   "Y/Y",
+   "Only R/R",
+   "R/R or R/r"
+  ],
+  "correct_index": 3,
+  "explanation": "One dominant R gives purple; rr is colorless.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetics of Corn"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q011",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What is the usual F2 phenotype ratio from purple x yellow corn with R/r F1?",
+  "choices": [
+   "3 purple : 1 yellow",
+   "1 : 1",
+   "1 : 2 : 1",
+   "9 : 3 : 3 : 1"
+  ],
+  "correct_index": 0,
+  "explanation": "A monohybrid cross with dominance gives 3:1.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Crosses"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q012",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "McClintock's moving genes in corn are called:",
+  "choices": [
+   "Plasmids",
+   "Transposable elements",
+   "Pheromones",
+   "Prophages"
+  ],
+  "correct_index": 1,
+  "explanation": "They moved on the chromosomes and disrupted pigment genes.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transposable Elements"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q013",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Yeast cells respond to a mating pheromone by forming a:",
+  "choices": [
+   "Spore coat",
+   "Ascus",
+   "Shmoo",
+   "Pilus"
+  ],
+  "correct_index": 2,
+  "explanation": "Shmoo formation prepares cells for mating.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Observing Shmoo Formation"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q014",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Why is yeast used to study UV DNA damage?",
+  "choices": [
+   "It has no DNA to be damaged",
+   "It is a multicellular animal like humans",
+   "It is a prokaryote with no nucleus",
+   "It is a simple eukaryote with similar DNA repair enzymes"
+  ],
+  "correct_index": 3,
+  "explanation": "Yeast are easy to culture and repair DNA like mammals.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Yeast as a Model Organism"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q015",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What makes the zebra fish embryo useful for observation?",
+  "choices": [
+   "It is transparent",
+   "It develops slowly",
+   "It is hard-shelled",
+   "It is large"
+  ],
+  "correct_index": 0,
+  "explanation": "Transparent embryos allow stages to be observed directly.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Breeding"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u8-q016",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Ampicillin-resistant E. coli survive because they make:",
+  "choices": [
+   "A thicker cell wall only",
+   "Beta-lactamase",
+   "Extra ribosomes",
+   "Penicillin"
+  ],
+  "correct_index": 1,
+  "explanation": "Beta-lactamase breaks the ampicillin ring.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Lab"
+  },
+  "objective_id": "o-exp",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q001",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is the correct flow of information in the central dogma?",
+  "choices": [
+   "DNA to protein to RNA",
+   "Protein to RNA to DNA",
+   "DNA to RNA to protein",
+   "RNA to DNA to protein"
+  ],
+  "correct_index": 2,
+  "explanation": "Genes are transcribed to mRNA, then translated into protein.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is the central dogma?"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q002",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which base replaces thymine in RNA?",
+  "choices": [
+   "Cytosine",
+   "Guanine",
+   "Adenine",
+   "Uracil"
+  ],
+  "correct_index": 3,
+  "explanation": "RNA uses uracil in place of thymine.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcription"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q003",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Where does eukaryotic transcription take place?",
+  "choices": [
+   "Nucleus",
+   "Cell wall",
+   "Golgi",
+   "Ribosome"
+  ],
+  "correct_index": 0,
+  "explanation": "RNA is made in the nucleus and then exported.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcription"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q004",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which enzyme builds RNA from a DNA template?",
+  "choices": [
+   "Helicase",
+   "RNA polymerase",
+   "DNA ligase",
+   "Restriction enzyme"
+  ],
+  "correct_index": 1,
+  "explanation": "RNA polymerase reads the template strand and makes RNA.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcription"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q005",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "In which direction does RNA polymerase read the template?",
+  "choices": [
+   "Randomly",
+   "5' to 3'",
+   "3' to 5'",
+   "Both directions at once"
+  ],
+  "correct_index": 2,
+  "explanation": "It reads 3' to 5' and builds RNA 5' to 3'.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcription"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q006",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which is added to eukaryotic mRNA during processing?",
+  "choices": [
+   "Ribosomal proteins",
+   "A second promoter",
+   "Extra introns",
+   "A 5' cap and 3' poly-A tail"
+  ],
+  "correct_index": 3,
+  "explanation": "Capping and a poly-A tail protect and prepare mRNA.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Transcript Processing"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q007",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does the start codon AUG code for?",
+  "choices": [
+   "Methionine",
+   "Glutamine",
+   "Valine",
+   "Serine"
+  ],
+  "correct_index": 0,
+  "explanation": "AUG initiates translation and codes for methionine.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Steps of Translation"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q008",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which codon is a stop codon?",
+  "choices": [
+   "AUG",
+   "UAA",
+   "CUC",
+   "GGG"
+  ],
+  "correct_index": 1,
+  "explanation": "UAA, UAG and UGA stop translation.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translation"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q009",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The anticodon is found on:",
+  "choices": [
+   "DNA",
+   "rRNA",
+   "tRNA",
+   "mRNA"
+  ],
+  "correct_index": 2,
+  "explanation": "tRNA's anticodon pairs with the mRNA codon.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translation"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q010",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The template strand reads 3'-GAG TTC-5'. What is the mRNA?",
+  "choices": [
+   "3'-CUC AAG-5'",
+   "5'-GUC AAG-3'",
+   "5'-GAG TTC-3'",
+   "5'-CUC AAG-3'"
+  ],
+  "correct_index": 3,
+  "explanation": "RNA is complementary and antiparallel, with U for T.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Translation"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q011",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A base substitution changes CAA (Gln) to UAA. This is a:",
+  "choices": [
+   "Nonsense mutation",
+   "Missense mutation",
+   "Silent mutation",
+   "Frameshift mutation"
+  ],
+  "correct_index": 0,
+  "explanation": "A new stop codon makes it nonsense.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q012",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A change in the third base of a codon still codes for the same amino acid. This is a:",
+  "choices": [
+   "Missense mutation",
+   "Silent mutation",
+   "Frameshift",
+   "Nonsense mutation"
+  ],
+  "correct_index": 1,
+  "explanation": "Because the code is redundant, the protein is unchanged.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q013",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "One extra base is inserted in a gene. Which mutation results?",
+  "choices": [
+   "Transcription",
+   "Missense",
+   "Frameshift",
+   "Silent"
+  ],
+  "correct_index": 2,
+  "explanation": "Inserting a base that is not a multiple of three shifts the reading frame.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mutations"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q014",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "On the HOSA sample question, a base is added to a DNA strand. Which type of mutation is that?",
+  "choices": [
+   "Substitution",
+   "Frameshift - deletion",
+   "Translocation",
+   "Frameshift - addition"
+  ],
+  "correct_index": 3,
+  "explanation": "Adding a single base shifts the frame.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Written Test Plan"
+  },
+  "objective_id": "o-mol",
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u9-q015",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "In the lac operon without lactose, transcription is blocked because:",
+  "choices": [
+   "The repressor binds the operator",
+   "CAP binds the promoter",
+   "RNA polymerase is absent",
+   "Allolactose binds the operator"
+  ],
+  "correct_index": 0,
+  "explanation": "The repressor blocks RNA polymerase.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction to Gene Regulation: The Lac Operon BioKit"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q016",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "E. coli grows on lactose and no glucose. What happens to the lac operon?",
+  "choices": [
+   "It is blocked",
+   "It is strongly expressed",
+   "It is deleted",
+   "It makes glucose"
+  ],
+  "correct_index": 1,
+  "explanation": "Allolactose releases the repressor and CAP-cAMP helps polymerase bind.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction to Gene Regulation: The Lac Operon BioKit"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u9-q017",
+  "event_id": "genetics",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Adding methyl groups to cytosines in a promoter usually:",
+  "choices": [
+   "Activates the gene",
+   "Changes the amino acid",
+   "Silences the gene",
+   "Deletes the gene"
+  ],
+  "correct_index": 2,
+  "explanation": "DNA methylation is an epigenetic mark that blocks transcription.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "INTRODUCTION"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q001",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What is the function of a restriction enzyme?",
+  "choices": [
+   "Join DNA fragments",
+   "Make proteins",
+   "Copy RNA",
+   "Cut DNA at specific sequences"
+  ],
+  "correct_index": 3,
+  "explanation": "Restriction enzymes recognize sites and cut there.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q002",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which sequence is a recognition site of EcoRI?",
+  "choices": [
+   "GAATTC",
+   "TATATA",
+   "UAAUAA",
+   "ATGCAT"
+  ],
+  "correct_index": 0,
+  "explanation": "EcoRI cuts the palindrome GAATTC.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q003",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Why is GAATTC / CTTAAG called a palindrome?",
+  "choices": [
+   "It has no hydrogen bonds",
+   "Both strands read the same from 5' to 3'",
+   "It contains only one base",
+   "It reads the same forward in one strand only"
+  ],
+  "correct_index": 1,
+  "explanation": "Reading the bottom strand 5' to 3' also gives GAATTC.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q004",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Single-stranded overhangs left after a staggered cut are called:",
+  "choices": [
+   "Palindromes",
+   "Primers",
+   "Sticky ends",
+   "Blunt ends"
+  ],
+  "correct_index": 2,
+  "explanation": "Sticky ends can anneal with complementary ends.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Restriction Enzymes"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q005",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which fragments travel fastest in an agarose gel?",
+  "choices": [
+   "Circular plasmids only",
+   "Longer fragments",
+   "Single-stranded RNA only",
+   "Shorter fragments"
+  ],
+  "correct_index": 3,
+  "explanation": "Small fragments move through pores more quickly.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q006",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Why is DNA run to the positive electrode?",
+  "choices": [
+   "It is negatively charged",
+   "It is positively charged",
+   "It is neutral",
+   "It is heavy"
+  ],
+  "correct_index": 0,
+  "explanation": "DNA phosphate groups give it a negative charge.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q007",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Too high a voltage in gel electrophoresis can cause:",
+  "choices": [
+   "Enzyme cutting",
+   "The gel to overheat and melt",
+   "Faster, sharper bands",
+   "DNA to turn positive"
+  ],
+  "correct_index": 1,
+  "explanation": "High voltage lowers resolution and can melt the gel.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q008",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What is the main purpose of PCR?",
+  "choices": [
+   "Cut DNA",
+   "Sequence RNA",
+   "Amplify a specific DNA segment",
+   "Separate DNA by size"
+  ],
+  "correct_index": 2,
+  "explanation": "PCR makes many copies of a region between two primers.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The polymerase chain reaction"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q009",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What is the order of one PCR cycle?",
+  "choices": [
+   "Denaturation, extension, annealing",
+   "Annealing, extension, denaturation",
+   "Extension, denaturation, annealing",
+   "Denaturation, annealing, extension"
+  ],
+  "correct_index": 3,
+  "explanation": "Strands separate, primers bind, then polymerase extends.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The polymerase chain reaction"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q010",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "About how many copies are made after 30 PCR cycles?",
+  "choices": [
+   "More than a billion",
+   "About 30",
+   "About 1,000",
+   "About 60"
+  ],
+  "correct_index": 0,
+  "explanation": "Each cycle doubles the product.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The polymerase chain reaction"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q011",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A forensic PCR compares the number of repeats at a locus. These repeats are called:",
+  "choices": [
+   "Promoters",
+   "STRs",
+   "Introns",
+   "Operons"
+  ],
+  "correct_index": 1,
+  "explanation": "Short tandem repeats vary in number between people.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "PCR and DNA fingerprinting"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q012",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Why do forensic labs compare many loci?",
+  "choices": [
+   "PCR works only on many loci",
+   "Primers bind only to one site",
+   "A single locus may match by chance",
+   "Gel size is too small"
+  ],
+  "correct_index": 2,
+  "explanation": "Using several loci makes a false match very unlikely.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Notes"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q013",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Which method uses fluorescent dideoxynucleotides?",
+  "choices": [
+   "Transformation",
+   "Gel electrophoresis",
+   "Western blot",
+   "Sanger sequencing"
+  ],
+  "correct_index": 3,
+  "explanation": "Chain-terminating dideoxy bases are labeled for reading the sequence.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is DNA sequencing?"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q014",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "The Human Genome Project aimed to determine:",
+  "choices": [
+   "The sequence of about 3 billion base pairs",
+   "The structures of all human proteins",
+   "The ages of the oldest human fossils",
+   "The number of human chromosomes"
+  ],
+  "correct_index": 0,
+  "explanation": "It sequenced the human genome and identified genes.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is the Human Genome Project?"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q015",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Taking up free DNA from the surroundings is called:",
+  "choices": [
+   "Conjugation",
+   "Transformation",
+   "Transduction",
+   "Replication"
+  ],
+  "correct_index": 1,
+  "explanation": "Transformation involves environmental DNA.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Natural Transformation"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q016",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "In Griffith's experiment, mice died after receiving:",
+  "choices": [
+   "Living R cells injected alone",
+   "Heat-killed S cells injected alone",
+   "Heat-killed S cells plus living R cells",
+   "Heat-killed R cells injected alone"
+  ],
+  "correct_index": 2,
+  "explanation": "The living R cells were transformed into virulent S cells.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Discovery of Transformation"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q017",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Which ion is commonly used to make bacterial cells competent?",
+  "choices": [
+   "Potassium only",
+   "Iron",
+   "Sodium only",
+   "Calcium"
+  ],
+  "correct_index": 3,
+  "explanation": "Calcium and heat help DNA enter.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Artificial Transformation"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q018",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Only about 1 in 1000 bacteria take up a plasmid. How are they identified?",
+  "choices": [
+   "Growth on antibiotic medium",
+   "Gel electrophoresis",
+   "Counting under UV",
+   "Gram staining"
+  ],
+  "correct_index": 0,
+  "explanation": "Only plasmid carriers resistant to the antibiotic grow.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Selecting for Transformed Bacteria"
+  },
+  "objective_id": "o-mol",
+  "support": "source"
+ },
+ {
+  "id": "gen-u10-q019",
+  "event_id": "genetics",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "In the HOSA DNA extraction skill, what is added to precipitate DNA?",
+  "choices": [
+   "Hot water",
+   "Chilled 95% ethanol",
+   "Sodium hydroxide",
+   "Cheesecloth"
+  ],
+  "correct_index": 1,
+  "explanation": "Cold ethanol makes DNA clump so it can be spooled.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: DNA Extraction"
+  },
+  "objective_id": "o-mol",
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u11-q001",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "In the Hardy-Weinberg equation, p + q equals:",
+  "choices": [
+   "0",
+   "0.5",
+   "1",
+   "2"
+  ],
+  "correct_index": 2,
+  "explanation": "The two allele frequencies add up to 100%.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q002",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term represents heterozygotes in p^2 + 2pq + q^2 = 1?",
+  "choices": [
+   "q^2",
+   "p + q",
+   "p^2",
+   "2pq"
+  ],
+  "correct_index": 3,
+  "explanation": "2pq is the heterozygote frequency.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q003",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "In a population, 16% show a recessive trait. What is q?",
+  "choices": [
+   "0.4",
+   "0.04",
+   "0.84",
+   "0.16"
+  ],
+  "correct_index": 0,
+  "explanation": "q^2 = 0.16 so q = 0.4.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Population Genetics and Evolution"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q004",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "If q = 0.4, what is p?",
+  "choices": [
+   "0.16",
+   "0.6",
+   "0.8",
+   "0.4"
+  ],
+  "correct_index": 1,
+  "explanation": "p = 1 - q.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q005",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "If q = 0.5, what is the frequency of heterozygotes (2pq)?",
+  "choices": [
+   "1.00",
+   "0.25",
+   "0.50",
+   "0.75"
+  ],
+  "correct_index": 2,
+  "explanation": "2 x 0.5 x 0.5 = 0.5.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Allelic Frequencies"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q006",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Which is NOT required for Hardy-Weinberg equilibrium?",
+  "choices": [
+   "No mutation",
+   "Random mating",
+   "Large population",
+   "Natural selection"
+  ],
+  "correct_index": 3,
+  "explanation": "Equilibrium requires no selection.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Principle and Natural Selection"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q007",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A hurricane kills most of a population, leaving survivors with different allele frequencies. This is:",
+  "choices": [
+   "Bottleneck effect",
+   "Founder effect",
+   "Mutation pressure",
+   "Gene flow"
+  ],
+  "correct_index": 0,
+  "explanation": "A sharp drop in population size is a bottleneck.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Drift"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q008",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A few birds colonize an island, and their allele frequencies differ from the mainland. This is:",
+  "choices": [
+   "Directional selection",
+   "Founder effect",
+   "Gene flow",
+   "Bottleneck effect"
+  ],
+  "correct_index": 1,
+  "explanation": "A small isolated group founding a new population shows the founder effect.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Drift"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q009",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Immigration of individuals into a population changes allele frequencies by:",
+  "choices": [
+   "Drift",
+   "Mutation",
+   "Gene flow",
+   "Mating selection"
+  ],
+  "correct_index": 2,
+  "explanation": "Movement of genes between populations is gene flow.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Gene Flow"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q010",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Peppered moths turning dark in sooty forests is an example of:",
+  "choices": [
+   "Disruptive selection",
+   "Stabilizing selection",
+   "Genetic drift",
+   "Directional selection"
+  ],
+  "correct_index": 3,
+  "explanation": "One extreme phenotype was favored.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Artificial Selection Using Plant Populations"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q011",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Human birth weight is kept near the middle by:",
+  "choices": [
+   "Stabilizing selection",
+   "Gene flow",
+   "Disruptive selection",
+   "Directional selection"
+  ],
+  "correct_index": 0,
+  "explanation": "Extreme weights have higher mortality.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Artificial Selection Using Plant Populations"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q012",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "African swallowtail mimic forms with no intermediates illustrate:",
+  "choices": [
+   "Drift",
+   "Disruptive selection",
+   "Directional selection",
+   "Stabilizing selection"
+  ],
+  "correct_index": 1,
+  "explanation": "Intermediate forms are selected against.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Artificial Selection Using Plant Populations"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q013",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Humans breeding the fastest greyhounds is:",
+  "choices": [
+   "Genetic drift",
+   "Natural selection",
+   "Artificial selection",
+   "Gene flow"
+  ],
+  "correct_index": 2,
+  "explanation": "Selection guided by people is artificial.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Investigating Artificial Selection Using Plant Populations"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q014",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The sickle-cell mutation changes glutamic acid to:",
+  "choices": [
+   "Serine",
+   "Lysine",
+   "Glycine",
+   "Valine"
+  ],
+  "correct_index": 3,
+  "explanation": "The change from Glu to Val alters hemoglobin.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sickle-Cell Mutation"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q015",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Why is the sickle allele common where malaria is common?",
+  "choices": [
+   "Carriers are partly protected from malaria",
+   "Malaria causes the sickle mutation",
+   "SS people are fully resistant to malaria",
+   "AA people are always sicker with malaria"
+  ],
+  "correct_index": 0,
+  "explanation": "Heterozygous AS individuals have a survival advantage.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Sickle-Cell Mutation"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q016",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Lactase persistence became common after:",
+  "choices": [
+   "Antibiotics were discovered",
+   "Dairying began about 9,000 years ago",
+   "The ice age ended",
+   "Agriculture ended"
+  ],
+  "correct_index": 1,
+  "explanation": "Milk drinkers with the mutation had an advantage.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Making Lactose-Free Milk"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u11-q017",
+  "event_id": "genetics",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Of 6000 people, 1320 are Rh-negative (dd). What is p, the D allele frequency?",
+  "choices": [
+   "0.47",
+   "0.78",
+   "0.53",
+   "0.22"
+  ],
+  "correct_index": 2,
+  "explanation": "q = square root of 0.22 = 0.47, so p = 0.53.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Results of Testing for Human Rh Blood Type"
+  },
+  "objective_id": "o-pop",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q001",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What mainly speeds the spread of antibiotic-resistant bacteria?",
+  "choices": [
+   "Colder average temperatures",
+   "Increased use of vaccines",
+   "A lack of exposure to sunlight",
+   "Selection pressure from antibiotic overuse"
+  ],
+  "correct_index": 3,
+  "explanation": "Antibiotics kill sensitive cells and leave resistant ones.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Evolution of Antibiotic Resistance"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q002",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Which is a way bacteria resist antibiotics?",
+  "choices": [
+   "Producing an enzyme that destroys the drug",
+   "Turning into a virus particle",
+   "Making more copies of its DNA",
+   "Growing a membrane-bound nucleus"
+  ],
+  "correct_index": 0,
+  "explanation": "Beta-lactamase destroys ampicillin.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Mechanisms of Antibiotic Resistance"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q003",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "UV-B light directly damages DNA by creating:",
+  "choices": [
+   "Extra histones",
+   "Thymine (pyrimidine) dimers",
+   "Longer telomeres",
+   "Double-strand breaks only"
+  ],
+  "correct_index": 1,
+  "explanation": "Adjacent thymines bond together and kink the DNA.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "DNA Damage"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q004",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Which enzymes repair UV-induced thymine dimers?",
+  "choices": [
+   "Restriction enzymes that cut at GAATTC",
+   "Reverse transcriptase that copies RNA",
+   "Repair enzymes that excise and replace the damaged DNA",
+   "Helicases that only unwind the strands"
+  ],
+  "correct_index": 2,
+  "explanation": "Excision repair removes the dimer and fills in the gap.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "DNA Repair"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q005",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "What does a polygenic risk score combine?",
+  "choices": [
+   "The large effect of a single gene",
+   "The surnames in a family tree",
+   "The person's blood type and Rh factor",
+   "The small effects of many genetic variants"
+  ],
+  "correct_index": 3,
+  "explanation": "PRS adds up variant effects across the genome.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a polygenic risk score?"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q006",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "GWAS looks for:",
+  "choices": [
+   "Variants more frequent in people with a disease",
+   "Mutations found in single cells only",
+   "The chromosome numbers of a species",
+   "Gene expression levels in yeast cells"
+  ],
+  "correct_index": 0,
+  "explanation": "The association between variant and disease drives GWAS.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "What is a genome-wide association study?"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q007",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A genetic counselor typically has which degree?",
+  "choices": [
+   "PhD in botany",
+   "Master's in genetic counseling",
+   "Associate degree",
+   "High school diploma only"
+  ],
+  "correct_index": 1,
+  "explanation": "Counselors complete a 2-year accredited master's program.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Genetic Counselor"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q008",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A cytogenetic technologist mainly analyzes:",
+  "choices": [
+   "Blood pressure",
+   "Food nutrition",
+   "Chromosomes",
+   "Bones"
+  ],
+  "correct_index": 2,
+  "explanation": "They culture, harvest and analyze chromosomes.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Laboratory Technologist"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q009",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The Bt gene in crops protects against:",
+  "choices": [
+   "Cold winter temperatures",
+   "Drought conditions in summer",
+   "Fungal infections of the leaves",
+   "Insect pests (caterpillars)"
+  ],
+  "correct_index": 3,
+  "explanation": "Bt toxin kills caterpillars.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q010",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Detecting the 35S promoter by PCR in a food sample suggests:",
+  "choices": [
+   "A genetically modified ingredient",
+   "Sickle-cell trait in the sample",
+   "A bacterial infection in the food",
+   "A mislabeled fish product"
+  ],
+  "correct_index": 0,
+  "explanation": "35S drives many plant transgenes.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Introduction"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q011",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Why is a tubulin PCR included in GMO testing?",
+  "choices": [
+   "It detects the inserted transgene directly",
+   "It shows the DNA prep can be amplified",
+   "It measures the amount of protein",
+   "It stains the gel bands so they show"
+  ],
+  "correct_index": 1,
+  "explanation": "Tubulin is found in all plants and serves as a control.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "NOTES"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q012",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Which bacterium helps insert genes into plants?",
+  "choices": [
+   "Bacillus anthracis",
+   "Streptococcus pneumoniae",
+   "Agrobacterium tumefaciens",
+   "E. coli"
+  ],
+  "correct_index": 2,
+  "explanation": "It transfers DNA from a plasmid into plant cells.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Historical Perspective"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q013",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Which DNA marker has largely replaced RFLPs in forensics?",
+  "choices": [
+   "Telomeres",
+   "Introns",
+   "Exons",
+   "STRs"
+  ],
+  "correct_index": 3,
+  "explanation": "STRs are more accurate and efficient.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "The Use of DNA in Forensics"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q014",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "What is a major risk in forensic PCR analysis?",
+  "choices": [
+   "Contamination with extra DNA",
+   "Too little primer",
+   "Too many loci",
+   "Overheating"
+  ],
+  "correct_index": 0,
+  "explanation": "PCR can amplify even tiny amounts of stray DNA.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Forensics"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q015",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "DNA barcoding identifies species using:",
+  "choices": [
+   "The karyotype of the specimen",
+   "A short standardized DNA sequence",
+   "The blood type of the specimen",
+   "The color of a gel band"
+  ],
+  "correct_index": 1,
+  "explanation": "A barcode is about 700 nucleotides from a standard gene.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Using DNA Barcodes to Identify and Classify Living Things"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ },
+ {
+  "id": "gen-u12-q016",
+  "event_id": "genetics",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Students found 25% of seafood samples mislabeled using:",
+  "choices": [
+   "Gram staining",
+   "Karyotyping",
+   "DNA barcoding",
+   "A Punnett square"
+  ],
+  "correct_index": 2,
+  "explanation": "Barcodes can detect food fraud.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
+   "heading": "Using DNA Barcodes to Identify and Classify Living Things"
+  },
+  "objective_id": "o-apps",
+  "support": "source"
+ }
+]
