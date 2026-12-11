@@ -1,0 +1,48 @@
+# Unit 7: experimental design, statistics, chi-square. Objective o-exp
+C|1|term|o-exp|What is the mean?|The sum of all data values divided by the number of values|GB|Definitions
+C|1|term|o-exp|What is the median?|The middle value of ordered data (average of the two middle values if the count is even)|GB|Definitions
+C|1|term|o-exp|What is the mode?|The value that occurs most often in a data set|GB|Definitions
+C|1|term|o-exp|What is the range?|The largest value minus the smallest value|GB|Definitions
+C|2|term|o-exp|What does standard deviation measure?|How spread out the data values are around the mean|GB|Definitions
+C|2|calc|o-exp|What is the formula for standard deviation?|s = square root of [sum of (x - mean)^2 divided by (n - 1)]|GB|Formulas
+C|2|term|o-exp|What is the standard error of the mean (SEM)?|The standard deviation divided by the square root of n; shows how well the sample mean represents the population mean|GB|Calculating the Standard Error of the Mean in a sample data set
+C|2|calc|o-exp|What is the formula for SEM?|SEM = s / square root of n|GB|Calculating the Standard Error of the Mean in a sample data set
+C|2|fact|o-exp|What is a 95% confidence interval (approximately)?|The sample mean plus or minus 2 standard errors|GB|Calculating the Standard Error of the Mean in a sample data set
+C|2|calc|o-exp|Radish heights have a sum of 74 for 10 plants. What is the mean?|7.4 cm|GB|Definitions
+C|2|term|o-exp|What does the t-test compare?|Whether two sample means differ significantly|GB|Introduction
+C|1|term|o-exp|What is probability?|The chance that a given event will occur|GB|Statistical Analysis: Using Chi-Square
+C|1|term|o-exp|What is the chi-square test used for?|To judge whether observed categorical data fit the ratios expected from a hypothesis such as a pattern of inheritance|GB|Appendix A: Chi-square Analysis
+C|1|calc|o-exp|What is the chi-square formula?|Chi-square = sum of (observed - expected)^2 / expected|GB|Statistical Analysis: Using Chi-Square
+C|2|term|o-exp|What is the null hypothesis in chi-square?|Any difference between observed and expected data is due to chance|GB|Statistical Analysis: Using Chi-Square
+C|2|calc|o-exp|How are degrees of freedom found for chi-square?|Number of categories (phenotypes) minus 1|GB|Appendix A: Chi-square Analysis
+C|2|fact|o-exp|What p value is the usual cutoff for significance?|0.05 (5%)|GB|Appendix A: Chi-square Analysis
+C|2|fact|o-exp|What does p greater than 0.05 mean?|The difference could be due to chance, so the expected ratio is supported (null not rejected)|GB|Appendix A: Chi-square Analysis
+C|2|fact|o-exp|What does p less than 0.05 mean?|The difference is significant; reject the null hypothesis|GB|Statistical Analysis: Using Chi-Square
+C|2|fact|o-exp|What kind of data can chi-square test?|Categorical counts, not continuous measurements like height|GB|Statistical Analysis: Using Chi-Square
+C|2|fact|o-exp|Should chi-square use ratios or real counts?|Real counts, not ratios or percentages|GB|Appendix A: Chi-square Analysis
+C|2|calc|o-exp|What chi-square results from 290 white and 110 pink observed with 300 and 100 expected?|1.33 (not significant)|GB|Statistical Analysis: Using Chi-Square
+C|2|calc|o-exp|What chi-square results from 280 white and 120 pink with 300 and 100 expected?|5.33 (p between 0.01 and 0.05, significant)|GB|Statistical Analysis: Using Chi-Square
+C|2|calc|o-exp|How many degrees of freedom does a dihybrid cross with four phenotypes have?|3|GB|Appendix A: Chi-square Analysis
+C|1|fact|o-exp|What critical chi-square at 1 df corresponds to p = 0.05?|3.841|GB|Statistical Analysis: Using Chi-Square
+C|2|fact|o-exp|How are expected values found for two generations of data?|Treat the generations as one population and multiply each total by the combined ratio|GB|Using Chi-Square to Analyze the Data Typical of this Experiment
+Q|1|o-exp|Which statistic is the sum of values divided by their number?|Mean|Median|Mode|Range|That is the definition of the mean.|GB|Definitions
+Q|1|o-exp|For the data 1, 2, 2, 2, 2, 3, the mode is:|2|3|1|2.0 and 3|The value 2 appears most often.|GB|Definitions
+Q|2|o-exp|What is the median of 4.9, 5.4, 5.4, 7.2, 7.2, 7.8, 8.1, 8.5, 9.3, 10.2?|7.5|7.4|7.2|8.1|The two middle values 7.2 and 7.8 average to 7.5.|GB|Definitions
+Q|2|o-exp|What is the range of 4.9 to 10.2 data?|5.3|7.4|1.75|14.1|10.2 minus 4.9 is 5.3.|GB|Definitions
+Q|2|o-exp|A bigger standard deviation means:|The data are more spread out|The sample is larger|The mean is higher|The data are more accurate|SD measures spread around the mean.|GB|Definitions
+Q|2|o-exp|A sample has s = 1.75 and n = 10. About what is the SEM?|0.55|1.75|5.5|0.175|1.75 divided by the square root of 10 is about 0.55.|GB|Calculating the Standard Error of the Mean in a sample data set
+Q|2|o-exp|Which test is used to compare observed offspring counts to expected genetic ratios?|Chi-square|t-test|Mean|Median|Chi-square tests categorical data against expectations.|GB|Appendix A: Chi-square Analysis
+Q|2|o-exp|What does the chi-square null hypothesis state?|Differences from expected are due to chance|The observed data are exactly the expected data|The sample is too small|The genes are linked|The null says any variation is due to chance.|GB|Statistical Analysis: Using Chi-Square
+Q|2|o-exp|A monohybrid F2 has two phenotypes. How many degrees of freedom are used?|1|2|3|4|Degrees of freedom equal categories minus 1.|GB|Appendix A: Chi-square Analysis
+Q|2|o-exp|A p value of 0.30 in a chi-square test means:|The difference is not significant|The difference is significant|The null must be rejected|The data are invalid|P greater than 0.05 means chance could explain it.|GB|Appendix A: Chi-square Analysis
+Q|3|o-exp|Observed 82:19:17:10 and expected 72:24:24:8 give chi-square 4.973. What is the conclusion at 3 df?|Not significant (p above 0.05)|Significant (p below 0.05)|The cross is linked|The null is rejected|The critical value at 3 df and p = 0.05 is 7.815, so 4.973 is not significant.|GB|Appendix A: Chi-square Analysis
+Q|3|o-exp|F2 results are 70 wild-type and 19 mutant, with expected 75:25. What is chi-square?|1.77|0.33|5.33|15.12|(70-75)^2/75 + (19-25)^2/25 = 0.333 + 1.44 = 1.77.|GB|Appendix A: Chi-square Analysis
+Q|2|o-exp|Can chi-square be used for plant heights in centimeters?|No, it needs categorical counts|Yes, it needs measurements|Yes, with percentages|Only if n is 10|Chi-square is for categorical data, not continuous data.|GB|Statistical Analysis: Using Chi-Square
+Q|2|o-exp|Which values must be entered in the chi-square equation?|Actual counts, not percentages|Percentages only|Ratios such as 3:1|Probabilities|Using ratios or percentages gives wrong results.|GB|Appendix A: Chi-square Analysis
+Q|2|o-exp|A sample mean of 7.4 with SE 0.6 gives an approximate 95% interval of:|6.2 to 8.6|7.4 to 8.0|6.8 to 8.0|5.0 to 9.8|Mean plus or minus 2 SE is 7.4 plus or minus 1.2.|GB|Calculating the Standard Error of the Mean in a sample data set
+C|2|fact|o-exp|What must the experimental hypothesis be in Skill V?|A falsifiable, testable prediction|GL|Skill V: Validate Mode of Inheritance Using Chi-Square Test
+C|2|fact|o-exp|What must the null hypothesis in Skill V include?|A reference to the independent and dependent variables|GL|Skill V: Validate Mode of Inheritance Using Chi-Square Test
+C|2|fact|o-exp|In what order are the Skill V chi-square steps done?|Hypotheses, expected dihybrid cross and frequencies, score observed traits, (o-e) and (o-e)^2, chi-square value, degrees of freedom, p value, accept or reject the null, explain the mode of inheritance|GL|Skill V: Validate Mode of Inheritance Using Chi-Square Test
+C|2|fact|o-exp|Which organisms can be scored in Skill V?|Genetic corn, Drosophila, Wisconsin Fast Plants, or a provided image|GL|Skill V: Validate Mode of Inheritance Using Chi-Square Test
+Q|2|o-exp|Which statement meets the HOSA Skill V requirement for the null hypothesis?|It refers to the independent and dependent variables|It predicts the exact result|It cannot be tested|It names only the expected ratio|The rating sheet requires the null to reference both variables.|GL|Skill V: Validate Mode of Inheritance Using Chi-Square Test
+Q|2|o-exp|After calculating chi-square, what is done next in Skill V?|Find degrees of freedom and use the table to get a p value|Discard the data|Repeat the cross|Calculate the median|The sheet requires degrees of freedom, then the critical values table for p.|GL|Skill V: Validate Mode of Inheritance Using Chi-Square Test
