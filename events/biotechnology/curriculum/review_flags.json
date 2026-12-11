@@ -117,5 +117,47 @@
   "severity": "low",
   "issue": "No source is flagged OCR-derived in the manifest, but the guideline PDF tables contain scrambled text, so numbers there were treated as unreliable until cross-checked.",
   "affects": "u1, u3, u5, u8"
+ },
+ {
+  "id": "rf18",
+  "category": "citation-fixed",
+  "severity": "medium",
+  "issue": "Review found 3 wrong citations and fixed them: gene therapy card/question now cite 'Genetic Diagnosis and Gene Therapy' (was 17.4); enzyme active-site card/question now cite 'Protein Structure' (was 'Types and Functions of Proteins'); the hemoglobin quaternary-structure card/question were reclassified as general knowledge because ch. 3's quaternary section uses insulin, not hemoglobin.",
+  "affects": "u7, u9"
+ },
+ {
+  "id": "rf19",
+  "category": "source-available-unused",
+  "severity": "medium",
+  "issue": "Review found OpenStax ch. 17.5 'Basic Techniques in Protein Analysis' covers mass spectrometry, X-ray crystallography, NMR and two-hybrid screening, which the protein unit does not teach. SDS-PAGE and Western blot (taught from general knowledge) are not in the supplied sources. Suggest adding cards for the sourced methods and reviewing the general-knowledge ones.",
+  "affects": "u7"
+ },
+ {
+  "id": "rf20",
+  "category": "weak-citation",
+  "severity": "low",
+  "issue": "The plate-inversion/condensation explanation (bt-u4-q005) is cited to Skill VI, but the sheet only gives the stacking instruction, not the reason. The 'why' is general knowledge.",
+  "affects": "u4"
+ },
+ {
+  "id": "rf21",
+  "category": "weak-citation",
+  "severity": "low",
+  "issue": "Pharmacogenomics cards cite the parent heading '17.4 Applying Genomics'; the exact subsection is 'Pharmacogenomics and Toxicogenomics'. RFLP/SNP also sit in subsections of 17.2. Parent headings are valid but less precise.",
+  "affects": "u3, u9"
+ },
+ {
+  "id": "rf22",
+  "category": "verified",
+  "severity": "info",
+  "issue": "Spot-check by script and grep: all 10 skill-sheet volume/temperature/time facts used in Skills III, V, VI and VIII match the guideline text (e.g. 100 V; 5 µl SLB; 42 C for 50 s; 250 µl TS/LB; two/two/three washes). Antibody classes, base-pairing hydrogen bonds, Taq/Thermus aquaticus, gel migration to the positive electrode, antiparallel strands, AUG/methionine and anticodon are present in the cited chapters.",
+  "affects": "u3, u5, u6, u8"
+ },
+ {
+  "id": "rf23",
+  "category": "answer-guessability",
+  "severity": "low",
+  "issue": "Five questions still have a correct answer noticeably longer than every distractor: bt-u4-q005, bt-u8-q007, bt-u8-q009, bt-u8-q015, bt-u9-q009. Overall answer positions are balanced 44/44/44/44.",
+  "affects": "questions"
  }
 ]

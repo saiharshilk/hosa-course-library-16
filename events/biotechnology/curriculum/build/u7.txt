@@ -8,12 +8,12 @@ C|2|fact|o-protein|Which RNA carries amino acids to the ribosome?|Transfer RNA (
 C|2|term|o-protein|What is the anticodon?|The three-base sequence on tRNA that pairs with a complementary mRNA codon|c15|15.5 Ribosomes and Protein Synthesis
 C|1|fact|o-protein|Where does translation occur?|At ribosomes|c15|15.5 Ribosomes and Protein Synthesis
 C|1|fact|o-protein|What are enzymes?|Proteins that speed up chemical reactions in cells|c03|Types and Functions of Proteins
-C|2|term|o-protein|What is the active site of an enzyme?|The region where the substrate binds and the reaction occurs|c03|Types and Functions of Proteins
+C|2|term|o-protein|What is the active site of an enzyme?|The region where the substrate binds and the reaction occurs|c03|Protein Structure
 C|1|fact|o-protein|Give four functions that proteins perform in the body.|Enzymes, hormones, transport, structure, defense (antibodies), and movement|c03|Types and Functions of Proteins
 C|2|fact|o-protein|What determines a protein's shape and function?|The sequence of amino acids|c03|Protein Structure
 C|3|fact|o-protein|Which bonds stabilize alpha helices and beta sheets?|Hydrogen bonds between backbone groups|c03|Secondary Structure
 C|3|fact|o-protein|Which interaction between cysteines can stabilize tertiary structure?|Disulfide bonds|c03|Tertiary Structure
-C|2|fact|o-protein|Name one example of a protein with quaternary structure.|Hemoglobin (four subunits)|c03|Quaternary Structure
+C|2|fact|o-protein|Name one example of a protein with quaternary structure.|Hemoglobin (four subunits)|K|Protein structure examples
 C|3|fact|o-protein|What can denature a protein besides heat?|A change in pH or exposure to chemicals|c03|Denaturation and Protein Folding
 C|2|term|o-protein|What is proteomics?|The study of all the proteins an organism or cell makes|c17|17.5 Genomics and Proteomics
 C|1|term|o-protein|What does the Bradford assay measure?|The total protein concentration in a sample|GL|Skill V: Bradford Protein Quantitation Assay
@@ -35,7 +35,7 @@ Q|2|o-protein|How many bases make up one codon?|Three|One|Two|Four|A codon is a 
 Q|2|o-protein|Which molecule brings amino acids to the ribosome?|tRNA|mRNA|DNA polymerase|Ligase|tRNA carries amino acids matched by anticodon to mRNA codons.|c15|15.5 Ribosomes and Protein Synthesis
 Q|2|o-protein|Which codon starts translation?|AUG|UAA|UGA|GGG|AUG signals the start and codes for methionine. UAA and UGA are stop codons.|c15|15.5 Ribosomes and Protein Synthesis
 Q|1|o-protein|Which protein type speeds up chemical reactions?|Enzyme|Hormone|Antibody|Structural protein|Enzymes act as biological catalysts.|c03|Types and Functions of Proteins
-Q|2|o-protein|What is the active site of an enzyme?|Where the substrate binds|The DNA coding region|The cell membrane|The cell wall|The active site fits the substrate and carries out the reaction.|c03|Types and Functions of Proteins
+Q|2|o-protein|What is the active site of an enzyme?|Where the substrate binds|The DNA coding region|The cell membrane|The cell wall|The active site fits the substrate and carries out the reaction.|c03|Protein Structure
 Q|2|o-protein|Which technique determines total protein concentration with a color change?|Bradford assay|Gel electrophoresis of DNA|PCR|Gram stain|Bradford reagent changes color in proportion to protein.|GL|Skill V: Bradford Protein Quantitation Assay
 Q|2|o-protein|In the Bradford assay, what does the blank contain?|1x PBS and Bradford reagent|Protein standard|Sample A|Sample B|The blank has no protein, so it shows the reagent's baseline color.|GL|Skill V: Bradford Protein Quantitation Assay
 Q|2|o-protein|How much Bradford reagent is added to each cuvette in the HOSA scenario?|1.0 ml|20 µl|2 µl|98 µl|The scenario uses 20 µl sample or standard plus 1.0 ml reagent.|SC|Protocol details
@@ -47,4 +47,4 @@ Q|3|o-protein|Which technique uses antibodies to detect a specific protein after
 Q|3|o-protein|What does SDS-PAGE separate by?|Size of the protein|Color of the protein|Source organism|Charge of the sugar|SDS gives proteins a uniform negative charge so they separate mainly by mass.|K|Protein analysis
 Q|2|o-protein|What is proteomics?|The study of all proteins in a cell or organism|The study of all DNA|The study of metabolites|The study of microbes|Proteomics is protein-level analysis, in contrast to genomics.|c17|17.5 Genomics and Proteomics
 Q|3|o-protein|Which bonds between cysteine residues stabilize tertiary structure?|Disulfide bonds|Peptide bonds|Phosphodiester bonds|Glycosidic bonds|Cysteine side chains can form covalent S-S links.|c03|Tertiary Structure
-Q|3|o-protein|Which is an example of a protein with quaternary structure?|Hemoglobin|A single polypeptide of insulin's A chain|Glucose|A fatty acid|Hemoglobin has four subunits.|c03|Quaternary Structure
+Q|3|o-protein|Which is an example of a protein with quaternary structure?|Hemoglobin|A single polypeptide of insulin's A chain|Glucose|A fatty acid|Hemoglobin has four subunits.|K|Protein structure examples
