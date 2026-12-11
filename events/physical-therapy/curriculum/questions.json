@@ -1,0 +1,4664 @@
+[
+ {
+  "id": "pt-u1-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who is the only professional who can examine, diagnose and set the plan of care in physical therapy?",
+  "choices": [
+   "Physical therapist",
+   "Physical therapist assistant",
+   "Physical therapy aide",
+   "Occupational therapist"
+  ],
+  "correct_index": 0,
+  "explanation": "PTs, not PTAs or aides, perform the examination and set the plan.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which type of healthcare service includes the physical therapy career pathway?",
+  "choices": [
+   "Support",
+   "Therapeutic",
+   "Social",
+   "Diagnostic"
+  ],
+  "correct_index": 1,
+  "explanation": "The HOSA sample question names therapeutic services.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-01-physical-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "ROUND ONE- Test"
+  },
+  "objective_id": "o-prof",
+  "support": "guidelines"
+ },
+ {
+  "id": "pt-u1-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which person first led the American Women's Physical Therapeutic Association?",
+  "choices": [
+   "Florence Nightingale",
+   "Margaret Rood",
+   "Mary McMillan",
+   "Karel Bobath"
+  ],
+  "correct_index": 2,
+  "explanation": "McMillan was elected president in 1921.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "IMPACT OF WORLD WAR I AND POLIO"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "An abnormality of body function, such as decreased joint motion, is a(n):",
+  "choices": [
+   "Prognosis",
+   "Pathology",
+   "Disability",
+   "Impairment"
+  ],
+  "correct_index": 3,
+  "explanation": "Impairment is a loss at the body function or structure level.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A person cannot feed themselves because of weak hands. This is a:",
+  "choices": [
+   "Functional limitation",
+   "A treatment prognosis",
+   "A medical diagnosis",
+   "Pathology of the tissue"
+  ],
+  "correct_index": 0,
+  "explanation": "Difficulty performing a task is a functional limitation.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A functional limitation that restricts activity at work is a:",
+  "choices": [
+   "Pathology",
+   "Disability",
+   "Impairment",
+   "Plan of care"
+  ],
+  "correct_index": 1,
+  "explanation": "A disability is a limitation within a context such as work.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Disease at the tissue or organ level is called:",
+  "choices": [
+   "Impairment",
+   "Functional limitation",
+   "Pathology",
+   "Disability"
+  ],
+  "correct_index": 2,
+  "explanation": "Pathology is the disease process itself.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which events drove growth of physical therapy early in the profession?",
+  "choices": [
+   "The space program",
+   "The invention of antibiotics",
+   "The Great Fire of 1871",
+   "World War I and polio epidemics"
+  ],
+  "correct_index": 3,
+  "explanation": "Both created large numbers of patients needing rehabilitation.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "IMPACT OF WORLD WAR I AND POLIO"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What were the early women practitioners in WWI called?",
+  "choices": [
+   "Reconstruction aides",
+   "Rehabilitation nurses",
+   "Physical therapists",
+   "Physiatrists"
+  ],
+  "correct_index": 0,
+  "explanation": "The first practitioners were called reconstruction aides.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "PosT—WoRLD War I PERIOD"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which of these is part of the first step of PT patient management?",
+  "choices": [
+   "Billing",
+   "Examination",
+   "Discharge",
+   "Referral to a lawyer"
+  ],
+  "correct_index": 1,
+  "explanation": "Management starts with examination, then evaluation and diagnosis.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Autonomous practice means a PT:",
+  "choices": [
+   "Cannot treat without a referral",
+   "Is supervised by a PTA",
+   "Uses independent professional judgment",
+   "Works only under a physician's order"
+  ],
+  "correct_index": 2,
+  "explanation": "Autonomy is self-determined professional judgment and action.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "Position on Physical Therapy asa Health Profession"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which of these is within PT scope of practice?",
+  "choices": [
+   "Prescribing surgery",
+   "Prescribing antibiotics",
+   "Diagnosing cancer pathology",
+   "Prevention and health promotion"
+  ],
+  "correct_index": 3,
+  "explanation": "PTs prevent injury and promote wellness and fitness.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "Guidelines: Physical Therapist Scope of Practice"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The disablement model differs from a medical model because it focuses on:",
+  "choices": [
+   "Function and participation",
+   "Only medication",
+   "Only the disease process",
+   "Only surgery"
+  ],
+  "correct_index": 0,
+  "explanation": "It follows the effects of a condition on what a person can do.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The APTA Vision 2020 expects physical therapy to be provided by:",
+  "choices": [
+   "Physicians working alone",
+   "Doctors of physical therapy",
+   "Trained rehabilitation aides",
+   "Registered nurses only"
+  ],
+  "correct_index": 1,
+  "explanation": "The vision statement describes DPTs with direct access.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "APTA Vision Statement for Physical Therapy 2020"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u1-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Which is a characteristic that separates a profession from a technician?",
+  "choices": [
+   "Shorter training",
+   "Lower pay",
+   "Autonomy and a degree-based education",
+   "Needing constant supervision"
+  ],
+  "correct_index": 2,
+  "explanation": "The text notes a technician requires supervision, a professional does not.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-profession-of-physical-therapy-definition-and-development.md",
+   "heading": "SUMMARY"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the primary role of a physical therapist?",
+  "choices": [
+   "Surgery",
+   "Prescribing drugs",
+   "Billing and coding",
+   "Direct patient care"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states the primary role involves direct patient care.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-roles-and-characteristics-of-physical-therapists.md",
+   "heading": "ROLES IN THE PROVISION OF"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "A PTA holds which degree?",
+  "choices": [
+   "Associate degree",
+   "Doctorate",
+   "Master's in nursing",
+   "High school diploma only"
+  ],
+  "correct_index": 0,
+  "explanation": "PTAs graduate from accredited associate degree programs.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-physical-therapist-assistant.md",
+   "heading": "THE PHYSICAL THERAPIST ASSISTANT"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which body accredits PT and PTA programs?",
+  "choices": [
+   "FSBPT",
+   "CAPTE",
+   "HOD",
+   "NCLEX"
+  ],
+  "correct_index": 1,
+  "explanation": "CAPTE accredits education programs.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-physical-therapist-assistant.md",
+   "heading": "THE PHYSICAL THERAPIST ASSISTANT"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which task must the PT, not the PTA, perform?",
+  "choices": [
+   "Apply a hot pack",
+   "Record patient response",
+   "Develop or change the plan of care",
+   "Assist with exercise"
+  ],
+  "correct_index": 2,
+  "explanation": "The plan of care is a PT-only responsibility.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-physical-therapist-assistant.md",
+   "heading": "THE PHYSICAL THERAPIST ASSISTANT"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Who is ultimately responsible for a task delegated to a PTA?",
+  "choices": [
+   "The aide",
+   "The PTA",
+   "The patient",
+   "The PT"
+  ],
+  "correct_index": 3,
+  "explanation": "Delegation does not remove PT responsibility.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-physical-therapist-assistant.md",
+   "heading": "THE PHYSICAL THERAPIST ASSISTANT"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Under general supervision, the PT:",
+  "choices": [
+   "May be off-site but available by telecommunication",
+   "Must be physically in the same room",
+   "Is not involved in the care",
+   "Cannot be contacted at all"
+  ],
+  "correct_index": 0,
+  "explanation": "General supervision does not require on-site presence.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-physical-therapist-assistant.md",
+   "heading": "THE PHYSICAL THERAPIST ASSISTANT"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Checking schoolchildren's posture for scoliosis is an example of:",
+  "choices": [
+   "Surgery",
+   "Screening",
+   "Billing",
+   "Intervention"
+  ],
+  "correct_index": 1,
+  "explanation": "Screening decides whether further services are needed.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-roles-and-characteristics-of-physical-therapists.md",
+   "heading": "PREVENTION AND HEALTH PROMOTION"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Direct access lets a patient:",
+  "choices": [
+   "Avoid an examination",
+   "Skip all payment",
+   "See a PT without a referral",
+   "Receive surgery"
+  ],
+  "correct_index": 2,
+  "explanation": "Direct access removes the referral requirement.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch05-laws-regulations-and-policies.md",
+   "heading": "REGULATIONS"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which is a widely used format for PT notes?",
+  "choices": [
+   "CPR note",
+   "HIPAA",
+   "APGAR",
+   "SOAP note"
+  ],
+  "correct_index": 3,
+  "explanation": "SOAP notes are structured but adaptable.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-roles-and-characteristics-of-physical-therapists.md",
+   "heading": "ROLES IN THE PROVISION OF"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A clinical judgment based on measurement is called an:",
+  "choices": [
+   "Evaluation",
+   "Referral",
+   "Assessment",
+   "Intervention"
+  ],
+  "correct_index": 0,
+  "explanation": "Evaluation interprets assessments.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-roles-and-characteristics-of-physical-therapists.md",
+   "heading": "ROLES IN THE PROVISION OF"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which is the highest policymaking body of the APTA?",
+  "choices": [
+   "Student Assembly",
+   "House of Delegates",
+   "A section",
+   "A district"
+  ],
+  "correct_index": 1,
+  "explanation": "The HOD sets association policy.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-american-physical-therapy-association.md",
+   "heading": "HOUSE OF DELEGATES"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "APTA membership is:",
+  "choices": [
+   "Required for PTAs",
+   "Federal",
+   "Voluntary",
+   "Required for licensure"
+  ],
+  "correct_index": 2,
+  "explanation": "Membership is voluntary.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-american-physical-therapy-association.md",
+   "heading": "MEMBERSHIP"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "A PT consults at three clinics with one PTA each. What must be considered?",
+  "choices": [
+   "The age of each patient seen",
+   "The parking available at each clinic",
+   "Only the PTA's work hours",
+   "PT/PTA ratios and PT availability"
+  ],
+  "correct_index": 3,
+  "explanation": "Ratios and accessibility must be considered with the state act.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-physical-therapist-assistant.md",
+   "heading": "THE PHYSICAL THERAPIST ASSISTANT"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Which group of APTA components is organized nationally for shared interests?",
+  "choices": [
+   "Sections",
+   "Chapters only",
+   "Assemblies at the state level",
+   "Districts"
+  ],
+  "correct_index": 0,
+  "explanation": "A section is organized at the national level exclusively.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-american-physical-therapy-association.md",
+   "heading": "SECTIONS"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The APTA Board of Directors is responsible for:",
+  "choices": [
+   "Accrediting schools",
+   "Carrying out HOD policies",
+   "Licensing PTs",
+   "Making federal law"
+  ],
+  "correct_index": 1,
+  "explanation": "The BOD carries out mandates of the HOD.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-american-physical-therapy-association.md",
+   "heading": "BOARD OF DIRECTORS"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u2-q016",
+  "event_id": "physical-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The PT must provide supervision, and the PTA should:",
+  "choices": [
+   "Avoid asking the PT for any help",
+   "Work without any contact",
+   "Be able to request supervision as needed",
+   "Change the plan of care alone"
+  ],
+  "correct_index": 2,
+  "explanation": "Supervision is two-way.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-physical-therapist-assistant.md",
+   "heading": "THE PHYSICAL THERAPIST ASSISTANT"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which law is the legal foundation for physical therapy practice in a state?",
+  "choices": [
+   "The Federal Register",
+   "A payer contract",
+   "A hospital policy",
+   "The state practice act"
+  ],
+  "correct_index": 3,
+  "explanation": "The practice act defines scope and protects practice.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch05-laws-regulations-and-policies.md",
+   "heading": "REGULATIONS"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "The purpose of licensure is to:",
+  "choices": [
+   "Protect the public from harm",
+   "Replace ethics",
+   "Limit student numbers",
+   "Increase insurance payments"
+  ],
+  "correct_index": 0,
+  "explanation": "Licensure sets standards to protect the public.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-physical-therapist-assistant.md",
+   "heading": "THE PHYSICAL THERAPIST ASSISTANT"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A PT moves from one state to another. What must the PT do?",
+  "choices": [
+   "Skip licensure",
+   "Apply for a new license",
+   "Join the APTA",
+   "Use the old license"
+  ],
+  "correct_index": 1,
+  "explanation": "Each state issues its own license.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch05-laws-regulations-and-policies.md",
+   "heading": "REGULATIONS"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Regulations differ from statutes because they are:",
+  "choices": [
+   "Court decisions only",
+   "Passed by Congress as bills",
+   "Written by government agencies",
+   "Private policies"
+  ],
+  "correct_index": 2,
+  "explanation": "Agencies create regulations under statutes.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch05-laws-regulations-and-policies.md",
+   "heading": "REGULATIONS"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "If federal and state laws conflict, which generally wins?",
+  "choices": [
+   "State law",
+   "Employer policy",
+   "Local policy",
+   "Federal law"
+  ],
+  "correct_index": 3,
+  "explanation": "The text says federal law generally prevails.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch05-laws-regulations-and-policies.md",
+   "heading": "REGULATIONS"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Who develops the national PT licensing examination?",
+  "choices": [
+   "FSBPT",
+   "HOSA",
+   "CAPTE",
+   "CDC"
+  ],
+  "correct_index": 0,
+  "explanation": "FSBPT develops the exams.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch05-laws-regulations-and-policies.md",
+   "heading": "REGULATIONS"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A lawsuit claiming a patient was harmed because care fell below the standard is based on:",
+  "choices": [
+   "Breach of a contract",
+   "Negligence or malpractice",
+   "Criminal law violations",
+   "Reimbursement disputes"
+  ],
+  "correct_index": 1,
+  "explanation": "The common civil claim is negligence or malpractice.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch05-laws-regulations-and-policies.md",
+   "heading": "REGULATIONS"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Who is legally responsible for delegation decisions to a PTA?",
+  "choices": [
+   "The patient",
+   "The payer",
+   "The PT",
+   "The aide"
+  ],
+  "correct_index": 2,
+  "explanation": "PT duty includes delegation and supervision.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch05-laws-regulations-and-policies.md",
+   "heading": "REGULATIONS"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A patient pays $15 at each visit. This is a:",
+  "choices": [
+   "Premium",
+   "Coinsurance",
+   "Deductible",
+   "Copayment"
+  ],
+  "correct_index": 3,
+  "explanation": "A fixed per-visit amount is a copay.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-financing-and-reimbursing-health-care-in-physical-therapy.md",
+   "heading": "FINANCING"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The amount paid before the insurer begins paying is the:",
+  "choices": [
+   "Deductible",
+   "Premium",
+   "Copay",
+   "Benefit"
+  ],
+  "correct_index": 0,
+  "explanation": "Deductibles are met first.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-financing-and-reimbursing-health-care-in-physical-therapy.md",
+   "heading": "FINANCING"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "An insurer pays 80% and the patient pays 20%. The 20% is:",
+  "choices": [
+   "Copay",
+   "Coinsurance",
+   "Premium",
+   "Deductible"
+  ],
+  "correct_index": 1,
+  "explanation": "A percentage share is coinsurance.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-financing-and-reimbursing-health-care-in-physical-therapy.md",
+   "heading": "FINANCING"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Medicare Part B is:",
+  "choices": [
+   "A plan only for children",
+   "A plan funded only by FICA",
+   "A voluntary supplementary insurance",
+   "A hospital insurance program"
+  ],
+  "correct_index": 2,
+  "explanation": "Part B is voluntary and funded by premiums and revenue.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-financing-and-reimbursing-health-care-in-physical-therapy.md",
+   "heading": "FINANCING"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Payment amounts set in advance regardless of actual cost describe:",
+  "choices": [
+   "Charity care",
+   "Fee-for-service",
+   "Retrospective payment",
+   "Prospective payment"
+  ],
+  "correct_index": 3,
+  "explanation": "Prospective payment fixes amounts ahead of care.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-financing-and-reimbursing-health-care-in-physical-therapy.md",
+   "heading": "FINANCING"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "A gatekeeper in managed care is a:",
+  "choices": [
+   "Primary care provider who coordinates referrals",
+   "A clerk who handles billing",
+   "A physical therapist assistant",
+   "A federal inspector of clinics"
+  ],
+  "correct_index": 0,
+  "explanation": "The PCP directs patients to appropriate care.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-financing-and-reimbursing-health-care-in-physical-therapy.md",
+   "heading": "FINANCING"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Reviewing admissions and lengths of stay to control cost is:",
+  "choices": [
+   "Direct access",
+   "Utilization review",
+   "Peer review",
+   "Licensure"
+  ],
+  "correct_index": 1,
+  "explanation": "UR is a cost-containment mechanism.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-financing-and-reimbursing-health-care-in-physical-therapy.md",
+   "heading": "FINANCING"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q016",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Documentation of PT services is required by:",
+  "choices": [
+   "Only patients who request it",
+   "Only the APTA requires it",
+   "Certain regulations and payers",
+   "No one requires it"
+  ],
+  "correct_index": 2,
+  "explanation": "Documentation is needed for regulations and reimbursement.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-roles-and-characteristics-of-physical-therapists.md",
+   "heading": "ROLES IN THE PROVISION OF"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u3-q017",
+  "event_id": "physical-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Employer policy and professional judgment: which statement is correct?",
+  "choices": [
+   "Employer policy replaces judgment",
+   "Professional judgment is irrelevant",
+   "Laws are optional when policies exist",
+   "Employer policy does not replace professional judgment"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states policies are not a substitute.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch05-laws-regulations-and-policies.md",
+   "heading": "REGULATIONS"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which step is the most important in infection control?",
+  "choices": [
+   "Hand hygiene",
+   "Wearing a mask only",
+   "Isolating all patients",
+   "Using disinfectant on walls"
+  ],
+  "correct_index": 0,
+  "explanation": "Hand hygiene is the key practice.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-patient-care-approaches-to-infection-control.md",
+   "heading": "Individual institutions and agencies"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The process that destroys all microorganisms including spores is:",
+  "choices": [
+   "Disinfection",
+   "Sterilization",
+   "Handwashing",
+   "Isolation"
+  ],
+  "correct_index": 1,
+  "explanation": "Sterilization kills all microbes and spores.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-patient-care-approaches-to-infection-control.md",
+   "heading": "Sterilization"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Standard Precautions apply to:",
+  "choices": [
+   "Only surgical patients",
+   "Only infected patients",
+   "All patients",
+   "Only children"
+  ],
+  "correct_index": 2,
+  "explanation": "They are used regardless of diagnosis.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-patient-care-approaches-to-infection-control.md",
+   "heading": "Standard Precautions"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which PPE item should be removed first?",
+  "choices": [
+   "Goggles",
+   "Mask",
+   "Gown",
+   "Gloves"
+  ],
+  "correct_index": 3,
+  "explanation": "Gloves are most contaminated.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-patient-care-approaches-to-infection-control.md",
+   "heading": "Personal protective equipment"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which disease spreads by airborne transmission?",
+  "choices": [
+   "Tuberculosis",
+   "Hepatitis B",
+   "MRSA on skin",
+   "Tetanus"
+  ],
+  "correct_index": 0,
+  "explanation": "Measles, chickenpox and TB are airborne.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-patient-care-approaches-to-infection-control.md",
+   "heading": "Transmission-Based Precautions"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "If you are unsure an item is sterile you should:",
+  "choices": [
+   "Use it anyway",
+   "Treat it as contaminated",
+   "Ask the patient",
+   "Wipe it with a cloth"
+  ],
+  "correct_index": 1,
+  "explanation": "Doubtful items are considered contaminated.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-patient-care-approaches-to-infection-control.md",
+   "heading": "Sterile technique"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The center of gravity is the point where:",
+  "choices": [
+   "The base ends",
+   "Muscles attach",
+   "Mass is centered",
+   "Weight is zero"
+  ],
+  "correct_index": 2,
+  "explanation": "COG is the point of mass concentration.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch04-patient-care-body-mechanics.md",
+   "heading": "Center of gravity"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "How can you increase stability when lifting?",
+  "choices": [
+   "Lift quickly",
+   "Narrow the feet",
+   "Hold your breath",
+   "Widen the base of support"
+  ],
+  "correct_index": 3,
+  "explanation": "A wider stance increases BOS.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch04-patient-care-body-mechanics.md",
+   "heading": "BOS"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The deep stabilizers of the core include:",
+  "choices": [
+   "Transversus abdominis and multifidus",
+   "The biceps and triceps arms",
+   "The deltoids of the shoulders",
+   "The calf muscles of the legs"
+  ],
+  "correct_index": 0,
+  "explanation": "These are primary deep stabilizers.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch04-patient-care-body-mechanics.md",
+   "heading": "Core stabilization"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Why avoid the Valsalva maneuver during exercise?",
+  "choices": [
+   "It strengthens muscle",
+   "It raises intrathoracic pressure",
+   "It improves balance",
+   "It lowers blood pressure"
+  ],
+  "correct_index": 1,
+  "explanation": "Breath holding can cause serious complications.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch04-patient-care-body-mechanics.md",
+   "heading": "Valsalva"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "To lift a heavy object, you should:",
+  "choices": [
+   "Twist while lifting",
+   "Hold it at arm's length",
+   "Bring it close to your body",
+   "Lift with a rounded back"
+  ],
+  "correct_index": 2,
+  "explanation": "A shorter lever arm reduces torque.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch04-patient-care-body-mechanics.md",
+   "heading": "Lift Techniques"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Your instructions to a patient during a transfer should be:",
+  "choices": [
+   "Unspoken",
+   "Long and detailed",
+   "Whispered",
+   "Brief and action-oriented"
+  ],
+  "correct_index": 3,
+  "explanation": "Concise cues work best.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch04-patient-care-body-mechanics.md",
+   "heading": "Lift Techniques"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Poor conditioning contributes to injury because it:",
+  "choices": [
+   "Reduces strength and endurance",
+   "Increases flexibility",
+   "Improves posture",
+   "Lowers body weight"
+  ],
+  "correct_index": 0,
+  "explanation": "Weak, tired workers strain more easily.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch04-patient-care-body-mechanics.md",
+   "heading": "Poor physical conditioning"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Contaminated gloves are removed by:",
+  "choices": [
+   "Pulling at the fingertips of each glove",
+   "Not touching the outside with bare skin",
+   "Wiping the outside with alcohol first",
+   "Rinsing them under running water"
+  ],
+  "correct_index": 1,
+  "explanation": "The outer glove surface is contaminated.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-patient-care-approaches-to-infection-control.md",
+   "heading": "Personal protective equipment"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u4-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "An air-borne patient requires which precaution type?",
+  "choices": [
+   "None",
+   "Sterile technique",
+   "Transmission-Based Precautions",
+   "Standard Precautions only"
+  ],
+  "correct_index": 2,
+  "explanation": "Airborne routes need added precautions.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch02-patient-care-approaches-to-infection-control.md",
+   "heading": "Transmission-Based Precautions"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Musculoskeletal injuries are caused by:",
+  "choices": [
+   "Only medication",
+   "Only infection",
+   "Only genetics",
+   "Trauma or repeated stress"
+  ],
+  "correct_index": 3,
+  "explanation": "The text names traumatic injury or overuse.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which joints are most often replaced?",
+  "choices": [
+   "Hips and knees",
+   "Jaw",
+   "Wrists and elbows",
+   "Fingers"
+  ],
+  "correct_index": 0,
+  "explanation": "Weight-bearing joints are replaced most often.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "SURGICAL CONDITIONS"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "A goniometer measures:",
+  "choices": [
+   "Oxygen level",
+   "Joint range of motion",
+   "Muscle strength",
+   "Blood pressure"
+  ],
+  "correct_index": 1,
+  "explanation": "It measures joint angles.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "TESTS AND MEASURES"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "A wound caused by venous insufficiency is most commonly found on the:",
+  "choices": [
+   "Iliac crest",
+   "Elbow",
+   "Lower part of the leg",
+   "Sacrum"
+  ],
+  "correct_index": 2,
+  "explanation": "This HOSA sample question names the lower leg.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-01-physical-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "ROUND ONE- Test"
+  },
+  "objective_id": "o-msk",
+  "support": "guidelines"
+ },
+ {
+  "id": "pt-u5-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Irritation of a pinched bursa during overhead activity is:",
+  "choices": [
+   "Sprain",
+   "Dislocation",
+   "Fracture",
+   "Bursitis"
+  ],
+  "correct_index": 3,
+  "explanation": "Repeated pinching irritates the bursa.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Ligaments:",
+  "choices": [
+   "Stabilize joints and limit excess motion",
+   "Move bones by contracting",
+   "Store fat for energy",
+   "Make blood cells in marrow"
+  ],
+  "correct_index": 0,
+  "explanation": "Ligaments connect bones and stabilize.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Older adults are prone to fractures partly because of:",
+  "choices": [
+   "Being too young to have bone",
+   "Bone changes from inactivity and poor nutrition",
+   "Too much strenuous exercise",
+   "Obesity as the only cause"
+  ],
+  "correct_index": 1,
+  "explanation": "Bone structure changes with age and inactivity.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "SURGICAL CONDITIONS"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Why is posture examined?",
+  "choices": [
+   "It predicts how tall a person is",
+   "It replaces all the strength tests",
+   "Poor posture can cause or worsen injuries",
+   "It is only a cosmetic concern"
+  ],
+  "correct_index": 2,
+  "explanation": "Posture is linked to many injuries.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "TESTS AND MEASURES"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "AROM refers to:",
+  "choices": [
+   "Motion under anesthesia",
+   "Motion of the spine only",
+   "Motion by the therapist only",
+   "Voluntary motion through an arc"
+  ],
+  "correct_index": 3,
+  "explanation": "AROM is voluntary movement.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "TESTS AND MEASURES"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which is part of the PT examination?",
+  "choices": [
+   "History, systems review, tests and measures",
+   "Surgery and anesthesia planning",
+   "Diagnosis by x-ray imaging only",
+   "Billing, coding and scheduling steps"
+  ],
+  "correct_index": 0,
+  "explanation": "These are the examination components.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "PRINCIPLES OF EXAMINATION"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Functional assessment commonly includes:",
+  "choices": [
+   "Insurance status",
+   "Bed mobility and transfers",
+   "Hair color",
+   "Cholesterol"
+  ],
+  "correct_index": 1,
+  "explanation": "It tests everyday tasks.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "TESTS AND MEASURES"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "A quick resisted test is used to:",
+  "choices": [
+   "Check pulses",
+   "Test balance only",
+   "Screen general muscle strength",
+   "Measure blood pressure"
+  ],
+  "correct_index": 2,
+  "explanation": "It screens strength quickly.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "TESTS AND MEASURES"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Impairments in a low back case may include:",
+  "choices": [
+   "Hearing loss",
+   "Elevated blood glucose",
+   "Skin burns",
+   "Pain with straight leg raise"
+  ],
+  "correct_index": 3,
+  "explanation": "SLR pain is a typical impairment.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "CASE STUDIES"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A resting heart rate of 86 and BP 136/88 are recorded in the:",
+  "choices": [
+   "Systems review",
+   "Referral",
+   "Intervention",
+   "Discharge plan"
+  ],
+  "correct_index": 0,
+  "explanation": "Vital signs belong to the cardiopulmonary systems review.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "CASE STUDIES"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u5-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Accessory motion is:",
+  "choices": [
+   "A strength test with resistance",
+   "Small joint movement needed for normal motion",
+   "Voluntary movement through an arc",
+   "A posture measurement taken sitting"
+  ],
+  "correct_index": 1,
+  "explanation": "Accessory motion supports ROM.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "KEY TERMS"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Contracting a muscle without visible joint motion is:",
+  "choices": [
+   "Progressive exercise",
+   "Active exercise",
+   "Isometric exercise",
+   "Passive exercise"
+  ],
+  "correct_index": 2,
+  "explanation": "The HOSA sample question answer is isometric.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch01-01-physical-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "ROUND ONE- Test"
+  },
+  "objective_id": "o-msk",
+  "support": "guidelines"
+ },
+ {
+  "id": "pt-u6-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "In passive range of motion, who moves the limb?",
+  "choices": [
+   "No one",
+   "A machine only",
+   "The patient only",
+   "The caregiver"
+  ],
+  "correct_index": 3,
+  "explanation": "The patient relaxes.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-patient-care-basic-exercise-passive-and-active-range-of-motion.md",
+   "heading": "Range of motion"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which physical agent is preferred for an acute swollen injury?",
+  "choices": [
+   "Cold",
+   "Whirlpool heat",
+   "Ultrasound deep heat",
+   "Heat"
+  ],
+  "correct_index": 0,
+  "explanation": "Cold reduces swelling and pain.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "PHYSICAL AGENTS"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Passive range of motion should stop when:",
+  "choices": [
+   "The pain has gone away",
+   "End range or tension is felt",
+   "The patient asks you to stop",
+   "Ten repetitions are complete"
+  ],
+  "correct_index": 1,
+  "explanation": "Stop at the terminal range.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-patient-care-basic-exercise-passive-and-active-range-of-motion.md",
+   "heading": "Range of motion"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which exercise progression is correct?",
+  "choices": [
+   "Isometric exercise only first",
+   "Resistive, active, then passive",
+   "Passive, active-assistive, active, resistive",
+   "Active, passive, then resistive"
+  ],
+  "correct_index": 2,
+  "explanation": "Patients progress as ability allows.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-patient-care-basic-exercise-passive-and-active-range-of-motion.md",
+   "heading": "Exercise"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Muscle endurance training uses:",
+  "choices": [
+   "No movement",
+   "High resistance, 1 repetition",
+   "Only rest",
+   "Low resistance, high repetitions"
+  ],
+  "correct_index": 3,
+  "explanation": "Endurance needs sustained low loads.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "THERAPEUTIC EXERCISE"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A biceps curl is an example of:",
+  "choices": [
+   "Open kinetic chain exercise",
+   "Isometric only",
+   "Closed kinetic chain exercise",
+   "Passive range"
+  ],
+  "correct_index": 0,
+  "explanation": "The end of the limb is free.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "THERAPEUTIC EXERCISE"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A closed kinetic chain exercise has:",
+  "choices": [
+   "No muscles",
+   "A fixed distal segment",
+   "Passive movement",
+   "A free distal segment"
+  ],
+  "correct_index": 1,
+  "explanation": "Fixed hand or foot defines closed chain.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "THERAPEUTIC EXERCISE"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Active exercise is contraindicated after:",
+  "choices": [
+   "A mild cold with no fever",
+   "A fully healed old fracture",
+   "A recent myocardial infarction (within 30 days)",
+   "A recent weight loss of 5 lb"
+  ],
+  "correct_index": 2,
+  "explanation": "MI in the last 30 days is a contraindication.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-patient-care-basic-exercise-passive-and-active-range-of-motion.md",
+   "heading": "Exercise"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Pain lasting 24-36 hours after exercise suggests:",
+  "choices": [
+   "A sign of a perfect workout",
+   "A sign no change is needed",
+   "A cure for the condition",
+   "A precaution for future exercise"
+  ],
+  "correct_index": 3,
+  "explanation": "It may mean the exercise was too much.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-patient-care-basic-exercise-passive-and-active-range-of-motion.md",
+   "heading": "Exercise"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Fluidotherapy uses:",
+  "choices": [
+   "Finely chopped corncobs",
+   "Heated tap water in a tank",
+   "Crushed ice in a bag",
+   "Electrical current through pads"
+  ],
+  "correct_index": 0,
+  "explanation": "It is a dry heat medium.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "PHYSICAL AGENTS"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A Hubbard tank is:",
+  "choices": [
+   "A walker",
+   "A full-body whirlpool",
+   "A pulley",
+   "A heat lamp"
+  ],
+  "correct_index": 1,
+  "explanation": "It allows full-body immersion.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "PHYSICAL AGENTS"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Manual therapy is divided into:",
+  "choices": [
+   "Heat and cold applications",
+   "Aerobic and anaerobic types",
+   "Soft tissue and joint mobilization",
+   "Isotonic and isometric forms"
+  ],
+  "correct_index": 2,
+  "explanation": "These are the two categories.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "MANUAL THERAPY TECHNIQUES"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Isometric exercise is useful when:",
+  "choices": [
+   "A patient wants speed",
+   "Motion is unlimited",
+   "Pain is absent",
+   "A joint is painful to move"
+  ],
+  "correct_index": 3,
+  "explanation": "It is used with painful motion or inflammation.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-patient-care-basic-exercise-passive-and-active-range-of-motion.md",
+   "heading": "Exercise"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Rest between maximal contractions should be at least:",
+  "choices": [
+   "6 seconds",
+   "None",
+   "1 second",
+   "30 minutes"
+  ],
+  "correct_index": 0,
+  "explanation": "The text lists at least 6 seconds.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch06-patient-care-basic-exercise-passive-and-active-range-of-motion.md",
+   "heading": "Exercise"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u6-q016",
+  "event_id": "physical-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Muscular strength is:",
+  "choices": [
+   "Tension held over a long time",
+   "The maximum tension in one repetition",
+   "The range of a joint's motion",
+   "How fast a muscle contracts"
+  ],
+  "correct_index": 1,
+  "explanation": "Strength is a one-repetition maximum.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-physical-therapy-for-musculoskeletal-conditions.md",
+   "heading": "THERAPEUTIC EXERCISE"
+  },
+  "objective_id": "o-msk",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The usual stroke deficit is weakness on the:",
+  "choices": [
+   "Both sides equally",
+   "Face only",
+   "Side opposite the brain lesion",
+   "Same side as the lesion"
+  ],
+  "correct_index": 2,
+  "explanation": "Crossed pathways cause opposite-side weakness.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Stroke"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Stroke recovery is fastest during the first:",
+  "choices": [
+   "2 days",
+   "5 years",
+   "6 weeks",
+   "6 months"
+  ],
+  "correct_index": 3,
+  "explanation": "Most gain occurs early but can last 2 years.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Stroke"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Traumatic brain injury most often affects:",
+  "choices": [
+   "Children and young adults",
+   "Only infants",
+   "Only athletes",
+   "Only older adults"
+  ],
+  "correct_index": 0,
+  "explanation": "Accidents drive the age pattern.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Traumatic Brain Injury"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The goal of early SCI management is:",
+  "choices": [
+   "Cosmetic repair of the spine",
+   "Preserve life and prevent more damage",
+   "Increase exercise at once",
+   "Begin strong strengthening right away"
+  ],
+  "correct_index": 1,
+  "explanation": "Safety comes first.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Spinal Cord Injury"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Slowness of movement in Parkinson disease is called:",
+  "choices": [
+   "Hypertonia",
+   "Fasciculation",
+   "Bradykinesia",
+   "Ataxia"
+  ],
+  "correct_index": 2,
+  "explanation": "Bradykinesia means slow movement.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Parkinson"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "ALS is characterized by:",
+  "choices": [
+   "Dizziness with no weakness",
+   "A high fever and chills",
+   "Skin ulcers over bony parts",
+   "Weakness, atrophy and fasciculations"
+  ],
+  "correct_index": 3,
+  "explanation": "These are classic ALS signs.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Amyotrophic lateral sclerosis"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which test records electrical activity in muscle?",
+  "choices": [
+   "EMG",
+   "MRI",
+   "CT",
+   "EEG"
+  ],
+  "correct_index": 0,
+  "explanation": "EMG tests muscle electrical activity.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Electromyography"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which test records brain electrical activity?",
+  "choices": [
+   "Angiography",
+   "EEG",
+   "EMG",
+   "NCV"
+  ],
+  "correct_index": 1,
+  "explanation": "EEG uses scalp electrodes.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Electroencephalography"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Vertigo, dizziness and nausea suggest:",
+  "choices": [
+   "Burn",
+   "Fracture",
+   "Vestibular disorder",
+   "Arthritis"
+  ],
+  "correct_index": 2,
+  "explanation": "These are vestibular symptoms.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Vestibular Disorders"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Low muscle tone is called:",
+  "choices": [
+   "Rigidity",
+   "Spasticity",
+   "Hypertonia",
+   "Hypotonia"
+  ],
+  "correct_index": 3,
+  "explanation": "Hypotonia means low tone.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "FUNCTIONAL ACTIVITIES"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which is an inherited neuromuscular disorder?",
+  "choices": [
+   "Spinal muscular atrophy",
+   "Stroke from a blocked vessel",
+   "Traumatic brain injury",
+   "Whiplash from an accident"
+  ],
+  "correct_index": 0,
+  "explanation": "SMA is present from birth.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Why do PTs use varied approaches in neuro rehab?",
+  "choices": [
+   "Only one approach works",
+   "The nervous system adapts after injury",
+   "Patients dislike repetition",
+   "Insurance requires it"
+  ],
+  "correct_index": 1,
+  "explanation": "Plasticity allows many strategies.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "FUNCTIONAL ACTIVITIES"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Lumbar puncture can obtain:",
+  "choices": [
+   "Saliva",
+   "Urine",
+   "Cerebrospinal fluid",
+   "Blood glucose"
+  ],
+  "correct_index": 2,
+  "explanation": "It samples CSF.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Lumbar puncture"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "If a neuro problem is untreatable and progressive, the PT should:",
+  "choices": [
+   "Stop all care at that point",
+   "Raise exercise resistance steadily",
+   "Keep the family out of therapy",
+   "Teach compensation and prevent complications"
+  ],
+  "correct_index": 3,
+  "explanation": "Goal shifts to accommodation.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "PRINCIPLES OF"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u7-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Multiple sclerosis symptoms include:",
+  "choices": [
+   "Tingling, fatigue and balance problems",
+   "Burns on the skin",
+   "Fractures of long bones",
+   "Hair loss and rash"
+  ],
+  "correct_index": 0,
+  "explanation": "These are common MS symptoms.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch10-physical-therapy-for-neuromuscular-conditions.md",
+   "heading": "Multiple Sclerosis"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Before a bed transfer, you should first:",
+  "choices": [
+   "Turn off the lights",
+   "Lock the bed wheels",
+   "Raise the bed rail only",
+   "Remove the patient's shoes"
+  ],
+  "correct_index": 1,
+  "explanation": "Locked wheels prevent movement.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-patient-care-transfer-activities.md",
+   "heading": "Transfer"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The swing phase of gait is when the foot is:",
+  "choices": [
+   "Heel striking",
+   "Flat",
+   "Off the ground",
+   "On the ground"
+  ],
+  "correct_index": 2,
+  "explanation": "Swing is non-weight-bearing.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-patient-care-transfer-activities.md",
+   "heading": "Gait"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The stance phase of gait is when the foot is:",
+  "choices": [
+   "Lifted off the ground",
+   "Swinging forward in air",
+   "Raised for the next step",
+   "In contact with the ground"
+  ],
+  "correct_index": 3,
+  "explanation": "Stance is weight-bearing.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-patient-care-transfer-activities.md",
+   "heading": "Gait"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A cane handgrip is set at the level of the:",
+  "choices": [
+   "Greater trochanter",
+   "Knee",
+   "Shoulder",
+   "Ankle"
+  ],
+  "correct_index": 0,
+  "explanation": "The text gives trochanter or wrist crease.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-patient-care-assistive-devices-patterns-and-activities.md",
+   "heading": "Canes"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Crutch handgrips should allow elbow flexion of about:",
+  "choices": [
+   "120 degrees",
+   "20 to 25 degrees",
+   "90 degrees",
+   "0 degrees"
+  ],
+  "correct_index": 1,
+  "explanation": "About 20-25 degrees of flexion.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-patient-care-assistive-devices-patterns-and-activities.md",
+   "heading": "Crutches"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A tilt table is used to:",
+  "choices": [
+   "Measure blood pressure daily",
+   "Dry the linens after use",
+   "Gradually raise a patient to upright",
+   "Teach a patient to climb stairs"
+  ],
+  "correct_index": 2,
+  "explanation": "It raises patients from horizontal to vertical.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-patient-care-assistive-devices-patterns-and-activities.md",
+   "heading": "Tilt table"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Syncope after moving quickly to sitting means the patient may:",
+  "choices": [
+   "Cough",
+   "Sneeze",
+   "Burn",
+   "Faint"
+  ],
+  "correct_index": 3,
+  "explanation": "Syncope is fainting.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-patient-care-transfer-activities.md",
+   "heading": "Transfer"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A patient with an anterior hip replacement should avoid:",
+  "choices": [
+   "Adduction, external rotation, hyperextension",
+   "Walking with a walker",
+   "Sitting in a chair at all",
+   "Flexion of the hip only"
+  ],
+  "correct_index": 0,
+  "explanation": "Those movements stress the anterior approach.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-patient-care-transfer-activities.md",
+   "heading": "Transfer"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Going up stairs with a cane and rail, which leg goes first?",
+  "choices": [
+   "The weaker leg",
+   "The stronger leg",
+   "The cane",
+   "The surgical leg"
+  ],
+  "correct_index": 1,
+  "explanation": "The stronger leg leads when ascending.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-patient-care-assistive-devices-patterns-and-activities.md",
+   "heading": "Stairs"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "The gait cycle is measured from:",
+  "choices": [
+   "Toe-off of one foot to toe-off of the other",
+   "Swing phase to the resting position",
+   "One heel strike to the next heel strike of the same foot",
+   "Standing up to sitting down"
+  ],
+  "correct_index": 2,
+  "explanation": "It runs between initial contacts of the same foot.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-patient-care-transfer-activities.md",
+   "heading": "Gait"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Why check nuts and grips on a cane or crutch?",
+  "choices": [
+   "They make the device look better",
+   "They make the device lighter",
+   "They keep the device cleaner",
+   "Loose parts can cause a fall"
+  ],
+  "correct_index": 3,
+  "explanation": "Security is a safety issue.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-patient-care-assistive-devices-patterns-and-activities.md",
+   "heading": "Safety"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The caregiver's instructions during a transfer should be:",
+  "choices": [
+   "Brief, concise, action-oriented",
+   "Long detailed explanations",
+   "Whispered so others cannot hear",
+   "Left out of the transfer"
+  ],
+  "correct_index": 0,
+  "explanation": "Short cues are best.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-patient-care-transfer-activities.md",
+   "heading": "Transfer"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "For a transfer board transfer, the bed should be:",
+  "choices": [
+   "Left with wheels unlocked",
+   "Near the wheelchair seat height",
+   "Much higher than the seat",
+   "Much lower than the seat"
+  ],
+  "correct_index": 1,
+  "explanation": "Similar heights ease the slide.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-patient-care-transfer-activities.md",
+   "heading": "Transfer"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The stance muscles primarily include the:",
+  "choices": [
+   "The biceps of the arm",
+   "The deltoids of the shoulder",
+   "Hip extensors and plantar flexors",
+   "The neck flexor muscles"
+  ],
+  "correct_index": 2,
+  "explanation": "These support weight.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch08-patient-care-transfer-activities.md",
+   "heading": "Gait"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u8-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Parallel bars should be adjusted to be:",
+  "choices": [
+   "Much narrower than the patient",
+   "Overhead at head level",
+   "Slanted at a steep angle",
+   "About 2 in wider than the patient's width"
+  ],
+  "correct_index": 3,
+  "explanation": "Fit comfortably near the trochanters.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch09-patient-care-assistive-devices-patterns-and-activities.md",
+   "heading": "Parallel bars"
+  },
+  "objective_id": "o-neuro",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A normal oral temperature range is about:",
+  "choices": [
+   "96.8 to 99.3 F",
+   "100 to 104 F",
+   "110 F",
+   "90 to 95 F"
+  ],
+  "correct_index": 0,
+  "explanation": "The text gives 96.8-99.3 F.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "TEMPERATURE"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "The most accurate temperature site is:",
+  "choices": [
+   "Oral",
+   "Rectal",
+   "Temporal",
+   "Axillary"
+  ],
+  "correct_index": 1,
+  "explanation": "Rectal is the most accurate.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "Assessment of Body Temperature"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A normal oxygen saturation near sea level is:",
+  "choices": [
+   "80% to 90%",
+   "50%",
+   "95% to 100%",
+   "70% to 80%"
+  ],
+  "correct_index": 2,
+  "explanation": "Normal SpO2 is 95-100%.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "Pulse oximeter"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Systole is the phase of:",
+  "choices": [
+   "Lowest pressure",
+   "No pressure",
+   "Rest",
+   "Greatest arterial pressure"
+  ],
+  "correct_index": 3,
+  "explanation": "Systole is the contractile phase.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "Systole"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A BP of 120/80 mm Hg or less is:",
+  "choices": [
+   "Normal for an adult",
+   "Hypotension",
+   "Dangerous",
+   "Stage 1 hypertension"
+  ],
+  "correct_index": 0,
+  "explanation": "It meets the normal definition.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "BLOOD PRESSURE"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Resting BP consistently above 140/90 is classified as:",
+  "choices": [
+   "Low",
+   "Stage 1 hypertension",
+   "Pre-shock",
+   "Normal"
+  ],
+  "correct_index": 1,
+  "explanation": "These are hypertension cutoffs in the text.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "BLOOD PRESSURE"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A BP cuff bladder that is too narrow gives a reading that is:",
+  "choices": [
+   "Zero",
+   "Falsely low",
+   "Falsely high",
+   "Accurate"
+  ],
+  "correct_index": 2,
+  "explanation": "A narrow bladder overestimates BP.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "BLOOD PRESSURE"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "An apical pulse is heard over the:",
+  "choices": [
+   "Side of the neck",
+   "Top of the foot",
+   "Inside of the wrist",
+   "Apex of the heart"
+  ],
+  "correct_index": 3,
+  "explanation": "Apical pulse is auscultated at the apex.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "Apical pulse"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The pulse is a measure of contraction of the:",
+  "choices": [
+   "Left ventricle",
+   "Diaphragm",
+   "Right atrium",
+   "Lungs"
+  ],
+  "correct_index": 0,
+  "explanation": "It reflects left ventricular contraction.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "PULSE"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The most reliable indicator of pain is:",
+  "choices": [
+   "Heart rate",
+   "The patient's self-report",
+   "Blood pressure",
+   "Facial expression"
+  ],
+  "correct_index": 1,
+  "explanation": "Self-report is most reliable.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "PAIN"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Arterioles are often called:",
+  "choices": [
+   "Exchange vessels",
+   "Return vessels",
+   "Resistance vessels",
+   "Storage vessels"
+  ],
+  "correct_index": 2,
+  "explanation": "They control resistance to flow.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "CARDIOVASCULAR SYSTEM"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Capillaries are called:",
+  "choices": [
+   "Valves",
+   "Pump vessels",
+   "Resistance vessels",
+   "Exchange vessels"
+  ],
+  "correct_index": 3,
+  "explanation": "Gas and nutrient exchange occurs there.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "CARDIOVASCULAR SYSTEM"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The main muscle of inspiration is the:",
+  "choices": [
+   "Diaphragm",
+   "Biceps",
+   "Deltoid",
+   "Gluteus"
+  ],
+  "correct_index": 0,
+  "explanation": "The diaphragm contracts to enlarge the thorax.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "Inspiration"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Fluid collecting in the legs and lungs is a sign of:",
+  "choices": [
+   "A burn on the arm",
+   "Congestive heart failure",
+   "Stroke of the brain",
+   "A fractured long bone"
+  ],
+  "correct_index": 1,
+  "explanation": "CHF causes fluid backup.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "Cardiovascular Disease"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "COPD includes:",
+  "choices": [
+   "Skin ulcers over bone",
+   "Joint swelling in the hands",
+   "Narrowed airways and alveolar destruction",
+   "Nerve injury in the spine"
+  ],
+  "correct_index": 2,
+  "explanation": "These are COPD changes.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "Pulmonary Disease"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q016",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Hypoxemia means:",
+  "choices": [
+   "Low blood sugar",
+   "High blood pressure",
+   "Too much oxygen in the blood",
+   "Low oxygen in the blood"
+  ],
+  "correct_index": 3,
+  "explanation": "It is inadequate blood oxygen.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "Pulmonary Disease"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q017",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Major problems after heart transplant are:",
+  "choices": [
+   "Infection and rejection",
+   "Burns and skin loss",
+   "Stroke and seizures",
+   "Fractures of the ribs"
+  ],
+  "correct_index": 0,
+  "explanation": "Immunosuppression and rejection risk.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "Heart transplant"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q018",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Phase I of cardiac rehab is the:",
+  "choices": [
+   "Discharge",
+   "Acute inpatient phase",
+   "Maintenance phase",
+   "Home phase"
+  ],
+  "correct_index": 1,
+  "explanation": "It begins in the hospital.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "PHYSICAL THERAPY CARDIAC REHABILITATION PROCEDURES"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q019",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Percussion with postural drainage is used to:",
+  "choices": [
+   "Heal a broken bone",
+   "Stretch tight muscles",
+   "Loosen and drain lung secretions",
+   "Raise blood pressure"
+  ],
+  "correct_index": 2,
+  "explanation": "It mobilizes secretions.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "PHYSICAL THERAPY PULMONARY REHABILITATION PROCEDURES"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q020",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The training zone for aerobic exercise is the:",
+  "choices": [
+   "Blood pressure",
+   "Maximum rate only",
+   "Resting rate",
+   "Target heart rate range"
+  ],
+  "correct_index": 3,
+  "explanation": "THR sets min and max heart rates.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "PHYSICAL THERAPY CARDIAC REHABILITATION PROCEDURES"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q021",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "With aging, the safe maximum heart rate:",
+  "choices": [
+   "Decreases",
+   "Is unchanged",
+   "Doubles",
+   "Increases"
+  ],
+  "correct_index": 0,
+  "explanation": "Heart rate is inversely related to age.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-physical-therapy-in-cardiovascular-and-pulmonary-conditions.md",
+   "heading": "AGING"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q022",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Syncope is:",
+  "choices": [
+   "High blood pressure",
+   "Temporary loss of consciousness",
+   "A very fast heart rate",
+   "Chest pain at rest"
+  ],
+  "correct_index": 1,
+  "explanation": "It means fainting.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "Syncope"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u9-q023",
+  "event_id": "physical-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Which condition is linked to hypertension?",
+  "choices": [
+   "Cold",
+   "Rash",
+   "Stroke",
+   "Fracture"
+  ],
+  "correct_index": 2,
+  "explanation": "Hypertension raises stroke risk.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch03-patient-care-assessment-of-vital-signs.md",
+   "heading": "BLOOD PRESSURE"
+  },
+  "objective_id": "o-cardio",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Venous insufficiency wounds are most common on the:",
+  "choices": [
+   "Sacrum",
+   "Iliac crest",
+   "Elbow",
+   "Lower leg"
+  ],
+  "correct_index": 3,
+  "explanation": "They occur in the lower leg.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "venous insufficiency"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Pressure ulcers are found over:",
+  "choices": [
+   "Bony prominences",
+   "The heart",
+   "Fatty tissue",
+   "Nails"
+  ],
+  "correct_index": 0,
+  "explanation": "They form where bone is near skin.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "Pressure ulcers"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "The main epidermal cell is the:",
+  "choices": [
+   "Osteocyte",
+   "Keratinocyte",
+   "Neuron",
+   "Fibroblast"
+  ],
+  "correct_index": 1,
+  "explanation": "Keratinocytes form the epidermis.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "ANATOMY OF THE SKIN"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "The stratum corneum:",
+  "choices": [
+   "Produces melanin",
+   "Holds hair roots",
+   "Limits fluid loss",
+   "Makes collagen"
+  ],
+  "correct_index": 2,
+  "explanation": "It forms the barrier layer.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "ANATOMY OF THE SKIN"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Collagen is produced mainly by:",
+  "choices": [
+   "Neutrophils",
+   "Melanocytes",
+   "Keratinocytes",
+   "Fibroblasts"
+  ],
+  "correct_index": 3,
+  "explanation": "Fibroblasts make collagen.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "WOUND HEALING"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Neuropathic ulcers are usually:",
+  "choices": [
+   "Painless",
+   "Very painful",
+   "Dry only",
+   "Bleeding heavily"
+  ],
+  "correct_index": 0,
+  "explanation": "Sensation is lost.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "neuropathic"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Arterial wound skin is typically:",
+  "choices": [
+   "Warm and moist",
+   "Cool, shiny and hairless",
+   "Red and itchy",
+   "Normal"
+  ],
+  "correct_index": 1,
+  "explanation": "Poor perfusion changes skin.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "arterial"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Once a pressure ulcer is staged:",
+  "choices": [
+   "It is renamed",
+   "It is restaged weekly downward",
+   "The stage is not changed as it heals",
+   "It is deleted"
+  ],
+  "correct_index": 2,
+  "explanation": "Staging remains.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "Once an ulcer is staged"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A full-thickness burn is typically:",
+  "choices": [
+   "Cold",
+   "Very painful and moist",
+   "Pink and blistered",
+   "Not painful and leathery"
+  ],
+  "correct_index": 3,
+  "explanation": "Nerves are destroyed.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "BURNS"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "%TBSA describes:",
+  "choices": [
+   "Burned body surface area",
+   "Skin thickness",
+   "Blood pressure",
+   "Scar size"
+  ],
+  "correct_index": 0,
+  "explanation": "It sizes burns.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "BURNS"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Infection risk is greater when a wound:",
+  "choices": [
+   "Closes fast",
+   "Stays open longer",
+   "Is small",
+   "Is dry"
+  ],
+  "correct_index": 1,
+  "explanation": "Time open raises risk.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "WOUND HEALING"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Most dressings should keep the wound:",
+  "choices": [
+   "Dry",
+   "Hot",
+   "Moist",
+   "Open to air"
+  ],
+  "correct_index": 2,
+  "explanation": "Moist healing is preferred.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "INTERVENTION"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Raised scars that extend past the wound are:",
+  "choices": [
+   "Hypertrophic scars only",
+   "Normal skin",
+   "Calluses",
+   "Keloids"
+  ],
+  "correct_index": 3,
+  "explanation": "Keloids extend beyond borders.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "SCAR"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A moist pink, hypersensitive wound level with skin is probably:",
+  "choices": [
+   "Partial-thickness",
+   "Arterial",
+   "Healed",
+   "Full-thickness"
+  ],
+  "correct_index": 0,
+  "explanation": "It is superficial.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "EXAMINATION"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u10-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Silver sulfadiazine is used on:",
+  "choices": [
+   "Muscle tears",
+   "Partial-thickness burns",
+   "Fractures",
+   "Nerve injuries"
+  ],
+  "correct_index": 1,
+  "explanation": "It is a burn topical.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-physical-therapy-for-integumentary-conditions.md",
+   "heading": "INTERVENTION"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The three phases of wound healing are:",
+  "choices": [
+   "Dry, wet and healed",
+   "Acute, chronic and final",
+   "Inflammatory, proliferative, maturation",
+   "Red, white and blue"
+  ],
+  "correct_index": 2,
+  "explanation": "These are standard phases.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Phases of Healing"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Wounds should be cleaned with:",
+  "choices": [
+   "Alcohol",
+   "Hot water",
+   "Hydrogen peroxide",
+   "Sterile saline"
+  ],
+  "correct_index": 3,
+  "explanation": "Saline is gentle.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Wound Management"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The fastest débridement method is:",
+  "choices": [
+   "Sharp débridement",
+   "Autolytic",
+   "Enzymatic",
+   "Wet-to-dry"
+  ],
+  "correct_index": 0,
+  "explanation": "Scalpel removal is most rapid.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Wound Management"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Pink shiny wound tissue indicates:",
+  "choices": [
+   "Necrosis",
+   "Epithelialization",
+   "Slough",
+   "Infection"
+  ],
+  "correct_index": 1,
+  "explanation": "New skin is forming.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Wound Management"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The Braden Scale assesses risk of:",
+  "choices": [
+   "Falls",
+   "Infection",
+   "Pressure ulcers",
+   "Fractures"
+  ],
+  "correct_index": 2,
+  "explanation": "It scores pressure ulcer risk.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Wound Management"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A bandage:",
+  "choices": [
+   "Covers the wound directly",
+   "Debrides",
+   "Cleans",
+   "Holds a dressing in place"
+  ],
+  "correct_index": 3,
+  "explanation": "Dressing covers; bandage secures.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Wound Management"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Secondary lymphedema follows:",
+  "choices": [
+   "Node removal, radiation or infection",
+   "Too much sleep",
+   "Being born with it",
+   "Regular exercise"
+  ],
+  "correct_index": 0,
+  "explanation": "It is acquired.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "LYMPHEDEMA"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Primary lymphedema is:",
+  "choices": [
+   "Acquired after surgery",
+   "Congenital",
+   "Due to burns",
+   "Due to casts"
+  ],
+  "correct_index": 1,
+  "explanation": "It arises from malformation.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "LYMPHEDEMA"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Swelling of a hand is best measured by:",
+  "choices": [
+   "Girth only",
+   "Weight",
+   "Volumetry",
+   "BP"
+  ],
+  "correct_index": 2,
+  "explanation": "Volumeters suit irregular areas.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Volumetric Measurement"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "When measuring girth, a baseline is gotten from:",
+  "choices": [
+   "The therapist",
+   "A cast",
+   "A chart",
+   "The unaffected limb"
+  ],
+  "correct_index": 3,
+  "explanation": "Compare to the other side.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "LYMPHEDEMA"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Which compression device helps chronic edema?",
+  "choices": [
+   "Intermittent pneumatic pump",
+   "TENS electrical stimulation",
+   "A hot pack on the area",
+   "Therapeutic ultrasound"
+  ],
+  "correct_index": 0,
+  "explanation": "It compresses in cycles.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "LYMPHEDEMA"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Shrinker socks are used for:",
+  "choices": [
+   "Foot odor",
+   "Residual limb edema",
+   "Blisters",
+   "Fractures"
+  ],
+  "correct_index": 1,
+  "explanation": "They shape the stump.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Amputee"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Edema occurs when:",
+  "choices": [
+   "Muscles contract too much",
+   "Bones are healing",
+   "Venous or lymphatic vessels are impaired",
+   "The skin becomes thicker"
+  ],
+  "correct_index": 2,
+  "explanation": "Drainage fails.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Phases of Healing"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Dressings under compression should be:",
+  "choices": [
+   "Very thick",
+   "Wet",
+   "Absent",
+   "Not bulky"
+  ],
+  "correct_index": 3,
+  "explanation": "Bulky dressings defeat compression.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "Compression"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u11-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Carpal tunnel syndrome is more common in:",
+  "choices": [
+   "Women",
+   "Infants",
+   "Children",
+   "Athletes only"
+  ],
+  "correct_index": 0,
+  "explanation": "The source notes women are three times more likely.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch11-patient-care-basic-wound-care-and-specialized-interventions.md",
+   "heading": "TAPING STRATEGIES"
+  },
+  "objective_id": "o-integ",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Children in PT are best described as:",
+  "choices": [
+   "The same as seniors",
+   "Not scaled-down adults",
+   "Small adults",
+   "Always athletes"
+  ],
+  "correct_index": 1,
+  "explanation": "They follow developmental milestones.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "PEDIATRIC PHYSICAL THERAPY"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The main medium for therapy with young children is:",
+  "choices": [
+   "Medication",
+   "Lectures",
+   "Play",
+   "Surgery"
+  ],
+  "correct_index": 2,
+  "explanation": "Play promotes activity.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "PEDIATRIC PHYSICAL THERAPY"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Down syndrome is caused by:",
+  "choices": [
+   "A virus",
+   "Birth trauma only",
+   "Missing chromosome X",
+   "An extra copy of chromosome 21"
+  ],
+  "correct_index": 3,
+  "explanation": "It is trisomy 21.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "Down Syndrome"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Clubfoot is a foot that is:",
+  "choices": [
+   "Turned inward and slanted up",
+   "Missing several toes",
+   "Flat with no arch",
+   "Longer than the other foot"
+  ],
+  "correct_index": 0,
+  "explanation": "Description from the text.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Cerebral palsy is caused by:",
+  "choices": [
+   "A progressive spinal disease",
+   "A nonprogressive brain lesion",
+   "A fracture",
+   "A skin infection"
+  ],
+  "correct_index": 1,
+  "explanation": "The lesion does not worsen.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "Cerebral Palsy"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "In Duchenne muscular dystrophy:",
+  "choices": [
+   "Only females show symptoms",
+   "It is acquired after birth",
+   "Males show symptoms and females are carriers",
+   "It is cured in childhood"
+  ],
+  "correct_index": 2,
+  "explanation": "DMD is X-linked.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Dyskinesia means:",
+  "choices": [
+   "Weakness",
+   "Lack of reflexes",
+   "Rigidity",
+   "Involuntary movements"
+  ],
+  "correct_index": 3,
+  "explanation": "Dyskinesia is abnormal involuntary movement.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "Cerebral Palsy"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Spinal muscular atrophy in infancy causes:",
+  "choices": [
+   "Severe weakness and breathing failure",
+   "Fractures of long bones",
+   "Fevers and chills",
+   "Burns on the skin"
+  ],
+  "correct_index": 0,
+  "explanation": "Progressive respiratory failure is typical.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "An IFSP describes:",
+  "choices": [
+   "A planned surgery",
+   "The child's total plan of care and family services",
+   "Billing information only",
+   "The child's school grades"
+  ],
+  "correct_index": 1,
+  "explanation": "It includes services and family needs.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "PHYSICAL THERAPY EXAMINATION"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A pediatric team is best described as:",
+  "choices": [
+   "Only a physical therapist",
+   "Only a physician",
+   "Interdisciplinary with parents",
+   "Only a teacher"
+  ],
+  "correct_index": 2,
+  "explanation": "Parents and professionals coordinate care.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "PEDIATRIC PHYSICAL THERAPY"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Joint laxity in Down syndrome can cause:",
+  "choices": [
+   "Bone growth",
+   "Stiffness only",
+   "No problems",
+   "Instability"
+  ],
+  "correct_index": 3,
+  "explanation": "Loose ligaments increase mobility and risk.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "Down Syndrome"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Developmental milestones are used to:",
+  "choices": [
+   "Compare function with age",
+   "Replace the examination",
+   "Bill the insurance company",
+   "Choose the child's shoes"
+  ],
+  "correct_index": 0,
+  "explanation": "PTs observe them.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "PEDIATRIC PHYSICAL THERAPY"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "A meningomyelocele often causes:",
+  "choices": [
+   "Hearing loss in both ears",
+   "Lower body weakness and bowel/bladder problems",
+   "A skin rash on the legs",
+   "Hair loss on the scalp"
+  ],
+  "correct_index": 1,
+  "explanation": "Nerve roots are exposed.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Which statement about pediatric intervention is true?",
+  "choices": [
+   "Only one approach is ever used",
+   "It leaves out the family",
+   "It is often eclectic, combining approaches",
+   "It is only done in hospitals"
+  ],
+  "correct_index": 2,
+  "explanation": "The text says most use multiple methods.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "PHYSICAL THERAPY INTERVENTION"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u12-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Cerebral palsy risks include:",
+  "choices": [
+   "Sunlight exposure",
+   "Too much exercise",
+   "Overeating in infancy",
+   "Hypoxia and birth trauma"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch13-physical-therapy-for-pediatric-conditions.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 1,
+  "stem": "The main PT goal for a healthy older adult is to:",
+  "choices": [
+   "Maintain function and independence",
+   "Reduce all daily activity",
+   "Avoid all exercise",
+   "Increase long periods of bed rest"
+  ],
+  "correct_index": 0,
+  "explanation": "Preventing decline is central.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "FUNCTIONAL"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 1,
+  "stem": "Falls occur in more than what share of those over 65?",
+  "choices": [
+   "10%",
+   "35%",
+   "1%",
+   "5%"
+  ],
+  "correct_index": 1,
+  "explanation": "The text cites more than 35%.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "AGE-RELATED CHANGES"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "With aging the lens becomes:",
+  "choices": [
+   "Thicker and clearer",
+   "Absent",
+   "Less elastic",
+   "More elastic"
+  ],
+  "correct_index": 2,
+  "explanation": "Accommodation slows.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "AGE-RELATED CHANGES"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Difficulty hearing high pitches is called:",
+  "choices": [
+   "Tinnitus",
+   "Vertigo",
+   "Ataxia",
+   "Presbycusis"
+  ],
+  "correct_index": 3,
+  "explanation": "Presbycusis is age-related.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "AGE-RELATED CHANGES"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Osteoarthritis commonly affects:",
+  "choices": [
+   "Hands, spine, knees and hips",
+   "The liver and kidneys",
+   "The heart muscle only",
+   "The skin of the arms"
+  ],
+  "correct_index": 0,
+  "explanation": "Those joints are most common.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Typical arthritis goals include:",
+  "choices": [
+   "Higher body temperature",
+   "Pain relief and assistive devices",
+   "Less sleep at night",
+   "Complete bed rest"
+  ],
+  "correct_index": 1,
+  "explanation": "Goals support independence.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "COMMON CONDITIONS"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "ROM norms for people over 65 are:",
+  "choices": [
+   "Always equal to adults",
+   "Fixed at 180 degrees",
+   "Not universally established",
+   "Banned"
+  ],
+  "correct_index": 2,
+  "explanation": "Limits are set with the person.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "EXAMINATION"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Balance training for older adults should include:",
+  "choices": [
+   "Only a static stance",
+   "No balance work at all",
+   "Only seated tasks",
+   "Transitional movements and uneven surfaces"
+  ],
+  "correct_index": 3,
+  "explanation": "Functional balance matters.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "INTERVENTION"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "When an older adult stands up quickly, watch for:",
+  "choices": [
+   "Dizziness",
+   "Thirst",
+   "Rash",
+   "Hunger"
+  ],
+  "correct_index": 0,
+  "explanation": "Orthostatic hypotension can occur.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "INTERVENTION"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Bed rails and straps should be:",
+  "choices": [
+   "Never removed",
+   "Used as infrequently as possible",
+   "Ignored",
+   "Used on every patient"
+  ],
+  "correct_index": 1,
+  "explanation": "Restraint use should be minimal.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "EXAMINATION"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Home evaluation should consider:",
+  "choices": [
+   "Only the condition of the roof",
+   "The color of the car",
+   "Lighting, doorways and space",
+   "Nothing about the setting"
+  ],
+  "correct_index": 2,
+  "explanation": "Environmental safety matters.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "EXAMINATION"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 3,
+  "stem": "Which cognitive changes occur in normal aging?",
+  "choices": [
+   "Loss of the ability to speak",
+   "Complete loss of memory",
+   "Severe dementia in all",
+   "Slight changes in memory and abstract thinking"
+  ],
+  "correct_index": 3,
+  "explanation": "Other declines indicate disease.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "AGE-RELATED CHANGES"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 3,
+  "stem": "When pain is assessed in older adults, the PT should ask:",
+  "choices": [
+   "How much discomfort they will tolerate to stay independent",
+   "Nothing, since pain is normal",
+   "Only a number from 0 to 10",
+   "What the weather is like"
+  ],
+  "correct_index": 0,
+  "explanation": "Tolerance guides goals.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "EXAMINATION"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 3,
+  "stem": "Medicare primarily covers:",
+  "choices": [
+   "Infants",
+   "Older adults",
+   "Soldiers",
+   "Athletes"
+  ],
+  "correct_index": 1,
+  "explanation": "It is the federal program for older adults.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "Medicare"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u13-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u13",
+  "level": 3,
+  "stem": "One-legged standing is often:",
+  "choices": [
+   "Always required for every patient",
+   "Dangerous only for young people",
+   "Not meaningful for most older adults",
+   "The only valid balance test"
+  ],
+  "correct_index": 2,
+  "explanation": "Functional tasks are preferred.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch14-physical-therapy-for-the-older-adult.md",
+   "heading": "INTERVENTION"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q001",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 1,
+  "stem": "The primary responsibility of a caregiver is to:",
+  "choices": [
+   "Avoid documentation",
+   "Save money",
+   "Finish quickly",
+   "Do no harm"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states \"do no harm\".",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "Regardless of the goal of treatment"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q002",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 1,
+  "stem": "An emergency cart contains:",
+  "choices": [
+   "Emergency medications and supplies",
+   "Staff lunches and drinks",
+   "Clean linens only",
+   "Patient records and charts"
+  ],
+  "correct_index": 0,
+  "explanation": "It holds emergency items.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "emergency (crash) cart"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q003",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Life-threatening allergic reaction is called:",
+  "choices": [
+   "Fatigue",
+   "Anaphylaxis",
+   "Syncope",
+   "Hypoglycemia"
+  ],
+  "correct_index": 1,
+  "explanation": "Anaphylaxis requires prompt care.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "anaphylaxis"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q004",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Heat illnesses include:",
+  "choices": [
+   "Frostbite and hypothermia",
+   "Sprain and strain",
+   "Heat exhaustion and heat stroke",
+   "Fracture and dislocation"
+  ],
+  "correct_index": 2,
+  "explanation": "These are the two forms.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "heat exhaustion and heat stroke"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q005",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Autonomous hyperreflexia occurs with injuries at or above:",
+  "choices": [
+   "C8 only",
+   "S1",
+   "L5",
+   "T6"
+  ],
+  "correct_index": 3,
+  "explanation": "T6 and above is the risk level.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "Hyperreflexia"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q006",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "A trigger of autonomic hyperreflexia is:",
+  "choices": [
+   "Urine retention",
+   "Bright light",
+   "Cold air",
+   "Hunger"
+  ],
+  "correct_index": 0,
+  "explanation": "Noxious stimuli like retention trigger it.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "Hyperreflexia"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q007",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "For a laceration you should:",
+  "choices": [
+   "Remove any object left in the wound",
+   "Control bleeding and prevent contamination",
+   "Apply a tourniquet for a long time",
+   "Ignore the wound if small"
+  ],
+  "correct_index": 1,
+  "explanation": "Objectives are control and protect.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "Lacerations"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q008",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "If a referral is improper, you should:",
+  "choices": [
+   "Ignore the problem entirely",
+   "Alter the order yourself",
+   "Discuss with the referral source before treating",
+   "Treat the patient anyway"
+  ],
+  "correct_index": 2,
+  "explanation": "Clarify first.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "improper referral"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q009",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Patients with diabetes should:",
+  "choices": [
+   "Skip meals before therapy",
+   "Stop taking insulin completely",
+   "Never exercise at all",
+   "Adjust food or insulin to activity"
+  ],
+  "correct_index": 3,
+  "explanation": "Planning matters.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "diabetes"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q010",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Orthostatic hypotension is:",
+  "choices": [
+   "A drop in BP on standing",
+   "A seizure that begins suddenly",
+   "A rise in blood pressure",
+   "A fast resting pulse"
+  ],
+  "correct_index": 0,
+  "explanation": "It occurs with position change.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "orthostatic hypotension"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q011",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Burn clothing that is stuck to the wound should be:",
+  "choices": [
+   "Pulled off",
+   "Left in place",
+   "Cut open",
+   "Soaked in oil"
+  ],
+  "correct_index": 1,
+  "explanation": "Do not remove clothing that is part of the wound.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "burn"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q012",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "An AED:",
+  "choices": [
+   "Measures blood pressure only",
+   "Cleans and dresses wounds",
+   "Analyzes heart rhythm and can shock",
+   "Delivers oxygen to the lungs"
+  ],
+  "correct_index": 2,
+  "explanation": "It is a defibrillator.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "automated external defibrillator"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q013",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 3,
+  "stem": "Heat stroke after heat exhaustion happens if:",
+  "choices": [
+   "Patient rests",
+   "Treated quickly",
+   "Fluids are given",
+   "Not treated properly"
+  ],
+  "correct_index": 3,
+  "explanation": "Untreated exhaustion can progress.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "heat exhaustion"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q014",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 3,
+  "stem": "Choking management aims to:",
+  "choices": [
+   "Restore an open airway",
+   "Give water",
+   "Wait",
+   "Lay the person flat"
+  ],
+  "correct_index": 0,
+  "explanation": "Airway first.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "Choking"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "pt-u14-q015",
+  "event_id": "physical-therapy",
+  "unit_id": "u14",
+  "level": 3,
+  "stem": "Safety education programs are developed by:",
+  "choices": [
+   "The patients themselves",
+   "The unit director or manager",
+   "Visitors to the clinic",
+   "The insurance companies"
+  ],
+  "correct_index": 1,
+  "explanation": "Managers are responsible.",
+  "source": {
+   "file": "events/physical-therapy/sources/markdown/ch12-patient-care-incidents-and-emergencies.md",
+   "heading": "safety education"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ }
+]

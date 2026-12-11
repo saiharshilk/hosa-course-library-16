@@ -1,0 +1,82 @@
+[
+ {
+  "id": "rf01",
+  "category": "ocr",
+  "severity": "high",
+  "status": "open",
+  "issue": "Source text is PDF-converted with scrambled two-column layout. Content was built from sentence-level extracts, not full-chapter reading, so some facts may be incomplete or distorted. Every card and question needs instructor verification against the original PDFs.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf02",
+  "category": "scope",
+  "severity": "high",
+  "status": "open",
+  "issue": "Only parts of the official references were read: Pagliarulo ch. 1-3, 5, 6, 8-14 and Fairchild ch. 2, 3, 4, 6, 8, 9, 11, 12 (as extracts). Pagliarulo ch. 4 and 7, Fairchild ch. 1, 5, 7, 10, 13 (including ADA) and all of Simmers were not used. The real test may cover topics (for example ADA, ethics code detail, positioning and draping, wheelchairs) that are missing here.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf03",
+  "category": "weak-verification",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The validator only checks that a cited heading text occurs somewhere in the source file; many headings are generic words (for example 'Stroke', 'Gait', 'Transfer', 'FINANCING') so it does not prove the fact is under that heading. Treat source headings as approximate.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf04",
+  "category": "outdated",
+  "severity": "high",
+  "status": "open",
+  "issue": "Pagliarulo is an older edition (about 2006-2007). Medicare Part C naming, APTA Vision 2020, degree and PTA statistics, and the Federation Model Practice Act date may be out of date. Current APTA positions (for example DPT as entry degree, Vision 2030) are not reflected.",
+  "affects": "u1, u2, u3, u13"
+ },
+ {
+  "id": "rf05",
+  "category": "unverified-fact",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Some items reflect my reading of garbled sentences and need checking: the 'two-point/reciprocal near-normal gait' card, stair-climbing leg order ('up with the good'), keloid description, scoliosis treatment, WHO/ICF model wording, and the 'primary role of a PT' framing.",
+  "affects": "u8, u10, u12, u1"
+ },
+ {
+  "id": "rf06",
+  "category": "conflict",
+  "severity": "low",
+  "status": "open",
+  "issue": "Guidelines list Simmers, Fairchild and Pagliarulo as references, but the test plan topics are mostly from Pagliarulo; Fairchild chapters were used as support. Topic assignment of Fairchild units (infection control, body mechanics, emergencies, vital signs) to test topics is my choice.",
+  "affects": "u4, u9, u14"
+ },
+ {
+  "id": "rf07",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Manifest lists HOSA guidelines and some Simmers/Pagliarulo alternative-textbook entries as 'unknown'; others are 'copyrighted'. See CREDITS.md. APTA skill videos are needs-manual and were not used.",
+  "affects": "CREDITS.md"
+ },
+ {
+  "id": "rf08",
+  "category": "answer-guessability",
+  "severity": "low",
+  "status": "open",
+  "issue": "About 22 questions still have a correct answer noticeably longer than the distractors; answer positions are balanced.",
+  "affects": "questions"
+ },
+ {
+  "id": "rf09",
+  "category": "process",
+  "severity": "medium",
+  "status": "open",
+  "issue": "No schema/ or validate.py in the repo; local validator used. Counts: 294 cards, 222 questions, 3 mock tests (150 distinct). All items cite a source file; no general-knowledge items were added.",
+  "affects": "process"
+ },
+ {
+  "id": "rf10",
+  "category": "clinical",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Clinical values quoted (BP cutoffs, temperature range, SpO2, 30-day MI precaution, hip precautions) come from the 2006-era text and may differ from current guidelines (for example current hypertension definitions). Do not use these as clinical guidance.",
+  "affects": "u6, u8, u9"
+ }
+]
