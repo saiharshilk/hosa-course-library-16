@@ -1638,6 +1638,27 @@
   "support": "source"
  },
  {
+  "id": "gen-u5-q019",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which pattern is NOT one of the inheritance modes listed for the HOSA pedigree skill?",
+  "choices": [
+   "Autosomal recessive",
+   "Mitochondrial inheritance",
+   "Polyploid inheritance",
+   "Sex-linked dominant"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet lists autosomal and sex-linked dominant/recessive and mitochondrial patterns.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill IV: Genetic Cross Results Interpretation"
+  },
+  "objective_id": "o-classical",
+  "support": "guidelines"
+ },
+ {
   "id": "gen-u6-q001",
   "event_id": "genetics",
   "unit_id": "u6",
@@ -1646,10 +1667,10 @@
   "choices": [
    "48",
    "44",
-   "46",
-   "23"
+   "23",
+   "46"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Humans have 22 autosome pairs plus two sex chromosomes.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1665,12 +1686,12 @@
   "level": 1,
   "stem": "What is the karyotype of a typical human male?",
   "choices": [
+   "46,XY",
    "45,X",
    "46,XX",
-   "47,XXY",
-   "46,XY"
+   "47,XXY"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Normal male chromosome complement.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1686,12 +1707,12 @@
   "level": 1,
   "stem": "Down syndrome is typically caused by:",
   "choices": [
-   "Trisomy 21",
    "A deletion on chromosome 5",
+   "Trisomy 21",
    "Monosomy X",
    "Trisomy 13"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Three copies of chromosome 21.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1708,11 +1729,11 @@
   "stem": "A person with karyotype 45,X has:",
   "choices": [
    "Klinefelter syndrome",
-   "Turner syndrome",
    "Patau syndrome",
+   "Turner syndrome",
    "Down syndrome"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Monosomy X is Turner syndrome.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1730,10 +1751,10 @@
   "choices": [
    "Cri-du-chat syndrome",
    "Edwards syndrome",
-   "Klinefelter syndrome",
-   "Turner syndrome"
+   "Turner syndrome",
+   "Klinefelter syndrome"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "An extra X in a male is Klinefelter.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1749,12 +1770,12 @@
   "level": 2,
   "stem": "Why is colchicine used when making a karyotype?",
   "choices": [
+   "It stops mitosis in metaphase",
    "It stains the DNA",
    "It removes proteins",
-   "It breaks red blood cells",
-   "It stops mitosis in metaphase"
+   "It breaks red blood cells"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Metaphase chromosomes are condensed and visible.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1770,12 +1791,12 @@
   "level": 2,
   "stem": "Which test removes amniotic fluid for fetal chromosome analysis?",
   "choices": [
-   "Amniocentesis",
    "Maternal blood screening",
+   "Amniocentesis",
    "Chorionic villus sampling",
    "Ultrasound"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Amniotic fluid contains fetal cells that can be cultured and karyotyped.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1792,11 +1813,11 @@
   "stem": "A maternal blood screening test is:",
   "choices": [
    "A chromosome count of the mother's cells",
-   "A screen that measures proteins, not a karyotype",
    "A full karyotype of the fetus itself",
+   "A screen that measures proteins, not a karyotype",
    "A DNA fingerprint of the fetal cells"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Screening identifies who should be offered more invasive tests.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1814,10 +1835,10 @@
   "choices": [
    "Monosomy",
    "Trisomy",
-   "Structural abnormality",
-   "Numerical abnormality"
+   "Numerical abnormality",
+   "Structural abnormality"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "A partial deletion is structural and causes cri-du-chat.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1833,12 +1854,12 @@
   "level": 2,
   "stem": "A balanced translocation carrier is usually:",
   "choices": [
+   "Phenotypically normal",
    "Always severely affected",
    "Infertile",
-   "Trisomic",
-   "Phenotypically normal"
+   "Trisomic"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "No genetic material is lost, but gametes may be unbalanced.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1854,12 +1875,12 @@
   "level": 2,
   "stem": "Which feature of a karyotype helps arrange chromosome pairs?",
   "choices": [
-   "Size, centromere position, and banding",
    "The color of the stain used only",
+   "Size, centromere position, and banding",
    "The number of genes on each one",
    "The age of the person donating"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Homologs match in size, centromere position and bands.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1876,11 +1897,11 @@
   "stem": "Genes that are close together on one chromosome tend to:",
   "choices": [
    "Be sex-linked",
-   "Be inherited together",
    "Be on different homologs",
+   "Be inherited together",
    "Assort independently"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Close linkage means fewer crossovers between them.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1898,10 +1919,10 @@
   "choices": [
    "85 map units",
    "150 map units",
-   "15 map units",
-   "1.5 map units"
+   "1.5 map units",
+   "15 map units"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Percent recombinants equals map units.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1917,12 +1938,12 @@
   "level": 3,
   "stem": "Counts of 84 crossover classes between two genes out of 421 total flies give a map distance of about:",
   "choices": [
+   "20 map units",
    "5 map units",
    "42 map units",
-   "8.4 map units",
-   "20 map units"
+   "8.4 map units"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "84/421 is about 0.20, or 19.9 map units.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1938,12 +1959,12 @@
   "level": 3,
   "stem": "In a three-point cross, the rarest class (double crossovers) shows which gene switched?",
   "choices": [
-   "The middle gene",
    "The sex gene",
+   "The middle gene",
    "The outer genes",
    "None of the genes"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The gene that changes relative to the flanking genes is in the middle.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1960,11 +1981,11 @@
   "stem": "In Sordaria, 56% of the asci are MII. What is the gene-to-centromere distance?",
   "choices": [
    "112 map units",
-   "28 map units",
    "14 map units",
+   "28 map units",
    "56 map units"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Percent MII asci is divided by two.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -1982,10 +2003,10 @@
   "choices": [
    "Trisomy 18",
    "Monosomy X",
-   "A 14/21 translocation",
-   "A 5p deletion"
+   "A 5p deletion",
+   "A 14/21 translocation"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The translocation attaches chromosome 21 material to 14, giving the genetic equivalent of trisomy 21.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2001,12 +2022,12 @@
   "level": 1,
   "stem": "Which statistic is the sum of values divided by their number?",
   "choices": [
+   "Mean",
    "Median",
    "Range",
-   "Mode",
-   "Mean"
+   "Mode"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "That is the definition of the mean.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2022,12 +2043,12 @@
   "level": 1,
   "stem": "For the data 1, 2, 2, 2, 2, 3, the mode is:",
   "choices": [
-   "2",
    "1",
+   "2",
    "3",
    "2.0 and 3"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The value 2 appears most often.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2044,11 +2065,11 @@
   "stem": "What is the median of 4.9, 5.4, 5.4, 7.2, 7.2, 7.8, 8.1, 8.5, 9.3, 10.2?",
   "choices": [
    "7.4",
-   "7.5",
    "7.2",
+   "7.5",
    "8.1"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The two middle values 7.2 and 7.8 average to 7.5.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2066,10 +2087,10 @@
   "choices": [
    "7.4",
    "14.1",
-   "5.3",
-   "1.75"
+   "1.75",
+   "5.3"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "10.2 minus 4.9 is 5.3.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2085,12 +2106,12 @@
   "level": 2,
   "stem": "A bigger standard deviation means:",
   "choices": [
+   "The data are more spread out",
    "The data are more accurate",
    "The mean is higher",
-   "The sample is larger",
-   "The data are more spread out"
+   "The sample is larger"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "SD measures spread around the mean.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2106,12 +2127,12 @@
   "level": 2,
   "stem": "A sample has s = 1.75 and n = 10. About what is the SEM?",
   "choices": [
-   "0.55",
    "0.175",
+   "0.55",
    "5.5",
    "1.75"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "1.75 divided by the square root of 10 is about 0.55.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2128,11 +2149,11 @@
   "stem": "Which test is used to compare observed offspring counts to expected genetic ratios?",
   "choices": [
    "t-test",
-   "Chi-square",
    "Mean",
+   "Chi-square",
    "Median"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Chi-square tests categorical data against expectations.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2150,10 +2171,10 @@
   "choices": [
    "The sample is too small",
    "The genes are linked",
-   "Differences from expected are due to chance",
-   "The observed data are exactly the expected data"
+   "The observed data are exactly the expected data",
+   "Differences from expected are due to chance"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The null says any variation is due to chance.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2169,12 +2190,12 @@
   "level": 2,
   "stem": "A monohybrid F2 has two phenotypes. How many degrees of freedom are used?",
   "choices": [
+   "1",
    "3",
    "2",
-   "4",
-   "1"
+   "4"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Degrees of freedom equal categories minus 1.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2190,12 +2211,12 @@
   "level": 2,
   "stem": "A p value of 0.30 in a chi-square test means:",
   "choices": [
-   "The difference is not significant",
    "The null must be rejected",
+   "The difference is not significant",
    "The data are invalid",
    "The difference is significant"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "P greater than 0.05 means chance could explain it.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2212,11 +2233,11 @@
   "stem": "Observed 82:19:17:10 and expected 72:24:24:8 give chi-square 4.973. What is the conclusion at 3 df?",
   "choices": [
    "The null is rejected",
-   "Not significant (p above 0.05)",
    "The cross is linked",
+   "Not significant (p above 0.05)",
    "Significant (p below 0.05)"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The critical value at 3 df and p = 0.05 is 7.815, so 4.973 is not significant.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2234,10 +2255,10 @@
   "choices": [
    "0.33",
    "5.33",
-   "1.77",
-   "15.12"
+   "15.12",
+   "1.77"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "(70-75)^2/75 + (19-25)^2/25 = 0.333 + 1.44 = 1.77.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2253,12 +2274,12 @@
   "level": 2,
   "stem": "Can chi-square be used for plant heights in centimeters?",
   "choices": [
+   "No, it needs categorical counts",
    "Only if n is 10",
    "Yes, it needs measurements",
-   "Yes, with percentages",
-   "No, it needs categorical counts"
+   "Yes, with percentages"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Chi-square is for categorical data, not continuous data.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2274,12 +2295,12 @@
   "level": 2,
   "stem": "Which values must be entered in the chi-square equation?",
   "choices": [
-   "Actual counts, not percentages or ratios",
    "Ratios such as 3:1 for each class",
+   "Actual counts, not percentages or ratios",
    "Probabilities calculated from the counts",
    "Percentages of each phenotype only"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Using ratios or percentages gives wrong results.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2296,11 +2317,11 @@
   "stem": "A sample mean of 7.4 with SE 0.6 gives an approximate 95% interval of:",
   "choices": [
    "5.0 to 9.8",
-   "6.2 to 8.6",
    "6.8 to 8.0",
+   "6.2 to 8.6",
    "7.4 to 8.0"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Mean plus or minus 2 SE is 7.4 plus or minus 1.2.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2310,6 +2331,48 @@
   "support": "source"
  },
  {
+  "id": "gen-u7-q016",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which statement meets the HOSA Skill V requirement for the null hypothesis?",
+  "choices": [
+   "It names only the expected ratio",
+   "It predicts the exact result",
+   "It cannot be tested",
+   "It refers to the independent and dependent variables"
+  ],
+  "correct_index": 3,
+  "explanation": "The rating sheet requires the null to reference both variables.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill V: Validate Mode of Inheritance Using Chi-Square Test"
+  },
+  "objective_id": "o-exp",
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u7-q017",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "After calculating chi-square, what is done next in Skill V?",
+  "choices": [
+   "Find degrees of freedom and use the table to get a p value",
+   "Calculate the median",
+   "Repeat the cross",
+   "Discard the data"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet requires degrees of freedom, then the critical values table for p.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill V: Validate Mode of Inheritance Using Chi-Square Test"
+  },
+  "objective_id": "o-exp",
+  "support": "guidelines"
+ },
+ {
   "id": "gen-u8-q001",
   "event_id": "genetics",
   "unit_id": "u8",
@@ -2317,11 +2380,11 @@
   "stem": "Which feature makes Drosophila a useful model organism?",
   "choices": [
    "Long life span",
-   "Need for large space",
    "Short generation time and few chromosomes",
+   "Need for large space",
    "Large genome with many chromosomes"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Fruit flies are small, easily cultured and have four chromosomes.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2339,10 +2402,10 @@
   "choices": [
    "Alexander Fleming",
    "Barbara McClintock",
-   "Gregor Mendel",
-   "Thomas Hunt Morgan"
+   "Thomas Hunt Morgan",
+   "Gregor Mendel"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "Morgan studied white-eyed flies.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2358,12 +2421,12 @@
   "level": 1,
   "stem": "What are the Drosophila life cycle stages?",
   "choices": [
-   "Egg, larva, pupa, adult",
    "Egg, larva, adult only",
    "Egg, embryo, adult",
-   "Larva, nymph, adult"
+   "Larva, nymph, adult",
+   "Egg, larva, pupa, adult"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "Flies undergo complete metamorphosis.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2379,12 +2442,12 @@
   "level": 2,
   "stem": "Why are virgin females chosen for a cross?",
   "choices": [
-   "They are larger than mated females",
    "The father of the offspring is known",
+   "They are larger than mated females",
    "They are easier to find in the vial",
    "They lay more eggs than other females"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "Mated females store sperm and could confuse the cross.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2401,11 +2464,11 @@
   "stem": "When should parent flies be removed from a vial after a cross?",
   "choices": [
    "After 30 days",
-   "After 1 day",
    "After 7-10 days",
+   "After 1 day",
    "Never"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Removing parents prevents mixing generations.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2423,10 +2486,10 @@
   "choices": [
    "Missing vestigial flies",
    "Killing the culture",
-   "Mixing sexes",
-   "Counting the next generation"
+   "Counting the next generation",
+   "Mixing sexes"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "Flies beyond 10 days may belong to the next generation.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2442,12 +2505,12 @@
   "level": 2,
   "stem": "A fly is labeled +/vg. What does this mean?",
   "choices": [
-   "Heterozygous for vestigial wings",
    "Wild type for all genes",
    "Homozygous vestigial",
-   "Sex-linked"
+   "Sex-linked",
+   "Heterozygous for vestigial wings"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "One wild-type and one vestigial allele.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2463,12 +2526,12 @@
   "level": 2,
   "stem": "How long is the life cycle of Wisconsin Fast Plants?",
   "choices": [
-   "2 years",
    "35-40 days",
+   "2 years",
    "2 weeks",
    "6 months"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "They are bred for rapid cycling.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2485,11 +2548,11 @@
   "stem": "In plant double fertilization, the second sperm unites with:",
   "choices": [
    "A pollen tube nucleus",
-   "The egg to make a zygote",
    "Two polar nuclei to form endosperm",
+   "The egg to make a zygote",
    "The seed coat"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "One sperm makes the zygote and the other forms endosperm (3n).",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2507,10 +2570,10 @@
   "choices": [
    "r/r",
    "Y/Y",
-   "Only R/R",
-   "R/R or R/r"
+   "R/R or R/r",
+   "Only R/R"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "One dominant R gives purple; rr is colorless.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2526,12 +2589,12 @@
   "level": 2,
   "stem": "What is the usual F2 phenotype ratio from purple x yellow corn with R/r F1?",
   "choices": [
-   "3 purple : 1 yellow",
    "1 : 1",
    "1 : 2 : 1",
-   "9 : 3 : 3 : 1"
+   "9 : 3 : 3 : 1",
+   "3 purple : 1 yellow"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "A monohybrid cross with dominance gives 3:1.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2547,12 +2610,12 @@
   "level": 3,
   "stem": "McClintock's moving genes in corn are called:",
   "choices": [
-   "Plasmids",
    "Transposable elements",
+   "Plasmids",
    "Pheromones",
    "Prophages"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "They moved on the chromosomes and disrupted pigment genes.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2569,11 +2632,11 @@
   "stem": "Yeast cells respond to a mating pheromone by forming a:",
   "choices": [
    "Spore coat",
-   "Ascus",
    "Shmoo",
+   "Ascus",
    "Pilus"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Shmoo formation prepares cells for mating.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2591,10 +2654,10 @@
   "choices": [
    "It has no DNA to be damaged",
    "It is a multicellular animal like humans",
-   "It is a prokaryote with no nucleus",
-   "It is a simple eukaryote with similar DNA repair enzymes"
+   "It is a simple eukaryote with similar DNA repair enzymes",
+   "It is a prokaryote with no nucleus"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "Yeast are easy to culture and repair DNA like mammals.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2610,12 +2673,12 @@
   "level": 2,
   "stem": "What makes the zebra fish embryo useful for observation?",
   "choices": [
-   "It is transparent",
    "It develops slowly",
    "It is hard-shelled",
-   "It is large"
+   "It is large",
+   "It is transparent"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "Transparent embryos allow stages to be observed directly.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2631,12 +2694,12 @@
   "level": 3,
   "stem": "Ampicillin-resistant E. coli survive because they make:",
   "choices": [
-   "A thicker cell wall only",
    "Beta-lactamase",
+   "A thicker cell wall only",
    "Extra ribosomes",
    "Penicillin"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "Beta-lactamase breaks the ampicillin ring.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2644,6 +2707,48 @@
   },
   "objective_id": "o-exp",
   "support": "source"
+ },
+ {
+  "id": "gen-u8-q017",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "In the HOSA Fast Plants cross, pollen is collected from the:",
+  "choices": [
+   "Pistil and applied to the same plant",
+   "Stamen of one plant and applied to another plant's pistil",
+   "Seed pod and placed on the roots",
+   "Petals and placed on a second stamen"
+  ],
+  "correct_index": 1,
+  "explanation": "Self-pollination is not allowed, so pollen goes from a stamen to a pistil of a separate plant.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III-B"
+  },
+  "objective_id": "o-exp",
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u8-q018",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "How old should the Fast Plants be when pollen is collected in the HOSA skill?",
+  "choices": [
+   "60 days",
+   "2-3 days",
+   "13-16 days",
+   "35-40 days"
+  ],
+  "correct_index": 2,
+  "explanation": "The rating sheet specifies 13-16 day old plants.",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III-B"
+  },
+  "objective_id": "o-exp",
+  "support": "guidelines"
  },
  {
   "id": "gen-u9-q001",
@@ -2654,10 +2759,10 @@
   "choices": [
    "DNA to protein to RNA",
    "Protein to RNA to DNA",
-   "DNA to RNA to protein",
-   "RNA to DNA to protein"
+   "RNA to DNA to protein",
+   "DNA to RNA to protein"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Genes are transcribed to mRNA, then translated into protein.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2673,12 +2778,12 @@
   "level": 1,
   "stem": "Which base replaces thymine in RNA?",
   "choices": [
+   "Uracil",
    "Cytosine",
    "Guanine",
-   "Adenine",
-   "Uracil"
+   "Adenine"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "RNA uses uracil in place of thymine.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2694,12 +2799,12 @@
   "level": 1,
   "stem": "Where does eukaryotic transcription take place?",
   "choices": [
-   "Nucleus",
    "Cell wall",
+   "Nucleus",
    "Golgi",
    "Ribosome"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "RNA is made in the nucleus and then exported.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2716,11 +2821,11 @@
   "stem": "Which enzyme builds RNA from a DNA template?",
   "choices": [
    "Helicase",
-   "RNA polymerase",
    "DNA ligase",
+   "RNA polymerase",
    "Restriction enzyme"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "RNA polymerase reads the template strand and makes RNA.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2738,10 +2843,10 @@
   "choices": [
    "Randomly",
    "5' to 3'",
-   "3' to 5'",
-   "Both directions at once"
+   "Both directions at once",
+   "3' to 5'"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "It reads 3' to 5' and builds RNA 5' to 3'.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2757,12 +2862,12 @@
   "level": 2,
   "stem": "Which is added to eukaryotic mRNA during processing?",
   "choices": [
+   "A 5' cap and 3' poly-A tail",
    "Ribosomal proteins",
    "A second promoter",
-   "Extra introns",
-   "A 5' cap and 3' poly-A tail"
+   "Extra introns"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Capping and a poly-A tail protect and prepare mRNA.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2778,12 +2883,12 @@
   "level": 1,
   "stem": "What does the start codon AUG code for?",
   "choices": [
-   "Methionine",
    "Glutamine",
+   "Methionine",
    "Valine",
    "Serine"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "AUG initiates translation and codes for methionine.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2800,11 +2905,11 @@
   "stem": "Which codon is a stop codon?",
   "choices": [
    "AUG",
-   "UAA",
    "CUC",
+   "UAA",
    "GGG"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "UAA, UAG and UGA stop translation.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2822,10 +2927,10 @@
   "choices": [
    "DNA",
    "rRNA",
-   "tRNA",
-   "mRNA"
+   "mRNA",
+   "tRNA"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "tRNA's anticodon pairs with the mRNA codon.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2841,12 +2946,12 @@
   "level": 2,
   "stem": "The template strand reads 3'-GAG TTC-5'. What is the mRNA?",
   "choices": [
+   "5'-CUC AAG-3'",
    "3'-CUC AAG-5'",
    "5'-GUC AAG-3'",
-   "5'-GAG TTC-3'",
-   "5'-CUC AAG-3'"
+   "5'-GAG TTC-3'"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "RNA is complementary and antiparallel, with U for T.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2862,12 +2967,12 @@
   "level": 2,
   "stem": "A base substitution changes CAA (Gln) to UAA. This is a:",
   "choices": [
-   "Nonsense mutation",
    "Missense mutation",
+   "Nonsense mutation",
    "Silent mutation",
    "Frameshift mutation"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "A new stop codon makes it nonsense.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2884,11 +2989,11 @@
   "stem": "A change in the third base of a codon still codes for the same amino acid. This is a:",
   "choices": [
    "Missense mutation",
-   "Silent mutation",
    "Frameshift",
+   "Silent mutation",
    "Nonsense mutation"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Because the code is redundant, the protein is unchanged.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2906,10 +3011,10 @@
   "choices": [
    "Transcription",
    "Missense",
-   "Frameshift",
-   "Silent"
+   "Silent",
+   "Frameshift"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Inserting a base that is not a multiple of three shifts the reading frame.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2925,12 +3030,12 @@
   "level": 1,
   "stem": "On the HOSA sample question, a base is added to a DNA strand. Which type of mutation is that?",
   "choices": [
+   "Frameshift - addition",
    "Substitution",
    "Frameshift - deletion",
-   "Translocation",
-   "Frameshift - addition"
+   "Translocation"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Adding a single base shifts the frame.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
@@ -2946,12 +3051,12 @@
   "level": 3,
   "stem": "In the lac operon without lactose, transcription is blocked because:",
   "choices": [
-   "The repressor binds the operator",
    "CAP binds the promoter",
+   "The repressor binds the operator",
    "RNA polymerase is absent",
    "Allolactose binds the operator"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The repressor blocks RNA polymerase.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2968,11 +3073,11 @@
   "stem": "E. coli grows on lactose and no glucose. What happens to the lac operon?",
   "choices": [
    "It is blocked",
-   "It is strongly expressed",
    "It is deleted",
+   "It is strongly expressed",
    "It makes glucose"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Allolactose releases the repressor and CAP-cAMP helps polymerase bind.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -2990,10 +3095,10 @@
   "choices": [
    "Activates the gene",
    "Changes the amino acid",
-   "Silences the gene",
-   "Deletes the gene"
+   "Deletes the gene",
+   "Silences the gene"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "DNA methylation is an epigenetic mark that blocks transcription.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3009,12 +3114,12 @@
   "level": 1,
   "stem": "What is the function of a restriction enzyme?",
   "choices": [
+   "Cut DNA at specific sequences",
    "Join DNA fragments",
    "Make proteins",
-   "Copy RNA",
-   "Cut DNA at specific sequences"
+   "Copy RNA"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Restriction enzymes recognize sites and cut there.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3030,12 +3135,12 @@
   "level": 1,
   "stem": "Which sequence is a recognition site of EcoRI?",
   "choices": [
-   "GAATTC",
    "TATATA",
+   "GAATTC",
    "UAAUAA",
    "ATGCAT"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "EcoRI cuts the palindrome GAATTC.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3052,11 +3157,11 @@
   "stem": "Why is GAATTC / CTTAAG called a palindrome?",
   "choices": [
    "It has no hydrogen bonds",
-   "Both strands read the same from 5' to 3'",
    "It contains only one base",
+   "Both strands read the same from 5' to 3'",
    "It reads the same forward in one strand only"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Reading the bottom strand 5' to 3' also gives GAATTC.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3074,10 +3179,10 @@
   "choices": [
    "Palindromes",
    "Primers",
-   "Sticky ends",
-   "Blunt ends"
+   "Blunt ends",
+   "Sticky ends"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Sticky ends can anneal with complementary ends.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3093,12 +3198,12 @@
   "level": 1,
   "stem": "Which fragments travel fastest in an agarose gel?",
   "choices": [
+   "Shorter fragments",
    "Circular plasmids only",
    "Longer fragments",
-   "Single-stranded RNA only",
-   "Shorter fragments"
+   "Single-stranded RNA only"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Small fragments move through pores more quickly.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3114,12 +3219,12 @@
   "level": 2,
   "stem": "Why is DNA run to the positive electrode?",
   "choices": [
-   "It is negatively charged",
    "It is positively charged",
+   "It is negatively charged",
    "It is neutral",
    "It is heavy"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "DNA phosphate groups give it a negative charge.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3136,11 +3241,11 @@
   "stem": "Too high a voltage in gel electrophoresis can cause:",
   "choices": [
    "Enzyme cutting",
-   "The gel to overheat and melt",
    "Faster, sharper bands",
+   "The gel to overheat and melt",
    "DNA to turn positive"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "High voltage lowers resolution and can melt the gel.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3158,10 +3263,10 @@
   "choices": [
    "Cut DNA",
    "Sequence RNA",
-   "Amplify a specific DNA segment",
-   "Separate DNA by size"
+   "Separate DNA by size",
+   "Amplify a specific DNA segment"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "PCR makes many copies of a region between two primers.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3177,12 +3282,12 @@
   "level": 2,
   "stem": "What is the order of one PCR cycle?",
   "choices": [
+   "Denaturation, annealing, extension",
    "Denaturation, extension, annealing",
    "Annealing, extension, denaturation",
-   "Extension, denaturation, annealing",
-   "Denaturation, annealing, extension"
+   "Extension, denaturation, annealing"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Strands separate, primers bind, then polymerase extends.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3198,12 +3303,12 @@
   "level": 2,
   "stem": "About how many copies are made after 30 PCR cycles?",
   "choices": [
-   "More than a billion",
    "About 30",
+   "More than a billion",
    "About 1,000",
    "About 60"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Each cycle doubles the product.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3220,11 +3325,11 @@
   "stem": "A forensic PCR compares the number of repeats at a locus. These repeats are called:",
   "choices": [
    "Promoters",
-   "STRs",
    "Introns",
+   "STRs",
    "Operons"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Short tandem repeats vary in number between people.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3242,10 +3347,10 @@
   "choices": [
    "PCR works only on many loci",
    "Primers bind only to one site",
-   "A single locus may match by chance",
-   "Gel size is too small"
+   "Gel size is too small",
+   "A single locus may match by chance"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Using several loci makes a false match very unlikely.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3261,12 +3366,12 @@
   "level": 2,
   "stem": "Which method uses fluorescent dideoxynucleotides?",
   "choices": [
+   "Sanger sequencing",
    "Transformation",
    "Gel electrophoresis",
-   "Western blot",
-   "Sanger sequencing"
+   "Western blot"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Chain-terminating dideoxy bases are labeled for reading the sequence.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3282,12 +3387,12 @@
   "level": 2,
   "stem": "The Human Genome Project aimed to determine:",
   "choices": [
-   "The sequence of about 3 billion base pairs",
    "The structures of all human proteins",
+   "The sequence of about 3 billion base pairs",
    "The ages of the oldest human fossils",
    "The number of human chromosomes"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It sequenced the human genome and identified genes.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3304,11 +3409,11 @@
   "stem": "Taking up free DNA from the surroundings is called:",
   "choices": [
    "Conjugation",
-   "Transformation",
    "Transduction",
+   "Transformation",
    "Replication"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Transformation involves environmental DNA.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3326,10 +3431,10 @@
   "choices": [
    "Living R cells injected alone",
    "Heat-killed S cells injected alone",
-   "Heat-killed S cells plus living R cells",
-   "Heat-killed R cells injected alone"
+   "Heat-killed R cells injected alone",
+   "Heat-killed S cells plus living R cells"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The living R cells were transformed into virulent S cells.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3345,12 +3450,12 @@
   "level": 2,
   "stem": "Which ion is commonly used to make bacterial cells competent?",
   "choices": [
+   "Calcium",
    "Potassium only",
    "Iron",
-   "Sodium only",
-   "Calcium"
+   "Sodium only"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Calcium and heat help DNA enter.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3366,12 +3471,12 @@
   "level": 2,
   "stem": "Only about 1 in 1000 bacteria take up a plasmid. How are they identified?",
   "choices": [
-   "Growth on antibiotic medium",
    "Gel electrophoresis",
+   "Growth on antibiotic medium",
    "Counting under UV",
    "Gram staining"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Only plasmid carriers resistant to the antibiotic grow.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3388,11 +3493,11 @@
   "stem": "In the HOSA DNA extraction skill, what is added to precipitate DNA?",
   "choices": [
    "Hot water",
-   "Chilled 95% ethanol",
    "Sodium hydroxide",
+   "Chilled 95% ethanol",
    "Cheesecloth"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Cold ethanol makes DNA clump so it can be spooled.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
@@ -3410,10 +3515,10 @@
   "choices": [
    "0",
    "0.5",
-   "1",
-   "2"
+   "2",
+   "1"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The two allele frequencies add up to 100%.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3429,12 +3534,12 @@
   "level": 1,
   "stem": "Which term represents heterozygotes in p^2 + 2pq + q^2 = 1?",
   "choices": [
+   "2pq",
    "q^2",
    "p + q",
-   "p^2",
-   "2pq"
+   "p^2"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "2pq is the heterozygote frequency.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3450,12 +3555,12 @@
   "level": 2,
   "stem": "In a population, 16% show a recessive trait. What is q?",
   "choices": [
-   "0.4",
    "0.04",
+   "0.4",
    "0.84",
    "0.16"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "q^2 = 0.16 so q = 0.4.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3472,11 +3577,11 @@
   "stem": "If q = 0.4, what is p?",
   "choices": [
    "0.16",
-   "0.6",
    "0.8",
+   "0.6",
    "0.4"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "p = 1 - q.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3494,10 +3599,10 @@
   "choices": [
    "1.00",
    "0.25",
-   "0.50",
-   "0.75"
+   "0.75",
+   "0.50"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "2 x 0.5 x 0.5 = 0.5.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3513,12 +3618,12 @@
   "level": 2,
   "stem": "Which is NOT required for Hardy-Weinberg equilibrium?",
   "choices": [
+   "Natural selection",
    "No mutation",
    "Random mating",
-   "Large population",
-   "Natural selection"
+   "Large population"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Equilibrium requires no selection.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3534,12 +3639,12 @@
   "level": 2,
   "stem": "A hurricane kills most of a population, leaving survivors with different allele frequencies. This is:",
   "choices": [
-   "Bottleneck effect",
    "Founder effect",
+   "Bottleneck effect",
    "Mutation pressure",
    "Gene flow"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "A sharp drop in population size is a bottleneck.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3556,11 +3661,11 @@
   "stem": "A few birds colonize an island, and their allele frequencies differ from the mainland. This is:",
   "choices": [
    "Directional selection",
-   "Founder effect",
    "Gene flow",
+   "Founder effect",
    "Bottleneck effect"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "A small isolated group founding a new population shows the founder effect.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3578,10 +3683,10 @@
   "choices": [
    "Drift",
    "Mutation",
-   "Gene flow",
-   "Mating selection"
+   "Mating selection",
+   "Gene flow"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Movement of genes between populations is gene flow.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3597,12 +3702,12 @@
   "level": 2,
   "stem": "Peppered moths turning dark in sooty forests is an example of:",
   "choices": [
+   "Directional selection",
    "Disruptive selection",
    "Stabilizing selection",
-   "Genetic drift",
-   "Directional selection"
+   "Genetic drift"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "One extreme phenotype was favored.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3618,12 +3723,12 @@
   "level": 2,
   "stem": "Human birth weight is kept near the middle by:",
   "choices": [
-   "Stabilizing selection",
    "Gene flow",
+   "Stabilizing selection",
    "Disruptive selection",
    "Directional selection"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Extreme weights have higher mortality.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3640,11 +3745,11 @@
   "stem": "African swallowtail mimic forms with no intermediates illustrate:",
   "choices": [
    "Drift",
-   "Disruptive selection",
    "Directional selection",
+   "Disruptive selection",
    "Stabilizing selection"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Intermediate forms are selected against.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3662,10 +3767,10 @@
   "choices": [
    "Genetic drift",
    "Natural selection",
-   "Artificial selection",
-   "Gene flow"
+   "Gene flow",
+   "Artificial selection"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Selection guided by people is artificial.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3681,12 +3786,12 @@
   "level": 2,
   "stem": "The sickle-cell mutation changes glutamic acid to:",
   "choices": [
+   "Valine",
    "Serine",
    "Lysine",
-   "Glycine",
-   "Valine"
+   "Glycine"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The change from Glu to Val alters hemoglobin.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3702,12 +3807,12 @@
   "level": 3,
   "stem": "Why is the sickle allele common where malaria is common?",
   "choices": [
-   "Carriers are partly protected from malaria",
    "Malaria causes the sickle mutation",
+   "Carriers are partly protected from malaria",
    "SS people are fully resistant to malaria",
    "AA people are always sicker with malaria"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Heterozygous AS individuals have a survival advantage.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3724,11 +3829,11 @@
   "stem": "Lactase persistence became common after:",
   "choices": [
    "Antibiotics were discovered",
-   "Dairying began about 9,000 years ago",
    "The ice age ended",
+   "Dairying began about 9,000 years ago",
    "Agriculture ended"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Milk drinkers with the mutation had an advantage.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3746,10 +3851,10 @@
   "choices": [
    "0.47",
    "0.78",
-   "0.53",
-   "0.22"
+   "0.22",
+   "0.53"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "q = square root of 0.22 = 0.47, so p = 0.53.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3765,12 +3870,12 @@
   "level": 1,
   "stem": "What mainly speeds the spread of antibiotic-resistant bacteria?",
   "choices": [
+   "Selection pressure from antibiotic overuse",
    "Colder average temperatures",
    "Increased use of vaccines",
-   "A lack of exposure to sunlight",
-   "Selection pressure from antibiotic overuse"
+   "A lack of exposure to sunlight"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Antibiotics kill sensitive cells and leave resistant ones.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3786,12 +3891,12 @@
   "level": 2,
   "stem": "Which is a way bacteria resist antibiotics?",
   "choices": [
-   "Producing an enzyme that destroys the drug",
    "Turning into a virus particle",
+   "Producing an enzyme that destroys the drug",
    "Making more copies of its DNA",
    "Growing a membrane-bound nucleus"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Beta-lactamase destroys ampicillin.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3808,11 +3913,11 @@
   "stem": "UV-B light directly damages DNA by creating:",
   "choices": [
    "Extra histones",
-   "Thymine (pyrimidine) dimers",
    "Longer telomeres",
+   "Thymine (pyrimidine) dimers",
    "Double-strand breaks only"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Adjacent thymines bond together and kink the DNA.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3830,10 +3935,10 @@
   "choices": [
    "Restriction enzymes that cut at GAATTC",
    "Reverse transcriptase that copies RNA",
-   "Repair enzymes that excise and replace the damaged DNA",
-   "Helicases that only unwind the strands"
+   "Helicases that only unwind the strands",
+   "Repair enzymes that excise and replace the damaged DNA"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Excision repair removes the dimer and fills in the gap.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3849,12 +3954,12 @@
   "level": 2,
   "stem": "What does a polygenic risk score combine?",
   "choices": [
+   "The small effects of many genetic variants",
    "The large effect of a single gene",
    "The surnames in a family tree",
-   "The person's blood type and Rh factor",
-   "The small effects of many genetic variants"
+   "The person's blood type and Rh factor"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "PRS adds up variant effects across the genome.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3870,12 +3975,12 @@
   "level": 2,
   "stem": "GWAS looks for:",
   "choices": [
-   "Variants more frequent in people with a disease",
    "Mutations found in single cells only",
+   "Variants more frequent in people with a disease",
    "The chromosome numbers of a species",
    "Gene expression levels in yeast cells"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The association between variant and disease drives GWAS.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3892,11 +3997,11 @@
   "stem": "A genetic counselor typically has which degree?",
   "choices": [
    "PhD in botany",
-   "Master's in genetic counseling",
    "Associate degree",
+   "Master's in genetic counseling",
    "High school diploma only"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Counselors complete a 2-year accredited master's program.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3914,10 +4019,10 @@
   "choices": [
    "Blood pressure",
    "Food nutrition",
-   "Chromosomes",
-   "Bones"
+   "Bones",
+   "Chromosomes"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "They culture, harvest and analyze chromosomes.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3933,12 +4038,12 @@
   "level": 2,
   "stem": "The Bt gene in crops protects against:",
   "choices": [
+   "Insect pests (caterpillars)",
    "Cold winter temperatures",
    "Drought conditions in summer",
-   "Fungal infections of the leaves",
-   "Insect pests (caterpillars)"
+   "Fungal infections of the leaves"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Bt toxin kills caterpillars.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3954,12 +4059,12 @@
   "level": 2,
   "stem": "Detecting the 35S promoter by PCR in a food sample suggests:",
   "choices": [
-   "A genetically modified ingredient",
    "Sickle-cell trait in the sample",
+   "A genetically modified ingredient",
    "A bacterial infection in the food",
    "A mislabeled fish product"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "35S drives many plant transgenes.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3976,11 +4081,11 @@
   "stem": "Why is a tubulin PCR included in GMO testing?",
   "choices": [
    "It detects the inserted transgene directly",
-   "It shows the DNA prep can be amplified",
    "It measures the amount of protein",
+   "It shows the DNA prep can be amplified",
    "It stains the gel bands so they show"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Tubulin is found in all plants and serves as a control.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -3998,10 +4103,10 @@
   "choices": [
    "Bacillus anthracis",
    "Streptococcus pneumoniae",
-   "Agrobacterium tumefaciens",
-   "E. coli"
+   "E. coli",
+   "Agrobacterium tumefaciens"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "It transfers DNA from a plasmid into plant cells.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -4017,12 +4122,12 @@
   "level": 2,
   "stem": "Which DNA marker has largely replaced RFLPs in forensics?",
   "choices": [
+   "STRs",
    "Telomeres",
    "Introns",
-   "Exons",
-   "STRs"
+   "Exons"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "STRs are more accurate and efficient.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -4038,12 +4143,12 @@
   "level": 2,
   "stem": "What is a major risk in forensic PCR analysis?",
   "choices": [
-   "Contamination with extra DNA",
    "Too little primer",
+   "Contamination with extra DNA",
    "Too many loci",
    "Overheating"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "PCR can amplify even tiny amounts of stray DNA.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -4060,11 +4165,11 @@
   "stem": "DNA barcoding identifies species using:",
   "choices": [
    "The karyotype of the specimen",
-   "A short standardized DNA sequence",
    "The blood type of the specimen",
+   "A short standardized DNA sequence",
    "The color of a gel band"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "A barcode is about 700 nucleotides from a standard gene.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
@@ -4082,10 +4187,10 @@
   "choices": [
    "Gram staining",
    "Karyotyping",
-   "DNA barcoding",
-   "A Punnett square"
+   "A Punnett square",
+   "DNA barcoding"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Barcodes can detect food fraud.",
   "source": {
    "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",

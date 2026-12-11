@@ -2337,6 +2337,44 @@
   "support": "source"
  },
  {
+  "id": "gen-u5-c030",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Which modes of inheritance appear on the HOSA pedigree skill?",
+  "back": "Autosomal and sex-linked dominant or recessive, and mitochondrial inheritance",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill IV: Genetic Cross Results Interpretation"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u5-c031",
+  "event_id": "genetics",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What cross types does the HOSA results interpretation skill include?",
+  "back": "Monohybrid (Mendelian or non-Mendelian), dihybrid, human blood typing, and linked versus unlinked genes",
+  "tags": [
+   "o-classical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-classical",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill IV: Genetic Cross Results Interpretation"
+  },
+  "support": "guidelines"
+ },
+ {
   "id": "gen-u6-c001",
   "event_id": "genetics",
   "unit_id": "u6",
@@ -3458,6 +3496,82 @@
   "support": "source"
  },
  {
+  "id": "gen-u7-c027",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What must the experimental hypothesis be in Skill V?",
+  "back": "A falsifiable, testable prediction",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill V: Validate Mode of Inheritance Using Chi-Square Test"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u7-c028",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What must the null hypothesis in Skill V include?",
+  "back": "A reference to the independent and dependent variables",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill V: Validate Mode of Inheritance Using Chi-Square Test"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u7-c029",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "In what order are the Skill V chi-square steps done?",
+  "back": "Hypotheses, expected dihybrid cross and frequencies, score observed traits, (o-e) and (o-e)^2, chi-square value, degrees of freedom, p value, accept or reject the null, explain the mode of inheritance",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill V: Validate Mode of Inheritance Using Chi-Square Test"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u7-c030",
+  "event_id": "genetics",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Which organisms can be scored in Skill V?",
+  "back": "Genetic corn, Drosophila, Wisconsin Fast Plants, or a provided image",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill V: Validate Mode of Inheritance Using Chi-Square Test"
+  },
+  "support": "guidelines"
+ },
+ {
   "id": "gen-u8-c001",
   "event_id": "genetics",
   "unit_id": "u8",
@@ -4050,9 +4164,9 @@
   "id": "gen-u8-c032",
   "event_id": "genetics",
   "unit_id": "u8",
-  "level": 3,
-  "front": "Does ampicillin kill bacteria?",
-  "back": "It prevents non-resistant bacteria from replicating rather than directly killing them",
+  "level": 2,
+  "front": "Which plant part supplies pollen and which receives it in a Fast Plants cross?",
+  "back": "Pollen from the stamen (anther) is applied with a wand to the pistil (stigma) of another plant",
   "tags": [
    "o-exp",
    "fact"
@@ -4060,10 +4174,86 @@
   "type": "fact",
   "objective_id": "o-exp",
   "source": {
-   "file": "events/genetics/sources/markdown/ch01-02-textbook-1.md",
-   "heading": "The Lab"
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III-B"
   },
-  "support": "source"
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u8-c033",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Can Fast Plants be self-pollinated in the HOSA skill?",
+  "back": "No; pollen must come from one plant and be applied to a separate plant",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III-B"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u8-c034",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How old are the parent Fast Plants used for the HOSA cross?",
+  "back": "13-16 days old",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III-B"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u8-c035",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How is the F1 seed envelope labeled?",
+  "back": "With \"F1\", the date and initials or group designation",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III-B"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "gen-u8-c036",
+  "event_id": "genetics",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How many Fast Plant seeds are planted and how many fertilizer pellets are used?",
+  "back": "10 seeds and 18 fertilizer pellets",
+  "tags": [
+   "o-exp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-exp",
+  "source": {
+   "file": "events/genetics/sources/markdown/ch01-01-genetics-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III-B"
+  },
+  "support": "guidelines"
  },
  {
   "id": "gen-u9-c001",

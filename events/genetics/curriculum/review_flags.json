@@ -19,8 +19,8 @@
   "id": "rf03",
   "category": "source-inaccuracy",
   "severity": "medium",
-  "status": "open",
-  "issue": "The Guidebook says ampicillin does not kill bacteria, only stops non-resistant bacteria from replicating. Ampicillin is generally described as bactericidal (it kills growing cells). The card gen-u8 about this follows the source; check with an instructor before relying on it.",
+  "status": "resolved",
+  "issue": "The Guidebook says ampicillin does not kill bacteria, only stops non-resistant bacteria from replicating. Ampicillin is generally described as bactericidal (it kills growing cells). The card gen-u8 about this follows the source; check with an instructor before relying on it. RESOLVED: the card repeating the \"does not kill\" claim was removed; the lesson keeps only the cell-wall mechanism.",
   "affects": "u8"
  },
  {
@@ -51,8 +51,8 @@
   "id": "rf07",
   "category": "scope",
   "severity": "medium",
-  "status": "open",
-  "issue": "Guidelines list Skills I-V (DNA extraction, conjugation/transduction, fly or Fast Plants cross, cross interpretation, chi-square). Only the Skill I and Skill II sheets were read; Skills III-V sheets were not read in detail, and Round Two is not covered by the written test. Skill cards (DNA extraction, chi-square) come from the Guidelines/Guidebook only.",
+  "status": "resolved",
+  "issue": "Guidelines list Skills I-V. All five sheets are now read; Skills III-B, IV and V content was added (Fast Plants pollination steps, pedigree modes, chi-square steps and hypotheses). Skill III-A (Drosophila cross) sheet was only skimmed. Round Two itself is not part of the written test.",
   "affects": "u7, u8, u10"
  },
  {
@@ -84,7 +84,7 @@
   "category": "process",
   "severity": "low",
   "status": "open",
-  "issue": "Counts are 350 cards and 195 questions (at least 15 per unit); mocks use 150 distinct questions with no reuse.",
+  "issue": "Counts are 360 cards and 200 questions (at least 15 per unit); mocks use 150 distinct questions with no reuse.",
   "affects": "counts"
  },
  {
