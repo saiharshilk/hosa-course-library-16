@@ -1,5 +1,6 @@
 import * as THREE from "three";
 import { mergeVertices } from "three/examples/jsm/utils/BufferGeometryUtils.js";
+import { paintify } from "./paint";
 
 let gradient: THREE.DataTexture | null = null;
 
@@ -16,101 +17,158 @@ export function toonGradient() {
 
 const cache = new Map<string, THREE.MeshStandardMaterial>();
 
-/** Loud candy colours -> muted, adult clay versions. */
+/* Revision 2 palette: one deep clinical teal field, warm accents (sun, coral), and everything else
+   desaturated toward linen, mint, steel and warm wood. Old candy colours from the sets map here. */
 const MUTED: Record<string, string> = {
-  "#fbe38a": "#e9d9a6",
-  "#ffb27a": "#e6bf9c",
-  "#f7a57a": "#e2b496",
-  "#f6a6a6": "#e3b9b4",
-  "#c9bff0": "#cfcbe3",
-  "#b8a9e8": "#c3bddb",
-  "#d6cdf5": "#dcd8ea",
-  "#a898dc": "#b4abd2",
-  "#d9463f": "#c9564a",
-  "#c9403a": "#c9564a",
-  "#e86f5b": "#cf6a5c",
-  "#f28b82": "#d9948c",
-  "#f7c948": "#dcbf6c",
-  "#f4cf5e": "#dcc47a",
-  "#e8bd45": "#d6b663",
-  "#e0a92b": "#cfae5a",
-  "#c9a227": "#bfa24e",
-  "#a6e3d3": "#b4dcd0",
-  "#a9d8e6": "#b7d6df",
-  "#9fd6e8": "#b2d4df",
-  "#9fd6f5": "#b4d4e6",
-  "#8fb8f5": "#a3bddd",
-  "#5aa9e6": "#7fa9cc",
-  "#6aa2d8": "#86a9ca",
-  "#6fb6e0": "#8db4cc",
-  "#6fbf8f": "#8cb8a0",
-  "#8fd1a6": "#a6c8b4",
-  "#4fa879": "#6d9f86",
-  "#5fae8f": "#7fa896",
-  "#fff4c2": "#f3ead0",
-  "#fff3c4": "#f3ead0",
-  "#fff0b3": "#f1e6c2",
-  "#fff3b0": "#f1e6c2",
+  // sun / butter
+  "#fbe38a": "#ead7a2",
+  "#f7c948": "#eabf55",
+  "#f4cf5e": "#e6c56c",
+  "#e8bd45": "#dcb254",
+  "#e0a92b": "#d4a648",
+  "#c9a227": "#b99a4e",
+  "#e9d9a6": "#e6d6a8",
+  "#fff4c2": "#f3ecd6",
+  "#fff3c4": "#f3ecd6",
+  "#fff0b3": "#efe4c4",
+  "#fff3b0": "#efe4c4",
+  // coral / rose
+  "#d9463f": "#d8634d",
+  "#c9403a": "#cc5a46",
+  "#cc4436": "#cc5a46",
+  "#e86f5b": "#df705a",
+  "#f28b82": "#dc8f84",
+  "#f6a6a6": "#e2b0a7",
+  "#ffb27a": "#e6b38e",
+  "#f7a57a": "#e2a98a",
+  // lilac, kept quiet
+  "#c9bff0": "#cdc9dc",
+  "#b8a9e8": "#bdb7d2",
+  "#d6cdf5": "#dbd8e7",
+  "#a898dc": "#aea8c6",
+  // mint / green
+  "#a6e3d3": "#b5d9cd",
+  "#b4dcd0": "#b9d9cf",
+  "#8fd1a6": "#a8cab5",
+  "#6fbf8f": "#84ad96",
+  "#4fa879": "#5f977e",
+  "#5fae8f": "#6fa18c",
+  // blue -> steel teal
+  "#a9d8e6": "#b6cfd5",
+  "#9fd6e8": "#afcdd6",
+  "#9fd6f5": "#acc9da",
+  "#8fb8f5": "#a0b4cd",
+  "#5aa9e6": "#7099ba",
+  "#6aa2d8": "#7b9dbd",
+  "#6fb6e0": "#84a8c0",
+  "#7fb8e6": "#8aaec8",
+  // paper, steel, wood, ink
+  "#ffffff": "#f8f6f0",
+  "#fbfaf5": "#f5f2ea",
+  "#f3f8f6": "#eef0ea",
+  "#f4f6f5": "#eff0eb",
+  "#c0c6cf": "#c5cfce",
   "#c9a27a": "#c8a27a",
-  "#f3f8f6": "#f4f6f5",
-  "#fbfaf5": "#f4f6f5",
-  "#1f2a3d": "#34444a",
-  "#2b3447": "#3d4b52",
-  "#3a4a63": "#4a5a62",
+  "#1f2a3d": "#21393a",
+  "#2b3447": "#2b4243",
+  "#3a4a63": "#3c5455",
 };
 
-/** Pull a colour toward grey a little, so nothing reads as candy. */
-function clay(hex: string) {
+/** Pull a colour into the revision 2 palette, so nothing reads as candy. */
+export function clay(hex: string) {
   const key = hex.toLowerCase();
-  const mapped = MUTED[key] ?? key;
-  const c = new THREE.Color(mapped);
-  const hsl = { h: 0, s: 0, l: 0 };
-  c.getHSL(hsl);
-  c.setHSL(hsl.h, hsl.s * (MUTED[key] ? 0.95 : 0.8), hsl.l);
+  const mapped = MUTED[key];
+  const c = new THREE.Color(mapped ?? key);
+  if (!mapped) {
+    const hsl = { h: 0, s: 0, l: 0 };
+    c.getHSL(hsl);
+    c.setHSL(hsl.h, hsl.s * 0.8, hsl.l);
+  }
   return c;
 }
 
+/** The painterly material for a colour (cached). `emissive` lights it from inside (screens, lamps). */
 export function toon(color: string, emissive?: string) {
   const k = color + (emissive ?? "");
   let m = cache.get(k);
   if (!m) {
-    m = new THREE.MeshStandardMaterial({ color: clay(color), roughness: 0.85, metalness: 0 });
+    m = new THREE.MeshStandardMaterial({ color: clay(color), roughness: 0.86, metalness: 0, envMapIntensity: 0.55 });
     if (emissive) {
       m.emissive = clay(emissive);
-      m.emissiveIntensity = 0.6;
+      m.emissiveIntensity = 0.55;
     }
+    paintify(m);
     cache.set(k, m);
   }
   return m;
 }
 
 export const INK = "#1f2a3d";
+/** Drawn-line ink: a deep blue-teal, never black. */
+export const LINE_INK = "#173a3a";
 
-/* ---- ink outlines: inverted hull with welded normals so box corners stay closed ---- */
+/* ---- drawn outlines: inverted hull with welded normals so box corners stay closed.
+   Weight varies like a pen line: heavier on silhouettes, lighter on creases, and wobbled by
+   world-space noise so it never looks machine-even. Total growth with distance is capped at 1.5x. */
 
-const outlineMats = new Map<number, THREE.ShaderMaterial>();
-export function outlineMaterial(width: number) {
-  let m = outlineMats.get(width);
+const outlineMats = new Map<string, THREE.ShaderMaterial>();
+let outlinesOn = true;
+/** Low quality turns the drawn lines off (one draw call fewer per prop). */
+export function setOutlines(on: boolean) {
+  outlinesOn = on;
+  outlineMats.forEach((m) => (m.visible = on));
+}
+const ink = new THREE.Color(LINE_INK);
+export function outlineMaterial(width: number, color?: string) {
+  const key = width + "|" + (color ?? "");
+  let m = outlineMats.get(key);
   if (!m) {
+    const c = ink.clone();
+    if (color) c.lerp(clay(color).multiplyScalar(0.42), 0.3);
     m = new THREE.ShaderMaterial({
       side: THREE.BackSide,
-      uniforms: { uWidth: { value: width }, uColor: { value: new THREE.Color(INK) } },
+      uniforms: { uWidth: { value: width }, uColor: { value: c } },
       vertexShader: /* glsl */ `
         uniform float uWidth;
+        float oHash(vec3 p) {
+          p = fract(p * 0.3183099 + vec3(0.71, 0.113, 0.419));
+          p *= 17.0;
+          return fract(p.x * p.y * p.z * (p.x + p.y + p.z));
+        }
+        float oNoise(vec3 x) {
+          vec3 i = floor(x);
+          vec3 f = fract(x);
+          f = f * f * (3.0 - 2.0 * f);
+          return mix(mix(mix(oHash(i), oHash(i + vec3(1, 0, 0)), f.x), mix(oHash(i + vec3(0, 1, 0)), oHash(i + vec3(1, 1, 0)), f.x), f.y),
+                     mix(mix(oHash(i + vec3(0, 0, 1)), oHash(i + vec3(1, 0, 1)), f.x), mix(oHash(i + vec3(0, 1, 1)), oHash(i + vec3(1, 1, 1)), f.x), f.y), f.z);
+        }
         void main() {
-          vec4 mv = modelViewMatrix * vec4(position, 1.0);
-          vec3 n = normalize(normalMatrix * normal);
-          // keep the line roughly the same width on screen at any distance
-          mv.xyz += n * uWidth * clamp(-mv.z / 12.0, 0.55, 1.5);
+          #ifdef USE_INSTANCING
+            vec4 wp = modelMatrix * instanceMatrix * vec4(position, 1.0);
+            vec3 n = normalize(normalMatrix * (mat3(instanceMatrix) * normal));
+          #else
+            vec4 wp = modelMatrix * vec4(position, 1.0);
+            vec3 n = normalize(normalMatrix * normal);
+          #endif
+          vec4 mv = viewMatrix * wp;
+          float facing = abs(dot(n, normalize(-mv.xyz)));
+          float sil = mix(1.2, 0.5, facing);
+          float wob = 0.6 + 0.75 * oNoise(wp.xyz * 5.0);
+          float dist = clamp(-mv.z / 12.0, 0.55, 1.5);
+          mv.xyz += n * uWidth * min(sil * wob * dist, 1.5);
           gl_Position = projectionMatrix * mv;
         }
       `,
       fragmentShader: /* glsl */ `
         uniform vec3 uColor;
-        void main() { gl_FragColor = vec4(uColor, 1.0); }
+        void main() {
+          gl_FragColor = vec4(uColor, 1.0);
+          #include <colorspace_fragment>
+        }
       `,
     });
-    outlineMats.set(width, m);
+    m.visible = outlinesOn;
+    outlineMats.set(key, m);
   }
   return m;
 }

@@ -1,12 +1,11 @@
 import type { Metadata, Viewport } from "next";
-import { IBM_Plex_Sans, Newsreader } from "next/font/google";
+import { Bricolage_Grotesque, IBM_Plex_Sans } from "next/font/google";
 import "./globals.css";
 
-const newsreader = Newsreader({
-  variable: "--font-newsreader",
+const bricolage = Bricolage_Grotesque({
+  variable: "--font-bricolage",
   subsets: ["latin"],
-  axes: ["opsz"],
-  style: ["normal", "italic"],
+  axes: ["opsz", "wdth"],
 });
 
 const plex = IBM_Plex_Sans({
@@ -24,7 +23,7 @@ export const viewport: Viewport = { themeColor: "#f6f8f7" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${plex.variable} h-full antialiased`}>
+    <html lang="en" className={`${bricolage.variable} ${plex.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
   );

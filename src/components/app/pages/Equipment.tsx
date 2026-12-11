@@ -10,6 +10,8 @@ import { EQUIPMENT } from "@/lib/mock/equipment";
 import { shuffle } from "@/lib/mock/questions";
 import type { Equipment as Item } from "@/lib/mock/types";
 import { norm, Tabs } from "./shared";
+import { FormPanel } from "../parts";
+import { Odometer } from "../Odometer";
 
 const SHELVES: { id: Item["shelf"]; name: string }[] = [
   { id: "ppe", name: "Personal protective equipment" },
@@ -25,7 +27,18 @@ const SHELVES: { id: Item["shelf"]; name: string }[] = [
 export function Equipment() {
   const [tab, setTab] = useState<"gather" | "ref">("gather");
   return (
-    <AppShell title="Equipment" intro="Know what a skill needs before you start the clock. Practice lists written for this app, not official inventories.">
+    <AppShell
+      room="supply"
+      tone="linen"
+      title="Equipment"
+      intro="Know what a skill needs before you start the clock. Practice lists written for this app, not official inventories."
+      figures={[
+        { label: "Items", value: EQUIPMENT.length },
+        { label: "Shelves", value: SHELVES.filter((s) => EQUIPMENT.some((e) => e.shelf === s.id)).length },
+        { label: "Kits", value: EVENTS.reduce((a, e) => a + e.skills.filter((s) => s.equipment.length > 0).length, 0) },
+        { label: "Clock", value: 60, unit: "s", accent: "sun" },
+      ]}
+    >
       <Tabs
         label="Equipment practice"
         tabs={[
@@ -94,7 +107,8 @@ function Gather() {
 
   if (phase === "pick" || !cur) {
     return (
-      <div className="max-w-[720px]">
+      <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_300px]">
+      <div className="min-w-0">
         {list.length === 0 ? (
           <div className={`${CARD} p-6`}>
             <h2 className="display text-[24px]">No equipment lists yet</h2>
@@ -104,21 +118,42 @@ function Gather() {
           <>
             <p className="mb-4 max-w-[60ch] text-[15px] text-ink/75">Pick a skill. You get 60 seconds to select everything it needs from a grid that also holds items it does not.</p>
             {profile && !ownHas && <p className="mb-4 text-[14px] text-muted">The skills for {eventBySlug(profile.event).name} have no equipment lists yet, so these are from other events.</p>}
-            <ul className={`${CARD} divide-y divide-line overflow-hidden`}>
-              {list.map((x) => (
-                <li key={`${x.event}-${x.skill.id}`}>
-                  <button type="button" onClick={() => start(x)} className="grid w-full grid-cols-[1fr_auto] items-baseline gap-4 px-4 py-3 text-left hover:bg-paper">
-                    <span className="text-[15px]">
-                      {x.skill.name}
-                      <span className="block text-[13px] text-muted">{x.eventName}</span>
-                    </span>
-                    <span className="num text-[13px] text-muted">{x.skill.equipment.length} items</span>
-                  </button>
-                </li>
-              ))}
-            </ul>
+            <FormPanel tab="Pick a skill" code={`${list.length} kits`} bodyClass="overflow-hidden">
+              <ul className="divide-y divide-line">
+                {list.map((x, i) => (
+                  <li key={`${x.event}-${x.skill.id}`}>
+                    <button type="button" onClick={() => start(x)} className="group grid w-full grid-cols-[28px_1fr_auto] items-baseline gap-x-3 px-4 py-3.5 text-left transition-colors hover:bg-paper md:px-5">
+                      <span className="num text-[13px] text-muted">{i + 1}</span>
+                      <span className="min-w-0 text-[15.5px] font-medium group-hover:text-field">
+                        {x.skill.name}
+                        <span className="block text-[13px] font-normal text-muted">
+                          {x.eventName}, {x.skill.code}
+                        </span>
+                      </span>
+                      <span className="num text-[14px] text-muted">{x.skill.equipment.length} items</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </FormPanel>
           </>
         )}
+      </div>
+        <FormPanel tab="How it is scored" tone="ink" className="self-start" bodyClass="text-[14.5px]">
+          <dl className="divide-y divide-line">
+            {[
+              ["Right item", "+1", "text-field"],
+              ["Item the skill does not need", "-1", "text-coral-r2"],
+              ["Missed item", "0", "text-muted"],
+            ].map(([k, v, c]) => (
+              <div key={k} className="flex items-baseline justify-between gap-3 px-4 py-2.5">
+                <dt>{k}</dt>
+                <dd className={`num font-semibold ${c}`}>{v}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="border-t border-line bg-paper px-4 py-3 text-[13.5px] text-muted">The clock runs for 60 seconds. When it stops, your picks are checked as they stand.</p>
+        </FormPanel>
       </div>
     );
   }
@@ -147,8 +182,8 @@ function Gather() {
         </div>
       ) : (
         <div className="mb-4 border-y border-line py-4">
-          <p className="display num text-[40px]">
-            {right.length} <span className="text-muted">of {need.size}</span>
+          <p className="display text-[56px] leading-none" style={{ fontWeight: 800 }}>
+            <Odometer value={right.length} /> <span className="text-[28px] text-muted">of {need.size}</span>
           </p>
           <p className="mt-1 text-[14.5px] text-ink/80">
             {wrong.length === 0 && missed.length === 0 ? "A full kit with nothing extra." : `${wrong.length} item${wrong.length === 1 ? "" : "s"} that this skill does not need, ${missed.length} missed.`}

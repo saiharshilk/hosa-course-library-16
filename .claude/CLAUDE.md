@@ -13,7 +13,7 @@ Next.js (App Router) + TypeScript + Tailwind CSS v4 + motion/react + three + @re
 
 ## Hard rules
 1. **No clipping, ever.** No prop may pass through a wall, door frame, desk, bed or another prop. Shelves and cabinets are built open with contents sized to fit. Before calling a room done, run a bounding-box overlap check over the scene (see verdict-style-reference.md section 5.7).
-2. **Slim models.** The clay clinic has no ink outlines. Bean body capsule radius 0.25. Feet on the floor.
+2. **Slim models.** Painterly shading with thin drawn teal-ink outlines (pro-style.md revision 2), never heavy black cartoon lines. Figure body capsule radius 0.25. Feet on the floor.
 3. **Walking up to a spot starts the activity.** No extra button. "Step back" and the Lobby pill must always work without a refresh.
 4. **Characters never walk through furniture.** Every prop has a collision box; keep them in sync when props move.
 5. **Don't invent official HOSA data.** Event names, rubric points, time limits, checklists and test items come from `src/lib/hosa-config.ts` and the owner's data. Use clearly marked placeholders until then.

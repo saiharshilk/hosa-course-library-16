@@ -1,47 +1,70 @@
 "use client";
 
 import Link from "next/link";
-import { BTN } from "@/components/ui";
-import { useProfile } from "@/lib/profile";
-import { HeroSheet } from "./HeroSheet";
-import { eventStats } from "./stats";
+import { motion, useReducedMotion } from "motion/react";
+import { FOCUS } from "./parts";
 
-export function Hero() {
-  const { profile } = useProfile();
-  const st = eventStats();
-  const figs = [
-    { n: st.ready, l: "events with full rating sheets" },
-    { n: st.skills, l: "skills" },
-    { n: st.steps.toLocaleString("en-US"), l: "scored steps" },
-  ];
+/* Hero: the campus fills the screen; the wordmark is set very large along the bottom edge, and the
+   one orchestrated moment on the page plays here: the letters rise, then a tick is drawn. */
+
+const WORD = "Rounds".split("");
+
+export function Hero({ go, start }: { go: boolean; start: string }) {
+  const reduce = useReducedMotion();
+  const show = go || reduce;
   return (
-    <section className="border-b border-line">
-      <div className="mx-auto grid max-w-[1200px] items-center gap-12 px-5 py-14 md:px-8 lg:grid-cols-12 lg:gap-14 lg:py-24">
-        <div className="lg:col-span-6">
-          <h1 className="display text-[44px] sm:text-[56px] lg:text-[68px]">Practise the skills test the way it&rsquo;s scored.</h1>
-          <p className="mt-6 max-w-[48ch] text-[17px] text-ink/75">
-            Work through Round One tests and Round Two rating sheets for the HOSA Health Science events. Every skill is checked step by step, against the points on the sheet.
+    <section aria-labelledby="hero-title" className="relative flex min-h-[100svh] flex-col justify-end px-5 pb-8 pt-28 md:px-[4vw] md:pb-[5vh]">
+      <div className="grid items-end gap-8 lg:grid-cols-[1fr_auto]">
+        <h1 id="hero-title" className="relative select-none text-linen">
+          <span className="sr-only">Rounds: practise for HOSA, station by station.</span>
+          <span aria-hidden className="relative block font-display text-[clamp(104px,23vw,360px)] font-[800] leading-[0.78] tracking-[-0.055em] [font-stretch:78%]">
+            {WORD.map((ch, i) => (
+              <span key={i} className="inline-block overflow-hidden pb-[0.04em] align-bottom">
+                <motion.span
+                  className="inline-block"
+                  initial={reduce ? false : { y: "104%" }}
+                  animate={show ? { y: "0%" } : undefined}
+                  transition={{ duration: 0.9, delay: 0.05 + i * 0.065, ease: [0.2, 0.75, 0.15, 1] }}
+                >
+                  {ch}
+                </motion.span>
+              </span>
+            ))}
+            {/* the tick that closes the word, drawn once the letters are up */}
+            <svg viewBox="0 0 40 40" className="ml-[0.03em] inline-block h-[0.3em] w-[0.3em] align-top" fill="none">
+              <motion.path
+                d="M7 21.5 16 30 33 10"
+                stroke="var(--sun)"
+                strokeWidth="6.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                initial={reduce ? false : { pathLength: 0 }}
+                animate={show ? { pathLength: 1 } : undefined}
+                transition={{ duration: 0.45, delay: 0.75, ease: [0.4, 0, 0.2, 1] }}
+              />
+            </svg>
+          </span>
+        </h1>
+
+        <motion.div
+          className="max-w-[360px] pb-[0.6vw] text-linen lg:pb-[1.6vw]"
+          initial={reduce ? false : { opacity: 0 }}
+          animate={show ? { opacity: 1 } : undefined}
+          transition={{ duration: 0.6, delay: 1.0 }}
+        >
+          <p className="font-display text-[26px] font-[650] leading-[1.08] tracking-[-0.02em] [font-stretch:88%] md:text-[30px]">Practise for HOSA, station by station.</p>
+          <p className="mt-3 text-[15.5px] leading-[1.55] text-linen/78">
+            The written test and the skills rating sheets for the Health Science events, scored step by step the way an evaluator scores you.
           </p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href={profile ? "/app" : "/start"} className={BTN.primary}>
+          <div className="mt-6 flex flex-wrap gap-2.5">
+            <Link href={start} className={`inline-flex h-11 items-center rounded-[6px] bg-linen px-5 text-[15px] font-medium text-ink transition-colors hover:bg-white ${FOCUS}`}>
               Start practising
             </Link>
-            <a href="#events" className={BTN.secondary}>
-              See the events
+            <a href="#round-one" className={`inline-flex h-11 items-center rounded-[6px] border border-linen/45 px-5 text-[15px] font-medium text-linen transition-colors hover:border-linen hover:bg-linen/8 ${FOCUS}`}>
+              Take the tour
             </a>
           </div>
-          <dl className="mt-12 grid max-w-md grid-cols-3 gap-4 border-t border-line pt-5">
-            {figs.map((f) => (
-              <div key={f.l} className="flex flex-col">
-                <dt className="order-2 text-[13px] leading-snug text-muted">{f.l}</dt>
-                <dd className="display num order-1 text-[32px] leading-none">{f.n}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-        <div className="lg:col-span-6">
-          <HeroSheet />
-        </div>
+        </motion.div>
       </div>
     </section>
   );

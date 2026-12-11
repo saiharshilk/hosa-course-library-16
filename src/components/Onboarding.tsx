@@ -6,6 +6,8 @@ import { EVENTS, LEVELS } from "@/lib/hosa-config";
 import { loadProfile, saveProfile } from "@/lib/profile";
 import { BTN, NOT_AFFILIATED } from "./ui";
 import { Mark } from "./app/Mark";
+import { RoomVignette } from "./app/RoomVignette";
+import Link from "next/link";
 
 const STEPS = ["Your name", "Your event", "Partner"] as const;
 
@@ -58,19 +60,29 @@ export function Onboarding() {
   const shown = EVENTS.filter((e) => !q.trim() || (e.name + " " + e.category).toLowerCase().includes(q.trim().toLowerCase()));
 
   return (
-    <div className="flex min-h-svh flex-col bg-paper text-ink">
-      <div className="mx-auto grid w-full max-w-[1040px] flex-1 gap-10 px-5 py-10 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:gap-16 md:px-10 md:py-20">
-        <div className="md:pt-6">
-          <div className="flex items-center gap-2">
-            <Mark size={26} />
-            <span className="display text-[24px]">Rounds</span>
-          </div>
-          <h1 className="display mt-10 text-[40px] md:mt-20 md:text-[56px]">Set up your practice</h1>
-          <p className="mt-4 max-w-[34ch] text-[17px] text-ink/75">Three short questions, then your skills, tests and flashcards follow your event. Everything stays on this device.</p>
+    <div className="grid min-h-svh bg-linen text-ink lg:grid-cols-[minmax(0,11fr)_minmax(0,10fr)]">
+      <aside className="relative flex flex-col overflow-hidden bg-field text-linen lg:sticky lg:top-0 lg:h-svh">
+        <div className="relative z-10 flex items-center justify-between px-5 pt-5 md:px-10 md:pt-8">
+          <Link href="/" className="flex items-center gap-2.5" aria-label="Rounds home">
+            <Mark size={28} />
+            <span className="display text-[25px]">Rounds</span>
+          </Link>
+          <span className="num text-[13.5px] text-linen/70">
+            Step {step + 1} of {STEPS.length}
+          </span>
         </div>
+        <div className="relative z-10 px-5 pb-2 pt-6 md:px-10 lg:pt-14">
+          <h1 className="display text-[44px] sm:text-[60px] lg:text-[84px]" style={{ fontWeight: 800 }}>
+            Set up your practice
+          </h1>
+          <p className="mt-4 max-w-[40ch] text-[17px] text-linen/85">Three short questions, then your skills, tests and flashcards follow your event. Everything stays on this device.</p>
+        </div>
+        <RoomVignette room="skills" className="h-[190px] sm:h-[260px] lg:h-auto lg:flex-1" />
+      </aside>
 
+      <div className="flex min-w-0 flex-col">
+      <div className="mx-auto w-full max-w-[560px] flex-1 px-5 py-10 md:px-10 lg:py-20">
         <form
-          className="md:border-l md:border-line md:pl-14"
           onSubmit={(e) => {
             e.preventDefault();
             if (can) next();
@@ -80,7 +92,7 @@ export function Onboarding() {
             {STEPS.map((s, i) => (
               <li key={s} className="flex items-center gap-2" aria-current={i === step ? "step" : undefined}>
                 <span className={`num flex h-6 w-6 items-center justify-center rounded-full border text-[12px] ${i < step ? "border-teal bg-teal text-paper" : i === step ? "border-ink text-ink" : "border-line text-muted"}`}>{i + 1}</span>
-                <span className={i === step ? "font-medium text-ink" : "text-muted"}>{s}</span>
+                <span className={i === step ? "whitespace-nowrap font-medium text-ink" : "whitespace-nowrap text-muted max-sm:sr-only"}>{s}</span>
                 {i < STEPS.length - 1 && <span className="mx-1 h-px w-5 bg-line" aria-hidden />}
               </li>
             ))}
@@ -88,7 +100,7 @@ export function Onboarding() {
 
           {step === 0 && (
             <div>
-              <h2 ref={heading} tabIndex={-1} className="display text-[28px] outline-none">
+              <h2 ref={heading} tabIndex={-1} className="display text-[34px] outline-none" style={{ fontWeight: 700 }}>
                 What should we call you?
               </h2>
               <label className="mt-5 grid gap-1.5 text-[13.5px] text-muted">
@@ -99,7 +111,7 @@ export function Onboarding() {
                   onChange={(e) => setName(e.target.value)}
                   maxLength={24}
                   autoComplete="given-name"
-                  className="h-11 rounded-[6px] border border-line bg-surface px-3 text-[16px] text-ink"
+                  className="h-12 rounded-[6px] border border-ink/20 bg-surface px-3.5 text-[17px] text-ink"
                 />
               </label>
               {returning && <p className="mt-3 text-[13.5px] text-muted">Your saved profile is filled in. Change anything you like.</p>}
@@ -108,7 +120,7 @@ export function Onboarding() {
 
           {step === 1 && (
             <div>
-              <h2 ref={heading} tabIndex={-1} className="display text-[28px] outline-none">
+              <h2 ref={heading} tabIndex={-1} className="display text-[34px] outline-none" style={{ fontWeight: 700 }}>
                 Which event are you practising?
               </h2>
               <label className="mt-5 grid gap-1.5 text-[13.5px] text-muted">
@@ -169,13 +181,13 @@ export function Onboarding() {
 
           {step === 2 && (
             <div>
-              <h2 ref={heading} tabIndex={-1} className="display text-[28px] outline-none">
+              <h2 ref={heading} tabIndex={-1} className="display text-[34px] outline-none" style={{ fontWeight: 700 }}>
                 Competing with a partner?
               </h2>
               <p className="mt-2 text-[15px] text-ink/75">Add their name. You can skip this and add it later.</p>
               <label className="mt-5 grid gap-1.5 text-[13.5px] text-muted">
                 Partner name (optional)
-                <input autoFocus value={partner} onChange={(e) => setPartner(e.target.value)} maxLength={24} className="h-11 rounded-[6px] border border-line bg-surface px-3 text-[16px] text-ink" />
+                <input autoFocus value={partner} onChange={(e) => setPartner(e.target.value)} maxLength={24} className="h-12 rounded-[6px] border border-ink/20 bg-surface px-3.5 text-[17px] text-ink" />
               </label>
             </div>
           )}
@@ -192,7 +204,8 @@ export function Onboarding() {
           </div>
         </form>
       </div>
-      <footer className="border-t border-line px-5 py-6 text-center text-[13px] text-muted">{NOT_AFFILIATED}</footer>
+      <footer className="border-t border-ink/10 px-5 py-6 text-[13px] text-muted md:px-10">{NOT_AFFILIATED}</footer>
+      </div>
     </div>
   );
 }

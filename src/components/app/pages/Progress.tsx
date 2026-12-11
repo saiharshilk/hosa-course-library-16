@@ -2,12 +2,13 @@
 
 import Link from "next/link";
 import { AppShell } from "../AppShell";
-import { BTN, ScoreBar } from "@/components/ui";
+import { BTN } from "@/components/ui";
 import { eventBySlug, PASS_SHARE } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import type { Attempt } from "@/lib/progress";
 import { TOPICS } from "@/lib/mock/types";
 import { useAttempts } from "./shared";
+import { FormPanel, Meter, ScoreLine, SectionLabel } from "../parts";
 
 const KIND: Record<Attempt["kind"], string> = { skill: "Skill", test: "Written test", drill: "Topic drill", buzz: "Quick round", supply: "Equipment", steps: "Step order" };
 const share = (a: Attempt) => (a.of ? a.got / a.of : 0);
@@ -28,7 +29,7 @@ export function Progress() {
   const all = useAttempts();
   const ev = eventBySlug(profile?.event ?? "");
 
-  if (all === null) return <AppShell title="Progress">{null}</AppShell>;
+  if (all === null) return <AppShell title="Progress" room="trophy">{null}</AppShell>;
 
   const mine = all.filter((a) => a.event === ev.slug);
   const skillBest = bestBy(mine.filter((a) => a.kind === "skill"));
@@ -71,20 +72,33 @@ export function Progress() {
   const doneCount = milestones.filter((m) => m.done).length;
 
   return (
-    <AppShell title="Progress" intro={`Scores saved on this device for ${ev.name}. Drills count across all events.`}>
-      <dl className="grid grid-cols-2 gap-x-8 gap-y-6 border-b border-line pb-8 sm:grid-cols-4">
-        <Fig label="Attempts" value={String(mine.length)} />
-        <Fig label={`Skills cleared at ${Math.round(PASS_SHARE * 100)}% or better`} value={`${cleared}`} of={ev.skills.length ? `of ${ev.skills.length}` : undefined} />
-        <Fig label="Best written test" value={bestTest === null ? "None yet" : pct(bestTest)} />
-        <Fig label="Drills done" value={String(drills.length)} />
-      </dl>
-
-      <div className="mt-10 grid gap-12 lg:grid-cols-[1fr_320px]">
+    <AppShell
+      room="trophy"
+      title="Progress"
+      intro={`Scores saved on this device for ${ev.name}. Drills count across all events.`}
+      figures={[
+        { label: "Attempts", value: mine.length },
+        { label: "Skills cleared", value: cleared, unit: ev.skills.length ? `of ${ev.skills.length}` : undefined, accent: "sun" },
+        { label: "Best test", value: bestTest === null ? "None" : pct(bestTest) },
+        { label: "Days practised", value: new Set(all.map((a) => new Date(a.at).toDateString())).size },
+      ]}
+      actions={
+        weakSkills[0] ? (
+          <Link href={`/app/skills/${weakSkills[0].s.id}`} className={BTN.sun}>
+            Practise {weakSkills[0].s.code}
+          </Link>
+        ) : undefined
+      }
+    >
+      {mine.length > 1 && (
+        <FormPanel tab="Every score, in order" code={`Last ${Math.min(14, mine.length)} attempts`} className="mb-12" bodyClass="px-4 pb-3 pt-5 md:px-6">
+          <ScoreLine attempts={[...mine].sort((x, y) => x.at - y.at)} height={150} width={1000} />
+        </FormPanel>
+      )}
+      <div className="grid gap-12 lg:grid-cols-[1fr_340px]">
         <div className="min-w-0 space-y-12">
           <section aria-labelledby="p-skills">
-            <h2 id="p-skills" className="display border-b border-line pb-2 text-[26px]">
-              Best score by skill
-            </h2>
+            <SectionLabel id="p-skills">Best score by skill</SectionLabel>
             {ev.skills.length === 0 ? (
               <p className="mt-3 text-[15px] text-ink/75">{ev.name} has no converted skill checklists yet. Switch event in the event guide to see skills.</p>
             ) : (
@@ -107,8 +121,8 @@ export function Progress() {
                         <td className="w-[44%] py-3">
                           {b ? (
                             <div className="flex items-center gap-3">
-                              <ScoreBar share={share(b)} className="flex-1" />
-                              <span className={`num w-10 text-right ${share(b) >= PASS_SHARE ? "font-medium text-teal" : "text-ink"}`}>{pct(share(b))}</span>
+                              <Meter share={share(b)} className="flex-1" />
+                              <span className={`num w-11 text-right ${share(b) >= PASS_SHARE ? "font-semibold text-field" : "font-semibold text-coral-r2"}`}>{pct(share(b))}</span>
                             </div>
                           ) : (
                             <span className="text-[13.5px] text-muted">Not tried</span>
@@ -123,9 +137,7 @@ export function Progress() {
           </section>
 
           <section aria-labelledby="p-recent">
-            <h2 id="p-recent" className="display border-b border-line pb-2 text-[26px]">
-              Recent attempts
-            </h2>
+            <SectionLabel id="p-recent" tone="ink">Recent attempts</SectionLabel>
             {recent.length === 0 ? (
               <div className="mt-3 text-[15px] text-ink/75">
                 <p>Nothing saved yet. Score a rating sheet and it will appear here.</p>
@@ -155,9 +167,7 @@ export function Progress() {
 
         <div className="min-w-0 space-y-12">
           <section aria-labelledby="p-next">
-            <h2 id="p-next" className="display border-b border-line pb-2 text-[22px]">
-              Practise next
-            </h2>
+            <SectionLabel id="p-next" tone="coral">Practise next</SectionLabel>
             <div className="mt-3 space-y-5 text-[14.5px]">
               {weakSkills.length > 0 ? (
                 <div>
@@ -197,9 +207,7 @@ export function Progress() {
           </section>
 
           <section aria-labelledby="p-miles">
-            <h2 id="p-miles" className="display border-b border-line pb-2 text-[22px]">
-              Milestones
-            </h2>
+            <SectionLabel id="p-miles" tone="sun">Milestones</SectionLabel>
             <p className="num mt-2 text-[13px] text-muted">
               {doneCount} of {milestones.length} reached
             </p>
@@ -224,17 +232,5 @@ export function Progress() {
         </div>
       </div>
     </AppShell>
-  );
-}
-
-function Fig({ label, value, of }: { label: string; value: string; of?: string }) {
-  return (
-    <div>
-      <dt className="text-[13px] leading-snug text-muted">{label}</dt>
-      <dd className="display num mt-1 text-[40px]">
-        {value}
-        {of && <span className="ml-2 text-[16px] text-muted">{of}</span>}
-      </dd>
-    </div>
   );
 }

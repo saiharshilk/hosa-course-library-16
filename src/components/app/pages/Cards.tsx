@@ -10,6 +10,7 @@ import { TERMS } from "@/lib/mock/terms";
 import { shuffle } from "@/lib/mock/questions";
 import type { Term } from "@/lib/mock/types";
 import { Segmented, Tabs } from "./shared";
+import { FormPanel } from "../parts";
 
 type Kind = Term["kind"] | "all";
 const KINDS: { id: Kind; name: string }[] = [
@@ -24,8 +25,21 @@ const KIND_LABEL: Record<Term["kind"], string> = { prefix: "Prefix", suffix: "Su
 
 export function Cards() {
   const [tab, setTab] = useState<"terms" | "steps">("terms");
+  const sheets = EVENTS.reduce((a, e) => a + e.skills.filter((s) => s.steps.length >= 5).length, 0);
+  const count = (k: Term["kind"]) => TERMS.filter((t) => t.kind === k).length;
   return (
-    <AppShell title="Flashcards" intro="Terms to flip through, and skill steps to put back in order. Practice content only, not official test items.">
+    <AppShell
+      room="nook"
+      tone="linen"
+      title="Flashcards"
+      intro="Terms to flip through, and skill steps to put back in order. Practice content only, not official test items."
+      figures={[
+        { label: "Terms", value: TERMS.length },
+        { label: "Word parts", value: count("prefix") + count("suffix") + count("root") },
+        { label: "Abbreviations", value: count("abbreviation") },
+        { label: "Sheets to order", value: sheets, accent: "sun" },
+      ]}
+    >
       <Tabs
         label="Flashcard type"
         tabs={[
@@ -98,7 +112,8 @@ function TermDeck() {
   }, []);
 
   return (
-    <div className="max-w-[640px]">
+    <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_280px]">
+    <div className="min-w-0 max-w-[680px]">
       <Segmented label="Filter by kind" options={KINDS} value={kind} onPick={build} />
       <p className="num mt-5 text-[14px] text-muted" aria-live="polite">
         {card ? `${known} of ${total}` : `${known} of ${total}`}
@@ -140,6 +155,33 @@ function TermDeck() {
           </div>
         )}
       </div>
+    </div>
+      <FormPanel tab="This round" tone="ink" className="self-start">
+        <dl className="grid grid-cols-2 divide-x divide-line border-b border-line">
+          <div className="px-4 py-3">
+            <dt className="text-[12.5px] text-muted">Knew</dt>
+            <dd className="display num text-[30px] text-field" style={{ fontWeight: 700 }}>{known}</dd>
+          </div>
+          <div className="px-4 py-3">
+            <dt className="text-[12.5px] text-muted">Left</dt>
+            <dd className="display num text-[30px]" style={{ fontWeight: 700 }}>{queue.length}</dd>
+          </div>
+        </dl>
+        <ul className="divide-y divide-line text-[14.5px]">
+          {KINDS.filter((k) => k.id !== "all").map((k) => {
+            const n = TERMS.filter((t) => t.kind === k.id).length;
+            const on = kind === k.id;
+            return (
+              <li key={k.id}>
+                <button type="button" onClick={() => build(k.id)} aria-pressed={on} className={`flex w-full items-baseline justify-between px-4 py-2.5 text-left transition-colors hover:bg-paper ${on ? "font-medium text-field" : ""}`}>
+                  {k.name}
+                  <span className="num text-[13px] text-muted">{n}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </FormPanel>
     </div>
   );
 }

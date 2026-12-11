@@ -57,3 +57,39 @@ Plain, exact, second person. Use HOSA's own vocabulary: Round One, Round Two, ra
 ## 3D clinic (side mode)
 
 Same layout and collision as before. Materials become soft clay: `meshStandardMaterial`, roughness ~0.85, no ink outlines, palette pulled toward paper, mint, teal and warm wood. Soft key light and ambient occlusion. Overlay UI uses the components above, not stickers.
+
+---
+
+## Revision 2 (December 2026): award-level craft
+
+The owner judged revision 1 "still bad": too plain and empty, generic, no imagery or depth, and the 3D looked cheap. Reference: award-winning immersive sites such as Messenger (messenger.abeto.co, Awwwards). Tone stays professional (no childish mascots, no jokes), but the craft goes up a level.
+
+What changes:
+- **The world is the site.** The landing opens on a full-screen, dense, hand-crafted 3D miniature teaching hospital (a cutaway campus block floating in a single colour field). Scroll moves the camera into its wings, one chapter per part of the competition (Round One exam hall, Round Two skills lab, equipment, guide, progress). Real UI panels (rating sheet, question) appear beside the 3D at each chapter.
+- **Painterly shading.** Replace flat colour with a hand-made look: a toon ramp plus subtle world-space paper/brush noise, slight per-object colour variation, soft warm light and cool shadow, thin coloured (not black) outlines. Primitives must read as crafted, not as default boxes.
+- **Density.** Every surface earns detail: window grids, rooftop units, signage, trees, benches, vehicles, tiny figures, interior props visible through cutaways. Empty floors and blank walls are the enemy.
+- **One bold colour field.** Signature deep clinical teal `#0F5C57` as the hero ground (like Messenger's single teal), with warm accents sun `#F2C14E` and coral `#E2674F`, mint `#BFE6DA`, linen `#F5F2EA` for paper.
+- **Type with character.** Display moves to **Bricolage Grotesque** (variable: weight, width, optical size), set large, heavy and tight; it is the voice of the site. Body stays IBM Plex Sans. Newsreader retires.
+- **Study app gets imagery.** Each page header carries a small live 3D vignette of its matching clinic room (rendered from the same sets), on a colour band; layouts are fuller, type larger, no sparse empty pages.
+
+### Inspiration notes from Awwwards winners (studied December 2026)
+
+**Messenger (abeto, SOTD/SOTY-level)**
+- Every surface is hand-painted: textures carry visible brush strokes and paper grain. Shadows are painted shapes in a cooler hue, not gradients.
+- Ink linework varies in weight and is slightly irregular, like a drawn line. It is dark tinted (deep blue-teal), never pure black, thicker on silhouettes and thinner on interior creases.
+- The palette is one dominant field (teal sky) with a few saturated accents (red jacket, yellow button). Everything else is desaturated.
+- The UI is part of the world: a hand-lettered wordmark built from blocky glyphs, a slanted dialog box with a coloured name tab, and a hand-drawn loader (a sketched envelope with LOADING lettering).
+- A cinematic close camera and a character with real proportions make it feel like a film, not a toy.
+
+**Igloo Inc (Awwwards Site of the Year 2024) and Lusion (studio, multiple SOTY)**
+- A crafted preloader is the first impression: a typographic progress bar built from ASCII dashes and plus signs (Igloo), or a rolling odometer percentage counter with a thin bar (Lusion).
+- They use monochrome restraint: one neutral field, white type, and the 3D carries all the colour.
+- The scroll is choreographed: each scroll step is a camera move with one idea per screen.
+
+**What Rounds takes from them (applied professionally)**
+1. A preloader made from the rating sheet: a single step row whose points counter rolls like an odometer from 0 to 100 while the campus loads, ending with the tick. Not a spinner.
+2. A painterly 3D world: brush or paper texture in the shader, painted cool shadows, and drawn outlines of varying weight in dark teal, so models look illustrated, not like default boxes.
+3. One field colour, with accents only on meaningful things (the ambulance, the exam table, critical steps).
+4. The UI belongs to the world: panels like clinical forms on a clipboard, a name-tab style for section labels (a coloured tab on a card edge, like Messenger's dialog), and a wordmark set with care (custom spacing, a tick integrated into the letterform).
+5. A cinematic camera: art-directed shots per chapter with low angles and foreground props for depth, not a single overhead orbit.
+6. One idea per screen while scrolling.

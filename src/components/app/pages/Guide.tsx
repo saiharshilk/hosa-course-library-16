@@ -4,6 +4,7 @@ import { AppShell } from "../AppShell";
 import { BTN, CARD } from "@/components/ui";
 import { EVENTS, eventBySlug } from "@/lib/hosa-config";
 import { saveProfile, useProfile } from "@/lib/profile";
+import { FormPanel, SectionLabel, TopicWeights } from "../parts";
 import resources from "../../../../data/events.json";
 
 const RES = resources as { slug: string; resources: { title: string; url: string }[] }[];
@@ -25,15 +26,22 @@ export function Guide() {
 
   return (
     <AppShell
-      title={ev.name}
-      intro={ev.summary}
+      room="library"
+      title="Event guide"
+      intro={ev.summary.split(/(?<=\.)\s/)[0]}
+      figures={[
+        { label: "Test questions", value: ev.roundOne.questions ?? "None" },
+        { label: "Minutes", value: ev.roundOne.minutes ?? "None" },
+        { label: "Skills", value: ev.skills.length },
+        { label: "Points in all", value: totalPoints, accent: "sun" },
+      ]}
       actions={
-        <a href="#all-events" className={BTN.secondary}>
-          All events
+        <a href="#all-events" className={BTN.onField}>
+          Compare all events
         </a>
       }
     >
-      <p className="mb-8 max-w-[62ch] text-[14px] text-muted">This page summarises the 2026-2027 competitive event guidelines. The official guidelines are the source of truth, so check them before you compete.</p>
+      <p className="mb-10 max-w-[62ch] text-[14.5px] text-muted">This page summarises the 2026-2027 competitive event guidelines. The official guidelines are the source of truth, so check them before you compete.</p>
 
       <div className="grid gap-10 lg:grid-cols-[1fr_300px]">
         <div className="min-w-0 space-y-10">
@@ -44,40 +52,31 @@ export function Guide() {
             </div>
           )}
 
-          <section aria-labelledby="g-format">
-            <h2 id="g-format" className="display border-b border-line pb-2 text-[26px]">
-              Format
-            </h2>
-            <dl className="divide-y divide-line">
+          <FormPanel tab="Format" clip code="2026-2027 guidelines" id="g-format">
+            <dl className="divide-y divide-line px-4 md:px-5">
               <Row k="Category" v={ev.category} />
               <Row k="Team size" v={ev.teamSize} />
               <Row k="Round One" v={<RoundOne ev={ev} />} />
               <Row k="Round Two" v={ev.roundTwo.notes || "Not stated."} />
               <Row k="Awards" v={ev.awardThreshold} />
             </dl>
-          </section>
+          </FormPanel>
 
           <section aria-labelledby="g-topics">
-            <h2 id="g-topics" className="display border-b border-line pb-2 text-[26px]">
+            <SectionLabel id="g-topics" aside={ev.testTopics.length ? `${ev.testTopics.length} sections` : undefined}>
               Test topics
-            </h2>
+            </SectionLabel>
             {ev.testTopics.length ? (
-              <ul className="mt-3 columns-1 gap-8 text-[15px] sm:columns-2">
-                {ev.testTopics.map((t) => (
-                  <li key={t} className="break-inside-avoid border-b border-line py-2 text-ink/90">
-                    {t}
-                  </li>
-                ))}
-              </ul>
+              <TopicWeights topics={ev.testTopics} />
             ) : (
               <p className="mt-3 text-[15px] text-ink/75">No topics listed for this event in the converted guidelines.</p>
             )}
           </section>
 
           <section aria-labelledby="g-skills">
-            <h2 id="g-skills" className="display border-b border-line pb-2 text-[26px]">
+            <SectionLabel id="g-skills" aside={ev.skills.length ? `${ev.skills.length} rating sheets` : undefined}>
               Skills
-            </h2>
+            </SectionLabel>
             {ev.skills.length ? (
               <div className="mt-2 overflow-x-auto">
                 <table className="w-full min-w-[420px] text-left text-[14.5px]">
@@ -115,10 +114,7 @@ export function Guide() {
           </section>
         </div>
 
-        <aside aria-labelledby="g-res" className="min-w-0">
-          <h2 id="g-res" className="display border-b border-line pb-2 text-[22px]">
-            Study resources
-          </h2>
+        <FormPanel tab="Study resources" tone="ink" id="g-res" className="min-w-0 self-start" bodyClass="px-4">
           {links.length ? (
             <ul className="divide-y divide-line">
               {links.map((r, i) => (
@@ -131,15 +127,15 @@ export function Guide() {
               ))}
             </ul>
           ) : (
-            <p className="mt-3 text-[14.5px] text-ink/75">No study links saved for this event yet.</p>
+            <p className="py-3 text-[14.5px] text-ink/75">No study links saved for this event yet.</p>
           )}
-        </aside>
+        </FormPanel>
       </div>
 
       <section id="all-events" aria-labelledby="g-all" className="mt-14 scroll-mt-6">
-        <h2 id="g-all" className="display border-b border-line pb-2 text-[26px]">
+        <SectionLabel id="g-all" tone="ink" aside={`${EVENTS.length} events`}>
           All events
-        </h2>
+        </SectionLabel>
         <p className="mt-3 text-[14.5px] text-ink/75">Choose an event to practise. Your skills, test and progress follow it.</p>
         <ul className="mt-3 divide-y divide-line border-b border-line">
           {EVENTS.map((e) => {

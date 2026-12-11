@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { bandOf, PASS_SHARE, type Skill } from "@/lib/hosa-config";
+import { Odometer } from "./app/Odometer";
 
 /* Shared UI in the professional look (.claude/design/pro-style.md).
    Names are kept from the first version so every screen picks the new look up. */
@@ -14,6 +15,10 @@ export const BTN = {
   secondary: `${base} h-10 rounded-[6px] border border-line bg-surface px-4 text-[15px] text-ink hover:border-ink/40`,
   soft: `${base} h-8 rounded-[6px] border border-line bg-surface px-3 text-[13.5px] text-ink hover:border-ink/40`,
   quiet: `${base} h-8 rounded-[6px] px-2 text-[14px] text-teal hover:bg-mint`,
+  /** on the deep field-teal header band: sun fill, ink text */
+  sun: `${base} h-11 rounded-[6px] bg-sun px-5 text-[15.5px] text-ink hover:bg-[#f6cf6e]`,
+  /** on the field band: outlined in linen */
+  onField: `${base} h-11 rounded-[6px] border border-linen/35 px-5 text-[15.5px] text-linen hover:border-linen/70 hover:bg-linen/5`,
 };
 
 export const CARD = "rounded-[10px] border border-line bg-surface";
@@ -94,12 +99,19 @@ export function Flashcard({ front, back }: { front: React.ReactNode; back: React
   const [flipped, setFlipped] = useState(false);
   return (
     <div>
-      <button type="button" onClick={() => setFlipped((f) => !f)} aria-label={flipped ? "Show the front" : "Show the answer"} className="relative block h-52 w-full [perspective:1000px]">
+      <button type="button" onClick={() => setFlipped((f) => !f)} aria-label={flipped ? "Show the front" : "Show the answer"} className="relative block h-64 w-full [perspective:1000px] md:h-72">
         <motion.div className="relative h-full w-full [transform-style:preserve-3d]" animate={{ rotateY: flipped ? 180 : 0 }} transition={{ type: "spring", stiffness: 240, damping: 26 }}>
           <div className={`${CARD} absolute inset-0 flex items-center justify-center p-6 text-center [backface-visibility:hidden]`}>
-            <div className="display text-[30px]">{front}</div>
+            <span className="absolute left-14 top-3 text-[12.5px] text-muted">Term</span>
+            <span className="absolute inset-x-0 top-10 h-px bg-line" aria-hidden />
+            <span className="absolute inset-y-0 left-10 w-px bg-coral-r2/40" aria-hidden />
+            <div className="display text-[44px] md:text-[60px]" style={{ fontWeight: 800 }}>{front}</div>
+            <span className="absolute bottom-3 right-4 text-[12.5px] text-muted">Flip for the meaning</span>
           </div>
-          <div className={`${CARD} absolute inset-0 flex items-center justify-center bg-mint p-6 text-center text-[16px] leading-relaxed [backface-visibility:hidden] [transform:rotateY(180deg)]`}>{back}</div>
+          <div className={`${CARD} absolute inset-0 flex items-center justify-center bg-mint p-6 text-center text-[19px] leading-relaxed [backface-visibility:hidden] [transform:rotateY(180deg)]`}>
+            <span className="absolute left-4 top-3 text-[12.5px] text-teal-deep/70">Meaning</span>
+            {back}
+          </div>
         </motion.div>
       </button>
       <p className="mt-2 text-[13px] text-muted">Click the card or press Space to flip it.</p>
@@ -223,7 +235,9 @@ export function ScoreCard({ skill, got, missed }: { skill: Skill; got: number; m
   return (
     <div>
       <div className="flex items-baseline gap-3">
-        <span className="display num text-[56px] leading-none">{Math.round(share * 100)}%</span>
+        <span className="display text-[64px] leading-none" style={{ fontWeight: 800 }}>
+          <Odometer value={Math.round(share * 100)} suffix="%" />
+        </span>
         <Sticker color={band.color}>{band.label}</Sticker>
       </div>
       <ScoreBar share={share} className="mt-4 max-w-sm" />

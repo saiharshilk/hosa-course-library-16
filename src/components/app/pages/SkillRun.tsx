@@ -7,6 +7,7 @@ import { BTN, CARD, ChecklistForm, ScoreCard, Timer } from "@/components/ui";
 import { saveAttempt } from "@/lib/progress";
 import type { Skill } from "@/lib/hosa-config";
 import { Loading, PlaceholderNote, useEvent } from "./studyShared";
+import { FormPanel } from "../parts";
 
 type Mode = "practise" | "study";
 type Result = { got: number; missed: number[] };
@@ -77,14 +78,18 @@ export function SkillRun({ skillId }: { skillId: string }) {
 
   return (
     <AppShell
-      title={`${skill.code} ${skill.name}`}
-      intro={
-        <span className="num">
-          {minutes} minutes, {skill.totalPoints} points, {skill.steps.length} steps
-        </span>
-      }
+      room={started ? undefined : "skills"}
+      kicker={`${event.name}, ${skill.code}`}
+      title={skill.name}
+      intro={started ? <span className="num">{minutes} minutes, {skill.totalPoints} points, {skill.steps.length} steps</span> : skill.scenario ? skill.scenario.split(/(?<=\.)\s/)[0] : "Read the sheet, then run it against the clock."}
+      figures={[
+        { label: "Minutes", value: minutes },
+        { label: "Steps", value: skill.steps.length },
+        { label: "Points", value: skill.totalPoints, accent: "sun" },
+        { label: "Critical steps", value: skill.steps.filter((x) => x.critical).length, accent: skill.steps.some((x) => x.critical) ? "coral" : undefined },
+      ]}
       actions={
-        <Link href="/app/skills" className={BTN.soft}>
+        <Link href="/app/skills" className={started ? BTN.soft : BTN.onField}>
           All skills
         </Link>
       }
@@ -187,9 +192,9 @@ export function SkillRun({ skillId }: { skillId: string }) {
         </div>
 
         <aside className="hidden lg:block" aria-label="Scenario and equipment">
-          <div className={`${CARD} sticky top-6 p-5`}>
+          <FormPanel tab="Scenario and kit" tone="ink" clip className="sticky top-6" bodyClass="p-5 pt-6">
             <Brief skill={skill} />
-          </div>
+          </FormPanel>
         </aside>
       </div>
     </AppShell>

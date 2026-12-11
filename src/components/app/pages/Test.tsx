@@ -8,7 +8,9 @@ import { PASS_SHARE, type HosaEvent } from "@/lib/hosa-config";
 import { QUESTIONS, shuffle } from "@/lib/mock/questions";
 import type { Question } from "@/lib/mock/types";
 import { saveAttempt } from "@/lib/progress";
-import { Loading, PRACTICE_NOTE, pct, useEvent } from "./studyShared";
+import { Loading, PRACTICE_NOTE, pct, useAttempts, useEvent } from "./studyShared";
+import { FormPanel, ScoreLine, SectionLabel, TopicWeights, ago } from "../parts";
+import { Odometer } from "../Odometer";
 
 type Phase =
   | { kind: "setup" }
@@ -18,12 +20,13 @@ type Phase =
 
 export function Test() {
   const { event } = useEvent();
-  if (!event) return <AppShell title="Written test"><Loading /></AppShell>;
+  if (!event) return <AppShell title="Written test" room="exam"><Loading /></AppShell>;
   return <TestFor key={event.slug} event={event} />;
 }
 
 function TestFor({ event }: { event: HosaEvent }) {
   const [phase, setPhase] = useState<Phase>({ kind: "setup" });
+  const attempts = useAttempts();
   const pool = useMemo(() => QUESTIONS.filter((q) => !q.event || q.event === event.slug), [event.slug]);
 
   const noTest = !event.placeholder && event.roundOne.questions === null;
@@ -44,51 +47,127 @@ function TestFor({ event }: { event: HosaEvent }) {
   const title = "Written test";
 
   if (phase.kind === "setup") {
+    const history = attempts.filter((a) => a.kind === "test" && a.event === event.slug).sort((a, b) => a.at - b.at);
+    const best = history.length ? Math.max(...history.map((a) => (a.of ? a.got / a.of : 0))) : null;
+    const pace = Math.round((minutes * 60) / wanted);
     return (
-      <AppShell title={title} intro={noTest ? "This event has no written test. Use a general health science set to warm up, then spend your time on the skills." : "Round One for your event, as close to the real format as practice questions allow."}>
+      <AppShell
+        room="exam"
+        title={title}
+        intro={noTest ? "This event has no written test. Use a general health science set to warm up, then spend your time on the skills." : "Round One for your event, as close to the real format as practice questions allow."}
+        figures={[
+          { label: "Questions", value: wanted },
+          { label: "Minutes", value: minutes },
+          { label: "Pace", value: pace, unit: "s each" },
+          { label: "Your best", value: best === null ? "None" : `${Math.round(best * 100)}%`, accent: "sun" },
+        ]}
+        actions={
+          pool.length > 0 && (
+            <>
+              <button type="button" className={BTN.sun} onClick={startFull}>
+                Start the full test
+              </button>
+              <button type="button" className={BTN.onField} onClick={startQuick}>
+                Quick test of 10
+              </button>
+            </>
+          )
+        }
+      >
         {pool.length === 0 ? (
           <p className="text-[15px] text-ink/80">No practice questions are loaded yet.</p>
         ) : (
           <>
             {noTest && (
-              <p className="mb-6 rounded-[10px] border border-line border-l-[3px] border-l-amber bg-surface px-4 py-3 text-[14.5px] text-ink/80">
+              <p className="mb-8 rounded-[10px] border border-line border-l-[3px] border-l-sun bg-surface px-4 py-3 text-[15px] text-ink/80">
                 {event.name} has no Round One test. These are general practice sets. For the part that is scored, head to{" "}
                 <Link href="/app/skills" className="text-teal underline underline-offset-2">skills</Link>.
               </p>
             )}
             {event.placeholder && (
-              <p className="mb-6 rounded-[10px] border border-line border-l-[3px] border-l-amber bg-surface px-4 py-3 text-[14.5px] text-ink/80">
+              <p className="mb-8 rounded-[10px] border border-line border-l-[3px] border-l-sun bg-surface px-4 py-3 text-[15px] text-ink/80">
                 The format for {event.name} is not converted yet, so the full test uses a placeholder 50 questions in 60 minutes.
               </p>
             )}
-            <ul className="divide-y divide-line border-y border-line">
-              <li className="grid items-center gap-x-6 gap-y-3 py-5 sm:grid-cols-[1fr_auto]">
-                <div>
-                  <h2 className="display text-[24px]">Quick test</h2>
-                  <p className="mt-1 text-[14.5px] text-ink/75">
-                    <span className="num">10</span> questions, no clock. The answer and the reason show after each one.
-                  </p>
-                </div>
-                <button type="button" className={BTN.secondary} onClick={startQuick}>
-                  Start quick test
-                </button>
-              </li>
-              <li className="grid items-center gap-x-6 gap-y-3 py-5 sm:grid-cols-[1fr_auto]">
-                <div>
-                  <h2 className="display text-[24px]">Full test{general ? ", general practice" : ""}</h2>
-                  <p className="mt-1 text-[14.5px] text-ink/75">
-                    <span className="num">{fullCount}</span> questions in <span className="num">{minutes}</span> minutes. Answers stay hidden until you submit, then you review each one.
-                    {fullCount < wanted && <> The bank has {pool.length} questions for now, so this set is shorter than the real {wanted}.</>}
-                  </p>
-                </div>
-                <button type="button" className={BTN.primary} onClick={startFull}>
-                  Start full test
-                </button>
-              </li>
-            </ul>
+
+            <FormPanel tab="Choose a format" code={`${pool.length} questions in the bank`} bodyClass="overflow-hidden">
+              <table className="w-full text-left">
+                <thead className="hidden border-b border-line bg-paper text-[12.5px] text-muted sm:table-header-group">
+                  <tr>
+                    <th scope="col" className="py-2.5 pl-5 pr-3 font-normal">Format</th>
+                    <th scope="col" className="w-[96px] py-2.5 pr-3 text-right font-normal">Questions</th>
+                    <th scope="col" className="w-[96px] py-2.5 pr-3 text-right font-normal">Clock</th>
+                    <th scope="col" className="hidden w-[30%] py-2.5 pr-3 font-normal lg:table-cell">Answers</th>
+                    <th scope="col" className="w-[180px] py-2.5 pr-5 font-normal"><span className="sr-only">Start</span></th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {[
+                    { name: `Full test${general ? ", general practice" : ""}`, sub: fullCount < wanted ? `The bank has ${pool.length} questions for now, so this set is shorter than the real ${wanted}.` : "The real length and time limit.", n: fullCount, clock: `${minutes} min`, ans: "Hidden until you submit, then you review each one", go: startFull, label: "Start full test", primary: true },
+                    { name: "Quick test", sub: "A short warm-up.", n: 10, clock: "None", ans: "The answer and the reason after each question", go: startQuick, label: "Start quick test", primary: false },
+                  ].map((r) => (
+                    <tr key={r.name} className="block sm:table-row">
+                      <td className="block px-4 pt-4 sm:table-cell sm:py-5 sm:pl-5 sm:pr-3">
+                        <span className="display block text-[22px] leading-tight" style={{ fontWeight: 700 }}>{r.name}</span>
+                        <span className="mt-1 block text-[14px] text-muted">{r.sub}</span>
+                        <span className="num mt-1 block text-[14px] text-ink/75 sm:hidden">{r.n} questions, clock {r.clock.toLowerCase()}</span>
+                      </td>
+                      <td className="num hidden py-5 pr-3 text-right text-[17px] font-medium sm:table-cell">{r.n}</td>
+                      <td className="num hidden py-5 pr-3 text-right text-[17px] font-medium sm:table-cell">{r.clock}</td>
+                      <td className="hidden py-5 pr-3 text-[14.5px] text-ink/75 lg:table-cell">{r.ans}</td>
+                      <td className="block px-4 pb-4 pt-3 sm:table-cell sm:py-5 sm:pr-5 sm:text-right">
+                        <button type="button" className={r.primary ? BTN.primary : BTN.secondary} onClick={r.go}>
+                          {r.label}
+                        </button>
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </FormPanel>
+
+            <div className="mt-14 grid gap-x-10 gap-y-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+              <section aria-labelledby="t-topics">
+                <SectionLabel id="t-topics" aside={event.testTopics.length ? `${event.testTopics.length} sections` : undefined}>
+                  What the test covers
+                </SectionLabel>
+                {event.testTopics.length ? (
+                  <TopicWeights topics={event.testTopics} />
+                ) : (
+                  <p className="text-[15px] text-ink/75">No sections are listed for this event in the converted guidelines.</p>
+                )}
+                {event.roundOne.notes && <p className="mt-5 max-w-[64ch] text-[14.5px] text-ink/70">{event.roundOne.notes}</p>}
+              </section>
+
+              <FormPanel tab="Your history" tone="ink" code={history.length ? `${history.length} ${history.length === 1 ? "test" : "tests"}` : undefined} id="t-hist">
+                {history.length === 0 ? (
+                  <p className="p-5 text-[15px] text-ink/75">No tests yet. Your scores draw a line here, with the 70% mark across it.</p>
+                ) : (
+                  <>
+                    <div className="border-b border-line px-4 pb-2 pt-4 md:px-5">
+                      <ScoreLine attempts={history} />
+                    </div>
+                    <ul className="divide-y divide-line">
+                      {[...history].reverse().slice(0, 5).map((a, i) => (
+                        <li key={`${a.at}-${i}`} className="flex items-baseline justify-between gap-3 px-4 py-2.5 text-[14.5px] md:px-5">
+                          <span>
+                            {a.label}
+                            <span className="block text-[12.5px] text-muted">{ago(a.at)}</span>
+                          </span>
+                          <span className="num">
+                            <span className={`font-semibold ${a.got / a.of >= PASS_SHARE ? "text-field" : ""}`}>{pct(a.got, a.of)}%</span>
+                            <span className="ml-2 text-[13px] text-muted">{a.got}/{a.of}</span>
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </>
+                )}
+              </FormPanel>
+            </div>
           </>
         )}
-        <p className="mt-6 text-[13.5px] text-muted">{PRACTICE_NOTE}</p>
+        <p className="mt-10 text-[13.5px] text-muted">{PRACTICE_NOTE}</p>
       </AppShell>
     );
   }
@@ -155,7 +234,9 @@ function Result({ label, got, of }: { label: string; got: number; of: number }) 
   return (
     <div>
       <p className="text-[14px] text-muted">{label}</p>
-      <p className="display num mt-1 text-[56px] leading-none">{pct(got, of)}%</p>
+      <p className="display mt-1 text-[72px] leading-none" style={{ fontWeight: 800 }}>
+        <Odometer value={pct(got, of)} suffix="%" />
+      </p>
       <ScoreBar share={share} className="mt-4 max-w-sm" />
       <p className="num mt-3 text-[15px] text-ink/80">
         {got} of {of} correct. {share >= PASS_SHARE ? "That clears the 70% mark." : `You need ${Math.ceil(of * PASS_SHARE)} to clear 70%.`}

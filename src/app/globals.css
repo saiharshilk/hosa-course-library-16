@@ -13,6 +13,11 @@
   --muted: #5b7275;
   --signal: #cc4436;
   --amber: #e8b04a;
+  /* revision 2 signature colours */
+  --field: #0f5c57;
+  --sun: #f2c14e;
+  --coral-r2: #e2674f;
+  --linen: #f5f2ea;
 
   /* legacy names */
   --cream: #ffffff;
@@ -35,13 +40,17 @@
   --color-muted: var(--muted);
   --color-signal: var(--signal);
   --color-amber: var(--amber);
+  --color-field: var(--field);
+  --color-sun: var(--sun);
+  --color-coral-r2: var(--coral-r2);
+  --color-linen: var(--linen);
   --color-cream: var(--cream);
   --color-butter: var(--butter);
   --color-blush: var(--blush);
   --color-sky: var(--sky);
   --color-coral: var(--coral);
   --color-steel: var(--steel);
-  --font-display: var(--font-newsreader);
+  --font-display: var(--font-bricolage);
   --font-sans: var(--font-plex);
   --shadow-float: var(--shadow-float);
 }
@@ -71,10 +80,11 @@ body {
 
 /* journal display face */
 .display {
-  font-family: var(--font-newsreader), Georgia, serif;
-  font-weight: 420;
-  letter-spacing: -0.018em;
-  line-height: 1.04;
+  font-family: var(--font-bricolage), system-ui, sans-serif;
+  font-weight: 700;
+  font-stretch: 92%;
+  letter-spacing: -0.03em;
+  line-height: 0.98;
   font-optical-sizing: auto;
 }
 
