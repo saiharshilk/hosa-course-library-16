@@ -1,0 +1,4433 @@
+[
+ {
+  "id": "ma-u1-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "A health care worker should wear a uniform that",
+  "choices": [
+   "Meets the type and color standards of the employer",
+   "Matches the clothing the patient is wearing that day",
+   "Is the least expensive one the worker can find",
+   "Is chosen for personal style and comfort at work"
+  ],
+  "correct_index": 0,
+  "explanation": "The text says to follow employer standards.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "It is important that the health care worker learn what type and color uniform is required"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which can be offensive to patients?",
+  "choices": [
+   "A name tag worn where patients can read it",
+   "Strong odors from perfume, tobacco or aftershave",
+   "A tidy hairstyle that is pulled back off the face",
+   "Short clean fingernails and a neat uniform"
+  ],
+  "correct_index": 1,
+  "explanation": "The text lists strong odors.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "Strong odors caused by tobacco, perfumes, scented hairsprays"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "When unsure how to perform a procedure, a worker should",
+  "choices": [
+   "Skip the step",
+   "Ask the patient",
+   "Ask for help or guidance",
+   "Try it anyway"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "You know your limits and ask for help or guidance"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The main rule of teamwork is",
+  "choices": [
+   "Each worker should work alone to avoid conflict",
+   "The majority always rules even on patient safety",
+   "The strongest member of the team decides everything",
+   "The Golden Rule: treat others as you would want to be treated"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "The Golden Rule of"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Each team member must",
+  "choices": [
+   "Do his or her part to give quality care",
+   "Avoid other members of the team to save time",
+   "Do only the easiest tasks to avoid any mistakes",
+   "Wait for orders and never act on their own"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "each member must do his or her part to provide the patient with quality care"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Goals are useful because they",
+  "choices": [
+   "Remove stress entirely",
+   "Give direction to your life",
+   "Replace planning",
+   "Never change"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "Goals allow you to know where you are going"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Short-term goals",
+  "choices": [
+   "Last for the whole of the person's lifetime",
+   "Are set only by the employer for each worker",
+   "Change as one set is completed and another set established",
+   "Never change once they have been written down"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "short-term goals will change constantly"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Problems should first be taken to the",
+  "choices": [
+   "Newspaper",
+   "Patient",
+   "Hospital board",
+   "Immediate supervisor"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "Health care workers must always take questions, reports, and problems to their immediate supervisors"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A chain of command is",
+  "choices": [
+   "A line of authority",
+   "A list of codes",
+   "A group of friends",
+   "A line of patients"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "a line of authority or chain of command"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A disadvantage of an HMO is that the insured",
+  "choices": [
+   "Has no coverage for any of the care received",
+   "Must use only HMO-affiliated providers",
+   "Pays no premiums for any services provided",
+   "Can choose any doctor or laboratory in the area"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "The disadvantage of an HMO is that the insured is required to use only HMO"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Medicare pays",
+  "choices": [
+   "50 percent of services",
+   "100 percent of all services",
+   "80 percent of covered services",
+   "20 percent of services"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "Medicare pays for only 80 percent"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Managed care aims to give care",
+  "choices": [
+   "At the highest cost to ensure the best quality",
+   "Without any limit on which providers are used",
+   "Only in hospitals and never in the doctor's office",
+   "With a purpose, at the most reasonable cost"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "The principle behind managed care is that all health care provided to a patient must have a purpose"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A PPO may require nonaffiliated provider copayments of",
+  "choices": [
+   "40 to 60 percent",
+   "1 to 5 percent",
+   "100 percent",
+   "0 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "40–60 percent"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Regular exercise lowers the risk of",
+  "choices": [
+   "Allergies and asthma only, with no other benefits",
+   "Heart disease, diabetes and osteoporosis",
+   "Nothing, because exercise does not change disease risk",
+   "Colds and flu only, with no other benefits"
+  ],
+  "correct_index": 1,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "regular physical activity reduces risk for coronary heart disease"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Extra education may be required to",
+  "choices": [
+   "Stop working",
+   "Replace the job",
+   "Remain competent in a field",
+   "Avoid supervision"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "additional education may be required to remain competent"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u1-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Charismatic leaders typically have",
+  "choices": [
+   "No vision for the future of the group",
+   "A reluctant style that prefers to follow others",
+   "A weak and shy personality that avoids attention",
+   "A strong, self-confident personality"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "Most charismatic leaders have a very strong, self-confident personality"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which distracts from a message?",
+  "choices": [
+   "Meaningless phrases like \"you know\" and \"um\"",
+   "Steady eye contact with the patient while talking",
+   "Clear and simple words used to explain the care",
+   "A calm and even tone of voice"
+  ],
+  "correct_index": 0,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "Meaningless phrases or terms such as"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Workers should be aware of their own prejudices because",
+  "choices": [
+   "They improve the speed of the worker's tasks",
+   "They affect how patient messages are received",
+   "They are required by law for every employee",
+   "They help the worker get hired for the position"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "aware of their own prejudices and attitudes"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Nonverbal behaviors are",
+  "choices": [
+   "Unimportant when the words are clear",
+   "Important only when working with young children",
+   "An important part of communication",
+   "Important only for doctors, not for assistants"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "nonverbal behaviors because these are an important part"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "In documentation, avoid",
+  "choices": [
+   "Dates",
+   "Signatures",
+   "Objective observations",
+   "Subjective observations"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "Subjective observations that the health care worker feels or thinks should be avoided"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A phone should be answered",
+  "choices": [
+   "By the third ring, politely",
+   "After ten rings",
+   "Only by a doctor",
+   "Without greeting"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "by the third ring"
+  },
+  "objective_id": "o-comm",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u2-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "When answering, the caller is first told",
+  "choices": [
+   "The patient's diagnosis and the date of the visit",
+   "The office name and the staff member's name",
+   "The caller's balance and insurance information",
+   "The doctor's schedule for the rest of the day"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "id office and self by name"
+  },
+  "objective_id": "o-comm",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u2-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "At the end of the call, the",
+  "choices": [
+   "Call is left open",
+   "Doctor hangs up",
+   "Caller hangs up first",
+   "Staff hangs up first"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "allowed the caller to be the first to hang up"
+  },
+  "objective_id": "o-comm",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u2-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Telephone triage is used for",
+  "choices": [
+   "Billing",
+   "Filing",
+   "Scheduling only",
+   "Emergency calls"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "telephone triage procedure to deal with emergency calls"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A good close to a call is",
+  "choices": [
+   "\"Thank you for calling.\"",
+   "Silence",
+   "\"Whatever.\"",
+   "Hang up quickly"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "Thank you for calling"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "When confirming an appointment, state",
+  "choices": [
+   "Only the time",
+   "The day, date and time",
+   "Only the day",
+   "The doctor's name only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text gives an example.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "Your appointment is scheduled for 10:00 am on Thursday"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Electronic messages should be",
+  "choices": [
+   "Written in codes that only staff understand",
+   "Full of slang and shortcuts to save time",
+   "Clear, concise, with correct grammar",
+   "Long and detailed with all possible information"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch12-computers-and-technology-in-health-care.md",
+   "heading": "The message should be clear and concise, correct grammar and spelling must be used"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "During a health history interview, stay about",
+  "choices": [
+   "1 inch from the patient to hear well",
+   "10 feet from the patient to give privacy",
+   "20 feet from the patient across the room",
+   "1.5 to 4 feet from the patient"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Maintained appropriate distance of 1.5 to 4 feet"
+  },
+  "objective_id": "o-comm",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u2-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The health history is taken in",
+  "choices": [
+   "A comfortable, private area",
+   "The waiting room",
+   "A hallway",
+   "A parking lot"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Escorted the patient to a comfortable, private area"
+  },
+  "objective_id": "o-comm",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u2-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "At the start of the history, tell the patient",
+  "choices": [
+   "It will be shared",
+   "It is confidential",
+   "It is optional",
+   "It is billed"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Explained the purpose of the health history"
+  },
+  "objective_id": "o-comm",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u2-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "After the interview, you should",
+  "choices": [
+   "Leave right away to start on the next patient",
+   "Skip the details to save time for the visit",
+   "Summarize and clarify the information",
+   "Say nothing and leave the patient alone"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "clarified pertinent"
+  },
+  "objective_id": "o-comm",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u2-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "To explain a contract to a non-English speaker, use",
+  "choices": [
+   "A child of the patient who speaks English",
+   "The doctor, who can explain it later on",
+   "Gestures alone and hope the patient understands",
+   "An interpreter or translator"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "an interpreter/ translator must be used"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u2-q017",
+  "event_id": "medical-assisting",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "A power of attorney for health care lets a patient",
+  "choices": [
+   "Transfer care decisions to another person",
+   "Skip the insurance process for the visit",
+   "Avoid care that the doctor has recommended",
+   "Change doctors without telling the office"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "power of attorney for health care"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "A long medical word can be understood by",
+  "choices": [
+   "Memorizing every word in the dictionary",
+   "Breaking it into prefix, root and suffix",
+   "Guessing at the meaning from how it sounds",
+   "Avoiding words that are long or unfamiliar"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "By learning common prefixes, suffixes, and word roots"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "A prefix",
+  "choices": [
+   "Replaces the root",
+   "Describes what is happening",
+   "Further defines the word root",
+   "Ends the word"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "The prefix usually serves to further define the word root"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "A suffix usually",
+  "choices": [
+   "Starts the word and gives the number of parts",
+   "Is ignored when the meaning of the word is found",
+   "Is only a vowel added to join word parts",
+   "Describes what is happening to the root"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "The suffix usually describes what is happening to the word root"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "AM means",
+  "choices": [
+   "Morning",
+   "Evening",
+   "Afternoon",
+   "Midnight"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "AM, which means morning"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "On legal documents texting abbreviations are",
+  "choices": [
+   "Required",
+   "Not allowed",
+   "Allowed",
+   "Preferred"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "texting abbreviations are not allowed on legal documents"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Abbreviations should be",
+  "choices": [
+   "Decorative so that they stand out on the page",
+   "Hidden from patients and other staff",
+   "Legible and readily understood",
+   "Random so that no one else can read them"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "extreme care must be used while writing abbreviations"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "When word parts join, vowels are",
+  "choices": [
+   "Removed from all",
+   "Never used",
+   "Capitalized",
+   "Frequently added"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "vowels are frequently added"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "\"Force fluids\" means",
+  "choices": [
+   "Encourage the patient to drink",
+   "Restrict fluids to prevent swelling",
+   "Give fluids by IV only each hour",
+   "Stop all meals and drinks until further notice"
+  ],
+  "correct_index": 0,
+  "explanation": "The order says every hour.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "force fluids every hour"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Pseudoappendicitis means",
+  "choices": [
+   "True inflammation",
+   "False inflammation of the appendix",
+   "A tumor",
+   "Removal of the appendix"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "false inflammation of the appendix"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Why must workers learn terminology?",
+  "choices": [
+   "To avoid patients",
+   "To save time only",
+   "To communicate effectively",
+   "To bill more"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "To communicate effectively, health care workers must be familiar"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Bedrest with bathroom privileges means",
+  "choices": [
+   "Full bedrest with no trips to the bathroom",
+   "Free walking around the unit at all times",
+   "No rest of any kind during the day",
+   "The patient stays in bed except for the bathroom"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "bedrest with bathroom privileges"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "PM means",
+  "choices": [
+   "Afternoon or evening",
+   "Midnight, at the start of the day",
+   "Noon, at the middle of the day",
+   "Morning, before noon"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "which means afternoon or evening"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The prefix pseudo- means",
+  "choices": [
+   "Around",
+   "False",
+   "Before",
+   "True"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "which means “false,” and the suffix"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The suffix -itis means",
+  "choices": [
+   "Removal of",
+   "Pain of",
+   "Inflammation of",
+   "Study of"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "which means “false,” and the suffix"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "In the word appendicitis the word root is",
+  "choices": [
+   "Pseudo",
+   "Itis",
+   "Cecum",
+   "Appendix"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "In the example _appendicitis_"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u3-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Which describes how a medical word is built?",
+  "choices": [
+   "Prefix + word root + suffix",
+   "A prefix alone without a root or suffix",
+   "Suffix + suffix, with no word root",
+   "The word root alone with nothing added"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch06-medical-terminology.md",
+   "heading": "By learning common prefixes, suffixes, and word roots"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Thrombocytes are important for",
+  "choices": [
+   "Carrying oxygen",
+   "Clotting",
+   "Fighting infection",
+   "Digestion"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Thrombocytes are important for the clotting process"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Gas exchange occurs in the",
+  "choices": [
+   "Trachea",
+   "Bronchi",
+   "Alveoli",
+   "Larynx"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "alveoli, where the exchange of gases takes place"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "An adult lung has about how many alveoli?",
+  "choices": [
+   "500 thousand",
+   "5 thousand",
+   "50 thousand",
+   "500 million"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "An adult lung contains approximately 500 million alveoli"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The cerebrum is responsible for",
+  "choices": [
+   "Reasoning, memory and voluntary movement",
+   "Heart rate and blood pressure control only",
+   "Digestion of food in the stomach and bowel",
+   "Blood clotting after an injury to a vessel"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "The cerebrum is responsible for reasoning"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Heart valves",
+  "choices": [
+   "Produce red blood cells for the circulation",
+   "Keep blood flowing one direction",
+   "Pump blood through the arteries to the body",
+   "Filter waste from the blood in the heart"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "One-way valves in the chambers of the heart"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Bone marrow produces",
+  "choices": [
+   "Insulin and other hormones of the pancreas",
+   "Bile and enzymes used in digestion",
+   "Red blood cells, platelets and some white cells",
+   "Sweat and oil for the skin"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "It produces red blood cells (erythrocytes), platelets (thrombocytes)"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A risk factor for heart disease is",
+  "choices": [
+   "Low cholesterol",
+   "Youth",
+   "Underweight",
+   "High blood pressure"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Risk factors include high blood pressure, high cholesterol, obesity"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Accessory organs of digestion include the",
+  "choices": [
+   "Liver, gallbladder and pancreas",
+   "Spleen, thyroid and adrenal glands",
+   "Heart, kidney and lung of the body",
+   "Brain, spinal cord and nerves"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "The accessory organs are the salivary glands, tongue, teeth, liver, gallbladder"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The most common cause of COPD is",
+  "choices": [
+   "Exercise",
+   "Heavy smoking",
+   "Diet",
+   "Sleep"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "The most common causes are heavy smoking"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Asthma attacks are prevented by",
+  "choices": [
+   "Antibiotics taken daily during the allergy season",
+   "Exercise alone, without any other measures",
+   "Eliminating or desensitizing to allergens",
+   "Ignoring triggers and continuing normal activity"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Identification and elimination of or desensitization to allergens"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Flu vaccines are developed each year because",
+  "choices": [
+   "Doctors require it",
+   "Insurers require it",
+   "The vaccine expires",
+   "Many viruses cause influenza"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "vaccines are developed each year to immunize"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The female urethra is about",
+  "choices": [
+   "3.75 cm long",
+   "30 cm long",
+   "10 cm long",
+   "1 cm long"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "approximately 3.75 cm (1.5 inches) in length"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Hepatitis signs include",
+  "choices": [
+   "A rash and hair loss from the scalp",
+   "Jaundice and clay-colored stool",
+   "Joint swelling with morning stiffness",
+   "A dry cough and wheezing with chest pain"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "dark-colored urine, clay-colored stool"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Hyperthyroidism signs include",
+  "choices": [
+   "Low blood pressure and dry skin",
+   "Cold intolerance and a slow pulse",
+   "Tremors and heat intolerance",
+   "Weight gain and constant tiredness"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Symptoms include extreme nervousness, tremors"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Renal colic is",
+  "choices": [
+   "A rash that spreads over the trunk",
+   "A fever with chills and a cough",
+   "An aching of the joints after exercise",
+   "Sudden intense pain from stones"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "sudden, intense pain (renal colic)"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Monthly testicular self-exams start at",
+  "choices": [
+   "Age 15",
+   "Age 60",
+   "Age 5",
+   "Age 40"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "begin monthly testicular self- examinations at the age of 15"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q017",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Sprains are treated with",
+  "choices": [
+   "Heat and exercise started right away",
+   "Rest, elevation, immobilization and cold",
+   "Surgery as the only treatment for all sprains",
+   "Massage of the area as the only treatment"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Treatment methods include rest, elevation, immobilization with an elastic bandage"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q018",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Breast cancer risk factors include",
+  "choices": [
+   "A young age and no family history",
+   "Late menstruation and many pregnancies",
+   "Family history and early menstruation",
+   "Pregnancy at an early age"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Risk factors include family history, race"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q019",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Shingles antiviral treatment should start",
+  "choices": [
+   "After the rash has healed completely",
+   "After a week, when the rash has spread",
+   "Never, since the virus clears on its own",
+   "At first sign of the rash"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Antiviral medications should be started promptly"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u4-q020",
+  "event_id": "medical-assisting",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Hydrocephalus results from",
+  "choices": [
+   "Blocked flow of cerebrospinal fluid",
+   "Infection of the lungs in children",
+   "Low blood sugar over a long period",
+   "Bone loss in older adults"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "obstructs the flow of cerebrospinal fluid"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Following legal regulations protects",
+  "choices": [
+   "No one, since laws rarely apply in health care",
+   "You, your employer and the patient",
+   "Only the employer, who is responsible for staff",
+   "Only the patient and nobody else involved"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Being aware of and following legal regulations is important for your own protection"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Assault and battery includes",
+  "choices": [
+   "Gaining the patient's consent before a procedure",
+   "Charting care accurately and on time",
+   "Performing a procedure after a patient refuses",
+   "Washing hands before touching a patient"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Examples of assault and battery include performing a procedure after a patient has refused"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Unnecessarily exposing a patient is",
+  "choices": [
+   "A directive",
+   "Informational privacy",
+   "A consent",
+   "Physical invasion of privacy"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Physical invasion of privacy includes unnecessarily exposing an individual"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Revealing personal information without consent is",
+  "choices": [
+   "Informational invasion of privacy",
+   "A tort of abuse against a patient",
+   "Negligence in the care of a patient",
+   "Physical invasion of privacy by exposure"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "informational invasion of privacy refers to revealing personal information"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "If a patient refuses to sign a form",
+  "choices": [
+   "Sign for the patient so care can continue",
+   "Document the refusal and notify the physician",
+   "Ignore the refusal since it is not important",
+   "Discard the form and begin again later"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "If the patient refuses to sign the form, this refusal must be documented"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "A release consent states",
+  "choices": [
+   "Only the doctor's name who is to receive it",
+   "Only the fee charged for copying the record",
+   "What is released, to whom and for how long",
+   "Only the date of the request and the name"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "The consent should state what information is to be released"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "HIPAA gives patients the right to",
+  "choices": [
+   "Destroy records",
+   "Alter records",
+   "Sell records",
+   "See and copy their records"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "patients must be able to see and obtain copies of their medical records"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "A DNR order means",
+  "choices": [
+   "CPR is not performed",
+   "CPR is always performed",
+   "No care is given",
+   "Surgery is required"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "The DNR order means that cardiopulmonary resuscitation is not performed"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Advance directives are witnessed by",
+  "choices": [
+   "The doctor who is treating the patient",
+   "Two adults who cannot benefit from the death",
+   "One relative who will inherit from the person",
+   "No one, since witnesses are not required"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "witnessed by two adults who cannot benefit from the death"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "If not legally permitted to do a task, you should",
+  "choices": [
+   "Do it carefully",
+   "Ask the patient",
+   "Refuse to do it",
+   "Do it at night"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "you are not legally permitted to either perform a procedure or to sign documents"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "If a patient refuses a procedure",
+  "choices": [
+   "Force the procedure since it was ordered",
+   "Sedate the patient so it can be done",
+   "Ignore the refusal and carry on with care",
+   "Check with your immediate supervisor"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "If a patient refuses to allow you to perform a procedure"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A tort that can lead to legal action is",
+  "choices": [
+   "Negligence",
+   "Courtesy",
+   "Charting",
+   "Greeting"
+  ],
+  "correct_index": 0,
+  "explanation": "The text lists torts.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Examples of torts that can lead to legal action include malpractice"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Most codes of ethics put first",
+  "choices": [
+   "The wishes of the employer first",
+   "Saving life and promoting health",
+   "Profit and the success of the practice",
+   "Convenience and speed of the work"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Put the saving of life and the promotion of health above all else"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Embryonic stem cell research is ethically difficult because",
+  "choices": [
+   "Cells are rare in adults",
+   "It is slow",
+   "Embryos are destroyed",
+   "Cells are expensive"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "this has created ethical dilemmas because it means embryos are destroyed"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Signs of abuse indicate",
+  "choices": [
+   "A billing problem with the insurance company",
+   "No problem at all with the patient's care",
+   "Certain abuse that must be reported without delay",
+   "A need for further investigation"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "their presence indicates a need for further investigation"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Health care workers must",
+  "choices": [
+   "Honor advance directives",
+   "Override them",
+   "Ignore them",
+   "Hide them"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "All health care workers must be aware of and honor advance or legal directives"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u5-q017",
+  "event_id": "medical-assisting",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Promising a patient unrealistic results can",
+  "choices": [
+   "Have no effect",
+   "Make the provider liable",
+   "Increase trust",
+   "Satisfy requirements"
+  ],
+  "correct_index": 1,
+  "explanation": "The text gives the denture example.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "your dentures will look better than your real teeth"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A filing system must allow material to be",
+  "choices": [
+   "Hidden",
+   "Destroyed daily",
+   "Located quickly",
+   "Copied"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "First, it must be possible to quickly locate the material"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Records are classified as",
+  "choices": [
+   "Old or new",
+   "Red, blue or green",
+   "Large or small",
+   "Active, inactive or closed"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "classify records as active, inactive, or closed"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A numerical filing system requires",
+  "choices": [
+   "Cross-indexing",
+   "No index",
+   "Color codes",
+   "Alphabetizing only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "cross-indexing or -referencing is required"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "HIPAA prohibits on the outside of a chart",
+  "choices": [
+   "The patient's last name so it can be located",
+   "Identifiable information like Social Security numbers",
+   "The color code for the file system",
+   "The date of the last visit to the office"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "prohibits placing identifiable information such as Social Security numbers"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Appointments are usually scheduled",
+  "choices": [
+   "By phone book",
+   "By letter",
+   "By computer",
+   "On cards only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "appointment scheduling is done by computer"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Before records are sent, the patient must sign",
+  "choices": [
+   "A receipt",
+   "A bill",
+   "A prescription",
+   "An authorization form"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "patients must sign an authorization form before any information can be sent"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The registration form is usually completed",
+  "choices": [
+   "On the first visit",
+   "Never",
+   "After discharge",
+   "Every visit"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "usually completed on a patient"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Insurance cards are",
+  "choices": [
+   "Mailed back to the insurance company",
+   "Scanned and returned to the patient",
+   "Kept by the office for the patient's file",
+   "Discarded after the visit is finished"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Scanned the insurance card"
+  },
+  "objective_id": "o-office",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u6-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "An insurance eligibility check",
+  "choices": [
+   "Orders tests",
+   "Bills the patient",
+   "Verifies coverage",
+   "Schedules a visit"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "running an eligibility check"
+  },
+  "objective_id": "o-office",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u6-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A patient history should be taken",
+  "choices": [
+   "In the waiting room with the door open",
+   "At the front desk with other patients near",
+   "In the hallway where the patient waits",
+   "In a separate room with the door closed"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "A separate room should be used, and the door"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Computer users must use",
+  "choices": [
+   "An access code",
+   "No code",
+   "A shared code",
+   "Open access"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch12-computers-and-technology-in-health-care.md",
+   "heading": "Computer users must employ the required access code"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "When the computer is down",
+  "choices": [
+   "Stop work",
+   "Record manually",
+   "Skip recording",
+   "Wait"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch12-computers-and-technology-in-health-care.md",
+   "heading": "manual recording of all information is required"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Data should be backed up",
+  "choices": [
+   "Never",
+   "Yearly",
+   "Frequently",
+   "Only on Fridays"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch12-computers-and-technology-in-health-care.md",
+   "heading": "it is still important to back up data on the computer frequently"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "HIPAA security requires",
+  "choices": [
+   "No plan",
+   "Paper only",
+   "Open sharing",
+   "A security plan"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch12-computers-and-technology-in-health-care.md",
+   "heading": "Develop and implement a security plan"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A day sheet is combined into",
+  "choices": [
+   "A monthly record of business",
+   "A patient's file with the diagnosis",
+   "A letter to the patient with the balance",
+   "A single appointment for the next visit"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "a monthly record of all business is available"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u6-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "An EHR is",
+  "choices": [
+   "A paper file kept in the doctor's office",
+   "An electronic health record",
+   "A billing code used for the claim form",
+   "A laboratory test given to a patient"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "electronic health record (EHR)"
+  },
+  "objective_id": "o-office",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "CPT codes describe",
+  "choices": [
+   "Medications",
+   "Insurance plans",
+   "Procedures and services",
+   "Diagnoses"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "CPT codes"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "A diagnosis must be coded to",
+  "choices": [
+   "A guess when the record is unclear",
+   "Any level that the office staff selects",
+   "A general level to avoid mistakes",
+   "The highest level of specificity"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "Every diagnosis must be coded to the highest level of specificity"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The most important diagnosis is",
+  "choices": [
+   "Listed first",
+   "Omitted",
+   "Listed last",
+   "Listed twice"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "the most important diagnosis and its corresponding ICD-CM code are listed first"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "A superbill",
+  "choices": [
+   "Is a letter",
+   "Lists CPT codes for claims",
+   "Is a lab form",
+   "Is a patient bill only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "superbill"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Electronic claims result in",
+  "choices": [
+   "Rejections that are sent back by mail",
+   "Slower payment because of extra checks",
+   "Faster processing and payment",
+   "No payment until the paper form arrives"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "Electronic filing results in faster processing and payment"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "For a dependent, whose signature is needed?",
+  "choices": [
+   "The dependent only",
+   "The nurse",
+   "The doctor",
+   "The insurance contract holder"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "obtain the signature of the person to whom the insurance contract has been issued"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "An EOB shows",
+  "choices": [
+   "The allowed amount",
+   "The medication",
+   "The appointment",
+   "The diagnosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "The EOB form shows that the negotiated or allowed amount"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A $150 charge with a $100 allowed amount gives an adjustment of",
+  "choices": [
+   "$150",
+   "$50",
+   "$250",
+   "$100"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "An adjustment of $50"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Health care costs are what share of GNP?",
+  "choices": [
+   "50 percent",
+   "5 percent",
+   "More than 17 percent",
+   "2 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "more than 17 percent of the gross national product"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "In managed care, choice of providers is",
+  "choices": [
+   "Free",
+   "Random",
+   "Unlimited",
+   "Restricted"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "the choice of health care providers is restricted"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "An HMO requires use of",
+  "choices": [
+   "Affiliated providers",
+   "Any provider",
+   "Foreign providers",
+   "No provider"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "affiliated health care providers"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The balance of Medicare charges is paid by",
+  "choices": [
+   "Medicare, which pays the full amount",
+   "The individual or another policy",
+   "The doctor who saw the patient",
+   "The hospital that gave the services"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "the individual must either pay the balance or have another insurance policy"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Claim forms must be",
+  "choices": [
+   "Guessed at when the record is unclear",
+   "Left blank so the insurer can fill them in",
+   "Completed correctly for prompt payment",
+   "Hidden from the patient and the insurer"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "To obtain prompt payment from the companies, you must complete the forms correctly"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Software shows payment source such as",
+  "choices": [
+   "Time",
+   "Diagnosis",
+   "Credit rating",
+   "Cash, check or insurance"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch24-business-and-accounting-skills.md",
+   "heading": "source of payment, such as cash, check, or insurance"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Personal debt should not exceed",
+  "choices": [
+   "10 to 20 percent of net income",
+   "50 percent of income",
+   "100 percent",
+   "90 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch18-preparing-for-the-world-of-work.md",
+   "heading": "personal debt should not exceed 10–20 percent of net income"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Managed care networks provide care",
+  "choices": [
+   "Free of charge to every member",
+   "At the most reasonable cost",
+   "At premium cost to the employer",
+   "At the highest cost to ensure quality"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "create a network of doctors, specialists, therapists"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u7-q017",
+  "event_id": "medical-assisting",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "A PPO's copayment for nonaffiliated providers is",
+  "choices": [
+   "100 percent",
+   "0 percent",
+   "40 to 60 percent",
+   "5 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch02-health-care-systems.md",
+   "heading": "40–60 percent"
+  },
+  "objective_id": "o-ins",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The most effective way to prevent infection is",
+  "choices": [
+   "Gloves only",
+   "Masks",
+   "Antibiotics",
+   "Handwashing"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "Handwashing is also the most effective way to prevent the spread of infection"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Soiled hands must be washed with",
+  "choices": [
+   "Soap and water",
+   "Alcohol rub",
+   "Water only",
+   "Sanitizer"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "if the hands are visibly soiled"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Microbes prefer",
+  "choices": [
+   "Dry",
+   "Warm environments",
+   "Cold",
+   "Bright"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "Most microorganisms prefer a warm environment"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "A fomite is",
+  "choices": [
+   "A virus",
+   "A person",
+   "A contaminated object",
+   "A bacteria"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists doorknobs, bedpans.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "Common fomites include doorknobs"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Spills are cleaned with",
+  "choices": [
+   "Alcohol wipes from the supply closet",
+   "Soap and water mixed together",
+   "Plain water from the sink",
+   "A 10 percent bleach solution"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "10 percent bleach solution"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "The orange stick's blunt end is used because",
+  "choices": [
+   "The pointed end can injure nailbeds",
+   "It is sterile on one end only",
+   "It is cheaper than the other end of the stick",
+   "It is longer and easier to hold"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "use the blunt end of the stick"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Items are rewrapped and autoclaved again if",
+  "choices": [
+   "They are dry and cool after the cycle",
+   "The wrap tears, loosens or gets wet",
+   "They are labeled with the date",
+   "They are stored on a clean shelf"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "if the wraps loosen or tear, if they become wet"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Airborne infection patients are placed in",
+  "choices": [
+   "A shared room with other patients",
+   "A hallway where staff can watch them",
+   "An isolation room with the door closed",
+   "The lobby near the front desk"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "airborne infection isolation room (AIRR)"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A transported isolation patient must wear",
+  "choices": [
+   "Gloves",
+   "A helmet",
+   "A gown",
+   "A surgical mask"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "the patient must wear a surgical mask"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Employers with more than 11 employees keep a",
+  "choices": [
+   "Sharps injury log",
+   "Patient log",
+   "Phone log",
+   "Meal log"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "sharps injury log"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Inhalation anthrax kills over",
+  "choices": [
+   "18 percent",
+   "80 percent of victims",
+   "8 percent",
+   "1 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "Inhalation anthrax causes death in more than 80 percent"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "A back brace",
+  "choices": [
+   "Prevents all injury",
+   "Replaces help",
+   "Does not increase strength",
+   "Doubles strength"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch14-promotion-of-safety.md",
+   "heading": "a back brace does not increase strength"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "If a patient is too heavy to lift alone",
+  "choices": [
+   "Wait",
+   "Lift anyway",
+   "Drag",
+   "Get help"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch14-promotion-of-safety.md",
+   "heading": "If a patient or object is too heavy for you to lift alone, always get help"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Workers should know fire extinguisher",
+  "choices": [
+   "Types and locations",
+   "Brands",
+   "Colors only",
+   "Prices"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch14-promotion-of-safety.md",
+   "heading": "become familiar with the types and locations of fire extinguishers"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Sharps are discarded",
+  "choices": [
+   "In the regular trash after the shift ends",
+   "Immediately into a sharps container",
+   "In a drawer until it is full",
+   "After the procedure when time allows"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "discarded immediately into a sharps container"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "If splashing is possible wear",
+  "choices": [
+   "Nothing, since splashing rarely happens",
+   "Only gloves, since gowns are not needed",
+   "Mask, eye protection and gown",
+   "A hat only, to keep hair clean"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "If splashing or spraying of blood or body fluids is possible"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q017",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "In x-ray, the patient is covered with",
+  "choices": [
+   "A towel",
+   "A sheet",
+   "A blanket",
+   "A lead apron"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch14-promotion-of-safety.md",
+   "heading": "a lead apron should be used to cover the patient"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u8-q018",
+  "event_id": "medical-assisting",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Ultrasonic cleaners should not be used on",
+  "choices": [
+   "Jewelry with pearls",
+   "Instruments",
+   "Glass",
+   "Steel tools"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch15-infection-control.md",
+   "heading": "should not be used on jewelry with pearls"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Physician office laboratories are regulated by",
+  "choices": [
+   "OSHA 1970",
+   "CLIA 1988",
+   "Medicare 1965",
+   "HIPAA 1996"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "Clinical Laboratory Improvement Amendment (CLIA) of 1988"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "All blood must be regarded as",
+  "choices": [
+   "Sterile",
+   "Safe",
+   "Hazardous",
+   "Harmless"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "All blood must be regarded as hazardous"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Skin punctures should be made",
+  "choices": [
+   "At random places on the finger",
+   "Along the edge of the nail bed",
+   "With the grain of the fingerprint lines",
+   "Across the grain of fingerprint lines"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "Skin punctures should be made across the grain of lines in the finger"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "The lancet must be",
+  "choices": [
+   "Sterile",
+   "Dull",
+   "Reused",
+   "Clean only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "The lancet used to puncture the skin must be sterile"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A urinalysis should use",
+  "choices": [
+   "Frozen urine",
+   "Fresh, warm urine",
+   "Diluted urine",
+   "Old cold urine"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "urinalysis should be performed on fresh, warm urine"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Before testing urine, verify",
+  "choices": [
+   "The weather and the time of day",
+   "The date the patient last ate",
+   "The container name matches the lab report",
+   "The color of the specimen only"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Verified that the name on the specimen container matched"
+  },
+  "objective_id": "o-spec",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u9-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Urine is mixed by",
+  "choices": [
+   "Shaking it hard to mix the urine thoroughly",
+   "Pouring half out and refilling with water",
+   "Stirring with a pencil from the supply cabinet",
+   "Gently rotating the container between hands"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Gently rotated the container between hands"
+  },
+  "objective_id": "o-spec",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u9-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Agar provides",
+  "choices": [
+   "Nourishment and moisture",
+   "Cold storage for the organism",
+   "A dye used to stain the organism",
+   "Heat and light for growth of the organism"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "Agar is a special solid medium that provides both nourishment and moisture"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Gram-positive organisms",
+  "choices": [
+   "Turn red",
+   "Stay purple",
+   "Turn yellow",
+   "Turn clear"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "any organisms that remain purple at the end of this procedure are gram-positive"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A Gram stain decolorizer is",
+  "choices": [
+   "Plain water used to rinse the slide",
+   "Bleach solution used to clean the slide",
+   "95 percent ethyl alcohol",
+   "Saline solution used to rinse the slide"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "A 95-percent solution of ethyl alcohol"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "If blood may splash, wear",
+  "choices": [
+   "A hat",
+   "Nothing",
+   "Gloves only",
+   "Mask, eyewear and gown"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "If splashing of the blood is possible, masks, protective eyewear"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Normal male hematocrit is",
+  "choices": [
+   "40 to 55 percent",
+   "1 to 5 percent",
+   "10 to 20 percent",
+   "60 to 80 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "40–55 percent of the total blood volume in male individuals"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Normal female hematocrit is",
+  "choices": [
+   "1 to 5 percent",
+   "36 to 46 percent",
+   "10 to 20 percent",
+   "60 to 80 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "36–46 percent of the total blood volume"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Hematocrit is spun in",
+  "choices": [
+   "A microscope",
+   "A freezer",
+   "A special centrifuge",
+   "A scale"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "A special centrifuge is used for the microhematocrit"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Blood typing uses",
+  "choices": [
+   "Alcohol and bleach used as test serums",
+   "Plain saline used in place of serums",
+   "Water and salt used as a test serum",
+   "Anti-A, anti-B and anti-D serums"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "anti-A serum and an anti-B serum"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Urine containers are usually",
+  "choices": [
+   "Clear, calibrated in mL and disposable",
+   "Opaque and reusable after cleaning",
+   "Made of wood and discarded after use",
+   "Made of metal and sterilized after use"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "Most containers are clear, calibrated in milliliters (mL), and disposable"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q017",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "A culture specimen must be obtained",
+  "choices": [
+   "Hot",
+   "Without contamination",
+   "After cleaning with soap",
+   "With any swab"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "Obtain a culture specimen without contaminating it"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u9-q018",
+  "event_id": "medical-assisting",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "If urine may splash, wear",
+  "choices": [
+   "A hat and shoe covers only",
+   "Nothing, since urine rarely splashes",
+   "Mask, eyewear and protective clothing",
+   "Gloves alone, without eyewear"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "If splashing of the urine is possible"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "A reagent strip is held by",
+  "choices": [
+   "The tip",
+   "Either end",
+   "The reagent end",
+   "The clear end"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Held the reagent strip by the clear end"
+  },
+  "objective_id": "o-diag",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u10-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "After dipping the strip,",
+  "choices": [
+   "Remove it and tap off excess urine",
+   "Rinse it in water to remove the urine",
+   "Shake it hard to dry it before reading",
+   "Leave it in the urine to get a clearer result"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Removed the strip immediately and tapped the edge"
+  },
+  "objective_id": "o-diag",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u10-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "The strip is read",
+  "choices": [
+   "After an hour to allow the colors to settle",
+   "Horizontally against the color chart at the right time",
+   "Without timing, as soon as it is removed",
+   "Upside down against the color chart"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Held the strip horizontally near the color comparison charts"
+  },
+  "objective_id": "o-diag",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u10-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "After the test, the work area is",
+  "choices": [
+   "Dried only, without any disinfectant",
+   "Covered with a towel until the end of the day",
+   "Cleaned with a surface disinfectant",
+   "Left as it is for the next person"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Cleaned work area with surface disinfectant"
+  },
+  "objective_id": "o-diag",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u10-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Strips should not be stored",
+  "choices": [
+   "In a closet with the other supplies",
+   "In a drawer in the exam room",
+   "In a cool dry place away from heat",
+   "In a bathroom, windowsill or near heat"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "The patient should be cautioned against storing the strips in a bathroom"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Quality control checks are run",
+  "choices": [
+   "At least daily",
+   "Yearly",
+   "Never",
+   "Monthly"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "Quality-control checks should be run at least once a day"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "The most common urine test is",
+  "choices": [
+   "The microscope",
+   "The reagent strip",
+   "The x-ray",
+   "The culture"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "use of the urine reagent strip, or dipstick"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Strip results should also record",
+  "choices": [
+   "The weather and the temperature of the room",
+   "The doctor's name and the date only",
+   "The type of test, such as Multistix",
+   "The nurse's age and years of experience"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "the type of test used must be specified"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Bilirubin is a breakdown product of",
+  "choices": [
+   "Bile salts",
+   "Insulin",
+   "Urea",
+   "Hemoglobin"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "It is a breakdown product of the hemoglobin on red blood cells"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "An HbA1c of 5.7 to 6.4 percent indicates",
+  "choices": [
+   "Prediabetes",
+   "Normal",
+   "Diabetes",
+   "Anemia"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "5.7-6.4 percent indicates an increased risk for diabetes"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Normal ESR for men under 50 is",
+  "choices": [
+   "0 to 50 mm/hr",
+   "0 to 15 mm/hr",
+   "50 to 80 mm/hr",
+   "20 to 40 mm/hr"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "0–15 mm/hr for adult men younger than 50 years"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "The ESR rack must be placed",
+  "choices": [
+   "Near a vent to keep it cool",
+   "On a shaker to mix the sample",
+   "Away from vibration, vents and sunlight",
+   "In direct sunlight to speed the test"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "free of vibrations and not exposed to a heating/cooling vent"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "An ECG records",
+  "choices": [
+   "Lung sounds heard with a stethoscope",
+   "Brain waves over the scalp",
+   "Blood pressure at the arm and the wrist",
+   "Electrical current in the heart"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "The pattern of electrical current in the heart is recorded"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "During an ECG the patient must",
+  "choices": [
+   "Lie perfectly still",
+   "Cough",
+   "Talk",
+   "Move the arms"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "the patient must lie perfectly still"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "If the ECG speed is faster, write",
+  "choices": [
+   "\"Test\"",
+   "\"Run 50\"",
+   "\"Stat\"",
+   "\"Fast\""
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "“Run 50” must be written on the paper"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Lenses are cleaned with",
+  "choices": [
+   "A shirt",
+   "Tissue",
+   "Lens paper",
+   "A paper towel"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "cleaned with special lens paper"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q017",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A 10x lens makes an object appear",
+  "choices": [
+   "Twice larger",
+   "Unchanged",
+   "10 times smaller",
+   "10 times larger"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "appear 10 times larger than normal"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u10-q018",
+  "event_id": "medical-assisting",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Insulin lets glucose",
+  "choices": [
+   "Cross cell membranes",
+   "Turn to fat",
+   "Leave the blood",
+   "Stop moving"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "allows glucose to cross cell membranes"
+  },
+  "objective_id": "o-diag",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The most common, convenient temperature method is",
+  "choices": [
+   "Tympanic",
+   "Oral",
+   "Rectal",
+   "Axillary"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "This is usually the most common, convenient, and comfortable method of obtaining a temperature"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "A glass thermometer soaks in disinfectant for at least",
+  "choices": [
+   "5 minutes",
+   "10 minutes",
+   "30 minutes",
+   "1 minute"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "minimum of 30 minutes"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The most common pulse site is the",
+  "choices": [
+   "Femoral",
+   "Carotid",
+   "Pedal",
+   "Radial pulse"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "the most common site is the radial pulse"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Three facts noted with respirations are",
+  "choices": [
+   "Rate, character and rhythm",
+   "Pitch, tone, speed",
+   "Time, date, place",
+   "Color, size, weight"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "the rate, the character, and the rhythm of respirations"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Rhythm of respirations means",
+  "choices": [
+   "Sound of breathing only, without regularity",
+   "Regular spacing between breaths",
+   "Depth of breathing only, not the spacing",
+   "Speed of breathing only, without rhythm"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "Rhythm refers to the regularity of respirations"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A pulse deficit of 16 means",
+  "choices": [
+   "Apical 64 minus radial 80",
+   "BP of 16",
+   "Apical 80 minus radial 64",
+   "Pulse of 16"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "there is a pulse deficit of 16"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Pulse pressure is about",
+  "choices": [
+   "Equal to the systolic",
+   "Twice the systolic",
+   "Half the systolic",
+   "One third of the systolic"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "The pulse pressure should be approximately one third of the systolic"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A BP cuff width should be about",
+  "choices": [
+   "40 percent of arm circumference",
+   "100 percent of the arm circumference",
+   "90 percent of the arm circumference",
+   "10 percent of the arm circumference"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "approximately 40 percent of the circumference"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The stethoscope is placed over the",
+  "choices": [
+   "Femoral",
+   "Brachial artery",
+   "Carotid",
+   "Radial"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "placed directly over the brachial artery"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The stethoscope is cleaned",
+  "choices": [
+   "Never, since it does not touch patients",
+   "Weekly, at the end of the work week",
+   "Before and after every use",
+   "Monthly, when supplies are replaced"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "earpieces and bell/diaphragm of the stethoscope should be cleaned"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Tachycardia is",
+  "choices": [
+   "Absent",
+   "A slow heart rate",
+   "Irregular",
+   "A fast heart rate"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "the heart beats too fast (tachycardia)"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "To convert a percent to a decimal",
+  "choices": [
+   "Divide by 100",
+   "Subtract 1",
+   "Multiply by 100",
+   "Add 10"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch13-medical-math.md",
+   "heading": "Divide by 100 to convert to a decimal"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A 5% solution has",
+  "choices": [
+   "5 g in 1000 mL",
+   "5 g in 100 mL",
+   "50 g in 100 mL",
+   "0.5 g in 100 mL"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch13-medical-math.md",
+   "heading": "5 g of boric acid in every 100 mL of solution"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Dividing by 1,000 moves the decimal",
+  "choices": [
+   "One place left",
+   "Two places right",
+   "Three places left",
+   "Three places right"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch13-medical-math.md",
+   "heading": "Dividing by 1,000 means moving the decimal point three places to the left"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The CPR cycle is",
+  "choices": [
+   "15 compressions and 1 breath",
+   "2 compressions and 30 breaths",
+   "5 compressions and 5 breaths",
+   "30 compressions and 2 breaths"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch17-first-aid.md",
+   "heading": "30 compressions followed by 2 respirations"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A first aid victim should not be given",
+  "choices": [
+   "Anything to eat or drink",
+   "Reassurance",
+   "A blanket",
+   "Water for wounds"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch17-first-aid.md",
+   "heading": "avoid giving a victim anything to eat or drink"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q017",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Tetanus is also called",
+  "choices": [
+   "Shingles",
+   "Lockjaw",
+   "Mumps",
+   "Croup"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch17-first-aid.md",
+   "heading": "tetanus (lockjaw"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q018",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Prehypertension is",
+  "choices": [
+   "A diagnosis of stroke in the patient",
+   "Normal blood pressure with no risk",
+   "A warning that high BP will develop",
+   "Low blood pressure that needs treatment"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "Prehypertension is a warning"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u11-q019",
+  "event_id": "medical-assisting",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Hypertension causes include",
+  "choices": [
+   "Low salt intake and regular exercise",
+   "A healthy diet with plenty of rest",
+   "Youth and good health in general",
+   "Stress, obesity and aging"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch16-vital-signs.md",
+   "heading": "Common causes include stress, anxiety, obesity"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "ma-u12-q001",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which are exam techniques?",
+  "choices": [
+   "Observation, palpation, percussion and auscultation",
+   "Only palpation, using the hands",
+   "Only observation, using the eyes",
+   "Only listening, using a stethoscope"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "Four main techniques used during the examination are observation, palpation, percussion"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ma-u12-q002",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The first step in exam prep is",
+  "choices": [
+   "Call the insurance company to check coverage",
+   "Assess and prepare the exam room",
+   "Schedule the patient's next visit",
+   "Greet the doctor at the door"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Assessed and prepared the exam room"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q003",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Equipment is placed on a",
+  "choices": [
+   "The patient's bed in the ward",
+   "A chair near the exam table",
+   "Mayo tray in order of use",
+   "The floor beside the exam table"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "in order of use,and covered with a towel"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q004",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Horizontal recumbent position is",
+  "choices": [
+   "Sitting",
+   "Standing",
+   "Lying on the stomach",
+   "Lying on the back"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "horizontal recumbent position"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q005",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "After an exam, help the patient sit up and watch for",
+  "choices": [
+   "Dizziness",
+   "Fever",
+   "Cough",
+   "Hunger"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "alert to signs of dizziness"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q006",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Patients usually must",
+  "choices": [
+   "Stay dressed and keep their shoes on",
+   "Remove clothing and put on a gown",
+   "Wear their jewelry for the exam",
+   "Keep their belongings in their hands"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "The patient usually must remove all clothing and put on an examining gown"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ma-u12-q007",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Visual acuity is tested at",
+  "choices": [
+   "2 feet from the chart on the wall",
+   "10 inches from the chart on the wall",
+   "20 feet from the chart",
+   "50 feet from the chart on the wall"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "standing20feetfromchart"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q008",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Each eye is tested",
+  "choices": [
+   "With glasses removed always",
+   "Together only",
+   "Without covering",
+   "One at a time with an occluder"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "cover the left eye with an occluder"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q009",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The Jaeger chart is held",
+  "choices": [
+   "14 to 16 inches from the eyes",
+   "2 inches away from the patient's eyes",
+   "20 feet away from the patient's eyes",
+   "At full arm's length from the eyes"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Jaeger chart"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q010",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The result recorded is",
+  "choices": [
+   "The first line on the chart that was read",
+   "The smallest line read with one or fewer mistakes",
+   "The average of all the lines that were read",
+   "The largest line on the chart that was read"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Recorded the smallest line the patient could read with one or fewer mistakes"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q011",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Visual acuity tests are best in",
+  "choices": [
+   "Bright sunlight shining on the chart",
+   "A room with red lights in the ceiling",
+   "Natural daylight, not bright sun",
+   "A dark room with no lights at all"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "conducted in a room illuminated by natural daylight"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ma-u12-q012",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Head circumference is measured",
+  "choices": [
+   "At the chin to get a snug fit",
+   "At the shoulders to get a snug fit",
+   "At the neck to get a snug fit",
+   "About an inch above the ears"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Placed the flexible tape measure under the head"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q013",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Head circumference is repeated and",
+  "choices": [
+   "Averaged",
+   "Doubled",
+   "Added",
+   "Ignored"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Averaged the two readings"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q014",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Chest circumference is taken at the",
+  "choices": [
+   "Waist",
+   "Nipple line",
+   "Neck",
+   "Hip"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Placed flexible measuring tape under the child at the nipple line"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q015",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Measurements are read to the nearest",
+  "choices": [
+   "Foot",
+   "Yard",
+   "Quarter inch",
+   "Tenth of an inch only"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Read measurement to the nearest"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q016",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Infant head size can show",
+  "choices": [
+   "Vision problems in the infant",
+   "Hearing problems in the infant",
+   "Digestive problems in the infant",
+   "Abnormal brain development"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "The head circumference in infants can be an early indication of abnormal development of the brain"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ma-u12-q017",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Before minor surgery, the patient must",
+  "choices": [
+   "Sign a written consent",
+   "Eat a large meal before the procedure",
+   "Drive themselves home afterwards",
+   "Pay for the procedure in advance"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "the patient must sign a written consent form"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ma-u12-q018",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "After an exam, the room is cleaned",
+  "choices": [
+   "Without gloves",
+   "With gloves on",
+   "Next day",
+   "By the patient"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch01-01-medical-assisting-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Properly cleaned the room"
+  },
+  "objective_id": "o-phys",
+  "support": "guidelines"
+ },
+ {
+  "id": "ma-u12-q019",
+  "event_id": "medical-assisting",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Patient positions include",
+  "choices": [
+   "Standing and sitting only",
+   "Kneeling only, with no other positions",
+   "Sims', Fowler's and lithotomy",
+   "Sitting only, with no other positions"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists them.",
+  "source": {
+   "file": "events/medical-assisting/sources/markdown/ch21-medical-assistant-skills.md",
+   "heading": "Position and properly drape a patient"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ }
+]
