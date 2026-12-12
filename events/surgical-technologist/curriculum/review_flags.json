@@ -70,5 +70,21 @@
   "status": "open",
   "issue": "Skills (scrub, gowning, gloving, passing) are covered only by facts from the guidelines and digests; skill videos were not used.",
   "affects": "u6"
+ },
+ {
+  "id": "rf10",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "RESOLVED by full-text check of the chapters: suction outlets (2), 15 and 20-25 air exchanges, 100 compressions/min, newborn 3:1 and 15:2, vessel loop colors, tourniquet one-half rule, high-level disinfection 20-30 min, Bowie-Dick (vacuum test, never on gravity sterilizers), 24 h steam BI, dantrolene maintenance 1 mg/kg (initial dose is 2.5 mg/kg), three definitions of death, left lung two lobes and never recap needles are all stated in the cited chapters.",
+  "affects": "u2,u3,u5,u9,u10,u11"
+ },
+ {
+  "id": "rf11",
+  "category": "conflict",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The emergency chapter reflects older resuscitation guidance (compressions 'at least 100 per minute', 3:1 for newborns). Current AHA guidance differs (100-120 per minute; newborn 3:1 is still used only in specific cases). Confirm the HOSA test follows the textbook before relying on u9 CPR cards.",
+  "affects": "u9"
  }
 ]
