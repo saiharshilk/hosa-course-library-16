@@ -4070,8 +4070,8 @@
   "event_id": "medical-assisting",
   "unit_id": "u11",
   "level": 3,
-  "front": "Compressions depth in first aid?",
-  "back": "At least 1/3 the chest depth, about 1.5 inches (4 cm)",
+  "front": "How deep are CPR compressions for an adult and for an infant?",
+  "back": "Adult at least 2 inches; infant at least one third the chest depth, about 1.5 inches (4 cm); rate 100 to 120 per minute",
   "tags": [
    "o-clin",
    "fact"
@@ -4080,7 +4080,7 @@
   "objective_id": "o-clin",
   "source": {
    "file": "events/medical-assisting/sources/markdown/ch17-first-aid.md",
-   "heading": "compressed at least"
+   "heading": "compressed at least 2 inches"
   },
   "support": "source"
  },
