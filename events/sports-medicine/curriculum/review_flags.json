@@ -1,0 +1,74 @@
+[
+ {
+  "id": "rf01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The France text (ch14-ch41) is `copyrighted` in the manifest; the Beam text (ch01-ch13) and the guidelines are `unknown`. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "rf02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Beam's region chapters (ch03-ch12) were only sampled; taping steps for most regions beyond the ankle are not covered. Only the HOSA ankle (inversion) taping sheet is covered step by step.",
+  "affects": "u12"
+ },
+ {
+  "id": "rf03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Skill I anatomical landmark identification: the guidelines list only blank rows, and no landmark names are in the cards. Review Prentice's landmark list manually.",
+  "affects": "u6"
+ },
+ {
+  "id": "rf04",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The Prentice reference named by HOSA is not clearly present among the repo files; France's text covers the same material.",
+  "affects": "all"
+ },
+ {
+  "id": "rf05",
+  "category": "conflict",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The France text is older: its CPR advice reflects the 2005 AHA guidelines (phone 911 first; 30:2 etc.), and it quotes older statistics. Current guidance differs.",
+  "affects": "u10"
+ },
+ {
+  "id": "rf06",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Content came from key-sentence digests, not full chapter reads. Many questions test single facts; about half had distractors rewritten to remove an answer-length cue.",
+  "affects": "all"
+ },
+ {
+  "id": "rf07",
+  "category": "validation",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source check only confirms the cited phrase occurs somewhere in the file, not that the claim is true. Some chapters (15, 16, 38) have scrambled text and a few headings are partial phrases.",
+  "affects": "all"
+ },
+ {
+  "id": "rf08",
+  "category": "unsupported",
+  "severity": "low",
+  "status": "open",
+  "issue": "Range-of-motion cards use the HOSA table values; the textbook values may differ slightly.",
+  "affects": "u6"
+ },
+ {
+  "id": "rf09",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
+  "affects": "all"
+ }
+]

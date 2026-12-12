@@ -1,0 +1,5168 @@
+[
+ {
+  "id": "sm-u1-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who does the ACSM want as an injured athlete's first point of contact?",
+  "choices": [
+   "A broadly trained physician",
+   "A coach",
+   "A parent",
+   "A personal trainer"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this position.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch14-sports-medicine-the-multidisciplinary-approach-to-athletic-health-care.md",
+   "heading": "athletes require a broadly trained physician as their first point of contact"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "A certified athletic trainer specializes in",
+  "choices": [
+   "Managing the budget for the athletic department",
+   "Prevention, treatment and rehabilitation of injuries",
+   "Surgery and prescribing medications for injured athletes",
+   "Coaching sport skills and strategy to the team"
+  ],
+  "correct_index": 1,
+  "explanation": "The text defines the ATC.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "specializing in the prevention, treatment, and rehabilitation of injuries"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "After the coaching staff refers an athlete for care, who treats them?",
+  "choices": [
+   "The team parents",
+   "The sports nutritionist",
+   "The athletic training staff",
+   "The opposing coach"
+  ],
+  "correct_index": 2,
+  "explanation": "The text describes the referral flow.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch14-sports-medicine-the-multidisciplinary-approach-to-athletic-health-care.md",
+   "heading": "The coaching staff then refers the ath"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Failure to follow an ATC's certifying rules can result in",
+  "choices": [
+   "A pay raise and a promotion to head trainer",
+   "No consequence if the athlete recovers",
+   "A written commendation from the state board",
+   "Disciplinary action or termination"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "Failure to act in accordance with these rules can result in disciplinary action"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A physical therapist assistant (PTA) mainly",
+  "choices": [
+   "Helps carry out and document the treatment plan for the physical therapist",
+   "Works only as a coach's aide on the sidelines",
+   "Makes the diagnosis independently of the physical therapist",
+   "Prescribes medication for the patient during visits"
+  ],
+  "correct_index": 0,
+  "explanation": "The text describes the PTA.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch14-sports-medicine-the-multidisciplinary-approach-to-athletic-health-care.md",
+   "heading": "A PTA"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A sports nutritionist helps athletes by",
+  "choices": [
+   "Taping injured joints before the competition",
+   "Designing special diets for best performance",
+   "Prescribing anabolic drugs to build muscle quickly",
+   "Examining the heart before the season starts"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch14-sports-medicine-the-multidisciplinary-approach-to-athletic-health-care.md",
+   "heading": "A sports nutritionist can help enhance athletic performance"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "In younger age groups the person who is also trainer is often the",
+  "choices": [
+   "Nutritionist",
+   "Nurse",
+   "Coach",
+   "Physician"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch14-sports-medicine-the-multidisciplinary-approach-to-athletic-health-care.md",
+   "heading": "the coach is frequently the trainer"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A clinical-setting AT can expect to see about",
+  "choices": [
+   "100 patients per day",
+   "1 to 3 patients per day",
+   "50 to 60 patients per day",
+   "15 to 25 patients per day"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "work 40 hours each week and see between 15 and 25 patients per day"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Working \"beyond the clock\" means",
+  "choices": [
+   "Working outside the traditional workday",
+   "Working only during the games on weekends",
+   "Working only at night when the school is empty",
+   "Working only when injuries have occurred"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "beyond the clock"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "When athlete needs conflict with coaches' or parents' wishes",
+  "choices": [
+   "The team's schedule takes precedence",
+   "The needs of the athlete take precedence",
+   "The parents' wishes take precedence",
+   "The coach's needs take precedence"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "the needs of the athlete are paramount"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "\"Liable\" means",
+  "choices": [
+   "Trained to give first aid to injured athletes",
+   "Certified by the state to practice athletic training",
+   "Obligated according to law or equity; responsible",
+   "Protected from legal action by state law"
+  ],
+  "correct_index": 2,
+  "explanation": "The text gives the definition.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "obligated according to law or equity"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "To reduce lawsuit exposure, athletic trainers should",
+  "choices": [
+   "Avoid documenting injuries",
+   "Work alone",
+   "Refuse to treat minors",
+   "Take proper precautions"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "take proper precautions to minimize their exposure to lawsuits"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Athletic trainers who also educate or research must",
+  "choices": [
+   "Maintain and promote ethical conduct",
+   "Work without any supervision or review",
+   "Avoid publishing any of their results in journals",
+   "Report their findings to the head coach first"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "maintain and promote ethical conduct in research"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A physician assistant",
+  "choices": [
+   "Performs only taping and wrapping of joints",
+   "Takes histories, performs exams and helps plan treatment with a physician",
+   "Performs only surgery under local anesthesia",
+   "Works without any physician involvement in care"
+  ],
+  "correct_index": 1,
+  "explanation": "The text describes the PA.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch14-sports-medicine-the-multidisciplinary-approach-to-athletic-health-care.md",
+   "heading": "take patient histories, perform physical examinations"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Title IX governed",
+  "choices": [
+   "Taping standards used in secondary schools",
+   "Drug testing rules for high school athletes",
+   "Overall equity of treatment and opportunity to participate",
+   "Insurance rates for the school athletic program"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "Title IX"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A high school AT's work week may be",
+  "choices": [
+   "10 to 15 hours",
+   "20 hours exactly",
+   "80 to 100 hours",
+   "40 to 60 hours"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch15-athletic-training.md",
+   "heading": "the work week may be from 40 to 60 hours"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Pro athletes are described as",
+  "choices": [
+   "Multimillion-dollar commodities for their organizations",
+   "Not requiring any medical staff during competition",
+   "Treated only by their coaches on the sidelines",
+   "Exempt from the injuries other athletes suffer"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch14-sports-medicine-the-multidisciplinary-approach-to-athletic-health-care.md",
+   "heading": "multimillion-dollar commodities"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u1-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A team physician's added expertise comes from",
+  "choices": [
+   "A fitness certification and nothing more",
+   "Continuing education and sports medicine society membership",
+   "Years spent competing as an athlete",
+   "Coaching experience at the college level"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch14-sports-medicine-the-multidisciplinary-approach-to-athletic-health-care.md",
+   "heading": "continuing education in sports medicine"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "About how many US high schools have facilities designed for athletic training?",
+  "choices": [
+   "Nearly all",
+   "About 50 percent",
+   "Fewer than 10 percent",
+   "About 75 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "Fewer than 10 percent of the high schools"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "A recommended minimum number of taping tables is",
+  "choices": [
+   "Three",
+   "One",
+   "Two",
+   "Six"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "at least six taping tables"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Treatment and taping tables should be disinfected",
+  "choices": [
+   "Daily after use",
+   "Only when visibly dirty",
+   "Monthly",
+   "Weekly"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "cleaned and disinfected daily after use"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Who is solely responsible for decisions on player status?",
+  "choices": [
+   "The coach, who sets the lineup for each game",
+   "The certified athletic trainer",
+   "The parent, who signs the consent forms",
+   "The athlete, who knows how he or she feels"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "solely responsible for decisions on player status"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Training room equipment should be inspected",
+  "choices": [
+   "Monthly",
+   "Weekly",
+   "Daily",
+   "Yearly"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "All equipment should be inspected daily"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Space between taping tables should be about",
+  "choices": [
+   "10 feet",
+   "1 to 2 inches",
+   "5 feet",
+   "18 to 24 inches"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "approximately 18 to 24 inches between each table"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "The training room floor should be",
+  "choices": [
+   "Tile or concrete with a floor drain",
+   "Bare wood boards that are easily swept clean",
+   "Padded vinyl with no floor drain at all",
+   "Carpet over a pad to protect the athletes' feet"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "special floor drain"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A crutch user's weight should be supported on",
+  "choices": [
+   "The armpits, resting on the top of the crutch pad",
+   "The palms of the hands on the handgrips",
+   "The wrists, with the elbows held straight",
+   "The elbows, resting on the crutch frame"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "supported on the palms of the hands"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "The first crutch step with an injured leg is to move the crutches and injured leg",
+  "choices": [
+   "Across the good leg to widen the base",
+   "Behind the good leg to keep the weight back",
+   "12 to 15 inches ahead of the good leg",
+   "Level with the good leg to keep balance"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "12 to 15 inches ahead of the good leg"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "An ATSA program benefits the AT by",
+  "choices": [
+   "Eliminating supervision",
+   "Reducing the need for supplies",
+   "Replacing the AT",
+   "Freeing up administrative time"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch17-the-athletic-training-student-aide-program.md",
+   "heading": "more administrative time"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "ATSAs must always be supervised by",
+  "choices": [
+   "A certified athletic trainer",
+   "The coach, who is on the field with the team",
+   "No one, since students are fully trained",
+   "A senior student who has completed the program"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch17-the-athletic-training-student-aide-program.md",
+   "heading": "must always be supervised by a certified athletic trainer"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Many states have",
+  "choices": [
+   "Rules requiring ATSAs to hold a medical license",
+   "Specific guidelines on ATSA limits and responsibilities",
+   "No rules at all for ATSAs working in schools",
+   "Rules that allow ATSAs to diagnose injuries"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch17-the-athletic-training-student-aide-program.md",
+   "heading": "many states have specific regulatory guide"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "ATSA students learn the basics of",
+  "choices": [
+   "Law and accounting for the athletic department",
+   "Surgery and anesthesia for treating athletic injuries",
+   "Advanced first aid, CPR, anatomy and kinesiology",
+   "Pharmacy practice and prescription drug handling"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch17-the-athletic-training-student-aide-program.md",
+   "heading": "Students learn the basics of advanced first aid and CPR"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "ATSAs should be",
+  "choices": [
+   "Only seniors with the highest grades in school",
+   "Only athletes who play on varsity teams",
+   "Paid employees of the school district",
+   "Motivated, in good academic standing and role models"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch17-the-athletic-training-student-aide-program.md",
+   "heading": "ATSAs should be motivated, in good academic standing"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "PPE forms should be kept at least",
+  "choices": [
+   "Seven years after the athlete leaves",
+   "Until the season ends and the team is cut",
+   "Thirty days, then returned to the athlete",
+   "One year after the athlete leaves, then discarded"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "minimum of seven years after the athlete graduates"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Hydrocollator covers and towels should be washed",
+  "choices": [
+   "Never, since they are used only on skin",
+   "Each day, depending on use",
+   "Weekly, at the end of the competition season",
+   "Monthly, when the supply order is placed"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "Towels and hydrocollator covers should be washed each day"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Most sports medicine budgets are",
+  "choices": [
+   "Funded entirely by the athletes' own fees",
+   "Not needed in most school programs",
+   "Tight and require creative measures",
+   "Large and unlimited for supplies and staff"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "Most sports medicine budgets are tight"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u2-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Supply management includes",
+  "choices": [
+   "Ignoring expiration dates until supplies are used",
+   "Ordering supplies without reviewing past purchases",
+   "Avoiding vendors to keep costs at the lowest level",
+   "Tracking expiration dates and purchasing patterns"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "tracking product expiration dates"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "A complete medical history identifies about what share of problems affecting athletes?",
+  "choices": [
+   "75 percent",
+   "10 percent",
+   "25 percent",
+   "100 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "A complete history will identify approximately 75 percent"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "The two most common PPE settings are",
+  "choices": [
+   "The gym or the field",
+   "The doctor's office or a station-based exam",
+   "Home or online",
+   "The school bus or the cafeteria"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "The two most common settings for performance of the pre-participation examination"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "PPE information must be",
+  "choices": [
+   "Shared with all students",
+   "Given to the media",
+   "Kept strictly confidential",
+   "Posted in the gym"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "kept strictly confidential"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "The PPE should be done",
+  "choices": [
+   "After the season starts",
+   "At the end of the season",
+   "Only after an injury",
+   "In the preseason"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "The PPE should be a preseason evaluation"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "In which sports is risk of traumatic injury highest?",
+  "choices": [
+   "Collision sports",
+   "Individual sports",
+   "Noncontact sports",
+   "Limited-contact sports"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "collision sports put the athlete at high risk"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which is an advantage of station-based PPE?",
+  "choices": [
+   "No need for specialists at any of the stations",
+   "Low cost and many athletes examined in one setting",
+   "Greater privacy for each athlete in the exam",
+   "More time with a single doctor for each athlete"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "These include low cost and the ability to exam many athletes"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Who completes the history section of the PPE?",
+  "choices": [
+   "The AT alone",
+   "The athletic director",
+   "The athlete and parents together",
+   "The coach alone"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "the athlete and parents should complete the history section together"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "PPE forms should be locked in the office of the",
+  "choices": [
+   "The principal, who keeps the files for the school",
+   "The coach's car, so they are available at games",
+   "The team captain, who collects the forms",
+   "Athletic director or athletic trainer"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "forms should be secured in the athletic director"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A warm-up should",
+  "choices": [
+   "Be nonstrenuous but cause the athlete to begin to perspire",
+   "Avoid any sweating to prevent dehydration",
+   "Last at least three hours before every practice",
+   "Be exhausting so that the muscles are fully tired"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "should be nonstrenuous but still cause the athlete to begin to perspire"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A stretch should be held for",
+  "choices": [
+   "10 minutes",
+   "20 to 30 seconds",
+   "1 to 2 seconds",
+   "5 minutes"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "20 to"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Stretching should",
+  "choices": [
+   "Be bounced rapidly",
+   "Be done only after injury",
+   "Not be painful",
+   "Always cause pain"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "Stretching should not be be painful"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Progressive overload requires",
+  "choices": [
+   "Training only on the day before the games",
+   "Using the same weight for every session of training",
+   "Resting for several weeks between workouts",
+   "Overloading muscles at a progressively increased rate"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "muscles must be overloaded at a progressively increased rate"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Low-threshold slow-twitch fibers are recruited for",
+  "choices": [
+   "Low-intensity activities like jogging",
+   "Sprinting and explosive movements only",
+   "Weightlifting and maximal lifts only",
+   "Jumping and quick changes of direction only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "The low-threshold slow-twitch fibers are recruited"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Who should avoid strenuous isometric exercises?",
+  "choices": [
+   "Swimmers who practice in the early morning",
+   "People with circulation problems or high blood pressure",
+   "Young athletes who are beginning the sport",
+   "Endurance runners who train for long distances"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "People with circulation problems and high blood pressure should avoid strenuous isometric exercises"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Strength training should",
+  "choices": [
+   "Be done without rest",
+   "Avoid movement similar to the sport",
+   "Mimic the movements of the sport",
+   "Use unrelated movements"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "the exercises should mimic the desired movements"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Aerobic program design should consider",
+  "choices": [
+   "Only the athlete's sex and the sport played",
+   "Only the athlete's height and weight",
+   "Only the athlete's age at the start of the season",
+   "Fitness level, age, sex and limitations"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "beginning fitness level, age, sex, and physical limitations"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Preseason conditioning programs start about",
+  "choices": [
+   "Six to eight weeks before the season",
+   "During the playoffs and championship games",
+   "At the end of the previous season for the team",
+   "One day before the first game of the year"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "six to eight weeks prior"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "After immobilization, athletes need",
+  "choices": [
+   "Complete rest until the muscles shrink further",
+   "Strength and endurance exercises for atrophied fibers",
+   "Only ice applied to the muscles every day",
+   "Only heat applied to the muscles every day"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch20-prehabilitation-and-preseason-conditioning.md",
+   "heading": "allow the atrophied muscle fibers to regain their pre-injury strength"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q019",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "The physician must determine whether an athlete can",
+  "choices": [
+   "Only skip the season and wait for the next year",
+   "Only compete fully, with no other possible outcome",
+   "Compete fully, compete after rehab, or not compete",
+   "Only visit the athletic trainer for a checkup"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "able to compete fully, able to compete only after training and rehabilitation"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u3-q020",
+  "event_id": "sports-medicine",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "PPE forms should be kept",
+  "choices": [
+   "Until the end of the season, then discarded",
+   "Until graduation only, then returned to the athlete",
+   "One month after the physical is completed",
+   "At least seven years after the athlete leaves"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch19-the-pre-participation-physical-examination.md",
+   "heading": "minimum of seven years after the athlete graduates"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Nutritionists recommend that carbohydrates supply about what share of daily calories?",
+  "choices": [
+   "45 to 50 percent",
+   "0 percent",
+   "5 to 10 percent",
+   "80 to 90 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "45 to 50 percent of daily calories come from carbohydrate sources"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Proteins are made from",
+  "choices": [
+   "Fatty acids",
+   "Amino acids",
+   "Minerals",
+   "Simple sugars"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "made up of a string of building blocks called amino acids"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "A food is high-fat when fat calories exceed",
+  "choices": [
+   "10 percent of calories per serving of the food",
+   "50 percent of calories per serving of the food",
+   "30 percent of calories per serving",
+   "5 percent of calories per serving of the food"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "more than 30 percent of total calories per serving"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Trans fats come from",
+  "choices": [
+   "Fresh vegetables",
+   "Whole grains",
+   "Lean fish",
+   "Partially hydrogenated oils"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "partially hydrogenated vegetable oil"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The reference diet for percent Daily Values is",
+  "choices": [
+   "2,000 calories",
+   "1,000 calories",
+   "5,000 calories",
+   "3,500 calories"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "2,000 calories has been established as the reference"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Too much sodium can raise the risk of",
+  "choices": [
+   "Anemia",
+   "High blood pressure",
+   "Low blood sugar",
+   "Bone loss"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "Too much sodium can raise the risk of high blood pressure"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Prehydration means drinking fluids",
+  "choices": [
+   "After the game is over and the athlete has rested",
+   "One week before the competition begins",
+   "Within an hour before exercise",
+   "During sleep on the night before the event"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "prehydrate by drinking a glass or two of fluids"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Of weight lost by dieting, lean tissue accounts for",
+  "choices": [
+   "Nearly all",
+   "Less than 1 percent",
+   "None",
+   "35 to 45 percent"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "35to 45 percent of the weight decrease is from lean body tissue"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A sign of an eating disorder is",
+  "choices": [
+   "Bathroom trips during or after meals",
+   "Steady weight gain over the training season",
+   "Increased energy and better training results",
+   "Eating with the team at the regular meal times"
+  ],
+  "correct_index": 0,
+  "explanation": "The text lists these signs.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "eating alone, trips to the bathroom during or after meals"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Soluble fiber helps",
+  "choices": [
+   "Raise blood pressure",
+   "Lower cholesterol",
+   "Build muscle",
+   "Increase fat storage"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "helps to lower cholesterol levels"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A megadose is",
+  "choices": [
+   "Half of the RDA/DRI for the vitamin or mineral",
+   "Exactly the RDA/DRI for the vitamin or mineral",
+   "10 or more times the RDA/DRI",
+   "Twice the RDA/DRI for the vitamin or mineral"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch22-dietary-supplements-and-performance-enhancers.md",
+   "heading": "A megadose, which is 10 or more times"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Multivitamin supplements should not exceed",
+  "choices": [
+   "1000 percent of the RDA",
+   "10 percent of the RDA",
+   "500 percent of the RDA",
+   "100 percent of the RDA/DRI"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch22-dietary-supplements-and-performance-enhancers.md",
+   "heading": "best not to exceed 100 percent of the RDA/DRI"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Studies found supplement labels and contents differed by as much as",
+  "choices": [
+   "20 percent",
+   "1 percent",
+   "90 percent",
+   "0 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch22-dietary-supplements-and-performance-enhancers.md",
+   "heading": "as much as 20 percent"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Glucosamine tablets are mostly made from",
+  "choices": [
+   "Corn",
+   "Shellfish shells",
+   "Chicken bones",
+   "Soybeans"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch22-dietary-supplements-and-performance-enhancers.md",
+   "heading": "most glucosamine tablets are made from shellfish shells"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The most common ergogenic aid listed is",
+  "choices": [
+   "Caffeine",
+   "Creatine",
+   "Anabolic steroids",
+   "Protein"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch22-dietary-supplements-and-performance-enhancers.md",
+   "heading": "anabolic ergogenic aid steroids"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Anabolic refers to",
+  "choices": [
+   "Bone shrinking",
+   "Fat burning",
+   "Water loss",
+   "Muscle building"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch22-dietary-supplements-and-performance-enhancers.md",
+   "heading": "Anabolic refers to muscle-building"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "People who inject steroids risk",
+  "choices": [
+   "HIV/AIDS and hepatitis",
+   "Hearing loss",
+   "Frostbite",
+   "Poor vision"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch22-dietary-supplements-and-performance-enhancers.md",
+   "heading": "HIV/AIDS, which is potentially fatal, or hepatitis"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Psychiatric effects of steroid abuse include",
+  "choices": [
+   "A calm and relaxed mood after each use",
+   "Aggression and extreme mood swings",
+   "Improved focus and concentration in school",
+   "Sleepiness and reduced aggression over time"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch22-dietary-supplements-and-performance-enhancers.md",
+   "heading": "aggression and other psychiatric side effects"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q019",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Growth hormone is produced by the",
+  "choices": [
+   "Adrenal gland",
+   "Thyroid",
+   "Pituitary gland",
+   "Pancreas"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch22-dietary-supplements-and-performance-enhancers.md",
+   "heading": "Growth hormone, which is produced by the pituitary gland"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u4-q020",
+  "event_id": "sports-medicine",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Weight loss through exercise may increase",
+  "choices": [
+   "Only fatigue and reduced flexibility",
+   "Only muscle loss and weaker bones",
+   "Only fat storage and a lower fitness level",
+   "Endurance, strength and flexibility"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch21-nutrition-and-the-athlete.md",
+   "heading": "may result in increased cardiorespiratory endurance"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "A well-written goal includes",
+  "choices": [
+   "A target and a date",
+   "No deadline",
+   "A vague aim",
+   "Only a wish"
+  ],
+  "correct_index": 0,
+  "explanation": "The text gives the example.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch23-sports-psychology.md",
+   "heading": "By X date, I will improve Y by 20 percent"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Goals should be",
+  "choices": [
+   "Set only by the coach with no athlete input",
+   "Slightly out of immediate grasp but reachable",
+   "Impossible to reach so the athlete stays humble",
+   "Trivially easy so the athlete always succeeds"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch23-sports-psychology.md",
+   "heading": "slightly out of their immediate grasp"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Deadlines help to",
+  "choices": [
+   "Increase the risk of injury during practice",
+   "Allow the athlete to avoid practice altogether",
+   "Maintain focus and motivation",
+   "Lower effort and reduce the need for practice"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch23-sports-psychology.md",
+   "heading": "Deadlines help to maintain focus and motivation"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Imagery lets athletes",
+  "choices": [
+   "Skip real practice and rely on thinking alone",
+   "Avoid competition so there is less pressure",
+   "Replace physical conditioning with relaxation",
+   "Mentally practice events they cannot train for in reality"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch23-sports-psychology.md",
+   "heading": "Imagery allows the athlete to practice and prepare for events"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Young athletes limited to one sport often face",
+  "choices": [
+   "Early burnout",
+   "Faster growth",
+   "Less injury",
+   "Greater scholarships"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch23-sports-psychology.md",
+   "heading": "often face early burnout"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "One hour of exercise demands approximately what increase in water use?",
+  "choices": [
+   "0 percent",
+   "50 percent",
+   "5 percent",
+   "500 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "approximately a 50 percent increase in the amount of water"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "NATA recommends drinking about how much 2 to 3 hours before activity?",
+  "choices": [
+   "1 ounce",
+   "1 gallon",
+   "17 to 20 ounces",
+   "64 ounces"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "17 to 20 ounces"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "After exercise, lost fluids should be replaced within",
+  "choices": [
+   "1 week",
+   "3 days",
+   "24 hours",
+   "2 hours"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "within 2 hours after activity"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Lightheadedness, nausea and fainting from heat are due to",
+  "choices": [
+   "Reduced blood supply to the brain",
+   "Exposure to cold temperatures during the event",
+   "Too much oxygen reaching the brain tissue",
+   "Low sodium levels in the athlete's blood only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "lightheadedness, dizziness, headache, nausea, and vomiting"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Hypothermia risk depends on clothing and",
+  "choices": [
+   "Age only",
+   "Windchill temperature",
+   "Time of day only",
+   "Humidity only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "The risk of hypothermia because of inadequate clothing also depends on the windchill"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Many hypothermia victims",
+  "choices": [
+   "Demand rescue",
+   "Shiver violently only",
+   "Deny any symptoms",
+   "Become hyperactive"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "many victims of hypothermia deny"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The two greatest risks from insect stings are",
+  "choices": [
+   "Seizures and fever from the venom",
+   "Frostbite and muscle cramps from the heat",
+   "Burns and fractures from the sting site",
+   "Allergic reactions and infections"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "allergic reactions and infections"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Type 1 diabetes results from",
+  "choices": [
+   "Failure to produce insulin",
+   "Excess insulin",
+   "Low blood pressure",
+   "Too much salt"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "Type 1 diabetes results from the body's failure to produce insulin"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "About what share will develop epilepsy?",
+  "choices": [
+   "20 percent",
+   "1 percent",
+   "90 percent",
+   "50 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "About 1 percent of the population will develop epi"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Skin infections like athlete's foot thrive in",
+  "choices": [
+   "Cold dry areas",
+   "Windy areas",
+   "Warm, damp areas",
+   "Sunny dry areas"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "They are usually caused by bacteria and fungi"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Foot fungus prevention includes",
+  "choices": [
+   "Sharing towels with teammates after practice",
+   "Wearing damp socks to keep the feet cool",
+   "Wearing the same shoes every day without airing",
+   "Taking shoes off at home to air the feet"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch38-special-considerations-in-athletes.md",
+   "heading": "take shoes off and expose feet to the air"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Long-term goals should be",
+  "choices": [
+   "Documented, reviewed and reevaluated",
+   "Never written down so the athlete stays flexible",
+   "Set once and never reviewed during the season",
+   "Hidden from the athlete until the season ends"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch23-sports-psychology.md",
+   "heading": "Long-term goals must be documented, reviewed periodically"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u5-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Goal setting should consider",
+  "choices": [
+   "Only the athlete's age and class year",
+   "Fatigue, injury and the stage of the season",
+   "Only the coach's wishes for the team's season",
+   "Only the scoreboard results from the last game"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch23-sports-psychology.md",
+   "heading": "Personal factors, such as fatigue, injury, stage in the season"
+  },
+  "objective_id": "o-prev",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A certified athletic trainer may",
+  "choices": [
+   "Ignore the physician's role in evaluation",
+   "Perform surgery and prescribe medication",
+   "Assess and evaluate injuries but not diagnose them",
+   "Diagnose and prescribe treatment for injuries"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "certified athletic trainers can assess"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Recognition of an injury is",
+  "choices": [
+   "Prescribing treatment and rehabilitation exercises",
+   "Returning the athlete to play after healing",
+   "Taping the joint and applying a brace",
+   "Determining the probable cause and mechanism"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "Recognition of injuries is the process"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Palpation should be",
+  "choices": [
+   "Firm enough to produce pain if present",
+   "Avoided because it may increase pain",
+   "Very light, to avoid causing any discomfort",
+   "Done only by the team physician at the hospital"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "Be sure to palpate (touch) firmly enough to produce pain"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Objective findings include",
+  "choices": [
+   "Only an X-ray taken at the hospital",
+   "Inspection, palpation and active, passive and resistive motion",
+   "Only the coach's opinion of the injury",
+   "Only the athlete's description of the pain"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "Objective findings include the certified athletic trainer"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "During joint evaluation, the athlete must",
+  "choices": [
+   "Run in place to warm the joint",
+   "Close their eyes and hold their breath",
+   "Relax the muscles around the joint",
+   "Tighten the muscles around the joint for stability"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "The athlete must relax all muscles around the injured joint"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Return-to-play performance tests should",
+  "choices": [
+   "Be done only by the coaches on the team",
+   "Never be used because they cause reinjury",
+   "Start at full game speed to see the limits",
+   "Start low intensity and build to game speed"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "Performance tests should begin at a low level of intensity"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "An athlete who feels hesitant should",
+  "choices": [
+   "Not be allowed to return",
+   "Return at once",
+   "Play only half the game",
+   "Return with extra tape"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "An athlete who is hesitant or does not feel ready should not be allowed to return"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Most adult joints are",
+  "choices": [
+   "Syndesmoses",
+   "Diarthroses",
+   "Sutures",
+   "Symphyses"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch27-kinesiology.md",
+   "heading": "Most joints in the adult body are diarthroses"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Pronation is",
+  "choices": [
+   "Bending the elbow",
+   "Turning the palm upward",
+   "Turning the palm downward",
+   "Raising the arm"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch27-kinesiology.md",
+   "heading": "Pronation refers to the act of turning the palm downward"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The axial (transverse) plane divides the body into",
+  "choices": [
+   "Inside and out",
+   "Left and right",
+   "Front and back",
+   "Upper and lower parts"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch27-kinesiology.md",
+   "heading": "The axial plane is a horizontal plane"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The symphysis pubis is",
+  "choices": [
+   "A slightly movable joint with a fibrocartilage pad",
+   "A fixed suture joint with no movement",
+   "A hinge joint found at the elbow",
+   "A freely movable joint with a joint capsule"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch27-kinesiology.md",
+   "heading": "The symphysis pubis is a slightly movable joint"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u6-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of knee flexion listed is",
+  "choices": [
+   "90 degrees",
+   "140 degrees",
+   "180 degrees",
+   "60 degrees"
+  ],
+  "correct_index": 1,
+  "explanation": "The HOSA table lists 140.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Knee flexion"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of ankle dorsiflexion listed is",
+  "choices": [
+   "10 degrees",
+   "90 degrees",
+   "20 degrees",
+   "45 degrees"
+  ],
+  "correct_index": 2,
+  "explanation": "The HOSA table lists 20.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Ankle dorsiflexion"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of ankle plantarflexion listed is",
+  "choices": [
+   "90 degrees",
+   "20 degrees",
+   "10 degrees",
+   "45 degrees"
+  ],
+  "correct_index": 3,
+  "explanation": "The HOSA table lists 45.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Ankleplantarflexion"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of foot/ankle inversion listed is",
+  "choices": [
+   "40 degrees",
+   "90 degrees",
+   "45 degrees",
+   "20 degrees"
+  ],
+  "correct_index": 0,
+  "explanation": "The HOSA table lists 40.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Foot/Ankle inversion"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of hip flexion listed is",
+  "choices": [
+   "45 degrees",
+   "125 degrees",
+   "140 degrees",
+   "90 degrees"
+  ],
+  "correct_index": 1,
+  "explanation": "The HOSA table lists 125.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Hipflexion"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of hip abduction listed is",
+  "choices": [
+   "125 degrees",
+   "40 degrees",
+   "45 degrees",
+   "10 degrees"
+  ],
+  "correct_index": 2,
+  "explanation": "The HOSA table lists 45.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Hipabduction"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of shoulder flexion listed is",
+  "choices": [
+   "90 degrees",
+   "50 degrees",
+   "145 degrees",
+   "180 degrees"
+  ],
+  "correct_index": 3,
+  "explanation": "The HOSA table lists 180.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Shoulder flexion"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q019",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of shoulder extension listed is",
+  "choices": [
+   "50 degrees",
+   "180 degrees",
+   "90 degrees",
+   "40 degrees"
+  ],
+  "correct_index": 0,
+  "explanation": "The HOSA table lists 50.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Shoulder extension"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q020",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of elbow flexion listed is",
+  "choices": [
+   "90 degrees",
+   "145 degrees",
+   "80 degrees",
+   "180 degrees"
+  ],
+  "correct_index": 1,
+  "explanation": "The HOSA table lists 145.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Elbow flexion"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q021",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of wrist flexion listed is",
+  "choices": [
+   "70 degrees",
+   "45 degrees",
+   "80 degrees",
+   "20 degrees"
+  ],
+  "correct_index": 2,
+  "explanation": "The HOSA table lists 80.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Wrist flexion"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q022",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of forearm supination listed is",
+  "choices": [
+   "80 degrees",
+   "180 degrees",
+   "45 degrees",
+   "85 degrees"
+  ],
+  "correct_index": 3,
+  "explanation": "The HOSA table lists 85.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Forearm supination"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u6-q023",
+  "event_id": "sports-medicine",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The maximum range of wrist ulnar deviation listed is",
+  "choices": [
+   "45 degrees",
+   "80 degrees",
+   "70 degrees",
+   "20 degrees"
+  ],
+  "correct_index": 0,
+  "explanation": "The HOSA table lists 45.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Wrist ulnar deviation"
+  },
+  "objective_id": "o-exam",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u7-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The axial skeleton includes",
+  "choices": [
+   "The pelvis only and its connecting bones",
+   "Skull, spine, ribs and sternum",
+   "The hands and feet and their small bones",
+   "The arms and legs and their connecting bones"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "The axial skeleton consists of the skull, the spine, the ribs, and the sternum"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Bone is about what share mineral salts and water?",
+  "choices": [
+   "35 percent",
+   "95 percent",
+   "65 percent",
+   "10 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "35 percent organic material and 65 percent inor"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Osteoclasts",
+  "choices": [
+   "Store fat",
+   "Produce blood",
+   "Form bone",
+   "Dissolve bone"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "cells called osteoclasts, immense bone cells that secrete enzymes"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "A comminuted fracture is",
+  "choices": [
+   "A shattered break in many pieces",
+   "A small hairline break",
+   "A break in the growth plate only",
+   "A clean break"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "comminuted fracture A break in which the bone is shattered"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "A stress fracture is",
+  "choices": [
+   "A dislocation",
+   "A small incomplete break from overuse",
+   "A ligament tear",
+   "A complete shattered break"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "stress fracture A small, incomplete break in the bone"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Growth-plate fractures in children most often affect the",
+  "choices": [
+   "Fingers only",
+   "Spine and pelvis",
+   "Wrist and ankle",
+   "Skull and ribs"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "Approximately 10 percent of all fractures in children involve the epiphyseal complex"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A strain involves",
+  "choices": [
+   "A broken bone with visible deformity",
+   "Ligament tearing and joint instability",
+   "A skin tear with bleeding and swelling",
+   "Pain, muscle spasm and weakness"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "Athletes with a strain experience pain, muscle spasm, and muscle weakness"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Common strain sites are the",
+  "choices": [
+   "Back and hamstring",
+   "Toes",
+   "Fingers",
+   "Skull and ribs"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "Two common sites for strain are the back and the hamstring"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A sprain is an injury to a",
+  "choices": [
+   "Muscle",
+   "Ligament",
+   "Skin",
+   "Bone"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "overstretching or tearing of the ligament supporting that joint"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A grade II sprain causes",
+  "choices": [
+   "Only pain without bruising or swelling",
+   "No tearing and only mild soreness",
+   "Partial tearing, bruising and swelling",
+   "Complete rupture and joint instability"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "A grade II, or moderate, sprain causes partial tearing"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Tendonitis can result from",
+  "choices": [
+   "Too much rest and no activity at all",
+   "Low humidity in the training room",
+   "Too little exercise over several months",
+   "Increasing exercise too quickly"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "People who begin an exercise program, or increase their level of exercise too quickly"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A contusion is",
+  "choices": [
+   "A blunt injury that does not break the skin",
+   "An open wound with visible bleeding",
+   "A broken bone with deformity",
+   "A torn ligament with joint instability"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "A contusion is a direct blow or blunt injury"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The most dangerous complication of a contusion is",
+  "choices": [
+   "Bruising",
+   "Myositis ossificans",
+   "Swelling",
+   "Redness"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "The most dangerous is myositis ossificans"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Open injuries include",
+  "choices": [
+   "Sprains and strains of the muscles only",
+   "Contusions, sprains, strains and bruises",
+   "Abrasions, lacerations, avulsions and punctures",
+   "Blisters and burns of the skin only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "Open injuries include abrasions, lacerations, avulsions, and puncture wounds"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Two of the most dangerous athletic injuries are",
+  "choices": [
+   "Sprains and strains of the ankle and knee",
+   "Blisters and bruises on the hands and feet",
+   "Contusions and cramps of the leg muscles",
+   "Spinal cord injuries and concussions"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "Spinal cord injuries and concussions are two of the most dangerous"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Nerve messages pass from",
+  "choices": [
+   "An axon to a dendrite",
+   "A dendrite to a bone",
+   "A vein to an artery",
+   "A muscle to a bone"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "Messages go from the axon of one cell to the dendrite of another"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Puncture wounds are caused by",
+  "choices": [
+   "Overstretching and overuse of the tendon",
+   "Nails, tacks, knives, teeth and needles",
+   "Sliding across a rough surface",
+   "Blunt blows and bruising forces"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "Nails, tacks, ice picks, knives, teeth, and needles"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The axial skeleton has about how many bones?",
+  "choices": [
+   "206",
+   "300",
+   "80",
+   "20"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch29-the-bones-and-soft-tissues.md",
+   "heading": "includes 80 bones"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u7-q019",
+  "event_id": "sports-medicine",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Tendonitis reflects",
+  "choices": [
+   "A skin infection from bacteria",
+   "A nerve injury from a stretch",
+   "A broken bone from a direct blow",
+   "Tearing of tendon tissue from excess stress"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "The inflammation that characterizes tendonitis reflects tearing"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The most commonly sprained ankle ligament is the",
+  "choices": [
+   "Anterior talofibular",
+   "Achilles",
+   "Deltoid",
+   "Calcaneofibular"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "The most commonly sprained ligament of the ankle is the anterior talofibular ligament"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "PRICE stands for",
+  "choices": [
+   "Position, relax, ice, call, elevate",
+   "Protection, rest, ice, compression, elevation",
+   "Protect, remove, ice, cover, exercise",
+   "Pain, rest, ice, cold, exercise"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "protection, rest, ice, compression, and elevation"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The foot's three arches help",
+  "choices": [
+   "Reduce body weight on the legs",
+   "Hold the sock lines in place",
+   "Absorb impact of walking and running",
+   "Increase running speed over long distances"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "a set of three arches"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "An ankle fracture can look like",
+  "choices": [
+   "A cramp",
+   "A bruise",
+   "A blister",
+   "An ankle sprain"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "An ankle fracture often presents with symptoms similar"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Shin splints are medically called",
+  "choices": [
+   "Medial tibial stress syndrome",
+   "Plantar fasciitis",
+   "Compartment syndrome",
+   "Turf toe"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "medial tibial stress syndrome (shin splints)"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Ankle sprains account for what share of basketball injuries?",
+  "choices": [
+   "90 percent",
+   "45 percent",
+   "5 percent",
+   "10 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "45 percent of basketball injuries"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A small intact blister that doesn't hurt usually",
+  "choices": [
+   "Needs draining daily",
+   "Needs surgery",
+   "Needs no treatment",
+   "Needs amputation"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "Small, intact blisters that do not cause discomfort usually need no treatment"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Achilles tendonitis signs include",
+  "choices": [
+   "Swollen glands and a rash",
+   "Loss of vision and dizziness",
+   "Numbness and tingling in the toes",
+   "Pain and crepitus on palpation"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "pain and crepitus (noise) upon palpation of the Achilles tendon"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Achilles rupture causes include",
+  "choices": [
+   "Poor conditioning and overexertion",
+   "Warm weather and good conditioning",
+   "Light training and gentle stretching",
+   "Too much rest and a lack of exercise"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "Causes of Achilles tendon rupture include poor conditioning"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "The patella increases quadriceps force by",
+  "choices": [
+   "90 percent",
+   "33 to 50 percent",
+   "1 percent",
+   "5 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch31-the-knee.md",
+   "heading": "increases quadricep force by 33-50 percent"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A blow to the outside of the knee commonly injures the",
+  "choices": [
+   "PCL",
+   "Achilles",
+   "MCL",
+   "Meniscus only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch31-the-knee.md",
+   "heading": "A blow to the outside of the knee"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Of ACL injuries in females, noncontact accounts for",
+  "choices": [
+   "10 percent",
+   "100 percent",
+   "30 percent",
+   "70 percent"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch31-the-knee.md",
+   "heading": "Seventy percent of ACL injuries in females"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The ACL test must be done within",
+  "choices": [
+   "Five minutes of injury",
+   "One hour of injury",
+   "One day of injury",
+   "One week of injury"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch31-the-knee.md",
+   "heading": "within five minutes of the injury"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Return after ACL surgery usually takes",
+  "choices": [
+   "1 to 2 weeks",
+   "6 to 12 months",
+   "3 days",
+   "5 years"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch31-the-knee.md",
+   "heading": "6 to 12 months"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Meniscus tear signs include",
+  "choices": [
+   "Numbness and tingling in the foot",
+   "Fever and swelling of the glands",
+   "Popping, locking or giving way",
+   "A rash around the knee"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch31-the-knee.md",
+   "heading": "pain, popping, locking, or giving way"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The PCL is injured by a fall on the",
+  "choices": [
+   "Extended knee with the foot flat",
+   "Outstretched hand with a twisting force",
+   "Straight ankle with the toes up",
+   "Flexed knee with plantar flexed foot"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch31-the-knee.md",
+   "heading": "a fall on the flexed (bent) knee"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The hamstring head most often injured is",
+  "choices": [
+   "Long head of the biceps femoris",
+   "Gracilis, on the inside of the thigh",
+   "Rectus femoris, on the front of the thigh",
+   "Semitendinosus, on the inside of the thigh"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch32-the-hip-and-pelvis.md",
+   "heading": "the long head of the biceps femoris is most frequently affected"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Pulled hamstrings result from",
+  "choices": [
+   "Swimming at a gentle pace",
+   "Explosive starts and stops",
+   "Resting for long periods before activity",
+   "Slow walking on level ground"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch32-the-hip-and-pelvis.md",
+   "heading": "Sudden, explosive starts and stops"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q019",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The iliotibial band is",
+  "choices": [
+   "A vein behind the knee",
+   "A nerve on the inside of the leg",
+   "A thick fibrous band on the outside of the leg",
+   "A bone on the outside of the leg"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch32-the-hip-and-pelvis.md",
+   "heading": "The iliotibial band is a thick band of fibrous tissue"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u8-q020",
+  "event_id": "sports-medicine",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Turf toe is a",
+  "choices": [
+   "Head injury",
+   "Knee ligament",
+   "Shoulder injury",
+   "Common foot condition"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists it.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch30-the-foot-ankle-and-lower-leg.md",
+   "heading": "athlete’s foot, turf toe"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "The most mobile joint complex of the upper limb is the",
+  "choices": [
+   "Shoulder",
+   "Wrist",
+   "Elbow",
+   "Hand"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch34-the-shoulder.md",
+   "heading": "The shoulder complex is the most mobile"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "The most important superficial abductor of the arm is the",
+  "choices": [
+   "Biceps",
+   "Deltoid",
+   "Triceps",
+   "Trapezius"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch34-the-shoulder.md",
+   "heading": "The most important superficial muscle used in abduction of the arm is the deltoid"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Overuse means",
+  "choices": [
+   "Chilling of the muscles in cold weather",
+   "One violent blow to the tissue",
+   "Repetitive activity to the point of tissue damage",
+   "A bone fracture from a fall"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch34-the-shoulder.md",
+   "heading": "Overuse is defined as doing any repetitive activity"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A common shoulder overuse injury is",
+  "choices": [
+   "Knee sprain",
+   "Skull fracture",
+   "Blister",
+   "Impingement syndrome"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch34-the-shoulder.md",
+   "heading": "Common overuse injuries of the shoulder complex include impingement syndrome"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Shoulder dislocations most commonly go",
+  "choices": [
+   "Anteriorly (anteroinferiorly)",
+   "Laterally, out to the side",
+   "Superiorly, up over the acromion",
+   "Posteriorly, behind the shoulder joint"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch34-the-shoulder.md",
+   "heading": "The most common direction is anteroinferiorly"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Little League elbow is from",
+  "choices": [
+   "Cold exposure during winter sports",
+   "Repetitive throwing by immature athletes",
+   "Poor nutrition during growth",
+   "A single fall onto an outstretched hand"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch33-the-elbow-wrist-and-hand.md",
+   "heading": "Little League elbow is a term used to describe elbow problems"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Elbow ligament injuries result from",
+  "choices": [
+   "Warming up before the activity",
+   "Complete rest after the injury",
+   "Forced hyperextension or valgus/varus forces",
+   "Slow stretching of the arm in warm-up"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch33-the-elbow-wrist-and-hand.md",
+   "heading": "forced hyperextension or valgus"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "After an elbow dislocation, first evaluate",
+  "choices": [
+   "Strength of the forearm muscles",
+   "Range of motion of the elbow joint",
+   "The appearance of the elbow",
+   "Circulation and nerve function"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch33-the-elbow-wrist-and-hand.md",
+   "heading": "evaluation of the circulation and nerve function"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Jersey finger most often affects the",
+  "choices": [
+   "Ring finger",
+   "Index finger",
+   "Little finger",
+   "Thumb"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch33-the-elbow-wrist-and-hand.md",
+   "heading": "grabbing a jersey during a tackle and most often affects the ring finger"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Acute epicondylitis is treated with",
+  "choices": [
+   "Heat",
+   "RICE",
+   "Surgery",
+   "Massage only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch33-the-elbow-wrist-and-hand.md",
+   "heading": "Acute epicondylitis should be treated with RICE"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The most commonly fractured facial bones are the",
+  "choices": [
+   "Jaw bones",
+   "Skull bones",
+   "Nasal bones",
+   "Cheekbones"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch36-the-head-and-face.md",
+   "heading": "The nasal bones are the most commonly fractured bony structures"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The most common orofacial sports injury is",
+  "choices": [
+   "Jaw fracture",
+   "Eye injury",
+   "Nasal fracture",
+   "Dental injury"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch36-the-head-and-face.md",
+   "heading": "Dental injuries are the most common type of orofacial injury"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Posterior nosebleeds can be",
+  "choices": [
+   "Life threatening",
+   "Seasonal",
+   "Harmless",
+   "Easily home-treated"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch36-the-head-and-face.md",
+   "heading": "Posterior nosebleeds can be life threatening"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Mortality after severe head injury is about",
+  "choices": [
+   "5 percent",
+   "35 percent",
+   "1 percent",
+   "90 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch36-the-head-and-face.md",
+   "heading": "approximately 35 percent"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Return to play after concussion should be",
+  "choices": [
+   "Full speed on day one after the injury",
+   "Never allowed after any concussion",
+   "Stepwise, backing off if symptoms recur",
+   "Immediate, returning to play the same day"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch36-the-head-and-face.md",
+   "heading": "The athlete should then proceed stepwise"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The atlas is",
+  "choices": [
+   "L1",
+   "T1",
+   "C2",
+   "C1"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch37-the-spine.md",
+   "heading": "The atlas is the first cervical vertebra"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The most common neck injury mechanism is",
+  "choices": [
+   "Forced movement of the head on the cervical spine",
+   "Running on a level surface",
+   "Lifting light weights with good form",
+   "Sleeping in an awkward position at night"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch37-the-spine.md",
+   "heading": "The most common mechanism of injury to the neck"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The spinal cord ends at about",
+  "choices": [
+   "The coccyx",
+   "The first lumbar vertebra",
+   "The first cervical vertebra",
+   "The sacrum"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch37-the-spine.md",
+   "heading": "the spinal cord ends at about the first lumbar vertebrae"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q019",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Boutonniere deformity involves",
+  "choices": [
+   "The wrist bone near the thumb",
+   "The elbow ligament on the inner side",
+   "The central tendon extending the finger",
+   "The thumb ligament at the base of the hand"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch33-the-elbow-wrist-and-hand.md",
+   "heading": "In boutonniére deformity"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u9-q020",
+  "event_id": "sports-medicine",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Impingement syndrome often involves",
+  "choices": [
+   "Concussion",
+   "Ankle sprain",
+   "Hip fracture",
+   "Rotator-cuff tendonitis"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch34-the-shoulder.md",
+   "heading": "Impingement syndrome with rotator-cuff tendonitis"
+  },
+  "objective_id": "o-exam",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "An emergency action plan should be",
+  "choices": [
+   "Written and formal",
+   "Kept private from staff",
+   "Spoken only",
+   "Optional"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch18-emergency-preparedness-injury-game-plan.md",
+   "heading": "Dealing with injuries without a written plan is a recipe for disaster"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "The first responder is generally",
+  "choices": [
+   "A parent who is attending the game",
+   "A member of the athletic training staff",
+   "The referee who is officiating the game",
+   "The head coach, who is nearest to the field"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch18-emergency-preparedness-injury-game-plan.md",
+   "heading": "Generally the first responder is a member of the athletic training staff"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "At minimum the staff must be trained in",
+  "choices": [
+   "Pharmacy",
+   "Surgery",
+   "CPR and first aid",
+   "Law"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch18-emergency-preparedness-injury-game-plan.md",
+   "heading": "trained in CPR and first aid"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "The most important role in an emergency is",
+  "choices": [
+   "Writing the incident report afterwards",
+   "Calling the parents and notifying the school",
+   "Moving the athlete off the field quickly",
+   "Providing immediate care to the athlete"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch18-emergency-preparedness-injury-game-plan.md",
+   "heading": "The most important role is providing immediate care"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Who activates the EMS system?",
+  "choices": [
+   "One staff member assigned in advance",
+   "The opposing coach who is nearby",
+   "Whoever arrives at the scene last",
+   "The injured athlete if he or she is able"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch18-emergency-preparedness-injury-game-plan.md",
+   "heading": "should be assigned to activate the emergency medical service"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "The person calling EMS should",
+  "choices": [
+   "Speak quickly without giving any details",
+   "Speak clearly and calmly and know the venue",
+   "Call only after the athlete has been moved",
+   "Wait for the coach to give approval first"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch18-emergency-preparedness-injury-game-plan.md",
+   "heading": "clearly and calmly communicate the situation over the telephone"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Before each event, the phone system should be",
+  "choices": [
+   "Left alone since it worked at the last event",
+   "Hidden away so it is not damaged",
+   "Checked, with a backup plan",
+   "Turned off to save the battery for later"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch18-emergency-preparedness-injury-game-plan.md",
+   "heading": "Before each event, the phone system should be checked"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Athletes with unstable injuries should never be transported",
+  "choices": [
+   "In an ambulance that is staffed by trained EMS",
+   "On a backboard in a properly equipped vehicle",
+   "By EMS providers who have the right equipment",
+   "In a vehicle not equipped for emergencies"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch18-emergency-preparedness-injury-game-plan.md",
+   "heading": "Athletes with unstable injuries should never be transported in a vehicle"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Gloves must be worn when",
+  "choices": [
+   "Treating any injury with bodily fluids",
+   "Only at night when the lighting is poor",
+   "Only when treating children and young athletes",
+   "Never, since the skin is a good barrier"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch28-bleeding-and-shock.md",
+   "heading": "Gloves must be worn when treating any injury involving bodily fluids"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Gloves should be removed",
+  "choices": [
+   "By a coach standing near the scene",
+   "Inside out to trap pathogens",
+   "With the outside surface turned out",
+   "By cutting them off with bandage scissors"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch28-bleeding-and-shock.md",
+   "heading": "Gloves should be taken off inside out"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Safety glasses must meet",
+  "choices": [
+   "NATA 100",
+   "FDA 510",
+   "ANSI Z87.1",
+   "OSHA 29"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch28-bleeding-and-shock.md",
+   "heading": "ANSI Z87.1"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Which should every patient be assumed to be?",
+  "choices": [
+   "Allergic to latex and common antibiotics",
+   "Fit and healthy because they are athletes",
+   "Dehydrated after the practice or competition",
+   "Infectious for bloodborne diseases"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch28-bleeding-and-shock.md",
+   "heading": "All patients should be assumed to be infectious for bloodborne diseases"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "The most important protection against infection is",
+  "choices": [
+   "Washing hands",
+   "Using ice",
+   "Resting",
+   "Using cologne"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch28-bleeding-and-shock.md",
+   "heading": "One of the most important things you can do to protect yourself is to wash your hands"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A sign of wound infection is",
+  "choices": [
+   "Numbness over the area of the wound",
+   "Pus and increased pain",
+   "Cooling of the skin around the wound",
+   "A scab forming over the surface"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch28-bleeding-and-shock.md",
+   "heading": "redness, swelling, increased pain, oozing of pus"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Athletes with significant injuries should be",
+  "choices": [
+   "Sent back to play as soon as they can stand",
+   "Left alone until the symptoms are obvious",
+   "Treated for shock before it occurs",
+   "Given food and drink to restore energy"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch28-bleeding-and-shock.md",
+   "heading": "treated for shock before it occurs"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "The 2005 AHA guideline says to phone 911",
+  "choices": [
+   "After five minutes of CPR have been given",
+   "Only if a doctor is present to give approval",
+   "Never, since CPR comes first in every case",
+   "Before beginning CPR for an unresponsive victim"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "Rescuers should phone 911 for an unresponsive victim before beginning CPR"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Compression-only CPR is recommended when",
+  "choices": [
+   "The rescuer is unwilling or unable to give breaths",
+   "Never, since it is less effective than breaths",
+   "Only for infants and very young children",
+   "Always, in every emergency and for every victim"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "Chest-compression-only CPR is recommended only when the rescuer is unwilling"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "The Good Samaritan law does not apply when",
+  "choices": [
+   "EMS arrives at the scene of the injury",
+   "The helper performs procedures they are not trained for",
+   "The helper is a bystander who offers help",
+   "The athlete is a child under eighteen years"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch24-assessment-and-evaluation-of-sports-injuries.md",
+   "heading": "it does not apply if the helper performs procedures"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q019",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A neck injury must be assumed if the athlete",
+  "choices": [
+   "Has a headache after a hard practice session",
+   "Is tired from the heat and the long game",
+   "Is unconscious or has neck pain",
+   "Is thirsty and asks for water"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch37-the-spine.md",
+   "heading": "A neck injury must be assumed if the athlete is unconscious"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q020",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "When airway access is needed in a helmeted athlete",
+  "choices": [
+   "Wait for EMS before any care is given",
+   "Remove the helmet first so the airway can be seen",
+   "Cut the helmet off with the shoulder pads",
+   "Remove the face mask and leave the helmet on"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch37-the-spine.md",
+   "heading": "the face mask must be removed immediately for access to the airway, while the helmet stays on"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q021",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "The spine should be",
+  "choices": [
+   "Manually immobilized to prevent head movement",
+   "Rotated to the side to check for pain",
+   "Flexed forward to open the airway",
+   "Massaged to relax the neck muscles"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch37-the-spine.md",
+   "heading": "The spine should be manually immobilized"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q022",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "An open chest wound is sealed",
+  "choices": [
+   "On four sides",
+   "On three sides",
+   "With no dressing",
+   "With tape on all sides"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch35-the-chest-and-abdomen.md",
+   "heading": "Treatment is to seal the wound on three sides"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q023",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "The ice application after a rib contusion is",
+  "choices": [
+   "1 minute every hour for the first day",
+   "8 hours straight without a break",
+   "20 minutes every 3 to 4 hours",
+   "Never, since ice slows healing"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch35-the-chest-and-abdomen.md",
+   "heading": "20 minutes every 3 to 4 hours"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q024",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Anaphylaxis may cause death from",
+  "choices": [
+   "Overheating of the body from exercise",
+   "An infection from the injury site",
+   "A fracture of the rib near the chest",
+   "Circulatory collapse or respiratory failure"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch28-bleeding-and-shock.md",
+   "heading": "life-threatening anaphylactic shock response"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q025",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Posterior nosebleeds should be treated as",
+  "choices": [
+   "Medical emergencies",
+   "Seasonal issues",
+   "Cosmetic issues",
+   "Normal events"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch36-the-head-and-face.md",
+   "heading": "Posterior nosebleeds can be life threatening"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u10-q026",
+  "event_id": "sports-medicine",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "An onsite ambulance should have",
+  "choices": [
+   "No driver available at the time of the event",
+   "Clear access to enter and exit the site",
+   "No equipment on board for the athlete",
+   "A blocked entrance so the athlete can't be moved"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch18-emergency-preparedness-injury-game-plan.md",
+   "heading": "clear access to the event"
+  },
+  "objective_id": "o-emer",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Physical modalities include",
+  "choices": [
+   "Only exercise and stretching of the joint",
+   "Only heat applied with a hot pack",
+   "Cold, heat, sound and electricity",
+   "Only ice applied with a cloth barrier"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "Physical modalities include hot and cold treatments, therapeutic ultrasound"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "A thin cloth should be placed between",
+  "choices": [
+   "The athlete and the table",
+   "Tape and pre-wrap",
+   "A heat lamp and the sun",
+   "A cold pack and the skin"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "A thin cloth barrier should always be placed"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Ice massage lasts about",
+  "choices": [
+   "Five minutes",
+   "Sixty minutes",
+   "All day",
+   "One minute"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "Ice should be rubbed briskly over the injured area for about five minutes"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Hydrocollator packs are applied for",
+  "choices": [
+   "8 hours",
+   "10 to 20 minutes",
+   "1 minute",
+   "2 hours"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "applied for 10 to 20 minutes"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "An athlete must never",
+  "choices": [
+   "Drink water",
+   "Hold a cold pack",
+   "Fall asleep on a cold pack",
+   "Use a towel"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "never allow an individual to fall asleep on one"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Heat should not be used",
+  "choices": [
+   "For stiffness",
+   "After warm-up",
+   "After the acute stage",
+   "In acute injury stages"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "Heat should not be used in acute states"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Hydrotherapy uses",
+  "choices": [
+   "Agitated heated water in a whirlpool",
+   "Dry heat from lamps and hot towels",
+   "Electrical current through the skin",
+   "Ice and crushed cold packs"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "Hydrotherapy is a form of superficial heating"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Whirlpool contraindications include",
+  "choices": [
+   "Young age and muscle soreness only",
+   "Impaired circulation from diabetes or vascular disease",
+   "Good health and normal blood flow",
+   "Mild stiffness after a workout"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "Contraindications include impaired circulation"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Therapeutic ultrasound is",
+  "choices": [
+   "Magnetic fields absorbed by the muscles",
+   "Radio waves absorbed by the bones",
+   "High-frequency sound absorbed by protein-rich tissue",
+   "Light energy absorbed by the skin surface"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "Ultrasound is a very high-frequency soundwave"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A coupling agent is used with ultrasound to",
+  "choices": [
+   "Numb the area being treated",
+   "Clean the head of the sound applicator",
+   "Cool the skin during the treatment",
+   "Transmit sound to the tissue"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "A cream or gel called a coupling agent"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Ultrasound is not recommended",
+  "choices": [
+   "In the acute stage of injury",
+   "For muscle strain",
+   "For stiffness",
+   "After healing"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "Ultrasound is not recommended during the acute stage of an injury"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Before ankle taping, the foot should be checked for",
+  "choices": [
+   "Fingernail length and hair on the leg",
+   "Blisters, abrasions, cuts and fungus",
+   "Previous injuries to the other ankle",
+   "Shoe size and sock color"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch26-taping-and-wrapping.md",
+   "heading": "the athlete’s foot should be checked for blisters"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "For ankle taping the foot should be in",
+  "choices": [
+   "Full inversion",
+   "Full eversion",
+   "Subtalar neutral",
+   "Plantarflexion"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch26-taping-and-wrapping.md",
+   "heading": "subtalar neutral position"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Most ankle sprains are",
+  "choices": [
+   "Compression injuries",
+   "Eversion injuries",
+   "Rotation injuries",
+   "Inversion injuries"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch26-taping-and-wrapping.md",
+   "heading": "Most ankle sprains are inversion"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Low-dye relief suggests",
+  "choices": [
+   "Functional orthotics may be appropriate",
+   "Taping must stop at once for safety",
+   "The athlete is cured and can stop treatment",
+   "Surgery is needed to correct the problem"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch26-taping-and-wrapping.md",
+   "heading": "If low-dye taping gives significant relief"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "If taping gives no relief after two or three tries",
+  "choices": [
+   "Tape tighter",
+   "It should not continue",
+   "Use more tape",
+   "Double the layers"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch26-taping-and-wrapping.md",
+   "heading": "If the athlete feels no relief after two or three procedures"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Some athletes are sensitive to cold and may",
+  "choices": [
+   "Grow taller",
+   "Sweat",
+   "Break out in a rash",
+   "Lose weight"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "Some athletes are very sensitive to cold treatment"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "State rules may limit ATs' modality use by placing them",
+  "choices": [
+   "Outside the field of healthcare entirely",
+   "Above physical therapists in the setting",
+   "On a level with physicians in the clinic",
+   "On a level with PT assistants or aides"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch25-therapeutic-physical-modalities.md",
+   "heading": "limited as to modality use"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q019",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "TENS stands for",
+  "choices": [
+   "Transcutaneous Electrical Nerve Stimulation",
+   "Tendon Elastic Nerve Strain",
+   "Therapeutic Exercise Nerve System",
+   "Total Electric Nerve Stretch"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch16-the-central-training-room.md",
+   "heading": "TENS (Transcutaneous Electrical Nerve Stimulation)"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q020",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "An ankle compression wrap is usually used with",
+  "choices": [
+   "Weights",
+   "Crutches",
+   "Heat",
+   "Running"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch26-taping-and-wrapping.md",
+   "heading": "An athlete who has a compression wrap applied"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u11-q021",
+  "event_id": "sports-medicine",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Ankle taping should show",
+  "choices": [
+   "Large rolls of tape across the joint",
+   "Gaps in the skin coverage at the heel",
+   "No wrinkles and uniform tension",
+   "Loose wraps that allow free movement"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch26-taping-and-wrapping.md",
+   "heading": "A well-taped ankle should show no wrinkles"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q001",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Tape adhesive should withstand",
+  "choices": [
+   "Freezing temperatures during winter events",
+   "Water exposure during pool activities only",
+   "Sunlight exposure during outdoor practice",
+   "Moisture, perspiration and joint movement"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "The adhesive mass should be of a quality"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q002",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The roll of tape should stay",
+  "choices": [
+   "In one hand during application",
+   "In a pocket until the next strip is needed",
+   "With the athlete throughout the application",
+   "On the taping table beside the athlete"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "The roll of tape should remain in one hand"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q003",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Pre-wrap is",
+  "choices": [
+   "A metal brace used for the knee",
+   "A thin porous foam material",
+   "A cloth bandage used for compression",
+   "A rigid cast that hardens when wet"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "Pre- wrap is a thin, porous foam"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q004",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Wrinkles in tape can cause",
+  "choices": [
+   "Improved fit",
+   "Better support",
+   "Blisters or lacerations",
+   "Healing"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "Wrinkles in the tape can increase the amount of tension"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q005",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Rigid tapes require water at",
+  "choices": [
+   "100 degrees F",
+   "212 degrees F",
+   "32 degrees F",
+   "70 to 75 degrees F"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "70° to 75°F"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q006",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Night splints hold the foot in",
+  "choices": [
+   "Dorsiflexion",
+   "Inversion",
+   "Plantarflexion",
+   "Eversion"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "Night splints are used as nocturnal braces"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q007",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Exposed metal on braces must be covered with foam at least",
+  "choices": [
+   "None needed",
+   "1/2 inch thick",
+   "1/16 inch thick",
+   "3 inches thick"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "at least ½ inch thickness"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q008",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Taping tape selection is based on",
+  "choices": [
+   "Brand alone, whatever the coach prefers",
+   "Price alone, choosing the cheapest tape",
+   "The objective of the technique",
+   "Color alone, matching the team's uniform"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "decisions regarding which type to purchase"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q009",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The two most important ventilation concerns are",
+  "choices": [
+   "Dust and color",
+   "Light and sound",
+   "Smell and noise",
+   "Temperature and humidity"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch02-facility-design-for-taping-wrapping-bracing-and-padding.md",
+   "heading": "temperature and humidity are the two most important ventilation concerns"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q010",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Using expired cast tape may",
+  "choices": [
+   "Shorten setting times and prevent proper curing",
+   "Increase the strength of the tape's hold",
+   "Extend the life of the roll on the shelf",
+   "Improve the fit of the finished cast"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch02-facility-design-for-taping-wrapping-bracing-and-padding.md",
+   "heading": "Using cast tape after the expiration date"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q011",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Which reduces recurrent ankle sprains?",
+  "choices": [
+   "Rest alone without any bracing",
+   "Lace-up and semirigid braces or traditional taping",
+   "Heat applied before each practice",
+   "Massage of the ankle before play"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch04-ankle.md",
+   "heading": "Lace- up and semirigid braces and traditional taping are recommended"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q012",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "In the HOSA ankle taping skill, the patient is positioned",
+  "choices": [
+   "Sitting with the foot in plantarflexion",
+   "Standing with the foot on the floor",
+   "Sitting on a taping table with the foot in dorsiflexion",
+   "Lying prone with the foot hanging off"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Positioned patient sitting on a taping table"
+  },
+  "objective_id": "o-ther",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u12-q013",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Anchor strips are placed",
+  "choices": [
+   "Over the arch of the foot in the middle",
+   "Around the knee above the joint line",
+   "Over the toes at the end of the foot",
+   "Slightly angled around the distal lower leg"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "applied two anchor strips at a slight angle"
+  },
+  "objective_id": "o-ther",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u12-q014",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Stirrups and horseshoes overlap by",
+  "choices": [
+   "Half the tape width",
+   "No overlap",
+   "One quarter width",
+   "The full width"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "overlapping the first by"
+  },
+  "objective_id": "o-ther",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u12-q015",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Taping should avoid pressure on the",
+  "choices": [
+   "The malleoli on each side of the ankle",
+   "Fifth metatarsal head",
+   "The heel, where the tape is anchored",
+   "The Achilles tendon at the back of the leg"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "did not put pressure on the 5"
+  },
+  "objective_id": "o-ther",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u12-q016",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Closure strips are applied",
+  "choices": [
+   "Distally, toward the foot, overlapping by half",
+   "Only on the sole of the foot",
+   "Proximally, overlapping by half",
+   "Randomly, wherever there is a gap"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "applied closure strips in a proximal direction"
+  },
+  "objective_id": "o-ther",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u12-q017",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "At the end of the skill the competitor",
+  "choices": [
+   "Gives the tape to the athlete to keep",
+   "Throws the tape away on the floor",
+   "Leaves the tape on until the athlete's next practice",
+   "Reports to the Head AT then removes tape with a cutter"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-01-sports-medicine-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Reported skill and observations to the Head Athletic Trainer"
+  },
+  "objective_id": "o-ther",
+  "support": "guidelines"
+ },
+ {
+  "id": "sm-u12-q018",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Mandatory protective equipment sports include",
+  "choices": [
+   "Football, ice hockey and lacrosse",
+   "Golf, archery and bowling",
+   "Bowling and darts only",
+   "Archery and golf only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "Sports that require the use of mandatory protective equipment"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q019",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Evidence-based selection of taping combines",
+  "choices": [
+   "Price, brand and color of the products",
+   "Evidence, clinical expertise and patient preferences",
+   "Coach opinion and what the team used last year",
+   "The cheapest product available that season"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "Evidence, clinical expertise, and patient goals"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q020",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Taping can cause",
+  "choices": [
+   "Weight gain from the pressure of the tape",
+   "Cold sensitivity in the taped area",
+   "Skin irritation, blisters and lacerations",
+   "Hair growth over the taped area"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch04-ankle.md",
+   "heading": "can cause trauma to the skin"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q021",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Semirigid tape use requires",
+  "choices": [
+   "Coach approval",
+   "Parent approval only",
+   "Nothing",
+   "Review of state practice acts"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "Athletic trainers should carefully review applicable state practice acts"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q022",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Application areas are typically most congested",
+  "choices": [
+   "Before practices and competitions",
+   "During exams when the athletes are at study",
+   "On holidays when the school is closed",
+   "After midnight when the staff are sleeping"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch02-facility-design-for-taping-wrapping-bracing-and-padding.md",
+   "heading": "typically the most congested spaces"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ },
+ {
+  "id": "sm-u12-q023",
+  "event_id": "sports-medicine",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The first turn of wrap is folded over by",
+  "choices": [
+   "Twice its width at the start of each turn",
+   "One third to one half of its width",
+   "Not at all, leaving the end loose",
+   "Ten inches from the end at each turn"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/sports-medicine/sources/markdown/ch01-tapes-wraps-braces-and-pads.md",
+   "heading": "fold the loose end over by"
+  },
+  "objective_id": "o-ther",
+  "support": "source"
+ }
+]
