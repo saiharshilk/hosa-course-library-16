@@ -16,7 +16,7 @@ C|2|fact|o-fa|How do you care for a child's fever?|Keep them comfortable and res
 C|2|fact|o-fa|Why is dehydration a risk in infants?|They lose fluid faster and cannot obtain fluids themselves; give frequent small feedings|R05|dehydration
 C|2|fact|o-fa|Who is at risk for sickle cell crisis?|People with sickle cell disease; call 9-1-1 for crisis or acute chest syndrome|R05|Sickle Cell Crisis
 C|1|fact|o-fa|Who is at risk for poisoning?|Young children and older adults with confusion or poor vision|R07|unintentional poison exposure
-C|1|fact|o-fa|What number reaches poison help?|1-800-222-1222 (national Poison Help line)|K|Poison Help number
+C|1|fact|o-fa|What number reaches poison help?|1-800-222-1222 (national Poison Help line)|R07|1-800-222-1222
 C|2|fact|o-fa|What are signs of alcohol poisoning?|Loss of consciousness, slow irregular breathing, vomiting, seizures, hypothermia|R07|alcohol poisoning
 C|1|term|o-fa|What are opioids?|Drugs used for pain relief such as morphine, oxycodone, fentanyl and heroin|H34|Opioids are medications
 C|1|fact|o-fa|What does naloxone do?|Temporarily reverses opioid-caused respiratory depression|H34|naloxone can temporarily reverse
@@ -34,7 +34,7 @@ Q|2|o-fa|A fever is a temperature above:|100.4 F (38 C)|98.6 F|99 F|102 F|The te
 Q|2|o-fa|Infants dehydrate quickly because they:|Lose fluid fast and cannot get fluids themselves|Drink too much|Sleep too long|Have fever only|Vulnerable to loss.|R05|dehydration
 Q|2|o-fa|Naloxone temporarily reverses:|Opioid respiratory depression|Diabetes|Seizures|Allergic reactions|It is the opioid antidote.|H34|naloxone can temporarily reverse
 Q|2|o-fa|Naloxone can be given:|Intranasally or by injection|By mouth only|Through the eye|By tube only|Nasal and injectable kits exist.|H34|intranasal
-Q|2|o-fa|The national poison number is:|1-800-222-1222|9-1-1|4-1-1|1-800-000-0000|Poison Help line.|K|Poison Help number
+Q|2|o-fa|The national poison number is:|1-800-222-1222|9-1-1|4-1-1|1-800-000-0000|Poison Help line.|R07|1-800-222-1222
 Q|3|o-fa|Alcohol poisoning signs include:|Slow breathing, vomiting and low body temperature|Rash|Sneezing|Hunger|It depresses the nervous system.|R07|alcohol poisoning
 Q|3|o-fa|Who is at high risk for unintentional poisoning?|Young children and confused older adults|Teenagers only|Pets|Nurses|Exploring or impaired people.|R07|unintentional poison exposure
 Q|3|o-fa|Glucagon helps by:|Releasing glucose from the liver|Lowering sugar|Clotting blood|Opening airways|It raises blood glucose.|R05|Glucagon

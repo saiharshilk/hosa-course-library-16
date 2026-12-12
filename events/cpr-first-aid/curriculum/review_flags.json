@@ -12,15 +12,15 @@
   "category": "conflict",
   "severity": "medium",
   "status": "open",
-  "issue": "Pulse checks: the BLS (healthcare provider) text checks pulse and breathing together within 10 seconds, while Red Cross lay-responder steps check responsiveness and breathing only. Cards state the source for each.",
+  "issue": "Pulse checks: the BLS (healthcare provider) text checks pulse and breathing together within 10 seconds, while Red Cross lay-responder steps check responsiveness and breathing only. Cards state the source for each. CONFIRMED: BLS says assess breathing and pulse together, 5 to 10 seconds, no more than 10.",
   "affects": "u2, u7"
  },
  {
   "id": "rf03",
   "category": "unsupported",
   "severity": "medium",
-  "status": "open",
-  "issue": "Four items are general knowledge: the adult rescue breathing rate of 1 breath every 6 seconds (the source text only shows it as an answer option and gives pediatric rates), and the Poison Help line number 1-800-222-1222 (the OCR digits in the source were garbled).",
+  "status": "resolved",
+  "issue": "RESOLVED by full-text check: the adult rescue breathing rate (1 breath every 6 seconds, 10 per minute) is stated in the BLS manual (Parts 3 and 8), and the Poison Help number 1-800-222-1222 appears in the Red Cross text (other places in the same book print garbled variants such as 1-800-229-1299 and 1-800-222-1229, which are source typos). Both items were re-sourced; the course now has no general-knowledge items.",
   "affects": "u5, u9"
  },
  {
