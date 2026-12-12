@@ -1,0 +1,90 @@
+[
+ {
+  "id": "rf01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The textbook chapters are `copyrighted` in the manifest; the guidelines are `unknown`. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "rf02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "The official reference (Blesi, Wise and Kelley-Arney) is `needs-manual` and absent. The course uses a general health care worker text, so terms and emphasis may differ from the test.",
+  "affects": "all"
+ },
+ {
+  "id": "rf03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Health insurance and coding (10% of the test) is thin: no ICD-10/CPT structure, copay, deductible or claim-form detail beyond a few sentences in ch24 and ch02.",
+  "affects": "u7"
+ },
+ {
+  "id": "rf04",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Medical terminology (part of the 10% A&P topic) has only a few prefix/suffix facts; common word parts and abbreviation lists were not extracted.",
+  "affects": "u3"
+ },
+ {
+  "id": "rf05",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Sterile gloving, order of draw, pharmacology and many Round Two skill steps are only partly covered; A&P covers diseases more than normal structure.",
+  "affects": "u4,u9,u12"
+ },
+ {
+  "id": "rf06",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Content came from key-sentence digests, not full chapter reads. Many questions test single facts; about half had distractors rewritten to remove an answer-length cue.",
+  "affects": "all"
+ },
+ {
+  "id": "rf07",
+  "category": "validation",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source check only confirms the cited phrase occurs somewhere in the file; a few headings are partial phrases because of scrambled table text in the guidelines.",
+  "affects": "all"
+ },
+ {
+  "id": "rf08",
+  "category": "conflict",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "RESOLVED: the first aid chapter gives current rates (100 to 120 per minute, adult depth at least 2 inches); the 1.5-inch figure applies to infants. The card now states both.",
+  "affects": "u11"
+ },
+ {
+  "id": "rf09",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
+  "affects": "all"
+ },
+ {
+  "id": "rf10",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "RESOLVED by full-text check: hematocrit ranges, HbA1c 5.7-6.4 prediabetes, ESR 0-15 mm/hr for men under 50, hemoglobinometer +/-0.3 g/dL, BP cuff 40 percent of arm circumference, pulse pressure one third of systolic, 30-minute thermometer soak, 10 percent bleach, sharps log for more than 11 employees, anthrax over 80 percent, Medicare 80 percent, PPO 40-60 percent, 500 million alveoli, testicular exams at 15 and the HOSA 20-foot/14-16 inch eye chart distances are stated in the cited files.",
+  "affects": "u2,u4,u7,u8,u9,u10,u11,u12"
+ },
+ {
+  "id": "rf11",
+  "category": "coverage",
+  "severity": "low",
+  "status": "open",
+  "issue": "Insurance chapter does cover ICD-10-CM (replaced ICD-9-CM in October 2015) and CPT, but the cards do not state the ICD-10 change; copay is not defined in ch24 (only the PPO co-payment in ch02).",
+  "affects": "u7"
+ }
+]
