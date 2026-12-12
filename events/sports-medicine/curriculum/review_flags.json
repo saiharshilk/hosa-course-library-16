@@ -20,7 +20,7 @@
   "category": "coverage",
   "severity": "high",
   "status": "open",
-  "issue": "Skill I anatomical landmark identification: the guidelines list only blank rows, and no landmark names are in the cards. Review Prentice's landmark list manually.",
+  "issue": "Skill I anatomical landmark identification: the guidelines list only blank rows, and no landmark names are in the cards. Review Prentice's landmark list manually. CONFIRMED: no landmark lists (e.g. ASIS) appear in the kinesiology, shoulder or knee chapters.",
   "affects": "u6"
  },
  {
@@ -70,5 +70,13 @@
   "status": "open",
   "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
   "affects": "all"
+ },
+ {
+  "id": "rf10",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "RESOLVED by full-text check: PPE history finds about 75 percent of problems, carbohydrates 45-50 percent of calories, high-fat above 30 percent, hot packs 10-20 minutes, growth-plate fractures about 10 percent of children's fractures, 45 percent of basketball injuries are ankle sprains, 70 percent of female ACL injuries are noncontact, ACL test within five minutes, 35 percent mortality after severe head injury, a 50 percent water increase, 17-20 ounces before exercise, six taping tables and 18-24 inches between them, and the Prentice reference are all stated in the cited files. Note: the hydrocollator card refers to hot packs; cold packs have no 10-20 minute rule in the text.",
+  "affects": "u2,u3,u4,u5,u7,u8,u9,u11"
  }
 ]
