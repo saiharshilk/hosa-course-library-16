@@ -30,6 +30,8 @@ CODES = {
     "B14": MD + "ch14-chapter-14-collection-of-non-blood-specimens.md",
     "B15": MD + "ch15-chapter-15-waived-testing.md",
     "B16": MD + "ch16-chapter-16-practicing-professional-behavior.md",
+    "S01": MD + "ch01-phlebotomy-past-and-present-and-the-healthcare-setting.md",
+    "S12": MD + "ch12-computers-and-specimen-handling-and-processing.md",
     "K": "general-knowledge",
 }
 SUPPORT = {"GL": "guidelines", "SC": "guidelines", "K": "general-knowledge"}

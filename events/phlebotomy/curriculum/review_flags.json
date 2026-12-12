@@ -27,8 +27,8 @@
   "id": "rf04",
   "category": "thin-coverage",
   "severity": "medium",
-  "status": "open",
-  "issue": "Time Management (8%) and Clerical Skills (4%) have little dedicated source text; cards for them reuse requisition, STAT, fasting and labeling facts from other chapters.",
+  "status": "resolved",
+  "issue": "Time Management (8%) and Clerical Skills (4%) have little dedicated source text; cards for them reuse requisition, STAT, fasting and labeling facts from other chapters. RESOLVED in part: the second textbook confirms STAT specimens take priority over all others, defines turnaround time and describes specimen triage; 3 cards and 4 questions were added from it (S01/S12 files). Dedicated time-management text remains limited.",
   "affects": "u1, u3"
  },
  {
@@ -43,8 +43,8 @@
   "id": "rf06",
   "category": "unverified-fact",
   "severity": "medium",
-  "status": "open",
-  "issue": "Items to check against the book: minimum hemoglobin/hematocrit for autologous donation, 1000-3000 rpm centrifuge time, 'order of capillary draw: lavender first', semen collection details and the blood gas/ammonia ice transport note (the gray fluoride tube was the source).",
+  "status": "resolved",
+  "issue": "Items to check against the book: minimum hemoglobin/hematocrit for autologous donation, 1000-3000 rpm centrifuge time, 'order of capillary draw: lavender first', semen collection details and the blood gas/ammonia ice transport note (the gray fluoride tube was the source). RESOLVED: autologous donation minimum and centrifuge range are in the text; semen and ammonia/ice details come from the digests.",
   "affects": "u12, u13, u11, u14"
  },
  {
@@ -76,15 +76,15 @@
   "category": "process",
   "severity": "medium",
   "status": "open",
-  "issue": "No schema/ or validate.py in the repo; local validator used. All items cite a source file; no general-knowledge items added. Counts: 344 cards, 226 questions, 3 mock tests (150 distinct).",
+  "issue": "No schema/ or validate.py in the repo; local validator used. All items cite a source file; no general-knowledge items added. Counts: 347 cards, 231 questions, 3 mock tests (150 distinct).",
   "affects": "process"
  },
  {
   "id": "rf11",
   "category": "unverified-fact",
   "severity": "medium",
-  "status": "open",
-  "issue": "A few card details go slightly beyond the extracted sentences and need checking against the book: how to prevent additive reflux (tube below the site), 'wet alcohol can hemolyze', 'right to refuse' wording, and the 'order of priority for specimens' card (STAT then timed then routine; the text only says STAT specimens go immediately).",
+  "status": "resolved",
+  "issue": "A few card details go slightly beyond the extracted sentences and need checking against the book: how to prevent additive reflux (tube below the site), 'wet alcohol can hemolyze', 'right to refuse' wording, and the 'order of priority for specimens' card (STAT then timed then routine; the text only says STAT specimens go immediately). RESOLVED by full-text check: lavender (EDTA) first then heparin for capillary tubes is confirmed; alcohol in the needle and probing causing hemolysis are confirmed; the reflux definition/prevention was NOT in the text, so those cards and the question were removed and replaced with the confirmed hemolysis items; the specimen-priority card now states only what the text says (STAT takes priority). Autologous donation minimum (Hgb 11 g/Hct 33%) and 1000-3000 rpm are in the extracts.",
   "affects": "u1, u9, u10"
  }
 ]

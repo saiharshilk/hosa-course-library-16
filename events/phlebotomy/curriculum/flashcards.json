@@ -441,8 +441,8 @@
   "event_id": "phlebotomy",
   "unit_id": "u1",
   "level": 2,
-  "front": "What is the order of priority for specimens?",
-  "back": "STAT and timed collections come first, then routine; follow facility policy",
+  "front": "Which specimens take priority over all others?",
+  "back": "STAT or medical emergency specimens, which are transported, processed and tested immediately",
   "tags": [
    "o-time",
    "fact"
@@ -450,8 +450,8 @@
   "type": "fact",
   "objective_id": "o-time",
   "source": {
-   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
-   "heading": "STAT"
+   "file": "events/phlebotomy/sources/markdown/ch12-computers-and-specimen-handling-and-processing.md",
+   "heading": "Time Limit Exceptions"
   },
   "support": "source"
  },
@@ -509,6 +509,63 @@
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
    "heading": "glycolytic inhibitor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c028",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is turnaround time?",
+  "back": "The time between placing the order and receiving the results",
+  "tags": [
+   "o-time",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "turnaround time"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c029",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "How does a phlebotomist help turnaround times?",
+  "back": "By transporting and dispatching samples efficiently and prioritizing specimens",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-phlebotomy-past-and-present-and-the-healthcare-setting.md",
+   "heading": "prioritizing specimens"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c030",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Where are specimens sorted and prioritized in the lab?",
+  "back": "Central processing (specimen processing, lab control or triage), where they are logged, sorted and checked",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-computers-and-specimen-handling-and-processing.md",
+   "heading": "triage"
   },
   "support": "source"
  },
@@ -4507,44 +4564,6 @@
   "event_id": "phlebotomy",
   "unit_id": "u10",
   "level": 2,
-  "front": "What is additive reflux?",
-  "back": "Backflow of tube additive into the patient's vein",
-  "tags": [
-   "o-blood",
-   "term"
-  ],
-  "type": "term",
-  "objective_id": "o-blood",
-  "source": {
-   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
-   "heading": "additive reflux"
-  },
-  "support": "source"
- },
- {
-  "id": "ph-u10-c018",
-  "event_id": "phlebotomy",
-  "unit_id": "u10",
-  "level": 2,
-  "front": "How to prevent reflux?",
-  "back": "Keep the tube below the site and fill tubes properly",
-  "tags": [
-   "o-blood",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-blood",
-  "source": {
-   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
-   "heading": "additive reflux"
-  },
-  "support": "source"
- },
- {
-  "id": "ph-u10-c019",
-  "event_id": "phlebotomy",
-  "unit_id": "u10",
-  "level": 2,
   "front": "Which patients need a restraining chair or arm board?",
   "back": "Children who need immobilization",
   "tags": [
@@ -4560,7 +4579,7 @@
   "support": "source"
  },
  {
-  "id": "ph-u10-c020",
+  "id": "ph-u10-c018",
   "event_id": "phlebotomy",
   "unit_id": "u10",
   "level": 2,
@@ -4579,7 +4598,7 @@
   "support": "source"
  },
  {
-  "id": "ph-u10-c021",
+  "id": "ph-u10-c019",
   "event_id": "phlebotomy",
   "unit_id": "u10",
   "level": 2,
@@ -4594,6 +4613,44 @@
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
    "heading": "dehydration"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What happens if alcohol enters the needle with the specimen?",
+  "back": "The specimen is hemolyzed and results are affected, requiring another draw",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "alcohol enters the needle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "Can probing hemolyze a specimen?",
+  "back": "Yes; probing can cause tissue or nerve damage and hemolysis, so try another site instead",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "probing may result in a hemolyzed specimen"
   },
   "support": "source"
  },

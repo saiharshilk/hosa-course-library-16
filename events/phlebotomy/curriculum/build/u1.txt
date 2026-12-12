@@ -37,7 +37,7 @@ Q|2|o-time|A tourniquet should stay on no longer than:|1 minute|10 minutes|30 se
 Q|2|o-time|Fasting for a blood test usually means no food or drink for about:|8 to 12 hours|1 hour|30 minutes|3 days|Fasting lasts 8-12 hours, sometimes 16.|B07|Fasting means
 Q|3|o-time|A peak drug level is collected:|Shortly after the dose when level is highest|Just before the next dose|Any time of day|After 24 hours|Peak is the highest concentration.|B07|peak level
 Q|2|o-time|Why avoid prelabeling tubes?|It can lead to mislabeled specimens|It saves too much time|Labels fall off|Tubes cost more|Interruptions and wrong-patient draws are risks.|B07|prelabeling
-C|2|fact|o-time|What is the order of priority for specimens?|STAT and timed collections come first, then routine; follow facility policy|B11|STAT
+C|2|fact|o-time|Which specimens take priority over all others?|STAT or medical emergency specimens, which are transported, processed and tested immediately|S12|Time Limit Exceptions
 C|2|fact|o-time|What should you check on a requisition for timing?|Whether the test is STAT, timed, fasting or has special handling|B07|examining all requisitions
 C|2|fact|o-time|What is a timed collection?|A specimen that must be drawn at a specific time, such as peak or trough drug levels|B07|peak level
 C|2|fact|o-time|Why is time important for glucose?|A tube without a glycolytic inhibitor gives a falling glucose result over time|B08|glycolytic inhibitor
@@ -47,3 +47,10 @@ Q|2|o-time|A phlebotomist plans a round. Which comes first?|STAT and timed order
 Q|2|o-time|Why should glucose be collected in a gray tube?|The glycolytic inhibitor stops glucose falling|It adds sugar|It clots faster|It colors the sample|Without it glucose results fall.|B08|glycolytic inhibitor
 Q|2|o-time|A requisition shows "fasting". What should you confirm?|The patient has fasted 8 to 12 hours|The patient ate lunch|The room number|The doctor's phone|Fasting status affects results.|B07|Fasting means
 Q|3|o-time|A drug trough is drawn:|Just before the next dose|Right after the dose|Any time|Next week|Troughs are the lowest levels before a dose.|B07|peak level
+C|2|term|o-time|What is turnaround time?|The time between placing the order and receiving the results|B12|turnaround time
+C|2|fact|o-time|How does a phlebotomist help turnaround times?|By transporting and dispatching samples efficiently and prioritizing specimens|S01|prioritizing specimens
+C|2|fact|o-time|Where are specimens sorted and prioritized in the lab?|Central processing (specimen processing, lab control or triage), where they are logged, sorted and checked|S12|triage
+Q|2|o-time|Which specimens take priority over all others?|STAT or medical emergency specimens|Routine morning draws|Fasting specimens|Standing orders|The text says STAT specimens take priority.|S12|Time Limit Exceptions
+Q|2|o-time|Turnaround time is the time:|Between placing an order and receiving results|Between collection and labeling|The tourniquet stays on|The patient fasts|Turnaround covers order to result.|B12|turnaround time
+Q|2|o-time|Where are specimens logged and sorted in the lab?|Central processing (triage)|The patient room|The cafeteria|The pharmacy|Processing areas log, sort and evaluate specimens.|S12|triage
+Q|3|o-time|A phlebotomist helps meet turnaround times by:|Prioritizing and dispatching specimens efficiently|Holding specimens until the end of shift|Batching all tubes|Skipping labels|Efficient prioritizing supports timely results.|S01|prioritizing specimens

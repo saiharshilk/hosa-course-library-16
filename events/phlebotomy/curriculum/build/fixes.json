@@ -26,9 +26,9 @@
  "ph-u1-q014": {
   "choices": [
    "Shortly after the dose when level is highest",
-   "Just before the next dose",
-   "About 24 hours after the dose",
-   "At any time of day"
+   "Just before the next scheduled dose",
+   "About 24 hours after the last dose",
+   "At any time of the day"
   ]
  },
  "ph-u1-q015": {
@@ -533,6 +533,22 @@
    "Only at random times",
    "When all results are normal",
    "Never during a shift"
+  ]
+ },
+ "ph-u1-q022": {
+  "choices": [
+   "Between placing an order and receiving results",
+   "Between collection and labeling the tube",
+   "For which the tourniquet remains on",
+   "During which the patient has fasted"
+  ]
+ },
+ "ph-u1-q023": {
+  "choices": [
+   "Central processing (triage)",
+   "The patient's room at the bedside",
+   "The hospital cafeteria",
+   "The outpatient pharmacy"
   ]
  }
 }

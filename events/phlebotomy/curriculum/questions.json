@@ -279,10 +279,10 @@
   "level": 3,
   "stem": "A peak drug level is collected:",
   "choices": [
-   "Just before the next dose",
+   "Just before the next scheduled dose",
    "Shortly after the dose when level is highest",
-   "At any time of day",
-   "About 24 hours after the dose"
+   "At any time of the day",
+   "About 24 hours after the last dose"
   ],
   "correct_index": 1,
   "explanation": "Peak is the highest concentration.",
@@ -436,6 +436,90 @@
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
    "heading": "peak level"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q022",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which specimens take priority over all others?",
+  "choices": [
+   "For which the tourniquet remains on",
+   "Between placing an order and receiving results",
+   "During which the patient has fasted",
+   "Between collection and labeling the tube"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says STAT specimens take priority.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-computers-and-specimen-handling-and-processing.md",
+   "heading": "Time Limit Exceptions"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q023",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Turnaround time is the time:",
+  "choices": [
+   "The hospital cafeteria",
+   "The patient's room at the bedside",
+   "Central processing (triage)",
+   "The outpatient pharmacy"
+  ],
+  "correct_index": 2,
+  "explanation": "Turnaround covers order to result.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "turnaround time"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q024",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Where are specimens logged and sorted in the lab?",
+  "choices": [
+   "The pharmacy",
+   "The cafeteria",
+   "The patient room",
+   "Central processing (triage)"
+  ],
+  "correct_index": 3,
+  "explanation": "Processing areas log, sort and evaluate specimens.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-computers-and-specimen-handling-and-processing.md",
+   "heading": "triage"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q025",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A phlebotomist helps meet turnaround times by:",
+  "choices": [
+   "Prioritizing and dispatching specimens efficiently",
+   "Skipping labels",
+   "Holding specimens until the end of shift",
+   "Batching all tubes"
+  ],
+  "correct_index": 0,
+  "explanation": "Efficient prioritizing supports timely results.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-phlebotomy-past-and-present-and-the-healthcare-setting.md",
+   "heading": "prioritizing specimens"
   },
   "objective_id": "o-time",
   "support": "source"
@@ -3342,8 +3426,8 @@
   "id": "ph-u10-q011",
   "event_id": "phlebotomy",
   "unit_id": "u10",
-  "level": 2,
-  "stem": "Additive reflux is:",
+  "level": 3,
+  "stem": "Which complication may include petechiae?",
   "choices": [
    "Breakdown of red cells",
    "Air bubbles in a tube",
@@ -3351,27 +3435,6 @@
    "Backflow of additive into the patient"
   ],
   "correct_index": 3,
-  "explanation": "Reflux can harm patients.",
-  "source": {
-   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
-   "heading": "additive reflux"
-  },
-  "objective_id": "o-blood",
-  "support": "source"
- },
- {
-  "id": "ph-u10-q012",
-  "event_id": "phlebotomy",
-  "unit_id": "u10",
-  "level": 3,
-  "stem": "Which complication may include petechiae?",
-  "choices": [
-   "Bleeding problems",
-   "Fainting",
-   "Allergy",
-   "Seizure"
-  ],
-  "correct_index": 0,
   "explanation": "Petechiae are small bleeds.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
@@ -3381,18 +3444,18 @@
   "support": "source"
  },
  {
-  "id": "ph-u10-q013",
+  "id": "ph-u10-q012",
   "event_id": "phlebotomy",
   "unit_id": "u10",
   "level": 3,
   "stem": "When a child fears the needle, it is best to:",
   "choices": [
-   "Tell them it will not hurt",
    "Be honest and allow only a brief view",
-   "Hide the needle completely",
-   "Restrain them without talking"
+   "Hide it",
+   "Lie to them",
+   "Restrain without talking"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "Honesty reduces anxiety.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
@@ -3402,18 +3465,18 @@
   "support": "source"
  },
  {
-  "id": "ph-u10-q014",
+  "id": "ph-u10-q013",
   "event_id": "phlebotomy",
   "unit_id": "u10",
   "level": 3,
   "stem": "Bleeding that does not stop means you should:",
   "choices": [
-   "Send them home with a bandage",
-   "Remove the gauze to look",
-   "Keep pressure and not let them leave",
-   "Apply tape only"
+   "Tell them it will not hurt",
+   "Be honest and allow only a brief view",
+   "Hide the needle completely",
+   "Restrain them without talking"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "Never leave a bleeding patient.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
@@ -3423,11 +3486,32 @@
   "support": "source"
  },
  {
-  "id": "ph-u10-q015",
+  "id": "ph-u10-q014",
   "event_id": "phlebotomy",
   "unit_id": "u10",
   "level": 3,
   "stem": "Fist pumping may raise:",
+  "choices": [
+   "Send them home with a bandage",
+   "Remove the gauze to look",
+   "Keep pressure and not let them leave",
+   "Apply tape only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text names fist pumping.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "vigorously pumps"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Alcohol that enters the needle during the draw will:",
   "choices": [
    "Body temperature",
    "Heart rate only",
@@ -3435,10 +3519,31 @@
    "Potassium and cause hemoconcentration"
   ],
   "correct_index": 3,
-  "explanation": "The text names fist pumping.",
+  "explanation": "Alcohol mixed with blood causes hemolysis.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
-   "heading": "vigorously pumps"
+   "heading": "alcohol enters the needle"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q016",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Probing may result in a:",
+  "choices": [
+   "Hemolyzed specimen",
+   "Perfect sample",
+   "Faster draw",
+   "Clotted tube"
+  ],
+  "correct_index": 0,
+  "explanation": "Probing damages tissue and cells.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "probing may result in a hemolyzed specimen"
   },
   "objective_id": "o-blood",
   "support": "source"
@@ -3450,12 +3555,12 @@
   "level": 1,
   "stem": "Dermal puncture is preferred for:",
   "choices": [
-   "Infants",
    "Everyone",
+   "Infants",
    "Elderly only",
    "Athletes"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Small veins collapse.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3472,11 +3577,11 @@
   "stem": "The preferred site in infants under 1 year is the:",
   "choices": [
    "Finger",
-   "Heel",
    "Great toe only",
+   "Heel",
    "Earlobe"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The heel is recommended until walking.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3494,10 +3599,10 @@
   "choices": [
    "Pinkie",
    "Thumb",
-   "Ring finger",
-   "Index finger"
+   "Index finger",
+   "Ring finger"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Third and fourth fingers are preferred.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3513,12 +3618,12 @@
   "level": 2,
   "stem": "Puncturing the heel bone can cause:",
   "choices": [
+   "Osteomyelitis",
    "Anemia",
    "Fever only",
-   "Hemolysis",
-   "Osteomyelitis"
+   "Hemolysis"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Bone infection risk.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3534,12 +3639,12 @@
   "level": 2,
   "stem": "The puncture is made:",
   "choices": [
-   "Across the fingerprint lines",
    "Along the lines",
+   "Across the fingerprint lines",
    "At an angle",
    "In the thumb crease"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "This lets blood drop well.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3556,11 +3661,11 @@
   "stem": "The first drop is wiped away because:",
   "choices": [
    "It stains",
-   "It contains tissue fluid",
    "It is too red",
+   "It contains tissue fluid",
    "It is sterile"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Tissue fluid contaminates the sample.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3578,10 +3683,10 @@
   "choices": [
    "Protein",
    "Bilirubin",
-   "Glucose",
-   "Calcium"
+   "Calcium",
+   "Glucose"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "It is higher in glucose.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3597,12 +3702,12 @@
   "level": 2,
   "stem": "Which test cannot be done by dermal puncture?",
   "choices": [
+   "Blood culture",
    "Hematocrit",
    "CBC",
-   "Glucose",
-   "Blood culture"
+   "Glucose"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Cultures need a large sample.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3618,12 +3723,12 @@
   "level": 2,
   "stem": "Iatrogenic anemia is caused by:",
   "choices": [
-   "Too much blood drawn",
    "Genes",
+   "Too much blood drawn",
    "Infection",
    "Poor diet"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Frequent draws.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3640,11 +3745,11 @@
   "stem": "Losing more than 10% of blood volume risks:",
   "choices": [
    "Hemolysis",
-   "Exsanguination",
    "Fever",
+   "Exsanguination",
    "Clotting"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "It can be life-threatening.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3662,10 +3767,10 @@
   "choices": [
    "0.5 mm",
    "5 mm",
-   "2.2 mm",
-   "10 mm"
+   "10 mm",
+   "2.2 mm"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Devices are set near 2.2 mm.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3681,12 +3786,12 @@
   "level": 2,
   "stem": "Why avoid the pinkie?",
   "choices": [
+   "Bone is close to the surface",
    "It is too thick to puncture",
    "It is usually calloused",
-   "It is too small to puncture",
-   "Bone is close to the surface"
+   "It is too small to puncture"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Risk of bone puncture.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3702,12 +3807,12 @@
   "level": 3,
   "stem": "Which patients may need capillary puncture instead?",
   "choices": [
-   "Obese or thin-skinned adults",
    "Every adult patient",
+   "Obese or thin-skinned adults",
    "Only infants",
    "Only nurses"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Difficult veins.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3724,11 +3829,11 @@
   "stem": "Never puncture through:",
   "choices": [
    "A fresh puncture site",
-   "A previous puncture site",
    "A site cleaned with alcohol",
+   "A previous puncture site",
    "Dry gauze"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Scar tissue risks infection.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3746,10 +3851,10 @@
   "choices": [
    "It makes the blood flow faster",
    "It stops the bleeding",
-   "Wet alcohol can hemolyze the specimen",
-   "It sterilizes the lancet"
+   "It sterilizes the lancet",
+   "Wet alcohol can hemolyze the specimen"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Dry skin gives a good drop.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
@@ -3765,12 +3870,12 @@
   "level": 1,
   "stem": "Bacteria in the blood is called:",
   "choices": [
+   "Bacteremia",
    "Sepsis only",
    "Anemia",
-   "Leukemia",
-   "Bacteremia"
+   "Leukemia"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Normally blood is sterile.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3786,12 +3891,12 @@
   "level": 1,
   "stem": "Blood culture bottles include:",
   "choices": [
-   "Aerobic and anaerobic",
    "Red and gray",
+   "Aerobic and anaerobic",
    "Citrate and EDTA",
    "Serum only"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Two bottles detect different organisms.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3808,11 +3913,11 @@
   "stem": "The most important blood culture step is:",
   "choices": [
    "Choosing a tube",
-   "Cleaning the site",
    "Labeling",
+   "Cleaning the site",
    "Mixing"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Skin flora must be removed.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3830,10 +3935,10 @@
   "choices": [
    "1 hour",
    "5 seconds",
-   "30 seconds",
-   "10 minutes"
+   "10 minutes",
+   "30 seconds"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "30 seconds is the minimum.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3849,12 +3954,12 @@
   "level": 2,
   "stem": "Too little blood in a culture bottle can cause:",
   "choices": [
+   "A false-negative",
    "Hemolysis",
    "A clot",
-   "A false-positive",
-   "A false-negative"
+   "A false-positive"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Bacteria may not be detected.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3870,12 +3975,12 @@
   "level": 2,
   "stem": "Hemoglobin A1c is ordered for:",
   "choices": [
-   "Diabetes",
    "Clotting",
+   "Diabetes",
    "Infection",
    "Anemia"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It measures glycosylated hemoglobin.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3892,11 +3997,11 @@
   "stem": "Patients for a glucose tolerance test must be:",
   "choices": [
    "Full",
-   "Fasting",
    "Sleeping",
+   "Fasting",
    "Dehydrated"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Fast 8 to 12 hours.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3914,10 +4019,10 @@
   "choices": [
    "1 month",
    "1 week",
-   "24 hours of age",
-   "1 hour"
+   "1 hour",
+   "24 hours of age"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "At least 24 hours.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3933,12 +4038,12 @@
   "level": 2,
   "stem": "Newborn screening uses a:",
   "choices": [
+   "Guthrie card",
    "Slide",
    "Serum tube",
-   "Plastic tube",
-   "Guthrie card"
+   "Plastic tube"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Blood is placed on filter paper.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3954,12 +4059,12 @@
   "level": 2,
   "stem": "A thick smear is used to screen for:",
   "choices": [
-   "Malaria",
    "Diabetes",
+   "Malaria",
    "Anemia",
    "Cancer"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Thick smears detect parasites.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3976,11 +4081,11 @@
   "stem": "Blood bank specimens carry a:",
   "choices": [
    "Doctor name",
-   "Transfusion number",
    "Room number",
+   "Transfusion number",
    "Date only"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The number links patient, tube and units.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -3998,10 +4103,10 @@
   "choices": [
    "2 minutes",
    "1 minute",
-   "5 minutes",
-   "30 seconds"
+   "30 seconds",
+   "5 minutes"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Arterial flow is forceful.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -4017,12 +4122,12 @@
   "level": 3,
   "stem": "When drawing from a PICC or lock, what is discarded?",
   "choices": [
+   "The first 5 mL",
    "1 mL",
    "The last tube",
-   "Nothing",
-   "The first 5 mL"
+   "Nothing"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "It removes saline or heparin.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -4038,12 +4143,12 @@
   "level": 3,
   "stem": "Autologous donation means:",
   "choices": [
-   "Donating for yourself",
    "Plasma donation",
+   "Donating for yourself",
    "Donating to a friend",
    "Paid donation"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It is the patient's own blood.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -4060,11 +4165,11 @@
   "stem": "Arterial puncture may be performed only by:",
   "choices": [
    "Any phlebotomist",
-   "Professionally trained personnel",
    "Students in training",
+   "Professionally trained personnel",
    "Nurses aides"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Training is required.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -4082,10 +4187,10 @@
   "choices": [
    "6 months of age",
    "1 year of age",
-   "10 to 15 days of age",
-   "2 days of age"
+   "2 days of age",
+   "10 to 15 days of age"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text gives 10 to 15 days.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
@@ -4101,12 +4206,12 @@
   "level": 1,
   "stem": "Specimens should reach the lab within about:",
   "choices": [
+   "45 minutes",
    "Never",
    "1 day",
-   "4 hours",
-   "45 minutes"
+   "4 hours"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text gives 45 minutes.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4122,12 +4227,12 @@
   "level": 1,
   "stem": "Centrifuging separates:",
   "choices": [
-   "Cells from liquid",
    "Gas from liquid",
+   "Cells from liquid",
    "Proteins from fats",
    "Serum from tube"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Cells go to the bottom.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4144,11 +4249,11 @@
   "stem": "Typical centrifuge settings are:",
   "choices": [
    "10 rpm for 1 hour",
-   "1000 to 3000 rpm for 15 minutes",
    "500 rpm for 1 minute",
+   "1000 to 3000 rpm for 15 minutes",
    "10000 rpm for 1 second"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text lists this range.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4166,10 +4271,10 @@
   "choices": [
    "Loaded with empty tubes only",
    "Open",
-   "Balanced with caps on",
-   "Unbalanced"
+   "Unbalanced",
+   "Balanced with caps on"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Unbalanced loads vibrate and break tubes.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4185,12 +4290,12 @@
   "level": 2,
   "stem": "Serum comes from tubes with:",
   "choices": [
+   "No anticoagulant",
    "Citrate",
    "Heparin",
-   "EDTA",
-   "No anticoagulant"
+   "EDTA"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Serum is from clotted blood.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4206,12 +4311,12 @@
   "level": 2,
   "stem": "An aliquot is:",
   "choices": [
-   "A portion transferred to a labeled tube",
    "A tube cap or stopper",
+   "A portion transferred to a labeled tube",
    "A whole specimen tube",
    "A tube additive"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It is a sub-sample.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4228,11 +4333,11 @@
   "stem": "Hemolysis is:",
   "choices": [
    "Underfilling",
-   "Red cell breakdown",
    "Fat in blood",
+   "Red cell breakdown",
    "Clotting"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "It falsely raises potassium.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4250,10 +4355,10 @@
   "choices": [
    "Quality not standard",
    "Quiet negative sample",
-   "Quantity not sufficient",
-   "Quick next sample"
+   "Quick next sample",
+   "Quantity not sufficient"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Too little blood.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4269,12 +4374,12 @@
   "level": 2,
   "stem": "Cloudy serum from fat is:",
   "choices": [
+   "Lipemia",
    "Icterus",
    "Clotting",
-   "Hemolysis",
-   "Lipemia"
+   "Hemolysis"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Lipemia is excess fat.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4290,12 +4395,12 @@
   "level": 2,
   "stem": "A blood alcohol site is cleaned with:",
   "choices": [
-   "A nonalcohol disinfectant",
    "Nothing",
+   "A nonalcohol disinfectant",
    "70% alcohol",
    "Isopropyl wipe"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Alcohol would invalidate the result.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4312,11 +4417,11 @@
   "stem": "Cold agglutinin tubes must be kept:",
   "choices": [
    "On ice",
-   "Warm (not frozen)",
    "Cold",
+   "Warm (not frozen)",
    "Frozen"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "They need prewarming.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4334,10 +4439,10 @@
   "choices": [
    "A single plastic bag",
    "Packaging with no labels",
-   "Primary, secondary and outer containers",
-   "A paper envelope"
+   "A paper envelope",
+   "Primary, secondary and outer containers"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Biohazard rules require layers.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4353,12 +4458,12 @@
   "level": 3,
   "stem": "Which is a reason to reject a specimen?",
   "choices": [
+   "Underfilled citrate tube",
    "Proper order",
    "Correct label",
-   "Correct fill",
-   "Underfilled citrate tube"
+   "Correct fill"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Wrong additive ratio is rejected.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4374,12 +4479,12 @@
   "level": 3,
   "stem": "Before aliquoting you should:",
   "choices": [
-   "Compare the transfer tube label with the original",
    "Open all of the tubes first",
+   "Compare the transfer tube label with the original",
    "Skip labeling to save time",
    "Freeze the specimens"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "Matching prevents errors.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4396,11 +4501,11 @@
   "stem": "Pre-examination variables are controlled by:",
   "choices": [
    "The doctor only",
-   "Collectors and transporters",
    "The patient only",
+   "Collectors and transporters",
    "The lab only"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Only those handling the specimen control them.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
@@ -4418,10 +4523,10 @@
   "choices": [
    "Nostril",
    "Mouth floor",
-   "Back of the throat",
-   "Ear"
+   "Ear",
+   "Back of the throat"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Throat swabs sample the throat.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
@@ -4437,12 +4542,12 @@
   "level": 2,
   "stem": "Which swab type is unacceptable for nasopharyngeal molecular tests?",
   "choices": [
+   "Cotton",
    "Rayon",
    "Dacron",
-   "Flocked synthetic",
-   "Cotton"
+   "Flocked synthetic"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "Cotton may contaminate.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
@@ -4458,12 +4563,12 @@
   "level": 1,
   "stem": "A clean-catch midstream urine is used for:",
   "choices": [
-   "Culture",
    "Glucose only",
+   "Culture",
    "Cholesterol",
    "Blood count"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It avoids contamination.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
@@ -4480,11 +4585,11 @@
   "stem": "A 24-hour urine measures:",
   "choices": [
    "Color",
-   "Total amounts excreted",
    "Cell counts only",
+   "Total amounts excreted",
    "A single spot"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The full day volume matters.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
@@ -4502,10 +4607,10 @@
   "choices": [
    "Frozen",
    "Discarded",
-   "Refrigerated",
-   "Left out"
+   "Left out",
+   "Refrigerated"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Refrigeration preserves it.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
@@ -4521,12 +4626,12 @@
   "level": 2,
   "stem": "Semen collection requires abstinence of:",
   "choices": [
+   "48 to 72 hours",
    "1 week",
    "6 hours",
-   "1 hour",
-   "48 to 72 hours"
+   "1 hour"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text gives 48-72 hours.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
@@ -4542,12 +4647,12 @@
   "level": 2,
   "stem": "A waived test requires a:",
   "choices": [
-   "Certificate of Waiver",
    "FDA license",
+   "Certificate of Waiver",
    "Physician license",
    "PhD"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "CMS issues it.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
@@ -4564,11 +4669,11 @@
   "stem": "On a rapid test, both bands appearing means:",
   "choices": [
    "Negative",
-   "Positive",
    "Unknown",
+   "Positive",
    "Invalid"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "Test and control bands show positive.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
@@ -4586,10 +4691,10 @@
   "choices": [
    "Positive",
    "Invalid",
-   "Negative",
-   "Repeat"
+   "Repeat",
+   "Negative"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Control proves the test worked.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
@@ -4605,12 +4710,12 @@
   "level": 2,
   "stem": "No bands means:",
   "choices": [
+   "Invalid test",
    "Negative",
    "Weak positive",
-   "Positive",
-   "Invalid test"
+   "Positive"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "A missing control band invalidates it.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
@@ -4626,12 +4731,12 @@
   "level": 2,
   "stem": "POCT stands for:",
   "choices": [
-   "Point-of-care testing",
    "Public office clinical test",
+   "Point-of-care testing",
    "Primary output chemistry test",
    "Patient order control test"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It shortens turnaround.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
@@ -4648,11 +4753,11 @@
   "stem": "The ESR measures:",
   "choices": [
    "Clotting time",
-   "How fast red cells settle",
    "Glucose",
+   "How fast red cells settle",
    "White cell count"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "It is an inflammation screen.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
@@ -4670,10 +4775,10 @@
   "choices": [
    "Replace the need for calibration",
    "Count the number of patients",
-   "Verify accuracy before patient tests",
-   "Label the specimen tubes"
+   "Label the specimen tubes",
+   "Verify accuracy before patient tests"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "Out-of-range controls stop testing.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
@@ -4689,12 +4794,12 @@
   "level": 3,
   "stem": "Calibration is:",
   "choices": [
+   "Ensuring equipment is accurate",
    "Cleaning the equipment",
    "Storing the control materials",
-   "Labeling the specimens",
-   "Ensuring equipment is accurate"
+   "Labeling the specimens"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "It validates accuracy.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
@@ -4710,12 +4815,12 @@
   "level": 3,
   "stem": "A Levey-Jennings chart shows:",
   "choices": [
-   "Control results over time",
    "Tube colors and sizes",
+   "Control results over time",
    "Patient names and dates",
    "Work schedules"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It reveals shifts and trends.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
@@ -4732,11 +4837,11 @@
   "stem": "Corrective actions are taken when:",
   "choices": [
    "Never during a shift",
-   "Controls or temperatures are out of range",
    "Only at random times",
+   "Controls or temperatures are out of range",
    "When all results are normal"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "They remove the cause.",
   "source": {
    "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
