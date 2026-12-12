@@ -1,0 +1,32 @@
+{
+ "event_id": "sports-medicine",
+ "derived": false,
+ "authority": "HOSA Sports Medicine Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-prev",
+   "title": "Injury / Illness Prevention and Wellness Promotion",
+   "weight_percent": 30
+  },
+  {
+   "id": "o-exam",
+   "title": "Examination, Evaluation, and Assessment",
+   "weight_percent": 30
+  },
+  {
+   "id": "o-emer",
+   "title": "Immediate and Emergency Care",
+   "weight_percent": 16
+  },
+  {
+   "id": "o-ther",
+   "title": "Therapeutic Intervention",
+   "weight_percent": 16
+  },
+  {
+   "id": "o-admin",
+   "title": "Healthcare Administration and Professional Responsibilities",
+   "weight_percent": 8
+  }
+ ]
+}
