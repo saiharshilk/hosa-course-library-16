@@ -1,0 +1,66 @@
+[
+ {
+  "id": "rf01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "All 102 source files are `copyrighted` in the manifest. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "rf02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "The textbook is very large (about 5 MB); content came from key-sentence digests, not full chapter reads. Cards cover a small share of the material.",
+  "affects": "all"
+ },
+ {
+  "id": "rf03",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Pharmacology (ch12), hazmat, terrorism and vehicle extrication are lightly covered; many Round Two skill steps (immobilization, EpiPen, naloxone, trauma assessment) are only partly covered.",
+  "affects": "u3,u12"
+ },
+ {
+  "id": "rf04",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The workbook and its answer key and comprehensive final exam were not used for questions.",
+  "affects": "all"
+ },
+ {
+  "id": "rf05",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Many questions test single facts; about half had distractors rewritten to remove an answer-length cue. Some stems end mid-sentence (e.g. 'Do not').",
+  "affects": "all"
+ },
+ {
+  "id": "rf06",
+  "category": "validation",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source check only confirms the cited phrase occurs somewhere in the file, not that the claim is true. About 24 phrases were shortened to match text with merged columns.",
+  "affects": "all"
+ },
+ {
+  "id": "rf07",
+  "category": "conflict",
+  "severity": "low",
+  "status": "open",
+  "issue": "The BLS manual and the EMT textbook may follow different guideline years; cards cite which source they use.",
+  "affects": "u5"
+ },
+ {
+  "id": "rf08",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
+  "affects": "all"
+ }
+]

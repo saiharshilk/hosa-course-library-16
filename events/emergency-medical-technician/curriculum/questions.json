@@ -1,0 +1,5000 @@
+[
+ {
+  "id": "em-u1-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "State EMS legislation developed through",
+  "choices": [
+   "The 1970s",
+   "The 2010s",
+   "The 1920s",
+   "The 1990s"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-emt-textbook-ems-systems.md",
+   "heading": "Through the 1970s, following the recommended guidelines, each state developed the necessary legislation"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "ET3 stands for",
+  "choices": [
+   "Emergency Transfer, Test and Treat",
+   "Emergency Triage, Treat, and Transport",
+   "Early Triage and Transfer",
+   "Emergency Team Training"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-emt-textbook-ems-systems.md",
+   "heading": "Emergency Triage, Treat, and Transport (ET3)"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "In snow or white sand protect eyes from",
+  "choices": [
+   "Dust and loose debris",
+   "Rain and standing water",
+   "Ultraviolet exposure",
+   "Wind and blowing sand"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch02-emt-textbook-workforce-safety-and-wellness.md",
+   "heading": "you must protect your eyes from ultraviolet exposure"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Park the ambulance so you can",
+  "choices": [
+   "Block traffic",
+   "Face a wall",
+   "Stay near the curb",
+   "Easily leave the scene"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch02-emt-textbook-workforce-safety-and-wellness.md",
+   "heading": "you should park your ambulance in a manner where you can easily leave the scene"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Contaminated PPE is disposed of",
+  "choices": [
+   "According to local guidelines",
+   "By washing and reusing it on the next call",
+   "In the regular trash bin of the station",
+   "By handing it to the patient's family"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch02-emt-textbook-workforce-safety-and-wellness.md",
+   "heading": "properly disposed of according to local guidelines"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Cultural humility means",
+  "choices": [
+   "Avoiding contact with people of other cultures",
+   "Recognizing and accepting differences and adapting your behavior",
+   "Assuming your own culture's practices are correct",
+   "Ignoring cultural differences and treating everyone alike"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch02-emt-textbook-workforce-safety-and-wellness.md",
+   "heading": "To achieve cultural humility"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "CISM is",
+  "choices": [
+   "Only offered to physicians in the hospital",
+   "Always effective for every provider who attends",
+   "Helpful for many providers but not all",
+   "Never used by any EMS agency"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch02-emt-textbook-workforce-safety-and-wellness.md",
+   "heading": "CISM is a helpful service for many providers"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Authorization to restrain a patient is sought from",
+  "choices": [
+   "The ambulance driver on the call",
+   "A bystander who offers to help at the scene",
+   "The patient, who gives permission to restrain",
+   "Medical control or law enforcement"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch03-emt-textbook-medical-legal-and-ethical-issues.md",
+   "heading": "you should consult medical control for authorization to restrain"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "When unsure whether to start care,",
+  "choices": [
+   "Begin CPR and contact medical control",
+   "Wait and watch the patient for several minutes",
+   "Ask the family what they would like done",
+   "Leave the scene until help arrives"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch03-emt-textbook-medical-legal-and-ethical-issues.md",
+   "heading": "it is best to begin CPR immediately and contact medical control"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Competence is typically decided by",
+  "choices": [
+   "The EMT",
+   "A court of law",
+   "The patient",
+   "The family"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch03-emt-textbook-medical-legal-and-ethical-issues.md",
+   "heading": "Competence is typically determined by a court of law"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Decision-making capacity refers to",
+  "choices": [
+   "The patient's age on the day of the call",
+   "A court ruling about the patient's legal status",
+   "Whether a patient can make a rational decision",
+   "The patient's insurance status at the time"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch03-emt-textbook-medical-legal-and-ethical-issues.md",
+   "heading": "decision-making capacity refers to whether a patient is capable"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Reporting requirements vary",
+  "choices": [
+   "Never",
+   "By vehicle",
+   "By patient",
+   "By state"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch03-emt-textbook-medical-legal-and-ethical-issues.md",
+   "heading": "Not only do the events that need to be reported vary significantly from state to state"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The EMS documentation rule says",
+  "choices": [
+   "If you did not write it down, it did not happen",
+   "Writing the report is optional if care was good",
+   "Write nothing in case the record is questioned",
+   "Only the driver writes the report afterward"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch12-emt-textbook-principles-of-pharmacology.md",
+   "heading": "If you did not write it down, it did not happen"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A medical control order is",
+  "choices": [
+   "Written down later without being repeated",
+   "Repeated back to the physician",
+   "Skipped when radio traffic is busy",
+   "Ignored if it seems unusual to the EMT"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch12-emt-textbook-principles-of-pharmacology.md",
+   "heading": "you repeat the order back to the physician"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "MIH delivers care using",
+  "choices": [
+   "Only clinics",
+   "Only labs",
+   "Prehospital resources",
+   "Only hospitals"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-emt-textbook-ems-systems.md",
+   "heading": "Mobile integrated health care (MIH) is a method of delivering health care"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Teams perform advanced skills better when they",
+  "choices": [
+   "Never meet before a call comes in",
+   "Change partners on every single call",
+   "Work alone and avoid each other's input",
+   "Train and practice together"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch09-emt-textbook-the-team-approach-to-health-care.md",
+   "heading": "For an EMS team to effectively perform an advanced skill"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "After exposure you should",
+  "choices": [
+   "Know and follow the required procedures",
+   "Go home without reporting the exposure",
+   "Ignore it if the patient seems well",
+   "Wait and see if any symptoms develop"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch02-emt-textbook-workforce-safety-and-wellness.md",
+   "heading": "You should be aware of the procedures you are required to follow if you are involved in an exposure"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u1-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "To manage stress, make time to",
+  "choices": [
+   "Work extra shifts to take your mind off calls",
+   "Relax with family and friends",
+   "Skip meals so that time is not wasted",
+   "Stay isolated from family and friends"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch02-emt-textbook-workforce-safety-and-wellness.md",
+   "heading": "It is important to make sure you have the time that you need to relax"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Anatomy is the study of",
+  "choices": [
+   "Behavior and thinking of patients",
+   "Chemical reactions inside cells of the body",
+   "Structure of the body and its systems",
+   "Disease processes that affect the organs"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch06-emt-textbook-the-human-body.md",
+   "heading": "Anatomy is a field of study that focuses on the physical structure of the body"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The orbit is",
+  "choices": [
+   "A single large bone of the face",
+   "A muscle that moves the eyeball",
+   "A gland that makes tears",
+   "A cavity formed by facial bones"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch06-emt-textbook-the-human-body.md",
+   "heading": "The orbit, or eye socket, is not a bone itself"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Voluntary muscle is",
+  "choices": [
+   "Skeletal muscle",
+   "Cardiac muscle",
+   "Smooth muscle",
+   "Visceral muscle"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch06-emt-textbook-the-human-body.md",
+   "heading": "It is also known as voluntary muscle"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The heart's septum",
+  "choices": [
+   "Makes the valves of the heart open",
+   "Divides it into right and left sides",
+   "Pumps blood to the lungs and the body",
+   "Covers the outside surface of the heart"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch06-emt-textbook-the-human-body.md",
+   "heading": "A wall called the septum divides the heart down the middle"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A pulse of 140 and respirations of 60 are normal for",
+  "choices": [
+   "An adolescent",
+   "An adult",
+   "An infant",
+   "An older adult"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch07-emt-textbook-life-span-development.md",
+   "heading": "Finding a pulse rate of 140 beats/min and a respiratory rate of 60 breaths/min is usually normal for an infant"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Questions from patients should be answered",
+  "choices": [
+   "With a guess",
+   "Never",
+   "With jokes",
+   "Truthfully"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch04-emt-textbook-communications-and-documentation.md",
+   "heading": "you should answer truthfully"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Radio equipment must be accepted by the",
+  "choices": [
+   "FCC",
+   "EPA",
+   "FDA",
+   "CDC"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch04-emt-textbook-communications-and-documentation.md",
+   "heading": "submitted to the FCC by its manufacturer for type acceptance"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Medical command calls are",
+  "choices": [
+   "Deleted",
+   "Recorded",
+   "Not allowed",
+   "Private"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch04-emt-textbook-communications-and-documentation.md",
+   "heading": "create medicolegal requirements that such conversations should be recorded"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Confusion in older patients should",
+  "choices": [
+   "Always be age-related",
+   "Be treated at home",
+   "Not be assumed to be age-related",
+   "Be ignored"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch04-emt-textbook-communications-and-documentation.md",
+   "heading": "you should not assume that the cause is age-related"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "When lifting, keep legs",
+  "choices": [
+   "Together",
+   "Crossed",
+   "Straight and locked",
+   "Shoulder width apart"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch08-emt-textbook-lifting-and-moving-patients.md",
+   "heading": "Keep your legs shoulder width apart"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A bariatric stretcher is for",
+  "choices": [
+   "Heavy patients",
+   "Children",
+   "Burn patients",
+   "Infants"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch08-emt-textbook-lifting-and-moving-patients.md",
+   "heading": "called a bariatric stretcher"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Reaching should keep elbows",
+  "choices": [
+   "Far out to the sides for balance",
+   "Just beyond the torso",
+   "Locked straight in front of the body",
+   "Behind the back for support"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch08-emt-textbook-lifting-and-moving-patients.md",
+   "heading": "To keep your reach within the recommended distance"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "When moving a patient in a shirt with buttons, undo",
+  "choices": [
+   "The sleeves",
+   "All buttons",
+   "The top two buttons",
+   "None"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch08-emt-textbook-lifting-and-moving-patients.md",
+   "heading": "the top two should be undone"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "A PCR compared with a verbal report has",
+  "choices": [
+   "No times",
+   "Fewer details",
+   "No history",
+   "More sets of vital signs"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch06-emt-textbook-the-human-body.md",
+   "heading": "a verbal report will likely only indicate one set of vital signs"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "A 55-year-old with hypertension and chest pain raises suspicion of",
+  "choices": [
+   "A cardiac problem",
+   "Anxiety only",
+   "A cold",
+   "A rash"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch07-emt-textbook-life-span-development.md",
+   "heading": "you should be suspicious of a cardiac problem if a 55-year-old patient"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The vagina is",
+  "choices": [
+   "A bone of the pelvis",
+   "A muscular birth canal",
+   "A gland that produces hormones",
+   "A vessel carrying blood to the uterus"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch06-emt-textbook-the-human-body.md",
+   "heading": "The vagina (birth canal) is a muscular, distensible tube"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Hard palate is",
+  "choices": [
+   "A tooth",
+   "Soft, in back",
+   "Bony, in front",
+   "A gland"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch06-emt-textbook-the-human-body.md",
+   "heading": "The hard palate is a bony plate lying anteriorly"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u2-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "A communication structure helps",
+  "choices": [
+   "Hide facts that the patient need not know",
+   "Save paper when writing the report",
+   "Skip steps when the call is busy",
+   "Avoid omitting information"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch04-emt-textbook-communications-and-documentation.md",
+   "heading": "Using one of these methods can ensure that important information is not omitted"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Scene size-up is",
+  "choices": [
+   "The first step and continues throughout",
+   "Done last, after the patient is treated",
+   "Done at the hospital after arrival",
+   "Optional on routine medical calls"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "Scene size-up is listed at the top of the assessment algorithm"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "AVPU stands for",
+  "choices": [
+   "Alert, Voice, Pressure, Urgent",
+   "Awake, Verbal, Painful, Unresponsive",
+   "Alert, Vital, Pulse, Unit",
+   "Airway, Vein, Pulse, Urine"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "The AVPU scale tests a patient"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "A SAMPLE history gathers",
+  "choices": [
+   "The patient's weight and height only",
+   "Billing data for the EMS agency",
+   "Important patient history",
+   "Insurance information for the hospital"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "By obtaining a SAMPLE history"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "OPQRST is most useful for",
+  "choices": [
+   "Burns",
+   "Fractures",
+   "Bleeding",
+   "Pain questions"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "OPQRST can be used most easily for questions about pain"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Capillary refill is delayed if color does not return within",
+  "choices": [
+   "2 seconds",
+   "10 seconds",
+   "1 minute",
+   "5 minutes"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "If normal color does not return within 2 seconds after you release the nail"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A pulse oximeter measures",
+  "choices": [
+   "Blood pressure at the arm",
+   "Oxygen saturation of hemoglobin",
+   "Temperature at the skin",
+   "Heart rhythm on a tracing"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "The pulse oximeter is a photoelectric device that monitors the oxygen saturation of hemoglobin"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Pale, cool skin indicates",
+  "choices": [
+   "An allergic reaction to a drug",
+   "A normal state of the skin",
+   "Poor blood flow to the skin",
+   "A fever from infection in the body"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "Inadequate blood flow to the skin will result in abnormal findings such as pale, cool skin"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A BP cuff that is too large reads",
+  "choices": [
+   "Falsely high",
+   "Exactly right",
+   "Not at all",
+   "Falsely low"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "a cuff that is too large may result in falsely low readings"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Before chest palpation",
+  "choices": [
+   "Look for obvious injury",
+   "Sit the patient",
+   "Give oxygen",
+   "Tell the family"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "Look at the chest for obvious signs of injury before you begin palpation"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A chief complaint may have a",
+  "choices": [
+   "No cause",
+   "Medical or traumatic cause",
+   "Medical cause only",
+   "Traumatic cause only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "a patient’s chief complaint may have a medical cause"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "In HOSA skill sheets, the first step is to",
+  "choices": [
+   "Apply oxygen to the patient",
+   "Call the hospital to give a report",
+   "Check and verbalize the scene is safe",
+   "Take a full set of vital signs"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "Checked and verbalized the scene is safe"
+  },
+  "objective_id": "o-assess",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u3-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Pulse and breathing are checked for",
+  "choices": [
+   "1 second",
+   "1 minute",
+   "30 seconds",
+   "5 to 10 seconds"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "no more than 10 seconds and not"
+  },
+  "objective_id": "o-assess",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u3-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Reassessment includes",
+  "choices": [
+   "Repeating the exam to find changes",
+   "Ending care once the patient is stable",
+   "Skipping repeat vital signs to save time",
+   "Calling the police to the scene"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch15-emt-textbook-medical-overview.md",
+   "heading": "Reassessment also includes repeating your physical examination"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "The PAT gives",
+  "choices": [
+   "An x-ray of the chest for injuries",
+   "A general impression without touching",
+   "An ECG tracing of the heart rhythm",
+   "Laboratory results from a blood sample"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "pediatric assessment triangle (PAT)"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Gather SAMPLE with attention to",
+  "choices": [
+   "The doctor who will receive the patient",
+   "The make of the ambulance being used",
+   "Medications and events leading up",
+   "The weather and the road conditions"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch15-emt-textbook-medical-overview.md",
+   "heading": "paying particular attention to medications the patient is currently taking"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Information from the first phase should be",
+  "choices": [
+   "Kept private",
+   "Erased",
+   "Forgotten",
+   "Documented"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "is important to document all information gathered during this phase"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "A paramedic unit is advised",
+  "choices": [
+   "While preparing for immediate transport",
+   "Never, since ALS is not involved",
+   "After arrival at the receiving hospital",
+   "The next day by telephone"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "You should advise the paramedic ambulance of the situation"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Critical patients need",
+  "choices": [
+   "Waiting at the scene for observation",
+   "Immediate transport and ALS notice",
+   "A delay while the family is called",
+   "Rest and fluids before any care"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "You should advise the paramedic ambulance of the situation"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q019",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "An EMT keeps an open mind about",
+  "choices": [
+   "Neither, since the cause does not matter",
+   "Only trauma causes for the complaint",
+   "Trauma vs medical causes",
+   "Only medical causes for the complaint"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "You may be tempted to categorize your pathe"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u3-q020",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Normal capillary color returns",
+  "choices": [
+   "Slowly",
+   "After a minute",
+   "Never",
+   "Quickly, within 2 seconds"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch10-emt-textbook-patient-assessment.md",
+   "heading": "If normal color does not return within 2 seconds after you release the nail"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Early hypoxia signs include",
+  "choices": [
+   "Restlessness, anxiety and tachycardia",
+   "Slow pulse and sleepiness in the patient",
+   "Normal color and relaxed breathing",
+   "Warm dry skin and a calm manner"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "Early signs of hypoxia include restlessness, irritability, apprehension"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Hypercarbia is",
+  "choices": [
+   "Too much oxygen",
+   "Too much carbon dioxide",
+   "Too little oxygen",
+   "Low blood sugar"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "a condition called hypercarbia"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Normal SpO2 on room air is",
+  "choices": [
+   "80 percent",
+   "60 percent",
+   "94 percent or greater",
+   "70 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "the Spo, should be 94% or greater while breathing room air"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The unresponsive patient is placed",
+  "choices": [
+   "Sitting",
+   "On the side only",
+   "Prone",
+   "Supine"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "the unresponsive patient should be in the supine position"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The EC-clamp method",
+  "choices": [
+   "Maintains a good mask seal",
+   "Opens the veins before drawing blood",
+   "Checks the pulse of the patient",
+   "Suctions the airway of the patient"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "This is known as the EC-clamp method"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A suction catheter is measured from",
+  "choices": [
+   "The ear to the shoulder",
+   "The mouth corner to the earlobe",
+   "The chin to the chest",
+   "The nose to the ear"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "Measured the catheter from the corner of mouth to the earlobe"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u4-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Suction is applied",
+  "choices": [
+   "Continuously for as long as needed",
+   "Never, since suction is not used on adults",
+   "As the catheter is withdrawn in a circular motion",
+   "While inserting it, for several minutes"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "Applied suction in a circular motion as withdrew the catheter"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u4-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "BVM oxygen flow is",
+  "choices": [
+   "0.5 L/min",
+   "5 L/min",
+   "2 L/min",
+   "15 L/min"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "Attached the BVM assembly"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u4-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Ventilation begins within",
+  "choices": [
+   "30 seconds",
+   "2 minutes",
+   "5 minutes",
+   "10 minutes"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "Initiated ventilation within 30 seconds after taking body substance isolation"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u4-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "An OPA is sized from",
+  "choices": [
+   "The eye to the ear of the patient",
+   "The mouth corner to the earlobe",
+   "The nose to the chin of the patient",
+   "The chin to the neck of the patient"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "corner of patient’s mouth to the tip of"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u4-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A non-rebreather mask needs at least",
+  "choices": [
+   "2 L/min",
+   "5 L/min",
+   "10 L/min",
+   "1 L/min"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "oxygen flow rate of at least 10L per"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u4-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Remove a regulator only if",
+  "choices": [
+   "Gas smells",
+   "The patient asks",
+   "It is hot",
+   "The gauge shows no pressure"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "As long as there is a pressure reading on the regulator gauge"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The oxygen valve is first",
+  "choices": [
+   "Cracked slowly then closed",
+   "Fully opened at once",
+   "Hammered",
+   "Left shut"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "valve on the oxygen tank"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u4-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "A humidifier must be",
+  "choices": [
+   "Upside down",
+   "Upright",
+   "Frozen",
+   "Warm"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "the humidifier must be kept in an upright position"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Mouth opening for suction uses",
+  "choices": [
+   "The head tilt-chin lift technique",
+   "The jaw thrust without head movement",
+   "The cross-finger technique",
+   "A blind finger sweep of the mouth"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "Opened mouth using the cross-finger technique"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u4-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Rising resistance during BVM suggests",
+  "choices": [
+   "Success",
+   "A full lung",
+   "Normal",
+   "A problem to monitor"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "should monitor for increasing resistance when the bag is squeezed"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Inadequate breathing requires",
+  "choices": [
+   "Immediate ventilation support",
+   "A sitting position with no other care",
+   "A drink of water and rest",
+   "Observation and a repeat check later"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "If a patient is not breathing or is breathing inadequately, you must immediately intervene"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Humidifiers are practical only on",
+  "choices": [
+   "Pocket masks",
+   "The fixed ambulance unit",
+   "Portable tanks",
+   "Nasal cannulas"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch11-emt-textbook-airway-management.md",
+   "heading": "the humidifier must be kept in an upright position"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u4-q019",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The regulator is aligned to",
+  "choices": [
+   "The valve wheel on the cylinder",
+   "Any hole on the tank body",
+   "Pin-index holes with a washer",
+   "A cap placed over the outlet"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "Attached the regulator/flowmeter to the valve stem"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u5-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Adult compression depth is at least",
+  "choices": [
+   "10 cm",
+   "1 cm",
+   "2 cm",
+   "5 cm (2 inches)"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch47-part-3-bls-for-adults.md",
+   "heading": "Compress the chest at least 5 cm (2 inches)"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Compression rate is",
+  "choices": [
+   "100 to 120 per minute",
+   "20 to 40",
+   "140 to 160",
+   "60 to 80"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch47-part-3-bls-for-adults.md",
+   "heading": "Compress at a rate of 100 to 120/min"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "After each compression allow",
+  "choices": [
+   "No recoil",
+   "Complete recoil",
+   "Pauses",
+   "Leaning"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch47-part-3-bls-for-adults.md",
+   "heading": "Allow the chest to recoil (reexpand) completely after each compression"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "The pulse check takes",
+  "choices": [
+   "1 second",
+   "1 minute",
+   "5 to 10 seconds",
+   "30 seconds"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch47-part-3-bls-for-adults.md",
+   "heading": "This should take at least 5 seconds but no more than 10 seconds"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Adult compression-to-breath ratio is",
+  "choices": [
+   "15:2",
+   "5:1",
+   "2:30",
+   "30:2"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch47-part-3-bls-for-adults.md",
+   "heading": "a ratio of 30 compressions to 2 breaths"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "AED rhythm checks occur about every",
+  "choices": [
+   "2 minutes",
+   "2 seconds",
+   "1 hour",
+   "20 minutes"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch47-part-3-bls-for-adults.md",
+   "heading": "about every 2 minutes"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Infant compressions are",
+  "choices": [
+   "Half the depth of the chest",
+   "One third the chest depth, about 4 cm",
+   "The full depth of the chest",
+   "About 1 cm into the chest"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch50-part-6-bls-for-infants-and-children.md",
+   "heading": "compress at least one third the AP diameter of the infant's chest"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Two-rescuer child ratio is",
+  "choices": [
+   "30:2",
+   "5:1",
+   "15:2",
+   "1:1"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch50-part-6-bls-for-infants-and-children.md",
+   "heading": "compression-to-ventilation ratio of 15:2"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "When the AED analyzes,",
+  "choices": [
+   "Keep compressing",
+   "Move the patient",
+   "Give breaths",
+   "Clear the victim"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch48-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "When the AED prompts you, clear the victim during analysis"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "First link in the chain of survival is",
+  "choices": [
+   "Public education and awareness",
+   "Transport to the receiving hospital",
+   "Rapid defibrillation of the patient",
+   "Early advanced life support care"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "The first step in the chain of survival requires public education and awareness"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Cardiac arrest in children is usually from",
+  "choices": [
+   "Heart disease",
+   "Respiratory failure",
+   "Stroke",
+   "Trauma"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "cardiac arrest in children is usually the result of respiratory failure"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Do not",
+  "choices": [
+   "Switch rescuers every two minutes",
+   "Allow the chest to recoil completely",
+   "Lean on the chest between compressions",
+   "Check the pulse for up to ten seconds"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "do not lean on the patient’s chest between compressions"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A child with pulse over 60 and breathing is",
+  "choices": [
+   "Given compressions at once",
+   "Restrained for transport",
+   "Left alone without further checks",
+   "Positioned for frequent reassessment"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "a pulse of greater than 60 beats/min"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "AED pads stay beyond 1 inch from",
+  "choices": [
+   "A pacemaker or implanted device",
+   "The knee of the patient",
+   "The chin of the patient",
+   "The nipple line of the patient"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "The pads are placed to the right of the upper sternum"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Opioid overdose leads to",
+  "choices": [
+   "Seizures and a high fever",
+   "Respiratory then cardiac arrest",
+   "Vomiting and stomach pain only",
+   "A fast heartbeat with sweating"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "depresses the central nervous system and causes respiratory arrest"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A stoma patient is ventilated",
+  "choices": [
+   "With a straw",
+   "Through the mouth only",
+   "Through the stoma with a bag-mask",
+   "Not at all"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "stoma should be ventilated with a bag-mask device placed directly over the stoma"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Rescuer switching occurs",
+  "choices": [
+   "Randomly during the call",
+   "Only after the AED shocks",
+   "Never during the call",
+   "After a 30 cycle completes"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "Rescuer one (the first compressor) should finish the cycle of 30 compressions"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The HOSA cardiac skill asks bystanders",
+  "choices": [
+   "What happened",
+   "Their age",
+   "Their address",
+   "Their pay"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch01-01-emergency-medical-technician-hosa-competitive-event-guidelines-2026.md",
+   "heading": "Questioned bystanders if present"
+  },
+  "objective_id": "o-bls",
+  "support": "guidelines"
+ },
+ {
+  "id": "em-u5-q019",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Teaching compression-only CPR is",
+  "choices": [
+   "Optional only for physicians",
+   "A professional responsibility",
+   "Forbidden by most EMS agencies",
+   "Unnecessary for trained EMTs"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "you should consider it your professional responsibility"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q020",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "CPR begins with",
+  "choices": [
+   "Breaths",
+   "Calling family",
+   "Chest compressions",
+   "Transport"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch14-emt-textbook-bls-resuscitation.md",
+   "heading": "begin CPR, starting with chest compressions"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u5-q021",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The universal compression rate is",
+  "choices": [
+   "60 per minute at all times",
+   "200 per minute at all times",
+   "80 per minute at all times",
+   "100 to 120 per minute"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch50-part-6-bls-for-infants-and-children.md",
+   "heading": "The universal rate for compressions in all cardiac arrest victims is 100 to 120/min"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "The first sign of hypovolemic shock is",
+  "choices": [
+   "A change in mental status",
+   "Pale skin",
+   "Low blood pressure",
+   "Cyanosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch26-emt-textbook-bleeding.md",
+   "heading": "The first sign of hypovolemic shock is a change in mental status"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Minimum PPE for bleeding is",
+  "choices": [
+   "A helmet and heavy boots",
+   "Gloves and eye protection",
+   "A winter coat and scarf",
+   "Ear plugs and a hat"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch26-emt-textbook-bleeding.md",
+   "heading": "This includes gloves and eye protection at a minimum"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Hematemesis is",
+  "choices": [
+   "Coughing blood",
+   "Bloody urine",
+   "Vomiting blood",
+   "Black stools"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch26-emt-textbook-bleeding.md",
+   "heading": "hematemesis (vomiting blood), melena"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Melena is",
+  "choices": [
+   "Blood in the urine",
+   "Coughing up bright red blood",
+   "Vomiting blood from the stomach",
+   "Dark tarry stools"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch26-emt-textbook-bleeding.md",
+   "heading": "hematemesis (vomiting blood), melena"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Hemoptysis is",
+  "choices": [
+   "Coughing up blood",
+   "Vomiting blood",
+   "Dark stools",
+   "Nosebleed"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch26-emt-textbook-bleeding.md",
+   "heading": "hemoptysis (coughing up blood)"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Internal bleeding is suspected after",
+  "choices": [
+   "A rash or a mild cough",
+   "Penetrating or blunt trauma",
+   "A minor sunburn",
+   "A cold or the flu"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch26-emt-textbook-bleeding.md",
+   "heading": "Always suspect internal bleeding in a patient who has sustained a penetrating injury"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Bleeding with no clot is stopped by",
+  "choices": [
+   "Plain water rinsing of the wound",
+   "Heat or ice applied over the site",
+   "Direct pressure or a tourniquet",
+   "Rest and elevation only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch26-emt-textbook-bleeding.md",
+   "heading": "unless the injured blood vessel is completely cut off from the main blood supply by direct pressure or a tourniquet"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Decompensated shock features",
+  "choices": [
+   "Slow breathing and a strong pulse",
+   "Warm skin and a calm manner",
+   "Normal blood pressure and alertness",
+   "Falling blood pressure and declining mental status"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch13-emt-textbook-shock.md",
+   "heading": "The late stage, when blood pressure is falling"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Hypoperfusion treatment is",
+  "choices": [
+   "Aggressive care with rapid transport",
+   "Observation without any treatment",
+   "Waiting and watching for changes",
+   "Rest at home with fluids"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch13-emt-textbook-shock.md",
+   "heading": "treat aggressively and provide rapid transport"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A pulmonary embolism is",
+  "choices": [
+   "A lung infection from bacteria",
+   "A clot in the pulmonary arteries",
+   "A tumor in the lung tissue",
+   "A rib fracture over the lung"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch13-emt-textbook-shock.md",
+   "heading": "A pulmonary embolism is a blood clot"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A laceration is",
+  "choices": [
+   "A smooth cut",
+   "A burn",
+   "A jagged cut",
+   "A bruise"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch27-emt-textbook-soft-tissue-injuries.md",
+   "heading": "A laceration is a jagged cut in the skin"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Superficial burns involve only the",
+  "choices": [
+   "Muscle",
+   "Bone",
+   "Dermis",
+   "Epidermis"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch27-emt-textbook-soft-tissue-injuries.md",
+   "heading": "Superficial (first-degree) burns involve only the top layer of skin, the epidermis"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A burn with an airway problem is",
+  "choices": [
+   "Critical",
+   "Moderate",
+   "Not urgent",
+   "Minor"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch27-emt-textbook-soft-tissue-injuries.md",
+   "heading": "Patients with burns who present with any type of airway problem should be considered critical"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Burn extent is estimated with",
+  "choices": [
+   "Glasgow scale",
+   "The rule of nines",
+   "SAMPLE",
+   "AVPU"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch27-emt-textbook-soft-tissue-injuries.md",
+   "heading": "using the rule of nines"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Inhaled toxic gases need",
+  "choices": [
+   "No oxygen unless SpO2 is low",
+   "Water to drink to ease the airway",
+   "High-concentration oxygen",
+   "Room air only until the hospital"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch27-emt-textbook-soft-tissue-injuries.md",
+   "heading": "should receive a high concentration of supplemental oxygen"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Partial-thickness burns of 10 percent TBSA in ages 10-50 are",
+  "choices": [
+   "Superficial",
+   "Harmless",
+   "Minor",
+   "Critical"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch27-emt-textbook-soft-tissue-injuries.md",
+   "heading": "Partial-thickness burns of 10% TBSA or greater"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "With psychogenic shock and inability to walk suspect",
+  "choices": [
+   "Another problem such as head injury",
+   "Cold from the weather outside",
+   "Simple fainting that needs no care",
+   "Hunger from not having eaten"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch13-emt-textbook-shock.md",
+   "heading": "you should suspect another problem, such as head injury"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A pressure dressing is held with",
+  "choices": [
+   "Ice",
+   "A roller bandage",
+   "Tape only",
+   "A tourniquet"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch26-emt-textbook-bleeding.md",
+   "heading": "create a pressure dressing to maintain the pressure"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q019",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "In distributive shock the problem is",
+  "choices": [
+   "A weak heart that cannot pump",
+   "Too little blood in the vessels",
+   "A larger container for the normal blood volume",
+   "Too little oxygen in the air"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch13-emt-textbook-shock.md",
+   "heading": "the container that it circulates within has increased"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u6-q020",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Bleeding control must be",
+  "choices": [
+   "Optional",
+   "Delayed",
+   "Slow",
+   "Quick and effective"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch26-emt-textbook-bleeding.md",
+   "heading": "it must be quick and effective"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Unresponsive trauma patients are assumed to have",
+  "choices": [
+   "A spinal injury",
+   "A stroke",
+   "A heart attack",
+   "A fever"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch29-emt-textbook-head-and-spine-injuries.md",
+   "heading": "Unresponsive patients with any trauma should be assumed to have a Spinal injury"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Depressed skull fractures come from",
+  "choices": [
+   "Disease",
+   "High-energy direct blows",
+   "Low energy falls",
+   "Cold"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch29-emt-textbook-head-and-spine-injuries.md",
+   "heading": "Depressed skull fractures result from high-energy direct trauma"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Epidural bleeding signs progress",
+  "choices": [
+   "Over weeks",
+   "Not at all",
+   "Rapidly",
+   "Slowly"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch29-emt-textbook-head-and-spine-injuries.md",
+   "heading": "Arterial bleeding into the epidural space will result in rapidly progressing symptoms"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Do not pack",
+  "choices": [
+   "The mouth and the throat",
+   "The foot and the hand",
+   "The knee and the elbow",
+   "The wound, ear or nose"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch29-emt-textbook-head-and-spine-injuries.md",
+   "heading": "You should make no attempt to pack the wound, ear, or nose"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A cervical collar rests on",
+  "choices": [
+   "The shoulder girdle",
+   "The chin only",
+   "The forehead",
+   "The chest"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch29-emt-textbook-head-and-spine-injuries.md",
+   "heading": "The cervical collar should rest on the shoulder girdle"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Secondary brain injury is",
+  "choices": [
+   "The first injury to the head itself",
+   "Aftereffects of the primary injury",
+   "A bruise on the scalp",
+   "A fracture of the skull bones"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch29-emt-textbook-head-and-spine-injuries.md",
+   "heading": "Secondary brain injury refers to the aftereffects"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Paradoxical motion is a",
+  "choices": [
+   "Early sign that is always present",
+   "Normal finding in a healthy chest",
+   "Late sign of flail segment",
+   "Sign of an asthma attack"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch30-emt-textbook-chest-injuries.md",
+   "heading": "Paradoxical motion is a late sign of flail segment"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A hemopneumothorax has",
+  "choices": [
+   "Only fluid from the heart",
+   "Only air in the pleural space",
+   "Only blood in the pleural space",
+   "Blood and air in the pleural space"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch30-emt-textbook-chest-injuries.md",
+   "heading": "this is called a"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Normal chest movement is",
+  "choices": [
+   "Symmetric",
+   "Asymmetric",
+   "Paradoxical",
+   "Absent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch30-emt-textbook-chest-injuries.md",
+   "heading": "The chest should rise and fall in a symmetric pattern with each breath"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Abdominal organ injury may cause",
+  "choices": [
+   "Visible bleeding only",
+   "Severe unseen hemorrhage",
+   "No bleeding",
+   "Only pain"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch31-emt-textbook-abdominal-and-genitourinary-injuries.md",
+   "heading": "Because these organs have a rich blood supply"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Referred pain occurs",
+  "choices": [
+   "Only in the chest",
+   "Only in the leg",
+   "In two separate locations",
+   "In one place"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch31-emt-textbook-abdominal-and-genitourinary-injuries.md",
+   "heading": "referred pain is characterized by pain in two separate locations"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "A dislocation is",
+  "choices": [
+   "A cut that exposes the muscle",
+   "A fracture only, with no joint injury",
+   "A burn of the skin and tissue",
+   "A joint disruption where bone ends lose contact"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch32-emt-textbook-orthopaedic-injuries.md",
+   "heading": "A dislocation is a disruption of a joint"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Splint a joint",
+  "choices": [
+   "In the most comfortable position",
+   "Always straight, whatever the pain",
+   "Always bent, whatever the pain",
+   "Without checking the patient's comfort"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch32-emt-textbook-orthopaedic-injuries.md",
+   "heading": "You must splint the joint in whatever position is most comfortable"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Open fractures can cause",
+  "choices": [
+   "Fever and chills within hours",
+   "Hypovolemic shock",
+   "Cough and a runny nose",
+   "A rash over the extremity"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch32-emt-textbook-orthopaedic-injuries.md",
+   "heading": "Open fractures and extremity amputations"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Throat crush increases suspicion of",
+  "choices": [
+   "Asthma",
+   "Stroke",
+   "Spinal injury",
+   "Heart attack"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch28-emt-textbook-face-and-neck-injuries.md",
+   "heading": "Crushing injuries to the throat should increase your index of suspicion for a spinal injury"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Contact lenses are",
+  "choices": [
+   "Always removed",
+   "Washed off",
+   "Cut",
+   "Not removed"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch28-emt-textbook-face-and-neck-injuries.md",
+   "heading": "you should not attempt to remove either type of"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Testicular trauma may cause",
+  "choices": [
+   "Rupture or bleeding",
+   "Fever and a cough",
+   "No injury of any kind",
+   "A rash on the skin"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch31-emt-textbook-abdominal-and-genitourinary-injuries.md",
+   "heading": "Direct blows to the scrotum can result in the rupture of a testicle"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Document motor and sensation",
+  "choices": [
+   "Only after the patient arrives at hospital",
+   "Before and after splinting",
+   "Never, since it is not needed",
+   "Only before the splint is applied"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch32-emt-textbook-orthopaedic-injuries.md",
+   "heading": "your written record should describe these functions before splinting"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q019",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "An eye flap is",
+  "choices": [
+   "Rubbed to clean it",
+   "Cut off and thrown away",
+   "Held in place with a dry sterile dressing",
+   "Ignored at the scene"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch28-emt-textbook-face-and-neck-injuries.md",
+   "heading": "Place the flap in a position that is as close to normal as possible"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u7-q020",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The classic TBI trio includes",
+  "choices": [
+   "Fever, cough and rash together",
+   "Hunger, thirst and fatigue together",
+   "Sleepiness, nausea and a headache",
+   "Rising BP with slow pulse and irregular breathing"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch29-emt-textbook-head-and-spine-injuries.md",
+   "heading": "classic trio of findings in patients with a TBI and increased ICP"
+  },
+  "objective_id": "o-trauma",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The lower airway includes",
+  "choices": [
+   "Trachea, bronchi, bronchioles, alveoli",
+   "The larynx alone",
+   "The sinuses and the throat",
+   "The nose and the mouth only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch16-emt-textbook-respiratory-emergencies.md",
+   "heading": "The lower airway includes the trachea, bronchi, bronchioles, and alveoli"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Normal inhalation to exhalation ratio is",
+  "choices": [
+   "3:1",
+   "1:2",
+   "1:1",
+   "2:1"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch16-emt-textbook-respiratory-emergencies.md",
+   "heading": "The inhalation-to-exhalation ratio in healthy people during normal breathing is typically 1:2"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Respiratory distress patients may adopt the",
+  "choices": [
+   "Supine position",
+   "Prone position",
+   "Tripod position",
+   "Fetal position"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch16-emt-textbook-respiratory-emergencies.md",
+   "heading": "They will often be found in the tripod position"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Forcing an epiglottitis patient supine may",
+  "choices": [
+   "Lower fever",
+   "Stop cough",
+   "Help breathing",
+   "Cause airway obstruction"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch16-emt-textbook-respiratory-emergencies.md",
+   "heading": "To force a patient with epiglottitis to lie supine"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Difficulty swallowing raises risk of",
+  "choices": [
+   "Aspiration",
+   "Rash",
+   "Stroke",
+   "Fever"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch16-emt-textbook-respiratory-emergencies.md",
+   "heading": "Difficulty in swallowing means the risk for aspiration is markedly increased"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Leading killer of Americans is",
+  "choices": [
+   "Accidents",
+   "Heart disease",
+   "Cancer",
+   "Stroke"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "heart disease has been the leading killer of Americans since 1900"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Diastole is",
+  "choices": [
+   "Breathing in and out",
+   "Contraction of the left ventricle",
+   "Relaxation of the left ventricle",
+   "Clotting of the blood in the heart"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "As the left ventricle relaxes in the stage known as diastole"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Most AMI patients have",
+  "choices": [
+   "No pain",
+   "Always low BP",
+   "No pulse",
+   "Normal or elevated BP"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "most patients with an AMI will have a normal or possibly even elevated blood pressure"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "The ECG goal is within",
+  "choices": [
+   "10 minutes",
+   "30 minutes",
+   "2 hours",
+   "1 hour"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "obtain the ECG within less than 10 minutes"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "After nitroglycerin BP should stay at least",
+  "choices": [
+   "40 mm Hg",
+   "100 mm Hg",
+   "60 mm Hg",
+   "200 mm Hg"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "it is at least 100 mm Hg"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Chest pain, dyspnea or dizziness",
+  "choices": [
+   "Are minor and can be ignored",
+   "Are normal in older adults",
+   "Should be taken seriously",
+   "Need no care or follow-up"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "complaint of chest pain or discomfort, shortness of"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "At each defibrillation",
+  "choices": [
+   "Nothing changes between shocks",
+   "The pads are taken off the chest",
+   "CPR stops while the pads are removed",
+   "Compressor and ventilator switch places"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "the person performing compressions should switch places with the person providing ventilations"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "A small scar",
+  "choices": [
+   "Does not exclude bypass surgery",
+   "Is a rash from allergy",
+   "Proves that no surgery was done",
+   "Is the result of an injury"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "You should not assume that a patient who has a small scar has not had bypass surgery"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Hypertensive emergency signs relate to",
+  "choices": [
+   "The age of the patient",
+   "The effects of hypertension",
+   "Heart sounds heard by the EMT",
+   "Skin color changes only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "Because patients do not feel their blood pressure"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "AED users must know",
+  "choices": [
+   "The price paid for the unit",
+   "Only the brand name of the unit",
+   "Their system's maintenance procedures",
+   "Nothing, since AEDs need no care"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch17-emt-textbook-cardiovascular-emergencies.md",
+   "heading": "You must become familiar with the maintenance procedures"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Dangerously ill medical patients",
+  "choices": [
+   "Always look seriously ill from the start",
+   "Need no examination at all",
+   "Are rare in EMS practice",
+   "May not appear serious at first"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch15-emt-textbook-medical-overview.md",
+   "heading": "The conditions of many dangerously ill medical patients may not appear serious at first"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Patients with breathing problems should be spoken to",
+  "choices": [
+   "With assurance and a professional manner",
+   "Not at all until they are calm",
+   "Loudly and quickly to hurry them",
+   "Briefly, with no explanation"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch16-emt-textbook-respiratory-emergencies.md",
+   "heading": "Always speak with assurance and assume a concerned, professional approach"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u8-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Breathing problem history asks",
+  "choices": [
+   "Only the name of the doctor",
+   "Whether it began suddenly or gradually",
+   "Only the patient's age and weight",
+   "Only the patient's job and address"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch16-emt-textbook-respiratory-emergencies.md",
+   "heading": "When and how did the breathing problem begin, suddenly or gradually"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Atherosclerosis is",
+  "choices": [
+   "Collapse of veins in the legs",
+   "Dilation of vessels from heat",
+   "Plaque buildup in vessel walls",
+   "Clotting of blood within the vessels"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch18-emt-textbook-neurologic-emergencies.md",
+   "heading": "Atherosclerosis is a disorder in which calcium and cholesterol build up"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A generalized seizure involves",
+  "choices": [
+   "The heart",
+   "The spinal cord",
+   "One side only",
+   "Both hemispheres"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch18-emt-textbook-neurologic-emergencies.md",
+   "heading": "A generalized seizure results from abnormal electrical discharges"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Routine oxygen in stroke without distress is",
+  "choices": [
+   "Not recommended",
+   "Dangerous always",
+   "Required",
+   "Mandatory"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch18-emt-textbook-neurologic-emergencies.md",
+   "heading": "Routine use of oxygen therapy in a stroke patient is not recommended"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Shellfish and peanuts commonly trigger",
+  "choices": [
+   "Asthma",
+   "Anaphylaxis",
+   "Seizures",
+   "Strokes"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch21-emt-textbook-allergy-and-anaphylaxis.md",
+   "heading": "Certain foods, such as shellfish and - peanuts"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Most anaphylaxis deaths occur within",
+  "choices": [
+   "3 days",
+   "30 hours",
+   "30 minutes",
+   "1 week"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch21-emt-textbook-allergy-and-anaphylaxis.md",
+   "heading": "more than two-thirds of patients who die of anaphylaxis do so within the first 30 minutes"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Angioedema can feel like",
+  "choices": [
+   "A cough",
+   "A rash only",
+   "A headache",
+   "A lump in the throat"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch21-emt-textbook-allergy-and-anaphylaxis.md",
+   "heading": "mild upper airway swelling caused by angioedema"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Symptomatic hypoglycemia must be",
+  "choices": [
+   "Corrected swiftly",
+   "Ignored",
+   "Delayed",
+   "Observed"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch20-emt-textbook-endocrine-and-hematologic-emergencies.md",
+   "heading": "Symptomatic hypoglycemia is an acute emergency"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Hyperglycemia respirations are",
+  "choices": [
+   "Shallow",
+   "Deep and rapid",
+   "Absent",
+   "Slow"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch20-emt-textbook-endocrine-and-hematologic-emergencies.md",
+   "heading": "In hyperglycemia, respirations may be deep and rapid"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Glucose gel is given to patients with",
+  "choices": [
+   "Normal mental status and no history",
+   "Seizures only, with no history of diabetes",
+   "Decreased consciousness and diabetes history",
+   "Stroke symptoms only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch20-emt-textbook-endocrine-and-hematologic-emergencies.md",
+   "heading": "you should administer glucose gel to any patient with a decreased level of consciousness"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Signs of sickle cell crisis include",
+  "choices": [
+   "Cough and a runny nose",
+   "Hearing loss and ringing",
+   "A rash on the trunk",
+   "Swelling of fingers and toes"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch20-emt-textbook-endocrine-and-hematologic-emergencies.md",
+   "heading": "swelling of the fingers and toes, priapism, and jaundice"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Food poisoning is usually caused by",
+  "choices": [
+   "Bacteria in food",
+   "Heat",
+   "Viruses in air",
+   "Chemicals"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch22-emt-textbook-toxicology.md",
+   "heading": "Food poisoning is almost always caused by eating food that is contaminated by bacteria"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Violent patients may need",
+  "choices": [
+   "A bystander to hold the patient",
+   "Law enforcement to restrain",
+   "The family to talk to the patient",
+   "Nothing, since patients calm quickly"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch22-emt-textbook-toxicology.md",
+   "heading": "Law enforcement officers should be at the scene to restrain the patient"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Positional asphyxia risk comes from",
+  "choices": [
+   "Sitting upright in the cab",
+   "Standing in the doorway",
+   "Prone restraint with hands and feet behind",
+   "Walking with the crew"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch23-emt-textbook-behavioral-health-emergencies.md",
+   "heading": "positional asphyxia could occur"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "You approach a violent scene",
+  "choices": [
+   "At night only",
+   "Alone and without warning",
+   "Immediately on arrival, to help quickly",
+   "Only after law enforcement clears it"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch23-emt-textbook-behavioral-health-emergencies.md",
+   "heading": "Never approach a scene of actual or potential violence until law enforcement"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Acetaminophen in recommended doses is",
+  "choices": [
+   "Safe and effective",
+   "Illegal",
+   "Useless",
+   "Dangerous"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch22-emt-textbook-toxicology.md",
+   "heading": "When taken in recommended doses, it is a safe and effective pain reliever"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Overdose can lead to",
+  "choices": [
+   "Fever",
+   "A coma",
+   "Increased energy",
+   "Rash"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch22-emt-textbook-toxicology.md",
+   "heading": "an overdose can result in the patient entering a comatose condition"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Stroke mimics assessment looks for",
+  "choices": [
+   "Joint pain and swelling",
+   "Cough with a runny nose",
+   "Hemiparalysis or one-sided weakness",
+   "Fever and a rash on the skin"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch18-emt-textbook-neurologic-emergencies.md",
+   "heading": "hemiparalysis or onesided weakness"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Fever may be absent in infection in",
+  "choices": [
+   "Athletes in good health",
+   "Adults of any age",
+   "Teenagers with mild colds",
+   "Very young or very old patients"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch18-emt-textbook-neurologic-emergencies.md",
+   "heading": "Patients may not demonstrate the typical signs of infection"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q019",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "A patient asking if they must go to the hospital is told",
+  "choices": [
+   "Yes, that is where help is",
+   "Maybe, if they feel worse later",
+   "No, because they are not sick",
+   "Not sure, ask the family"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch23-emt-textbook-behavioral-health-emergencies.md",
+   "heading": "Yes, that is where you can receive help"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q020",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Type 1 diabetics get insulin from",
+  "choices": [
+   "Water",
+   "An external source",
+   "Food",
+   "Their pancreas"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch20-emt-textbook-endocrine-and-hematologic-emergencies.md",
+   "heading": "Without the insulin from the pancreatic beta cells"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u9-q021",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Large vessel stroke treatment includes",
+  "choices": [
+   "Antibiotics given by the EMT",
+   "Oxygen and a warm drink",
+   "Fibrinolytics or thrombectomy",
+   "Rest and fluids at home"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch18-emt-textbook-neurologic-emergencies.md",
+   "heading": "respond well to fibrinolytics or mechanical thrombectomy"
+  },
+  "objective_id": "o-med",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Newborn respiratory rate is",
+  "choices": [
+   "12 to 20",
+   "5 to 10",
+   "80 to 100",
+   "30 to 60 per minute"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "A respiratory rate of 30 to 60 breaths/min is normal for the newborn"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Cyanosis in children is a",
+  "choices": [
+   "Late sign",
+   "Normal",
+   "Rare sign",
+   "Early sign"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "Cyanosis is a late sign of respiratory failure or shock"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Partial airway obstruction signs include",
+  "choices": [
+   "Sweating and a flushed face",
+   "Stridor and hoarse voice",
+   "Rash and fever together",
+   "Sneezing and a runny nose"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "a hoarse voice, decreased or absent breath sounds, and stridor"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Bronchiolitis occurs in the first",
+  "choices": [
+   "20 years",
+   "50 years",
+   "2 years",
+   "10 years"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "Bronchiolitis occurs during the first 2 years of life"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Drowning in ages 1 to 4 is the",
+  "choices": [
+   "The first leading cause",
+   "Not a cause of death",
+   "Rare and unusual",
+   "Second most common unintentional cause of death"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "drowning is the second most common cause of unintentional death among children aged 1 to 4"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Children lose heat fast due to",
+  "choices": [
+   "Greater surface area for body mass",
+   "A thick layer of body fat",
+   "A very low metabolism",
+   "Thick skin that holds heat in"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "infants and children have more surface area relative to total body mass"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Suspect abuse with",
+  "choices": [
+   "Bruises on the shins",
+   "Cigarette or grid-pattern burns",
+   "Scrapes on the knees and elbows",
+   "Sunburn from a day outdoors"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "You should suspect abuse if the child has cigarette burns"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Longer seizures cause",
+  "choices": [
+   "Fever with a rash",
+   "Shorter sleep after the seizure",
+   "Longer postictal confusion",
+   "No effect on the recovery period"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "longer and more severe seizures will result in longer postictal unresponsiveness"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Pediatric vital signs",
+  "choices": [
+   "Are unimportant",
+   "Are fixed",
+   "Match adults",
+   "Vary with age"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "normal vital signs in pediatric patients vary with age"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Preeclampsia risk is higher in a",
+  "choices": [
+   "First pregnancy",
+   "Third pregnancy",
+   "Second pregnancy",
+   "Late pregnancy only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "The risk of preeclampsia occurring is 1.5 to 2 times higher"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Blunt abdominal trauma in a pregnant patient with shock suggests",
+  "choices": [
+   "A flu-like illness",
+   "Abruptio placentae",
+   "Gas from the digestive tract",
+   "Cramps from normal pregnancy"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "suspect abruptio placentae"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "In delivery, never",
+  "choices": [
+   "Keep the mother warm",
+   "Stay calm and talk to the mother",
+   "Hold the patient's legs together",
+   "Support the head as it delivers"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "Never attempt to hold the patient’s legs together"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "At delivery you care for",
+  "choices": [
+   "No one",
+   "One patient",
+   "Three patients",
+   "Two patients"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "you must divide your attention between two patients"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Neonatal cardiac arrest is usually from",
+  "choices": [
+   "Ventilation compromise",
+   "Heart disease",
+   "Fever",
+   "Trauma"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "Cardiac arrest in neonates is nearly always the result of ventilation compromise"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "The head usually delivers",
+  "choices": [
+   "Last",
+   "Facedown, spontaneously",
+   "Forced",
+   "Faceup with help"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "The head is almost always facedown"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A second twin is usually born within",
+  "choices": [
+   "45 seconds",
+   "45 hours",
+   "45 minutes",
+   "45 days"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "the second one will usually be born within 45 minutes of the first"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Tear the amniotic membrane with",
+  "choices": [
+   "Scissors",
+   "A knife",
+   "A needle",
+   "Gloved fingers"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "Avoid using sharp objects to puncture the membrane"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Postpartum sudden dyspnea suggests",
+  "choices": [
+   "Pulmonary embolism",
+   "A rash from the delivery",
+   "Hunger after a long labor",
+   "A cold from the hospital"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "You should also suspect a pulmonary embolism"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q019",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Labor contractions last about",
+  "choices": [
+   "5 minutes",
+   "30 to 60 seconds",
+   "5 seconds",
+   "10 minutes"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "The uterine contractions become more regular and last about 30 to 60 seconds"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q020",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "In pregnant trauma, evaluate first",
+  "choices": [
+   "Nothing",
+   "The fetus only",
+   "The mother's problems",
+   "The family"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "evaluate these first and then assess the effect of these problems on the fetus"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q021",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Children are",
+  "choices": [
+   "Simple patients",
+   "Small adults",
+   "Unaffected",
+   "Not small adults"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "Children are not small"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q022",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Poisoning signs vary with",
+  "choices": [
+   "The substance, age and weight",
+   "The gender of the child only",
+   "The color of the container",
+   "The time of day and the weather"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "The signs and symptoms of poisoning vary widely"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q023",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Preschoolers can understand",
+  "choices": [
+   "Nothing about pain at all",
+   "Emotional versus physical pain",
+   "Only simple words",
+   "Only toys and games"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "Preschool-age children can understand the difference between emotional and physical pain"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q024",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Shock occurs when",
+  "choices": [
+   "The child is awake and alert",
+   "The pulse is high and the BP is high",
+   "The circulatory system cannot deliver enough blood",
+   "Skin is dry and warm"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch35-emt-textbook-pediatric-emergencies.md",
+   "heading": "Shock is a condition that develops when the circulatory system is unable to deliver"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u10-q025",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A newborn is cared for",
+  "choices": [
+   "By police",
+   "Never",
+   "Together always",
+   "Separately from the mother"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch34-emt-textbook-obstetrics-and-neonatal-care.md",
+   "heading": "you must divide your attention between two patients"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Normal core temperature is about",
+  "choices": [
+   "98 F (36.7 C)",
+   "70 F",
+   "105 F",
+   "90 F"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "Normal core temperature"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Frostbite is",
+  "choices": [
+   "Burning",
+   "Freezing of body parts",
+   "Dehydration",
+   "Overheating"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "the injury is called frostbite"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "A hypothermia patient should be checked for",
+  "choices": [
+   "Burns",
+   "Rash",
+   "Frostbite",
+   "Fever"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "the patient with hypothermia should also be assessed for frostbite"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Exercise in cool air can cause chill because",
+  "choices": [
+   "Muscles relax",
+   "Wind stops",
+   "Blood thickens",
+   "Sweat evaporates"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "later, as their sweat evaporates, they can become cold"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Never force fluids on a patient",
+  "choices": [
+   "Not fully alert",
+   "Who asks",
+   "Who is thirsty",
+   "Who is walking"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "Never force fluids by mouth on a patient who is not fully alert"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Water resuscitation should be done by",
+  "choices": [
+   "A child who can swim",
+   "A highly trained rescuer",
+   "Any bystander who is nearby",
+   "The family of the victim"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "it must be administered by a highly trained rescuer"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Never drive through",
+  "choices": [
+   "Rain",
+   "Fog",
+   "Moving water",
+   "Snow"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "Never drive through moving water"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Pink sputum cough after submersion suggests",
+  "choices": [
+   "Asthma",
+   "Fatigue",
+   "A cold",
+   "Pulmonary edema"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "and symptoms include shortness of breath, cough"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "All suspected snake bite patients",
+  "choices": [
+   "Go to the ED",
+   "Walk it off",
+   "Are watched at home",
+   "Take aspirin"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "be taken to the ED, whether or not they show signs"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Compared to overcooling, failing to cool heat stroke is",
+  "choices": [
+   "Equal",
+   "Far riskier",
+   "Unimportant",
+   "Safer"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "the risk of failing to reverse heat stroke by active cooling far exceeds the risk of overcooling"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Cooling targets follow",
+  "choices": [
+   "The patient's preference for the temperature",
+   "The weather and the time of day",
+   "Local protocol or medical control",
+   "The length of the call"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "Follow your local protocols or contact online medical control regarding the target temperature"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A heat check is that the patient",
+  "choices": [
+   "Should be cold to the touch",
+   "Should be dry and shivering",
+   "Should be sleeping soundly",
+   "Should perspire if you do"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "If you are perspiring in the environment, your patient should also be perspiring"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "SpO2 in cold may read",
+  "choices": [
+   "Falsely low",
+   "Nothing",
+   "Exact",
+   "Falsely high"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "oxygen saturation readings may produce a false low reading"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Rewarming for severe hypothermia follows",
+  "choices": [
+   "Fire",
+   "Local protocols",
+   "Sun",
+   "Any method"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "following local protocols when rewarming"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Be prepared to support",
+  "choices": [
+   "Sleep",
+   "Temperature only",
+   "Airway and breathing",
+   "Hunger"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "Also be prepared to support the airway and breathing"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Before water rescue check",
+  "choices": [
+   "The weather forecast",
+   "Insurance",
+   "The menu",
+   "Hazards to the crew"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "Check for hazards to your crew"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Rewarming options include",
+  "choices": [
+   "Warm IV fluids and extracorporeal rewarming",
+   "Ice and cold packs on the body",
+   "Alcohol rubs on the skin",
+   "Fans and open windows"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "warm intravenous fluids, lavage with warm fluids"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u11-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Core temperature refers to",
+  "choices": [
+   "Skin and hands and feet only",
+   "Heart, lungs and vital organs",
+   "The fingers and toes only",
+   "The scalp and face only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch33-emt-textbook-environmental-emergencies.md",
+   "heading": "Normal core temperature"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q001",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Older hearts have",
+  "choices": [
+   "Larger valves that flow more easily",
+   "No valves at all",
+   "Stiffened degenerating valves",
+   "Faster heartbeats at rest"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch36-emt-textbook-geriatric-emergencies.md",
+   "heading": "stiffening and degeneration of the heart valves"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q002",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Less muscle mass causes",
+  "choices": [
+   "Fever",
+   "Weight gain",
+   "More strength",
+   "Less strength"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch36-emt-textbook-geriatric-emergencies.md",
+   "heading": "A decrease in the amount of muscle mass often results in less strength"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q003",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Elder abuse is suspected when",
+  "choices": [
+   "Explanations are concealed or inconsistent",
+   "The injury is minor and the story consistent",
+   "The patient smiles during the exam",
+   "The family is helpful and calm"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch36-emt-textbook-geriatric-emergencies.md",
+   "heading": "You should suspect abuse when answers to questions about what caused the injury"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q004",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Traction splints do not work with",
+  "choices": [
+   "Fractured arms",
+   "Flexed hips and knees",
+   "Feet",
+   "Straight legs"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch36-emt-textbook-geriatric-emergencies.md",
+   "heading": "traction splints, simply do not work on patients with flexed hips and knees"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q005",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Cerebral palsy is",
+  "choices": [
+   "A virus that spreads in the brain",
+   "A heart condition from birth",
+   "Poorly controlled body movement",
+   "A cancer of the muscle"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch37-emt-textbook-patients-with-special-challenges.md",
+   "heading": "Cerebral palsy is a term for a group of disorders characterized by poorly controlled body movement"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q006",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A pacemaker",
+  "choices": [
+   "Measures sugar",
+   "Pumps blood",
+   "Fights infection",
+   "Regulates heart rate"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch37-emt-textbook-patients-with-special-challenges.md",
+   "heading": "An internal cardiac pacemaker is a device implanted under the patient’s skin"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q007",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Severe obesity means",
+  "choices": [
+   "Two or three times ideal weight",
+   "Ten percent over ideal weight",
+   "Slightly over ideal weight",
+   "Under ideal weight"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch37-emt-textbook-patients-with-special-challenges.md",
+   "heading": "the person is two or three times over the ideal weight"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q008",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "An ambulance call has",
+  "choices": [
+   "Three phases",
+   "Nine phases",
+   "Twenty phases",
+   "One phase"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch38-emt-textbook-transport-operations.md",
+   "heading": "List the nine phases of an ambulance call"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q009",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The first emergency vehicle should",
+  "choices": [
+   "Block nothing and stay out of the way",
+   "Leave quickly to reach the hospital",
+   "Create a barrier from traffic",
+   "Park far away from the scene"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch38-emt-textbook-transport-operations.md",
+   "heading": "The first emergency vehicle should create a barrier"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q010",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Around a helicopter go",
+  "choices": [
+   "Behind",
+   "Around the tail",
+   "Underneath",
+   "Around the front"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch38-emt-textbook-transport-operations.md",
+   "heading": "go around the front"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q011",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "START and JumpSTART are",
+  "choices": [
+   "Triage methods",
+   "Radios",
+   "Drugs",
+   "Vehicles"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch40-emt-textbook-incident-management.md",
+   "heading": "START and JumpSTART triage methods"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q012",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The cold zone is",
+  "choices": [
+   "Closed to everyone",
+   "Safe with no special clothing",
+   "Hot and unsafe to enter",
+   "Contaminated and dangerous"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch40-emt-textbook-incident-management.md",
+   "heading": "The cold zone is a safe area"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q013",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The hot zone is also called the",
+  "choices": [
+   "Staging zone",
+   "Cold zone",
+   "Exclusionary zone",
+   "Warm zone"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch40-emt-textbook-incident-management.md",
+   "heading": "exclusionary zone (hot zone), contamination reduction zone (warm zone)"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q014",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "An incident action plan is",
+  "choices": [
+   "Never written down during the response",
+   "Spoken only by the incident commander",
+   "Kept secret from other agencies",
+   "Written at the outset and revised"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch40-emt-textbook-incident-management.md",
+   "heading": "It should be written at the outset of the response"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q015",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Dissemination is",
+  "choices": [
+   "How an agent is spread",
+   "A drug given to treat the patient",
+   "A zone used to treat victims",
+   "A vehicle used to transport victims"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch41-emt-textbook-terrorism-response-and-disaster-management.md",
+   "heading": "Dissemination is the means by which a terrorist spreads the agent"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q016",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Home care agencies offer",
+  "choices": [
+   "No services at all",
+   "Meals, therapy and personal care",
+   "Only surgery and hospital care",
+   "Only transport to the hospital"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch37-emt-textbook-patients-with-special-challenges.md",
+   "heading": "Services offered by home care agencies include"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q017",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Intellectual disability is caused by",
+  "choices": [
+   "Old age only",
+   "Injury at birth only",
+   "Insufficient brain development",
+   "Infection only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch37-emt-textbook-patients-with-special-challenges.md",
+   "heading": "Intellectual disability is caused by insufficient development of the brain"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q018",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Extrication care includes",
+  "choices": [
+   "Moving the patient quickly without checks",
+   "Cutting the limb free first",
+   "Ignoring the limbs until freed",
+   "Checking trapped limbs for hidden bleeding"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch39-emt-textbook-vehicle-extrication-and-special-rescue.md",
+   "heading": "Carefully examine the exposed area of the limb"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q019",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Terrorism awareness requires",
+  "choices": [
+   "Constant awareness of surroundings",
+   "Ignoring risks near public locations",
+   "Drills with no real planning",
+   "Leaving it all to police"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch41-emt-textbook-terrorism-response-and-disaster-management.md",
+   "heading": "You must constantly be aware of your surroundings"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "em-u12-q020",
+  "event_id": "emergency-medical-technician",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Older patients' normal behavior is learned from",
+  "choices": [
+   "Textbooks",
+   "Someone who knows them",
+   "Guessing",
+   "The patient only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/emergency-medical-technician/sources/markdown/ch36-emt-textbook-geriatric-emergencies.md",
+   "heading": "you need to find someone who can tell you the patient’s history"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ }
+]
