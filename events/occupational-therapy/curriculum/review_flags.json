@@ -12,7 +12,7 @@
   "category": "coverage",
   "severity": "high",
   "status": "open",
-  "issue": "Models of practice (10% of the test) are covered only through the AOTA Practice Framework in ch01; models such as MOHO, PEO, biomechanical, and others are not in the sources, so u2 is thin.",
+  "issue": "Models of practice (10% of the test) are covered only through the AOTA Practice Framework in ch01; models such as MOHO, PEO, biomechanical, and others are not in the sources, so u2 is thin. CONFIRMED by full-text search: MOHO, PEO and biomechanical/rehabilitative models do not appear in ch01, ch05, ch08, ch09 or ch17.",
   "affects": "u2"
  },
  {
@@ -70,5 +70,21 @@
   "status": "open",
   "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
   "affects": "all"
+ },
+ {
+  "id": "rf10",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "RESOLVED by full-text check: twin-birth CP risk 400%, MS progressive pattern about 15%, Hoehn and Yahr stage III, Parkland 4 mL/kg per percent burn, LCFS level I, panic attack peak in 10 minutes, specific phobia most common, diabetes glucose cutoffs, AD about 70% of dementia, autism emergence at 12-36 months, ID prevalence 2.5% and the lifting rules in the HOSA sheet are all stated in the cited files. Note: the chapter gives vascular dementia as about 17% in one place and 10-20% in another; both are in the text.",
+  "affects": "u4,u5,u6,u7,u8,u10,u11"
+ },
+ {
+  "id": "rf11",
+  "category": "conflict",
+  "severity": "low",
+  "status": "open",
+  "issue": "The spinal cord chapter says ASIA prefers the term 'tetraplegia' over 'quadriplegia'; the cards use 'quadriplegia' as the text defines it.",
+  "affects": "u5"
  }
 ]
