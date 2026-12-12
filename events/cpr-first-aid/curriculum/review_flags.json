@@ -1,0 +1,82 @@
+[
+ {
+  "id": "rf01",
+  "category": "conflict",
+  "severity": "high",
+  "status": "open",
+  "issue": "The two official manuals differ: for choking in adults/children the Red Cross uses 5 back blows plus 5 abdominal thrusts, while the BLS manual uses abdominal thrusts only; the BLS manual prefers a manual defibrillator for infants, while Red Cross uses front/back pads with an AED. Both versions are taught as labeled. Students should confirm which the competition uses (HOSA lists both).",
+  "affects": "u3, u6"
+ },
+ {
+  "id": "rf02",
+  "category": "conflict",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Pulse checks: the BLS (healthcare provider) text checks pulse and breathing together within 10 seconds, while Red Cross lay-responder steps check responsiveness and breathing only. Cards state the source for each.",
+  "affects": "u2, u7"
+ },
+ {
+  "id": "rf03",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Four items are general knowledge: the adult rescue breathing rate of 1 breath every 6 seconds (the source text only shows it as an answer option and gives pediatric rates), and the Poison Help line number 1-800-222-1222 (the OCR digits in the source were garbled).",
+  "affects": "u5, u9"
+ },
+ {
+  "id": "rf04",
+  "category": "edition",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The BLS manual is a Canadian edition (metric, Canadian naloxone kits, Heart and Stroke terms). Resuscitation guidelines are revised regularly; confirm current AHA and Red Cross versions.",
+  "affects": "u1-u6"
+ },
+ {
+  "id": "rf05",
+  "category": "scope",
+  "severity": "high",
+  "status": "open",
+  "issue": "The 10 skill videos (needs-manual) were not used. The duplicate textbook and Simmers chapters were not used. Subtopic weights within BLS and First Aid are not published, so unit counts were allocated by content size.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf06",
+  "category": "process",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Content was built from key-sentence digests of the Red Cross ch. 1-7 and BLS Parts 1-11, not full-chapter reads. Facts were keyword-checked against the cited file. Instructor verification is recommended.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf07",
+  "category": "weak-verification",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The validator only checks that a heading text occurs somewhere in the cited file, so generic headings do not prove location.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf08",
+  "category": "license",
+  "severity": "medium",
+  "status": "open",
+  "issue": "One Red Cross file is listed as license 'unknown'; others are 'copyrighted'. See CREDITS.md.",
+  "affects": "CREDITS.md"
+ },
+ {
+  "id": "rf09",
+  "category": "answer-guessability",
+  "severity": "low",
+  "status": "open",
+  "issue": "About 10 questions still have a noticeably longer correct answer; answer positions are balanced.",
+  "affects": "questions"
+ },
+ {
+  "id": "rf10",
+  "category": "process",
+  "severity": "medium",
+  "status": "open",
+  "issue": "No schema/ or validate.py in the repo; local validator used. Counts: 270 cards, 185 questions, 3 mock tests (150 distinct).",
+  "affects": "process"
+ }
+]
