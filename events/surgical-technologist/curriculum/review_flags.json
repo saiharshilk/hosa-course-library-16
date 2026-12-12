@@ -1,0 +1,74 @@
+[
+ {
+  "id": "rf01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "All source textbooks have license `unknown`; confirm before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "rf02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Content came from key-sentence digests, not full chapter reads. Many instruments in the official Skill I list (e.g. Carmalt, Babcock, Allis, Doyen, Mayo and Metzenbaum scissors, specific retractors) are not covered by cards.",
+  "affects": "u7,u8"
+ },
+ {
+  "id": "rf03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Anatomy sources are scrambled two-column text in several chapters, so anatomy has thin coverage (heart, vessels, spine, shoulder, eye, ear, uterus, kidney). Unit 11-12 wording should be checked against the chapters; topics such as digestive, endocrine and skin anatomy are largely missing.",
+  "affects": "u11,u12"
+ },
+ {
+  "id": "rf04",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Many questions are recall of single facts with distractors written to be plausible but not drawn from the text; some distractors in fixes.json may be arguably correct in edge cases. Review before use in competition.",
+  "affects": "all"
+ },
+ {
+  "id": "rf05",
+  "category": "validation",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source check only confirms the cited phrase occurs somewhere in the file, not that the claim is true or that the phrase is a real heading.",
+  "affects": "all"
+ },
+ {
+  "id": "rf06",
+  "category": "conflict",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The official reference is the AST textbook (chapters 1,4,7,10,11,16); the repo has an alternative textbook whose chapter numbers differ. Facts such as air exchange rates, pressures and blade uses may differ from the AST edition.",
+  "affects": "all"
+ },
+ {
+  "id": "rf07",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Some cards include short clarifying words not in the cited sentence (e.g. 'Foley' balloon, 'Mayo' stand uses). Verify against the cited chapter.",
+  "affects": "u8"
+ },
+ {
+  "id": "rf08",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
+  "affects": "all"
+ },
+ {
+  "id": "rf09",
+  "category": "coverage",
+  "severity": "low",
+  "status": "open",
+  "issue": "Skills (scrub, gowning, gloving, passing) are covered only by facts from the guidelines and digests; skill videos were not used.",
+  "affects": "u6"
+ }
+]

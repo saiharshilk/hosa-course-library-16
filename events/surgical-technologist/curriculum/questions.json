@@ -1,0 +1,5777 @@
+[
+ {
+  "id": "st-u1-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The surgical technologist is part of which broad field?",
+  "choices": [
+   "The allied health field",
+   "The nursing field",
+   "The physician specialty field",
+   "The pharmacy field"
+  ],
+  "correct_index": 0,
+  "explanation": "Surgical technology is part of the allied health field in the United States.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "Surgical technology is part of the allied health field"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who produces and approves the job description a surgical technologist works under?",
+  "choices": [
+   "The accrediting body CAAHEP",
+   "The facility of employment",
+   "The state board of surgery",
+   "The patient"
+  ],
+  "correct_index": 1,
+  "explanation": "Job descriptions are produced and approved by the facility one works for.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "Job descriptions, however, are produced and approved by the facility"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which of these is a nonsterile member of the surgical team?",
+  "choices": [
+   "The surgeon",
+   "The surgical first assistant",
+   "The circulator",
+   "The first scrub surgical technologist"
+  ],
+  "correct_index": 2,
+  "explanation": "The circulator works outside the sterile field and is a nonsterile team member.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "NONSTERILE SURGICAL TEAM MEMBERS"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How must application forms for employment be completed?",
+  "choices": [
+   "With estimates where unsure",
+   "Only after the interview",
+   "Quickly with abbreviations",
+   "Honestly and legibly"
+  ],
+  "correct_index": 3,
+  "explanation": "The text says all application forms must be completed honestly and legibly.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "All application forms must be completed honestly and legibly"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "A CRNA is best described as",
+  "choices": [
+   "A registered nurse with critical care experience and specialty training in anesthesia",
+   "An allied health worker who only maintains anesthesia equipment",
+   "A physician assistant trained for 20 to 24 months",
+   "A physician who completed a surgical residency"
+  ],
+  "correct_index": 0,
+  "explanation": "The CRNA is a registered nurse with years of critical care experience plus anesthesia training.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "The CRNA is a registered nurse with several years of experience"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which professional supports the anesthesiologist and CRNA mainly by caring for equipment and supplies?",
+  "choices": [
+   "The circulating nurse",
+   "The anesthesia technician",
+   "The scrub surgical technologist",
+   "The anesthesiologist's assistant"
+  ],
+  "correct_index": 1,
+  "explanation": "The anesthesia technician is an allied health professional who maintains anesthesia equipment and supplies.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "The anesthesia technician is also an allied health professional"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which accrediting organizations accredit most surgical technology programs?",
+  "choices": [
+   "AAMI or ANSI",
+   "OSHA or NFPA",
+   "CAAHEP or ABHES",
+   "CDC or FDA"
+  ],
+  "correct_index": 2,
+  "explanation": "Most programs are accredited through CAAHEP or ABHES.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "accredited through CAAHEP or ABHES"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The text says patient trust in the ST is established by",
+  "choices": [
+   "Using technical vocabulary to show expertise and authority",
+   "Limiting contact with the patient until after the procedure is finished",
+   "Letting the surgeon do all of the explaining before the case",
+   "Quickly forming a professional relationship based on open, effective communication"
+  ],
+  "correct_index": 3,
+  "explanation": "Trust follows from open and effective communication.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "open and effective communication"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "According to the AST teamwork position statement, the primary focus of all team members is",
+  "choices": [
+   "A seamless, safe and efficient surgical experience with a positive patient outcome",
+   "Teaching students during every case that is performed",
+   "Cutting supply costs on every procedure above other goals",
+   "Reducing the length of the case so the surgeon stays on schedule"
+  ],
+  "correct_index": 0,
+  "explanation": "The statement lists a seamless, safe, and efficient experience with positive outcome.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "AST Position Statement on Teamwork"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which qualities does the text describe as essential to the ST?",
+  "choices": [
+   "Creativity, flexibility and a preference for avoiding routine",
+   "Stable temperament, sense of responsibility, patience, honesty and moral integrity",
+   "Competitiveness, speed and a strong preference for working independently",
+   "Authority over the surgeon and independence from the team"
+  ],
+  "correct_index": 1,
+  "explanation": "These qualities appear in the section on essential traits of the ST.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "stable temperament and a strong sense of responsibility"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which statement about the purpose of body language in patient communication is correct?",
+  "choices": [
+   "It replaces the need for verbal consent before surgery",
+   "It is unreliable and should be ignored in favor of written forms",
+   "It provides clues to the patient's feelings and reinforces what he or she says",
+   "It matters only for children and for nonverbal patients"
+  ],
+  "correct_index": 2,
+  "explanation": "Body language gives clues to feelings and attitudes.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "Body language can provide clues"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Profits at a nonprofit hospital are",
+  "choices": [
+   "Paid to the chief of staff as a yearly bonus",
+   "Paid out to shareholders and investors as dividends each year",
+   "Returned to the government that levies taxes on the facility",
+   "Returned to the maintenance and improvement of the hospital"
+  ],
+  "correct_index": 3,
+  "explanation": "Nonprofit hospitals turn profits back into the facility and services.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "Profits are turned back into the maintenance and improvement of the hospital"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which person is the physician head of a hospital's medical staff?",
+  "choices": [
+   "The chief of staff",
+   "The head nurse",
+   "The anesthesia technician",
+   "The vice president of surgery"
+  ],
+  "correct_index": 0,
+  "explanation": "The text calls the leading physician the chief of staff.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "chief of staff"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Surgical team members are responsible for which phases of surgical patient care?",
+  "choices": [
+   "Preoperative only",
+   "Preoperative, intraoperative and postoperative",
+   "Intraoperative only",
+   "Intraoperative and postoperative only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text lists three phases of surgical patient care.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "three phases of surgical patient care"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Which statement describes the PA (physician assistant) program length given in the text?",
+  "choices": [
+   "About 5 years with residency",
+   "Always 4 years",
+   "Usually 20 to 24 months",
+   "6 to 8 weeks"
+  ],
+  "correct_index": 2,
+  "explanation": "PA programs are usually 20 to 24 months.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "PA programs are usually 20 to 24 months long"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Surgeons the ST works with are or will become",
+  "choices": [
+   "Registered as first assistants",
+   "Licensed as nurse anesthetists",
+   "Certified only by the facility",
+   "Board certified in their specialty"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states surgeons are or will become board certified in their specialty.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "Surgeons with whom the ST works are or will become board certified"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Why must team members develop cost awareness?",
+  "choices": [
+   "To ensure cost-effective care with positive surgical outcomes",
+   "To reduce the number of patients who are treated in each hospital",
+   "To avoid using sterile supplies on patients with insurance",
+   "To increase profit shares paid to the hospital administrators"
+  ],
+  "correct_index": 0,
+  "explanation": "Cost awareness and quality conscience are needed for cost-effective care.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "cost awareness and quality conscience"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Professionalism for the ST is described as",
+  "choices": [
+   "A requirement only during certification",
+   "A lifelong commitment",
+   "Something the facility supplies",
+   "A set of rules only for new graduates"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says professionalism is a lifelong commitment.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "Professionalism is a lifelong commitment for the ST"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which skill is stressed alongside technical skills for an effective ST?",
+  "choices": [
+   "Financial planning and billing for the surgical suite",
+   "Sales skills and marketing of surgical services",
+   "Communication skills and teamwork",
+   "Computer programming and electronic charting"
+  ],
+  "correct_index": 2,
+  "explanation": "The communication and teamwork section says technical skills are only part of the skills required.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-technology-orientation-to-surgical-technology.md",
+   "heading": "COMMUNICATION SKILLS AND TEAMWORK"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u1-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Which statement about the Joint Commission publication in 2006 is supported?",
+  "choices": [
+   "OSHA published the 2006 National Patient Safety Goals for hospitals",
+   "CAAHEP published the 2006 goals for surgical technology programs",
+   "AST published the 2006 Safe Medical Device Act for facilities",
+   "The 2006 National Patient Safety Goals were published by The Joint Commission"
+  ],
+  "correct_index": 3,
+  "explanation": "The text gives the 2006 National Patient Safety Goals as an example from The Joint Commission.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "2006 National Patient Safety Goals published by The Joint Commission"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Who has final responsibility for obtaining written, informed surgical consent?",
+  "choices": [
+   "The surgeon",
+   "The circulator",
+   "The anesthesia technician",
+   "The surgical technologist"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states the final responsibility belongs to the surgeon.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "The final responsibility for securing written, informed surgical consent belongs to the surgeon"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The surgical consent must be signed",
+  "choices": [
+   "After the procedure begins, once the first incision is made",
+   "Before the patient enters surgery or the treatment area",
+   "Only in the PACU once the patient is awake again",
+   "After the sedation is given in the preoperative holding area"
+  ],
+  "correct_index": 1,
+  "explanation": "Consent must be signed prior to entry into surgery.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "The surgical consent must be signed prior to entry into surgery"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The right of patients to make personal decisions rests on the concept of",
+  "choices": [
+   "Beneficence",
+   "Negligence",
+   "Autonomy",
+   "Triage"
+  ],
+  "correct_index": 2,
+  "explanation": "Autonomy is central to the patient's right of decision.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "autonomy is central to the understanding of the patient"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Why should the term inflamed gallbladder be used with a patient instead of cholecystitis?",
+  "choices": [
+   "Insurance companies require lay terms for payment of claims",
+   "Surgeons are not allowed to use Latin terms with patients",
+   "Medical terms are illegal in written consent forms in all states",
+   "Plain language ensures the patient understands the information"
+  ],
+  "correct_index": 3,
+  "explanation": "A critical feature of informed consent is understandable language.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "Cholecystitis may be meaningless to the patient"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Implied consent is acceptable in which situation?",
+  "choices": [
+   "An emergency when no authorized person can be contacted",
+   "Whenever the surgeon simply prefers to skip the paperwork",
+   "Any routine surgery for which the patient seems sleepy or calm",
+   "Whenever the family has not yet been informed of the plan"
+  ],
+  "correct_index": 0,
+  "explanation": "The law allows implied consent in emergencies.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "Implied consent is never the preferred option"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A surgeon who goes beyond the written consent without good reason may be liable for",
+  "choices": [
+   "Tax evasion",
+   "Assault and battery",
+   "Defamation",
+   "Slander"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says a procedure beyond the consent can lead to assault and battery liability.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "assault and battery"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Risk management is",
+  "choices": [
+   "A patient's right to refuse treatment under the Patient Care Partnership",
+   "A form of liability insurance purchased by the surgical technologist",
+   "The hospital effort to use data to decrease the chance of harm to patients and staff",
+   "The sale of surgical supplies at reduced rates to facilities"
+  ],
+  "correct_index": 2,
+  "explanation": "The text defines risk management as collecting and using data to reduce harm.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "Risk management is the effort by the hospital"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The neutral zone for sharps is also called",
+  "choices": [
+   "The sterile corridor used when the patient is moved on the table",
+   "The restricted area where only the team members are allowed",
+   "The Mayo barrier placed between the sterile and nonsterile zones",
+   "The \"no pass\" or \"no touch\" technique"
+  ],
+  "correct_index": 3,
+  "explanation": "The text uses these names for the neutral zone.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "The neutral zone, also referred to as the “no pass”"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which action is part of safe handling of hypodermic needles?",
+  "choices": [
+   "Never recap them",
+   "Recap with two hands",
+   "Pass them hand to hand",
+   "Bend them before disposal"
+  ],
+  "correct_index": 0,
+  "explanation": "The text lists never recapping needles.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "Never recap hypodermic needles"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "HIPAA regulations protect",
+  "choices": [
+   "Only electronic records kept in computer systems of the facility",
+   "Individually identifiable health information in any form",
+   "Only the records of surgery patients stored in the OR",
+   "Only billing records sent to insurers after the surgery"
+  ],
+  "correct_index": 1,
+  "explanation": "They cover paper, computer and oral communication.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "The regulations protect medical records"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Which is one aim of HIPAA?",
+  "choices": [
+   "To license surgical technologists in each of the states",
+   "To set air exchange rates and safe temperatures for the OR",
+   "To improve patient service, protect privacy and reduce fraud and abuse",
+   "To regulate the design and sale of surgical instruments"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists these three aims.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "improved patient service, protect the privacy of patients"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "In preoperative holding, patient identification includes",
+  "choices": [
+   "Reading the daily surgery schedule aloud to the patient",
+   "Asking family members to say the patient's name aloud in holding",
+   "Using the patient's bed number as the primary identifier",
+   "Comparing the ID band to the chart and asking the patient to state his or her name"
+  ],
+  "correct_index": 3,
+  "explanation": "The patient should be asked to repeat his or her name.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "the patient should be asked to repeat his or her name"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which team members verify the correct surgical site or side in the chart?",
+  "choices": [
+   "Circulator, anesthesia provider, surgical technologist and surgeon",
+   "Only the patient and the holding area nurse together",
+   "Only the surgeon, who then tells the others where to start",
+   "Only the circulator, who checks it against the schedule"
+  ],
+  "correct_index": 0,
+  "explanation": "Several members check the chart.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "checked by the circulator, anesthesia provider, surgical technologist, and surgeon"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "If more than one drug is on the back table, the surgical technologist should",
+  "choices": [
+   "Keep them together",
+   "Separate and label them",
+   "Hand them to the circulator",
+   "Leave one unlabeled"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says to separate and label drugs.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "the drugs should be separated and labeled"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which of these is negligence involving a specimen?",
+  "choices": [
+   "Handing it to the pathologist",
+   "Recording it in the chart",
+   "Losing it or labeling it inaccurately",
+   "Fixing it in formalin correctly"
+  ],
+  "correct_index": 2,
+  "explanation": "Negligence occurs if a specimen is lost, improperly prepared or inaccurately labeled.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "Negligence occurs if a specimen is lost"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Which two steps are the key components of managing an injury exposure?",
+  "choices": [
+   "Treat the wound yourself and do not report it to anyone",
+   "Wait until the end of the shift and then document it on paper",
+   "Report the injury only if signs of infection appear later",
+   "Report the injury immediately and provide medical treatment if necessary"
+  ],
+  "correct_index": 3,
+  "explanation": "Delay lengthens treatment delay and reduces recall.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "injury is immediately reported"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Which is one of the three accepted definitions of death in the text?",
+  "choices": [
+   "Irreversible loss of cardiac and respiratory function",
+   "Absence of response to a painful stimulus for one hour",
+   "Loss of consciousness lasting more than twenty-four hours",
+   "A sudden drop in blood pressure that does not recover"
+  ],
+  "correct_index": 0,
+  "explanation": "The first listed definition is irreversible cardiac and respiratory loss.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-technology-the-surgical-patient.md",
+   "heading": "There are three accepted definitions of death"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Palliative care is",
+  "choices": [
+   "Experimental treatment given only for patients in clinical trials",
+   "Symptom relief that can improve quality of life even before the end of life",
+   "Care given only after surgery to prevent infection from occurring",
+   "Care given only to patients who are expected to die within days"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says it is not just for those at the end of life.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-technology-the-surgical-patient.md",
+   "heading": "Palliative care is not just for those at the end of life"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Eustress is",
+  "choices": [
+   "A stage of grief experienced by terminally ill persons",
+   "Stress from a real or perceived threat with negative effects",
+   "Stress with positive effects such as winning a race",
+   "A syndrome of chronic anxiety seen after major surgery"
+  ],
+  "correct_index": 2,
+  "explanation": "The text gives winning a race and getting married as examples.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-technology-the-surgical-patient.md",
+   "heading": "Examples of eustress that illustrate its positive nature"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "A DCD candidate is expected to have a heart that stops within",
+  "choices": [
+   "10 seconds after the monitor shows an irregular rhythm",
+   "30 minutes of the start of the surgical procedure itself",
+   "24 hours of the time the consent is signed by the family",
+   "90 minutes of removal from mechanical support"
+  ],
+  "correct_index": 3,
+  "explanation": "The text gives 90 minutes.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-technology-the-surgical-patient.md",
+   "heading": "within 90 minutes of removal from mechanical support"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q021",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Hospitals must track medical devices",
+  "choices": [
+   "Whose failure could cause a serious adverse patient outcome",
+   "That are manufactured in countries outside the United States",
+   "That are disposable and used only on a single patient",
+   "That cost more than a set dollar value to purchase for the facility"
+  ],
+  "correct_index": 0,
+  "explanation": "The Safe Medical Device Act requires tracking such devices.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "Hospitals are required to participate in tracking medical devices"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u2-q022",
+  "event_id": "surgical-technologist",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "AST's statements of basic principles are its",
+  "choices": [
+   "The test plan and the rating sheets used for HOSA events",
+   "Recommended Standards of Practice and Code of Ethics",
+   "The accreditation standards for surgical technology programs",
+   "The instrument guidelines used in sterile processing departments"
+  ],
+  "correct_index": 1,
+  "explanation": "The text names both documents.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-technology-legal-concepts-risk-management-and-ethical-is.md",
+   "heading": "AST has both Recommended Standards of Practice and a Code of Ethics"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "How many suction outlets must each OR have at a minimum?",
+  "choices": [
+   "One",
+   "Four",
+   "Two",
+   "Three"
+  ],
+  "correct_index": 2,
+  "explanation": "Each OR must have at least two suction outlets.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "Each OR must have at least two suction outlets"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What is the minimum number of air exchanges per hour required in an OR?",
+  "choices": [
+   "30",
+   "5",
+   "10",
+   "15"
+  ],
+  "correct_index": 3,
+  "explanation": "A minimum of 15 is required; 20 to 25 is recommended.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "inimum of 15 air exchanges per hour"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which filter is usually used in OR air handling?",
+  "choices": [
+   "HEPA",
+   "Paper pleat",
+   "Charcoal",
+   "Cotton gauze"
+  ],
+  "correct_index": 0,
+  "explanation": "HEPA filters are usually the filter of choice.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "Highefficiency particulate air (HEPA) filters are usually the filter of choice"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Emergency electrical outlets in the OR are designated by which color?",
+  "choices": [
+   "Green",
+   "Red",
+   "Yellow",
+   "Blue"
+  ],
+  "correct_index": 1,
+  "explanation": "They connect to the backup generator.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "gency outlets are designated in red"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Why can ORs not have windows that open?",
+  "choices": [
+   "To allow more natural sound to reach the team members",
+   "To save energy costs used for heating and cooling the suite",
+   "To minimize air movement into the room",
+   "To prevent theft of equipment from the operating rooms"
+  ],
+  "correct_index": 2,
+  "explanation": "The text says no windows that may be opened are allowed.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "no windows that may _be opened are allowed"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The restricted area of the surgical suite includes",
+  "choices": [
+   "The preoperative holding area and lobby",
+   "Only the scrub sinks",
+   "The waiting room",
+   "The ORs and the sterile storage areas"
+  ],
+  "correct_index": 3,
+  "explanation": "The restricted area includes ORs and sterile storage.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "The restricted area includes the ORs"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which stand is moved over the patient to extend across the body at the operative field?",
+  "choices": [
+   "The Mayo stand",
+   "The ring stand",
+   "The suction set",
+   "The back table"
+  ],
+  "correct_index": 0,
+  "explanation": "The Mayo stand extends across the patient's body.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "A Mayo stand is the stand that is moved up to the operative field"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which laser is absorbed by the cornea and can cause corneal burns?",
+  "choices": [
+   "Argon",
+   "CO2",
+   "Excimer",
+   "Nd:YAG"
+  ],
+  "correct_index": 1,
+  "explanation": "The CO2 laser is absorbed by and can burn the cornea; Nd:YAG damages the retina.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "the CO, laser is absorbed by and can cause corneal burns"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Nd:YAG laser light is hazardous mainly to which eye structure?",
+  "choices": [
+   "The cornea",
+   "The sclera",
+   "The retina",
+   "The lens"
+  ],
+  "correct_index": 2,
+  "explanation": "The text says it damages the retina, causing blindness.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "Nd:YAG laser is absorbed by and damages the retina"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Optical density of laser eyewear refers to",
+  "choices": [
+   "The weight and thickness of the lens material in use",
+   "The color and weight of the frames the team members wear",
+   "The scratch resistance of the lens after repeated cleaning",
+   "The ability of the lens to absorb a specific wavelength"
+  ],
+  "correct_index": 3,
+  "explanation": "It is the lens' ability to absorb a specific wavelength.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "Optical density is the ability of the protective lens"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which fire extinguisher is recommended for a laser fire because of low toxicity and no residue?",
+  "choices": [
+   "Halon",
+   "Water",
+   "Dry chemical powder",
+   "Foam"
+  ],
+  "correct_index": 0,
+  "explanation": "The halon extinguisher is recommended for laser fires.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "The halon fire extinguisher is recommended for laser fires"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Why are sponges and towels kept wet near a laser?",
+  "choices": [
+   "To reduce counting errors",
+   "To prevent ignition",
+   "To improve absorption",
+   "To keep the field cool for the surgeon"
+  ],
+  "correct_index": 1,
+  "explanation": "Sterile water keeps them from igniting.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "keep the sponges and towels wet during the procedure to prevent them from igniting"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Where do most sharps injuries in hospitals occur?",
+  "choices": [
+   "In the ICU, mostly from IV catheters placed in the patient",
+   "In the cafeteria from broken glass and the kitchen knives",
+   "In the OR, mostly from scalpels and suture needles",
+   "In the hospital laundry from sharps left in the linens"
+  ],
+  "correct_index": 2,
+  "explanation": "The majority occur in the OR from scalpel and needle injuries.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "The majority of sharps injuries in the hospital occur in the OR"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The dispersive electrode pad should be placed",
+  "choices": [
+   "Over metal implants where the current will travel easily",
+   "On the buttocks of every supine patient so it cannot be seen",
+   "Over bony prominences where the pad stays in firm contact",
+   "As close to the operative site as possible on a suitable area"
+  ],
+  "correct_index": 3,
+  "explanation": "The text says as close as possible to the site, avoiding the buttocks.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch06-surgical-technology-biomedical-science.md",
+   "heading": "Place the grounding pad as close to the operative site as possible"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The tip of the electrosurgical pencil is",
+  "choices": [
+   "Considered a sharp and counted in the sharps count",
+   "Counted with the sponges on the final count sheet",
+   "Counted only when the tip is a disposable type from the maker",
+   "Not counted because the tip is reusable and cleaned between cases"
+  ],
+  "correct_index": 0,
+  "explanation": "The tip is a sharp.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch06-surgical-technology-biomedical-science.md",
+   "heading": "The tip, no matter what kind is used, is considered a sharp"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Monopolar current returns to the generator through",
+  "choices": [
+   "The foot pedal",
+   "The dispersive pad",
+   "The Mayo stand",
+   "The suction line"
+  ],
+  "correct_index": 1,
+  "explanation": "The pad captures the current and channels it back.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "Monopolar current travels from the generator to the active electrode"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "If the smoke evacuator tip is moved from 1 cm to 2 cm from a laser site, plume removal efficiency",
+  "choices": [
+   "Is reduced to zero",
+   "Doubles",
+   "Is reduced by half",
+   "Is unchanged"
+  ],
+  "correct_index": 2,
+  "explanation": "The text says the efficiency is reduced by half.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "If the distance from the impact site is doubled to 2 cm"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Which patients should be scheduled first in the OR?",
+  "choices": [
+   "Emergency cases only",
+   "Pediatric infected cases",
+   "Patients with the shortest procedures",
+   "Latex-allergic patients"
+  ],
+  "correct_index": 3,
+  "explanation": "The text recommends first case scheduling for latex-allergic patients.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "Latex-allergic patients should be scheduled in the OR as the first surgical procedure"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Dielectric breakdown during electrosurgery can occur when",
+  "choices": [
+   "High voltage breaks down an insulating material such as gloves",
+   "The suction fails during the activation of the pencil",
+   "The generator is switched off while the pencil is activated",
+   "The grounding pad dries out and loses contact with the skin"
+  ],
+  "correct_index": 0,
+  "explanation": "The gloves cannot withstand current leakage.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch06-surgical-technology-biomedical-science.md",
+   "heading": "Dielectric breakdown occurs when high voltage breaks down some insulating material"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "The gas-scavenging system on an anesthesia machine",
+  "choices": [
+   "Delivers oxygen to the patient through the breathing circuit",
+   "Removes waste anesthetic gases, filters them and disperses them outside",
+   "Measures end-tidal carbon dioxide during the anesthetic",
+   "Heats and humidifies the gases before they reach the patient"
+  ],
+  "correct_index": 1,
+  "explanation": "It connects to every anesthesia machine.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "The gas-scavenging system"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q021",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Ethylene oxide is described as",
+  "choices": [
+   "Harmless in low doses",
+   "Non-toxic to staff",
+   "Highly mutagenic and carcinogenic",
+   "Safe to handle without ventilation"
+  ],
+  "correct_index": 2,
+  "explanation": "The text describes EtO as highly mutagenic and carcinogenic.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "Ethylene oxide is known to be highly mutagenic and carcinogenic"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q022",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Bone cement implantation syndrome is a risk of",
+  "choices": [
+   "Halon",
+   "Glutaraldehyde",
+   "Formalin",
+   "PMMA bone cement"
+  ],
+  "correct_index": 3,
+  "explanation": "PMMA poses this risk to the patient.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "bone cement implantation syndrome"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q023",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A frayed electrical cord should",
+  "choices": [
+   "Be discarded, not repaired with electrical tape",
+   "Be taped over with electrical tape and used for the same case",
+   "Be used only for the suction unit and the light source",
+   "Be shortened by cutting off the frayed section"
+  ],
+  "correct_index": 0,
+  "explanation": "The text says tape should not be used.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "electrical tape should not be used to repair the cord"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q024",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Patients should not be held in the main corridor because",
+  "choices": [
+   "It is a restricted area where only the staff may be",
+   "It is noisy and frightening to the patient",
+   "It is too cold and the patient would lose body heat",
+   "It lacks stretchers and space for the family members"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says the corridor is typically noisy.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "Patients should not be held in the main corridor"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u3-q025",
+  "event_id": "surgical-technologist",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "OSHA standards are based partly on findings of",
+  "choices": [
+   "The FDA only",
+   "CAAHEP and ABHES",
+   "NFPA, ANSI and NIOSH",
+   "AST and AORN"
+  ],
+  "correct_index": 2,
+  "explanation": "The text names these agencies.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-technology-physical-environment-and-safety-standards.md",
+   "heading": "many of the standards are based on the findings of other agencies"
+  },
+  "objective_id": "o-env",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "How do bacteria reproduce?",
+  "choices": [
+   "Meiosis",
+   "Spore formation",
+   "Viral lysis",
+   "Binary fission"
+  ],
+  "correct_index": 3,
+  "explanation": "Bacteria divide by binary fission into two identical cells.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Bacteria divide by the process of binary fission"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Gram-positive bacteria stain",
+  "choices": [
+   "Purple",
+   "Red",
+   "Clear",
+   "Green"
+  ],
+  "correct_index": 0,
+  "explanation": "They retain the crystal violet.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Gram-positive bacteria retain the crystal violet"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Fungi reproduce by",
+  "choices": [
+   "Budding only",
+   "Producing spores",
+   "Viral replication",
+   "Binary fission"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says fungi reproduce sexually or asexually by producing spores.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Fungi reproduce either sexually or asexually by producing spores"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Sterility is",
+  "choices": [
+   "A reduction in the number of bacteria on a surface",
+   "The absence of pathogens only, but not of the spores",
+   "The absence of all microbes including spores",
+   "Low-level disinfection with a detergent and a water rinse"
+  ],
+  "correct_index": 2,
+  "explanation": "The text defines sterility this way.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "sterility is the absence of all microbes, including spores"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Cleaning of instruments is accomplished with",
+  "choices": [
+   "Dry heat applied in the sterilizer without any washing",
+   "Soaking in saline and wiping with a lint-free towel",
+   "Alcohol wipes alone applied to the box locks",
+   "Detergent, water and mechanical action"
+  ],
+  "correct_index": 3,
+  "explanation": "Cleaning is separate from disinfection and sterilization.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Cleaning is accomplished with the use of a detergent"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Fingernails of OR personnel should be",
+  "choices": [
+   "Short, clean and not past the fingertips",
+   "Long if polished and kept free of chips before the case",
+   "Left uncut so that the scrub can be done carefully",
+   "Artificial for strength and a cleaner appearance"
+  ],
+  "correct_index": 0,
+  "explanation": "The text requires short, debris-free nails.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Fingernails should be short, debris free"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The generally recommended contact time for high-level disinfection is",
+  "choices": [
+   "5 minutes",
+   "20 to 30 minutes",
+   "1 to 2 minutes",
+   "60 minutes"
+  ],
+  "correct_index": 1,
+  "explanation": "Twenty to thirty minutes is recommended.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Twenty to 30 minutes of contact time is generally recommended"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The CDC recommends which solution for cleaning blood and body fluid spills?",
+  "choices": [
+   "Isopropyl alcohol",
+   "Saline",
+   "Sodium hypochlorite",
+   "Benzalkonium chloride"
+  ],
+  "correct_index": 2,
+  "explanation": "It is effective and fast-acting.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Sodium hypochlorite is such an effective and fast-acting solution"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Why are quaternary ammonium compounds not used for surgical scrub?",
+  "choices": [
+   "They sting the skin and cause rashes in most people",
+   "They are too expensive for use in the scrub sink dispensers",
+   "They cannot be diluted with water at the right strength",
+   "They carry higher risk of contaminating the product"
+  ],
+  "correct_index": 3,
+  "explanation": "The text says the problem is more likely with quats.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "they should not be used for the surgical scrub"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "When preparing instruments for transport, heavy instruments are placed",
+  "choices": [
+   "On the bottom of the tray",
+   "On top of delicate ones",
+   "On the side",
+   "In separate sterile bags"
+  ],
+  "correct_index": 0,
+  "explanation": "The text says to place heavy instruments on the bottom.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Place heavy instruments on the bottom of trays"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What is the first step when instruments arrive in the decontamination room?",
+  "choices": [
+   "Sterilizing",
+   "Cleaning",
+   "Lubricating",
+   "Packaging"
+  ],
+  "correct_index": 1,
+  "explanation": "Cleaning is the first step.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Cleaning is the first step when instruments arrive in the decontamination room"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Why must instruments and brushes stay submerged during cleaning?",
+  "choices": [
+   "To save detergent and make the cleaning solution last longer",
+   "To speed up drying after the rinse in the sinks",
+   "To prevent aerosolization of contaminated droplets",
+   "To prevent rust and corrosion of the stainless steel only"
+  ],
+  "correct_index": 2,
+  "explanation": "Submersion avoids aerosolizing water droplets.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "kept submerged in the solution during cleaning"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which areas of an instrument require special attention during cleaning?",
+  "choices": [
+   "Only the handles and the finger rings of the instruments",
+   "Only the shanks between the joint and the handles",
+   "Only the tips of the instruments that touched the tissue",
+   "Box locks, serrations and ratchets"
+  ],
+  "correct_index": 3,
+  "explanation": "They are hard-to-clean areas.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "box locks, serrations, and ratchets"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A lumen should be flushed until",
+  "choices": [
+   "The fluid emerges clear",
+   "One minute has passed",
+   "It is dry",
+   "It feels warm"
+  ],
+  "correct_index": 0,
+  "explanation": "Then it is rinsed with distilled water.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "The lumen should be flushed until the fluid emerges clear"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which should NOT be used to wipe, rinse or soak instruments?",
+  "choices": [
+   "Approved detergent",
+   "Saline",
+   "Sterile water",
+   "Distilled water"
+  ],
+  "correct_index": 1,
+  "explanation": "Saline corrodes instruments.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-instrumentation-introduction-to-surgical-instruments.md",
+   "heading": "Saline should not be used to wipe, rinse, or soak instruments"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The risk of surgical site infection is greater when preoperative shaving is done",
+  "choices": [
+   "Immediately before surgery and with clippers rather than razors",
+   "In the OR after the patient has been draped",
+   "The day before surgery, and with razors rather than clippers",
+   "With a depilatory cream left on the skin overnight"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "The risk is greater when the preoperative shave is performed the day before surgery"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Resident skin flora are",
+  "choices": [
+   "On the skin surface and easily removed by hand washing",
+   "Only gram negative and found only in the nose",
+   "Absent after the first surgical scrub of the day",
+   "Deeper and harder to remove than transient organisms"
+  ],
+  "correct_index": 3,
+  "explanation": "The text distinguishes surface and deeper flora.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "Resident organisms (flora) thrive deeper below the surface"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Items must be dry before immersion in glutaraldehyde because",
+  "choices": [
+   "Moisture dilutes the solution",
+   "It would not penetrate",
+   "It would corrode",
+   "It would stain"
+  ],
+  "correct_index": 0,
+  "explanation": "The text says to avoid further dilution.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "all items should be dry before immersion in glutaraldehyde"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "When OR walls have visible blood, the correct action is",
+  "choices": [
+   "Report only",
+   "Clean the area",
+   "Wait for terminal cleaning",
+   "Cover with a drape"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says to clean the area.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "If blood or body fluids are present on the OR walls, clean the area"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u4-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "S. aureus carriage among individuals is",
+  "choices": [
+   "Rare, and found only in patients who are admitted to the hospital",
+   "Zero, because the skin is sterile after the preoperative scrub",
+   "High, which justifies the use of hair covers and masks",
+   "Limited to the surgeons who work in the operating rooms"
+  ],
+  "correct_index": 2,
+  "explanation": "The text says a high percentage are carriers.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Since a high percentage of individuals are carriers of S aureus"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which temperature is typical for prevacuum steam sterilizers?",
+  "choices": [
+   "212 F (100 C)",
+   "250 F (121 C) for 3 minutes",
+   "350 F (177 C)",
+   "270-275 F (132-135 C)"
+  ],
+  "correct_index": 3,
+  "explanation": "The text gives 270-275 F at 27-30 psi.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "For prevacuum sterilizers the temperature is 270°-275°F"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "The Bowie-Dick test checks",
+  "choices": [
+   "The vacuum system of a prevacuum sterilizer",
+   "The chemical exposure of the instruments in the sterilizer",
+   "The ability of the sterilizer to kill the spores in the load",
+   "The integrity of the package after the cycle is finished"
+  ],
+  "correct_index": 0,
+  "explanation": "It is not a sterilization test.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "the Bowie-Dick test is not a Sterilization test"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Steam sterilization kills microbes by",
+  "choices": [
+   "Cutting the DNA of the organisms with a toxic gas",
+   "Denaturing and coagulating cellular protein",
+   "Dissolving the cell walls of the organisms by pressure",
+   "Freezing the cells until the organisms are inactive"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says denaturation and coagulation of protein.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "coagulation of protein"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Steam biological indicators are incubated for",
+  "choices": [
+   "1 hour",
+   "7 days",
+   "24 hours",
+   "10 minutes"
+  ],
+  "correct_index": 2,
+  "explanation": "The reading is recorded after 24 hours.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Steam Bls are incubated for 24 hours"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Where is the Bowie-Dick pack placed?",
+  "choices": [
+   "On the top shelf of a full load of wrapped instrument trays",
+   "Inside an instrument tray in the middle of the load",
+   "Standing on its edge against the door of the sterilizer",
+   "Horizontally on the front bottom shelf over the drain in an empty chamber"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states the position.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "The test pack must be placed horizontally on an empty sterilizing cart"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "After incubation a BI broth that remains red indicates",
+  "choices": [
+   "Negative result: spores killed",
+   "Positive: sterilizer failure",
+   "Contaminated media",
+   "Chemical failure"
+  ],
+  "correct_index": 0,
+  "explanation": "Red broth means no growth.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "if the liquid remains red, the results are considered negative"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Ethylene oxide sterilization is chosen for",
+  "choices": [
+   "All instruments",
+   "Heat- or moisture-sensitive items",
+   "Liquids",
+   "Items for immediate use"
+  ],
+  "correct_index": 1,
+  "explanation": "It handles items that steam cannot.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Gas sterilization is used to process materials that cannot be processed using steam"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "EtO chemical indicator tape is usually",
+  "choices": [
+   "Brown with horizontal bands printed along the tape",
+   "White with a solid blue stripe down the center",
+   "Green with diagonal ink lines",
+   "Black with a dot printed at each end of the tape"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states green.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "The tape is usually green in color"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Why is humidity needed in EtO sterilization?",
+  "choices": [
+   "It dilutes the gas so that it is safer for the staff",
+   "It cools the load so that the gas stays in contact",
+   "It prevents corrosion of the instruments during the long cycle",
+   "It hydrates spores that would otherwise resist the gas"
+  ],
+  "correct_index": 3,
+  "explanation": "The text says moisture hydrates resistant organisms.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Humidity: Moisture hydrates spores and bacteria"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "In EtO sterilization the test pack is placed",
+  "choices": [
+   "In the center of the load",
+   "Outside the chamber",
+   "On the door",
+   "On top shelf"
+  ],
+  "correct_index": 0,
+  "explanation": "It is the hardest area for gas to reach.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "The test pack is placed in the part of the sterilizer that is most difficult"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "If single-ply wrappers are used, packages need",
+  "choices": [
+   "No indicator",
+   "Double, sequential wrapping",
+   "Plastic bags only",
+   "One layer only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text calls for it for a proper barrier.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Double, sequential wrapping is essential"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "The sterilizer printout must be",
+  "choices": [
+   "Taped to the package",
+   "Handed to the surgeon",
+   "Initialed and filed",
+   "Discarded"
+  ],
+  "correct_index": 2,
+  "explanation": "The operator initials it to verify cycle parameters.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "The operator initials the printout"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "A cover marked \"dust cover\" is",
+  "choices": [
+   "Applied before wrapping",
+   "Sterile on both sides",
+   "Used as a drape",
+   "Not part of the sterile field"
+  ],
+  "correct_index": 3,
+  "explanation": "It is not to be used as part of the sterile field.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "clearly marked “dust cover”"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Sterile supplies should be opened",
+  "choices": [
+   "As close to the time of surgery as possible and for one surgery only",
+   "Whenever the staff are available to help the scrub",
+   "The night before so that the room is ready for the surgeon",
+   "Only by the surgeon once the patient is draped"
+  ],
+  "correct_index": 0,
+  "explanation": "This is Standard V in the text.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Sterile supplies should be opened as close to the time of surgery as possible"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The rule for an item whose sterility is questionable is",
+  "choices": [
+   "Use it with extra gloves",
+   "Consider it nonsterile",
+   "Resterilize in place",
+   "Use it only for superficial tissue"
+  ],
+  "correct_index": 1,
+  "explanation": "\"If in doubt, throw it out\".",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "“If in doubt, throw it out”"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Saturated steam contains",
+  "choices": [
+   "A mix of steam and ethylene oxide at a low temperature",
+   "Only dry air that has been heated by the jacket",
+   "Maximum water vapor (97 to 100% relative humidity)",
+   "Very little moisture so that it can dry the load more quickly"
+  ],
+  "correct_index": 2,
+  "explanation": "The text defines it so.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Steam is known known as saturated steam"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Peel-pack inner packages are not sealed or folded to",
+  "choices": [
+   "Save packaging",
+   "Speed labeling",
+   "Allow visual inspection",
+   "Prevent entrapment of air"
+  ],
+  "correct_index": 3,
+  "explanation": "Air can prevent sterilant penetration.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "must not be sealed or folded to prevent the entrapment of air"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "For commercially sterilized items, the primary method used to determine sterility is",
+  "choices": [
+   "Package integrity",
+   "A chemical indicator inside",
+   "A biological indicator in the OR",
+   "Expiration date only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states package integrity.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "package integrity is the primary method for determining sterility"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A small envelope or diagonal wrap fold is used for",
+  "choices": [
+   "Large trays only",
+   "Smaller items",
+   "Rigid containers",
+   "Bulky tables"
+  ],
+  "correct_index": 1,
+  "explanation": "The text describes it for smaller items.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "The envelope, or diagonal fold"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u5-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Packaging material for sterilization must",
+  "choices": [
+   "Be opaque and sealed with tape on every edge",
+   "Be waterproof and solid plastic that is also opaque",
+   "Allow drying and provide a barrier to dust and moisture",
+   "Be a thin film that can be reused for many cycles"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists these qualities.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "The packaging material should provide a barrier to the penetration of dust"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "The part of a drape hanging below the table edge is",
+  "choices": [
+   "Sterile if cuffed",
+   "Sterile",
+   "Sterile if dry",
+   "Nonsterile"
+  ],
+  "correct_index": 3,
+  "explanation": "It is considered nonsterile.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "The portion of the drape that falls below he table edge is considered nonsterile"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Sterile team members should keep their hands",
+  "choices": [
+   "Between the mid-chest and the waist",
+   "Behind their backs",
+   "Above the head",
+   "At their sides below the waist"
+  ],
+  "correct_index": 0,
+  "explanation": "They should avoid raising hands above mid-chest line.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "avoid raising he hands above the mid-chest line"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Sterile gloves are applied",
+  "choices": [
+   "Before the surgical scrub is completed and the gown is open",
+   "Immediately after donning the sterile gown",
+   "After the first incision has been made by the surgeon",
+   "After the patient has been draped by the surgeon"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "The sterile gloves are applied immediately after donning the sterile gown"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "When may a sterile team member sit?",
+  "choices": [
+   "Any time the case is long and the team is tired",
+   "Whenever the surgeon decides to sit for a time",
+   "Only if the entire procedure is performed sitting",
+   "Never during a case, even a seated one"
+  ],
+  "correct_index": 2,
+  "explanation": "The text says sit only when the whole procedure is seated.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Members of the surgical team should sit only when the entire surgical procedure"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The back table should be positioned",
+  "choices": [
+   "Directly behind the ST",
+   "Outside the room",
+   "Against the wall",
+   "At an angle, not behind the ST"
+  ],
+  "correct_index": 3,
+  "explanation": "The text says not behind.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "should not position the back table behind himself or herself"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Sterile supplies are opened onto the back table by",
+  "choices": [
+   "The nonsterile individual using sterile technique",
+   "The surgeon, who picks them up from the circulator's table",
+   "The anesthesia provider, from the anesthesia cart",
+   "The scrub, who picks them up from the case cart"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "Sterile items should be opened by the nonsterile individual"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "To avoid contaminating a table top when draping a nonsterile table, the nonsterile person",
+  "choices": [
+   "Throws the drape across the table from the far side",
+   "Cuffs the hands in the underside folds",
+   "Holds the drape by the center and lets it unfold",
+   "Drags the drape across the table surface to the edge"
+  ],
+  "correct_index": 1,
+  "explanation": "This keeps hands off the top surface.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "cuff the hands in the underside folds of the drape"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The gloving individual should work from",
+  "choices": [
+   "The back table, since the gloves are stored there",
+   "The floor beside the table, so that the gown is kept off",
+   "A separate table, never the back table",
+   "The Mayo stand, since it is closer to the field"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "should always work from a separate table, never the back table"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The timed scrub method is one in which",
+  "choices": [
+   "Stroke counts are used for each of the surfaces of the fingers",
+   "Only the fingernails are scrubbed at the sink",
+   "Only an alcohol-based rub is used without any water",
+   "Hands and arms are scrubbed for a prescribed length of time"
+  ],
+  "correct_index": 3,
+  "explanation": "The text defines the timed method.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "In the timed method, the hands and arms are scrubbed"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "On entering the restricted area, a",
+  "choices": [
+   "Basic hand wash is performed",
+   "Sterile gown is applied",
+   "Surgical scrub is performed",
+   "Pulse is taken"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states a basic hand wash.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "On entering the restricted area, a basic hand wash is performed"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A stoma in the prep area is",
+  "choices": [
+   "Cleaned last with saline and left undraped",
+   "Covered with 4 x 4 gauze soaked in antiseptic scrub",
+   "Left open and covered with a clear incise drape",
+   "Covered with a dry sponge and secured with tape"
+  ],
+  "correct_index": 1,
+  "explanation": "The text describes this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "If a stoma is in the area to be prepped"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Prep solutions must not enter the",
+  "choices": [
+   "The wound edges of the incision only",
+   "The anus and the perineum only",
+   "Eyes, nares and mouth",
+   "The ears and the hair of the head only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text warns of this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "Extreme care must be taken to prevent the prep solutions from entering the eyes"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A contaminated drape is",
+  "choices": [
+   "Resterilized in place with a hand-held steamer",
+   "Covered with another drape and the case continues unchanged",
+   "Left in place and noted on the count sheet",
+   "Removed and discarded by the circulator"
+  ],
+  "correct_index": 3,
+  "explanation": "The area may need re-prepping.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "A contaminated drape is removed by the circulator"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Incise drapes are applied after",
+  "choices": [
+   "Four towels square off the incision site",
+   "The patient has been transferred to the table",
+   "The incision has been made and the first sponge is used",
+   "The count has been finished by the circulator"
+  ],
+  "correct_index": 0,
+  "explanation": "The text describes the order.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "Incise drapes are applied to the patient's skin after four towels"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Skin must be dry before incise drape application so that",
+  "choices": [
+   "Antiseptic is diluted",
+   "The drape sticks properly",
+   "The patient is cooled",
+   "The prep is removed"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "The prepped skin should be allowed to sufficiently dry"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Nonperforating towel clips are used to",
+  "choices": [
+   "Hold skin edges together for the closure of the wound",
+   "Close the wound at the end of the procedure",
+   "Secure cords and tubing to drapes",
+   "Hold instruments on the Mayo stand during the case"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "Nonperforating towel clips are used to secure cords"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A dropped sterile item in an impervious wrapper on a dry floor",
+  "choices": [
+   "Is still considered sterile for storage for twenty-four hours",
+   "Is considered sterile for the rest of the shift",
+   "Must be discarded because any floor contact makes it nonsterile",
+   "May be transferred to the field but not returned to sterile storage"
+  ],
+  "correct_index": 3,
+  "explanation": "The text allows the transfer.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "If the wrapper is impervious and the floor or area of contact is dry"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Walking in the sterile field should be minimized to prevent",
+  "choices": [
+   "Contamination from airborne moisture droplets",
+   "Static electricity buildup in the sterile gowns",
+   "Fatigue of the team members during long procedures",
+   "Noise levels that interfere with the counts"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "alking, especially within the sterile field, should be kept"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The integrity of a sterile package must be checked",
+  "choices": [
+   "Only at the sterilizer",
+   "Before opening",
+   "Every month",
+   "After use"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch07-surgical-technology-preventing-perioperative-disease-transmission.md",
+   "heading": "integrity of sterile packages must be checked before"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u6-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The two sets of skin organisms are",
+  "choices": [
+   "Gram and acid-fast",
+   "Viral and fungal",
+   "Transient and resident",
+   "Aerobic and anaerobic"
+  ],
+  "correct_index": 2,
+  "explanation": "The text distinguishes surface and resident flora.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "Resident organisms (flora) thrive deeper below the surface"
+  },
+  "objective_id": "o-asep",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The working portion of a ringed instrument is the",
+  "choices": [
+   "Ratchet",
+   "Finger rings",
+   "Shank only",
+   "Jaws"
+  ],
+  "correct_index": 3,
+  "explanation": "The jaws are the working portion.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-instrumentation-introduction-to-surgical-instruments.md",
+   "heading": "Beyond the joint are the jaws, which are the working portion"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which is a tissue forceps?",
+  "choices": [
+   "DeBakey",
+   "Mayo",
+   "Yankauer",
+   "Balfour"
+  ],
+  "correct_index": 0,
+  "explanation": "DeBakey is a common tissue forceps.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-instrumentation-introduction-to-surgical-instruments.md",
+   "heading": "Common examples of tissue forceps are DeBakey, Adson, Cushing, Russian, and Ferris-Smith"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which is a hollow suction tip?",
+  "choices": [
+   "Crile",
+   "Yankauer",
+   "Metzenbaum",
+   "Adson"
+  ],
+  "correct_index": 1,
+  "explanation": "Yankauer is a suction tip.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-instrumentation-introduction-to-surgical-instruments.md",
+   "heading": "Yankauer, Frazier, Poole, and Baron"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The #12 blade is used almost exclusively for",
+  "choices": [
+   "Skin incisions",
+   "Orthopedic cuts",
+   "Tonsillectomy",
+   "Abdominal incisions"
+  ],
+  "correct_index": 2,
+  "explanation": "The text says tonsillectomy.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "The #12 blade is used almost exclusively for tonsillectomy"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Knife blades should be loaded and unloaded with",
+  "choices": [
+   "Bare fingers",
+   "Forceps with teeth only",
+   "The circulator",
+   "An instrument, never fingers"
+  ],
+  "correct_index": 3,
+  "explanation": "The caution says never use fingers.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "Never use fingers to load or unload a knife blade"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The most widely used suction tip is the",
+  "choices": [
+   "Disposable Yankauer",
+   "Poole suction tip with a surrounding sheath",
+   "Baron suction tip used for small surgical sites",
+   "Frazier tip with a thumb-controlled vent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text says so.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "The disposable Yankauer is the most widely used suction tip"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Hemostatic clamps are used to",
+  "choices": [
+   "Close skin edges together after the incision",
+   "Occlude bleeding vessels until ligated or coagulated",
+   "Cut tissue cleanly along natural planes in the tissue",
+   "Hold large bones steady for plating of a fracture"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "Hemostatic clamps are designed to occlude bleeding vessels"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A tenaculum is a",
+  "choices": [
+   "Handheld retractor with a single blade on the handle",
+   "Disposable scalpel handle with a retractable blade",
+   "Ratcheted grasping/holding instrument",
+   "Hollow suction tip used to clear fluid in the field"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "A tenaculum is another example of a ratcheted grasping/holding instrument"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Bone-holding clamps are designed to",
+  "choices": [
+   "Suction blood from the surgical site during pinning",
+   "Cut through the bone to remove a segment of the shaft",
+   "Retract skin edges in superficial orthopedic procedures",
+   "Hold a bone in place for pinning or plating"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "Bone-holding clamps are typically ratcheted"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Bulldog clamps are",
+  "choices": [
+   "Small spring-loaded vascular clamps",
+   "Suction tips with a vented handle for the field",
+   "Retractors with long blades for abdominal exposure",
+   "Tissue forceps with teeth for firm grasping of fascia"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "Bulldog vascular clamps are small, spring-loaded"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Nonratcheted tissue forceps are often called",
+  "choices": [
+   "Dilators",
+   "Pickups or thumbs",
+   "Shoelaces",
+   "Hemostats"
+  ],
+  "correct_index": 1,
+  "explanation": "They are called pickups.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-instrumentation-introduction-to-surgical-instruments.md",
+   "heading": "often referred to as pickups or thumbs"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The Balfour is a",
+  "choices": [
+   "Suction tip",
+   "Dilator",
+   "Self-retaining retractor",
+   "Needle holder"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists its frame and blades.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "A Balfour set includes the frame, four lateral sides"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A gallbladder set includes",
+  "choices": [
+   "Ophthalmic scissors and micro forceps for the delicate work",
+   "Bone plates and screws for the fixation of fractures",
+   "Balfour blades and the frame for abdominal retraction only",
+   "Common bile duct dilators, Randall stone forceps and Mixter right angles"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "A gallbladder set is also necessary for its common bile duct dilators"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A suture is usually loaded on which instrument for tying?",
+  "choices": [
+   "Crile hemostat",
+   "Yankauer",
+   "Kerrison",
+   "Balfour"
+  ],
+  "correct_index": 0,
+  "explanation": "The text lists Crile, Schnidt, Mixter, Adson, Sarot.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "usually a Crile hemostat, Schnidt tonsil clamp, Mixter clamp"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Shoelaces are",
+  "choices": [
+   "Moist sponges that are wrapped around the clamp tips",
+   "Tubular woven cotton that slips over the entire jaws",
+   "Suture loops that are used to tag the ends of ties",
+   "Metal rings that slip over the finger holes of the clamps"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "Shoelaces are tubular woven cotton"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The cobra grasper is used for",
+  "choices": [
+   "Suction of fluid from deep cavities of the body",
+   "Suturing of delicate vessels in microsurgical cases",
+   "Grasping and retracting dense tissues",
+   "Cutting bone and removing small fragments in the field"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-instrumentation-robotic-instruments.md",
+   "heading": "The cobra grasper is used for grasping and retracting dense tissues"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "EndoWrist instruments are used with the",
+  "choices": [
+   "C-arm",
+   "Laser",
+   "Harmonic scalpel",
+   "da Vinci system"
+  ],
+  "correct_index": 3,
+  "explanation": "They fasten to its arms.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-instrumentation-robotic-instruments.md",
+   "heading": "The EndoWrist instruments are modeled after the human wrist"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The chip on a robotic instrument",
+  "choices": [
+   "Prevents use after the approved number of procedures",
+   "Heats the instrument tips to the proper operating temperature",
+   "Controls the camera zoom during the robotic procedure",
+   "Records the patient's name and the date of the surgery"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-instrumentation-robotic-instruments.md",
+   "heading": "The chip will not allow the instrument to be used"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Power instruments must",
+  "choices": [
+   "Be stacked on trays",
+   "Never be submerged in fluid",
+   "Be cleaned while connected",
+   "Be soaked in saline"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-instrumentation-introduction-to-surgical-instruments.md",
+   "heading": "Power instruments should not be submerged in fluid"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Scissors blades should be inspected for",
+  "choices": [
+   "Color changes",
+   "Weight",
+   "Nicks, dents or burrs",
+   "Rust only"
+  ],
+  "correct_index": 2,
+  "explanation": "The caution says so.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "The blades of the scissors should be inspected for nicks, dents, or burrs"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q021",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "In the Hasson technique, the surgeon",
+  "choices": [
+   "Inserts a sharp trocar blindly through the abdominal wall",
+   "Uses a Veress needle only to insufflate before any incision",
+   "Uses a laser to open the peritoneum at the umbilicus",
+   "Makes a small umbilical incision and places and anchors a blunt trocar"
+  ],
+  "correct_index": 3,
+  "explanation": "The text describes this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch04-surgical-instrumentation-laparoscopic-instruments.md",
+   "heading": "The blunt trocar is then placed and anchored down"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q022",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "After circular stapling, how many complete tissue rings should be present?",
+  "choices": [
+   "Two",
+   "One",
+   "Three",
+   "Four"
+  ],
+  "correct_index": 0,
+  "explanation": "There should be two donuts.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "There should be two complete circular rings of tissue"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q023",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "A camera cord should never be",
+  "choices": [
+   "Sterilized by the manufacturer's method",
+   "Kinked or placed under heavy objects",
+   "Connected to the coupler",
+   "Coiled loosely"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch04-surgical-instrumentation-laparoscopic-instruments.md",
+   "heading": "They should never be placed under a heavy object or dropped"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q024",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The objective lens of the scope is located",
+  "choices": [
+   "At the eyepiece",
+   "At the coupler",
+   "At the distal tip",
+   "At the light post"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch04-surgical-instrumentation-laparoscopic-instruments.md",
+   "heading": "The objective lens is located at the distal tip of the scope"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q025",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Self-retaining retractors",
+  "choices": [
+   "Are held in place by the surgical assistant throughout the case",
+   "Suction fluid through the hollow blades in the wound",
+   "Cut tissue as the blades are spread within the wound",
+   "Have two or more blades that spread a wound"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-instrumentation-introduction-to-surgical-instruments.md",
+   "heading": "Self-retaining retractors are holding devices"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q026",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Instruments should be handled",
+  "choices": [
+   "Individually or in small groups",
+   "By the ratchets only to keep them from falling",
+   "In large piles in the tray so that the sterilizer is full",
+   "Without inspection since they were cleaned the day before"
+  ],
+  "correct_index": 0,
+  "explanation": "The text warns against entanglement.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-instrumentation-introduction-to-surgical-instruments.md",
+   "heading": "Instruments should be handled individually or in small groups"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q027",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which grasper has two sharp teeth on one jaw and four on the other?",
+  "choices": [
+   "The Allis",
+   "The cobra grasper",
+   "The Kocher",
+   "The Babcock"
+  ],
+  "correct_index": 1,
+  "explanation": "The text describes interlocking teeth of the cobra.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch05-surgical-instrumentation-robotic-instruments.md",
+   "heading": "At the tip, one jaw has two sharp teeth and the other has four"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q028",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which is NOT a hollow suction tip named in the text?",
+  "choices": [
+   "Frazier",
+   "Yankauer",
+   "Metzenbaum",
+   "Baron"
+  ],
+  "correct_index": 2,
+  "explanation": "Metzenbaum is a scissors.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch01-surgical-instrumentation-introduction-to-surgical-instruments.md",
+   "heading": "Yankauer, Frazier, Poole, and Baron"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Surgical drapes primarily",
+  "choices": [
+   "Support the weight of instruments on the Mayo stand",
+   "Absorb blood and fluids from the operative field",
+   "Warm the patient by holding heat during the case",
+   "Isolate the operative site from contaminants"
+  ],
+  "correct_index": 3,
+  "explanation": "They serve as a barrier.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "Surgical drapes are used by the surgical team to serve as a barrier"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Surgical sponges contain a radiopaque strip so they can be",
+  "choices": [
+   "Located by X-ray if left in a wound",
+   "Counted by weight on the scale at the end of the case",
+   "Cut into smaller pieces for use in small wounds",
+   "Sterilized again between uses on the same patient"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "contain a radiopaque strip"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Urinary catheters are sized by",
+  "choices": [
+   "Ounces",
+   "The French scale",
+   "The gauge",
+   "Inches"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "Urinary catheters use the French scale for sizing"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The catheter balloon is inflated with",
+  "choices": [
+   "Air",
+   "Saline from an IV",
+   "Sterile water",
+   "Lidocaine"
+  ],
+  "correct_index": 2,
+  "explanation": "A syringe with sterile water is used.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "A syringe is used to inflate the balloon with sterile water"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A cholangiocatheter is used to",
+  "choices": [
+   "Provide dialysis for the patient with kidney failure",
+   "Inflate a balloon to hold a drain in the bladder",
+   "Drain the stomach after surgery on the digestive tract",
+   "Inject dye into the common bile duct for X-rays"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "The cholangiocatheter is a plastic catheter"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which catheter is placed for peritoneal dialysis?",
+  "choices": [
+   "Tenckhoff",
+   "Foley",
+   "Hickman",
+   "Whistle tip"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "the Tenckhoff silicone catheter is placed into the peritoneal cavity"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Drains are used to",
+  "choices": [
+   "Deliver contrast dye to the vessels before imaging",
+   "Evacuate air and fluid from wounds",
+   "Close the wound edges at the end of the procedure",
+   "Suction smoke from the operative site during the case"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "Drains are used to evacuate air and fluids"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which drain system is active?",
+  "choices": [
+   "Passive wick that moves fluid by capillary action",
+   "Penrose drain placed through a stab wound at the site",
+   "Chest tube with water-seal drainage",
+   "Gauze packing placed in the wound after closure"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "The chest tube and water-seal drainage system is an example of an active drainage system"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Lower extremity tourniquet pressure is generally",
+  "choices": [
+   "Equal to the systolic blood pressure of the patient",
+   "Half of the systolic blood pressure of the patient",
+   "Fixed at one hundred millimeters of mercury",
+   "Higher than systolic pressure by one-half the value"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "Generally, the tourniquet pressure for the lower extremity is higher"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Newer dermatomes and dermabraders are powered by",
+  "choices": [
+   "Compressed nitrogen",
+   "Batteries only",
+   "Steam",
+   "Carbon dioxide"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "powered by compressed nitrogen"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Microscope magnification is changed by",
+  "choices": [
+   "The surgeon's voice only",
+   "A foot-controlled zoom lens",
+   "The circulator",
+   "A hand crank"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "equipped with a zoom lens operated by a foot control"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "The Mayo stand is set up with",
+  "choices": [
+   "Only items that are rarely used during the procedure",
+   "Only the drapes and towels used to square the site",
+   "Items to initiate surgery and those used frequently",
+   "Duplicate items that are kept in reserve for the case"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
+   "heading": "The Mayo stand is set up with objects that are utilized to initiate the surgery"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "On the Mayo stand, items are stacked",
+  "choices": [
+   "Alphabetically so that each item is easy to find",
+   "By weight with the heaviest items placed on the bottom",
+   "By size from the largest to the smallest item",
+   "In order of use with the first on top"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
+   "heading": "Stack items in order of use"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Sterile supplies should be opened",
+  "choices": [
+   "Far from doors and close to incision time",
+   "Once the patient is in the room",
+   "Near the door",
+   "At the start of the shift"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
+   "heading": "Sterile supplies should be opened as far away from doors"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "When a light source is not in use it should be",
+  "choices": [
+   "Off at the wall",
+   "On standby",
+   "On full",
+   "Covered with towel"
+  ],
+  "correct_index": 1,
+  "explanation": "This prevents fire risk.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
+   "heading": "Make sure the light source is switched to standby"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Once the abdomen is open, Raytex sponges are replaced with",
+  "choices": [
+   "Gauze 4x4",
+   "Cottonoids",
+   "Laparotomy sponges",
+   "Peanuts"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
+   "heading": "Raytex sponges should be replaced with laparotomy sponges"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Dilators are arranged",
+  "choices": [
+   "Randomly on the back table for the surgeon to choose",
+   "Largest to smallest and left dry before the case",
+   "In order of the surgeon's preference and unlubricated",
+   "Smallest to largest and lubricated"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
+   "heading": "Dilators are lined up from smallest to largest"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "A major (laparotomy) set is needed for a cholecystectomy because it",
+  "choices": [
+   "Has the basic instruments for exposure and closure of the abdomen",
+   "Is smaller than a minor set and used for small cases",
+   "Includes a drill and the saw blades for the work",
+   "Contains the laparoscope and the camera for the procedure"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "a major (laparotomy) set is necessary to perform a cholecystectomy"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The instrument count is recorded by",
+  "choices": [
+   "The patient, who confirms before the incision",
+   "The circulator, as confirmed by the ST",
+   "The anesthesia provider, who verifies at closing",
+   "The surgeon, who reads the numbers from the sheet"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "the circulator writes the correct number next to the printed instrument name"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Ligature reels are",
+  "choices": [
+   "Used only for skin closure with a cutting needle",
+   "Not counted, since they are removed before closing",
+   "Radiopaque and included in the count",
+   "Absorbable and left in the patient's wound"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Ligature reels are radiopaque and are included in the count"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q021",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "A nerve stimulator works by",
+  "choices": [
+   "Cauterizing the tissue near the nerve to mark it",
+   "Numbing the nerve so that the surgeon can cut",
+   "Cooling the nerve so that the surgeon can see it",
+   "Causing tissue movement near a nerve"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "If a nerve is nearby, the surrounding tissue will move slightly"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q022",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Occlusive dressings are",
+  "choices": [
+   "Airtight and watertight",
+   "Fully absorbent",
+   "Self-adhesive only",
+   "Open weave"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "occlusive dressing is used to create an airtight and watertight seal"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q023",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Small suction tips are furnished with a stylet to",
+  "choices": [
+   "Increase the suction pressure available in the tip",
+   "Facilitate cleaning of obstructions",
+   "Sterilize the lumen between the uses on the patient",
+   "Heat the tip so that clots do not form there"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "they are furnished with a flexible stylet"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q024",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which are items on the back table?",
+  "choices": [
+   "Nothing, since all items are kept on the Mayo stand",
+   "Only scalpels and the sharps used for the incision",
+   "Items not essential to start, duplicates and infrequently used items",
+   "Only the suction tubing and the cautery cord"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
+   "heading": "The back table is arranged with items that are not essential to start"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q025",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Incise drape adhesive hold requires",
+  "choices": [
+   "Blood present",
+   "Hairy skin",
+   "Wet skin",
+   "Dry, prepped skin"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "The prepped skin should be allowed to sufficiently dry"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u8-q026",
+  "event_id": "surgical-technologist",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Instrument sets are standardized according to",
+  "choices": [
+   "The type of procedure and the facility's needs",
+   "The type of anesthesia used for the patient",
+   "The age of the instruments in the department",
+   "The surgeon's height and the size of the room"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
+   "heading": "The instruments within each type of set are standardized"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "The most common inherited clotting deficiency is",
+  "choices": [
+   "Anemia",
+   "Hemophilia",
+   "Leukemia",
+   "Thrombosis"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "Hemophilia is the the most common"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "The first priority in an emergency is",
+  "choices": [
+   "Defibrillation",
+   "Calling the family",
+   "A patent airway",
+   "Compressions"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "The first priority in any emergency situation is to check for and provide a patent airway"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "During an OR code, the ST's primary function is to",
+  "choices": [
+   "Perform compressions",
+   "Record the code",
+   "Draw blood",
+   "Protect the sterile field"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "the surgical technologist’s primary function is to protect the sterile field"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "The recommended compression rate is",
+  "choices": [
+   "At least 100 per minute",
+   "30 per minute",
+   "60 per minute",
+   "At least 140 per minute"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "The recommendation is at least 100 compressions per minute"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "If spine injury is suspected the airway is opened with",
+  "choices": [
+   "A finger sweep of the mouth before any breaths",
+   "A jaw thrust without head movement",
+   "Neck extension with the head turned to the side",
+   "Head tilt-chin lift with the neck extended fully"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "jaw thrust without head movement"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "With an advanced airway, breaths are given",
+  "choices": [
+   "Every 2 seconds",
+   "Every minute",
+   "Every 6 to 8 seconds",
+   "After every 30 compressions"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "one breath is given every 6 to 8 seconds"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The first-line drug for severe anaphylaxis is",
+  "choices": [
+   "Diphenhydramine",
+   "Steroids",
+   "Heparin",
+   "Epinephrine"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "Epinephrine is the first-line drug in the treatment of a severe anaphylactic reaction"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "If a hemolytic transfusion reaction is suspected",
+  "choices": [
+   "Stop the transfusion and send a sample to the blood bank",
+   "Continue the transfusion and monitor the vital signs",
+   "Slow the rate of the transfusion and observe the patient",
+   "Give heparin and keep the same unit running"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "the transfusion should be immediately stopped"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Blood products are identified by",
+  "choices": [
+   "The pharmacist",
+   "Two individuals",
+   "One individual",
+   "The patient"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "Two individuals should perform this identification"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Blood group, Rh type and unit number must match",
+  "choices": [
+   "Only the bag and the expiration date on the label",
+   "Only the consent form and the anesthesia record",
+   "The bag tag, armband and chart",
+   "Only the physician's order and the surgeon's preference"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "The information for blood group, Rh type, and unit number must match"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Suction must be available",
+  "choices": [
+   "Only during closure of the incision",
+   "Only while the surgeon is incising the skin",
+   "Only during the prep and draping of the patient",
+   "Until the patient leaves the room"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "It is important that suction always be available during surgery"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The laser provides hemostasis by",
+  "choices": [
+   "Cutting and coagulating with little surrounding destruction",
+   "Chemical clotting of the blood by an agent",
+   "Cooling of the tissue to slow the blood flow",
+   "Mechanical pressure applied to the bleeding vessel"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "The laser provides an intense and concentrated beam of light"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The ultrasonic scalpel consists of",
+  "choices": [
+   "A cautery pad placed on the patient's thigh",
+   "A single-use titanium blade attached to a handpiece and generator",
+   "A disposable laser fiber attached to a generator",
+   "A reusable steel blade attached to a battery handpiece"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "The ultrasonic scalpel consists of a single-use titanium blade"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Hospital beds are not firm so",
+  "choices": [
+   "Compressions are slower",
+   "CPR is avoided",
+   "A backboard may be used for CPR",
+   "Compressions are shallower"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "Hospital beds are not firm"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The lead federal agency in a declared emergency is",
+  "choices": [
+   "CDC",
+   "OSHA",
+   "AST",
+   "FEMA"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "FEMA is the lead federal agency"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The CDC lists which as most likely bioweapons?",
+  "choices": [
+   "Anthrax and smallpox",
+   "Measles",
+   "Influenza",
+   "Polio"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "anthrax and smallpox are identified by the CDC"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "DMATs are",
+  "choices": [
+   "Defibrillator Medical Aid Teams of the hospital",
+   "Disaster Medical Assistance Teams",
+   "Dialysis Medical Assistance Teams for emergencies",
+   "Dental Assistant Medical Technicians for the facility"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "Disaster Medical Assistance Teams"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "MH crisis treatment includes",
+  "choices": [
+   "Reducing the intravenous fluids and the oxygen",
+   "Warming the patient with blankets and a heater",
+   "Stopping anesthesia and giving 100% oxygen",
+   "Increasing the anesthetic concentration and the fluids"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch09-surgical-technology-surgical-pharmacology-and-anesthesia.md",
+   "heading": "oxygenation of the patient with 100% oxygen"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The maintenance dose of dantrolene is",
+  "choices": [
+   "0.1 mg/kg",
+   "10 mg/kg",
+   "100 mg/kg",
+   "1 mg/kg"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch09-surgical-technology-surgical-pharmacology-and-anesthesia.md",
+   "heading": "The maintenance dose for dantrolene sodium is 1 mg/kg"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Cryoprecipitate may be used if",
+  "choices": [
+   "Fibrinogen is extremely low",
+   "PT is normal",
+   "Platelets are high",
+   "Hemoglobin is high"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "Cryoprecipitate may be initiated if fibrinogen is extremely low"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q021",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The compression:breath ratio for newborns is",
+  "choices": [
+   "30:2",
+   "3:1",
+   "5:1",
+   "15:2"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states 3:1.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "The ratio for chest compressions to rescue breaths for newborns"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u9-q022",
+  "event_id": "surgical-technologist",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Acquired bleeding disorders arise from",
+  "choices": [
+   "Age",
+   "Sex",
+   "An outside source",
+   "Genetics"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
+   "heading": "acquired bleeding disorders"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Dehiscence is",
+  "choices": [
+   "Bleeding from the vessels beneath the suture line",
+   "Infection of the wound edges within the first week",
+   "A buildup of scar tissue along the incision line",
+   "Separation of wound edges"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Dehiscence can result"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Warmth and redness in inflammation result from",
+  "choices": [
+   "Arterial dilatation increasing blood flow",
+   "Clotting of the blood vessels around the incision",
+   "Bacteria that are growing within the wound edges",
+   "Pain receptors that are being irritated by the sutures"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "The warmth and redness associated with inflammation"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "The largest surgical suture size is",
+  "choices": [
+   "#1",
+   "#5",
+   "#0",
+   "#10"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "The largest available suture for use in surgery is #5"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which suture is smaller in diameter?",
+  "choices": [
+   "2",
+   "0",
+   "3-0",
+   "1"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "3-O or OOO is smaller in diameter than 0"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Monofilament sutures",
+  "choices": [
+   "Hold knots better than multifilament sutures do",
+   "Are braided and carry bacteria in the strands",
+   "Have high drag as they pass through the tissue",
+   "Do not readily harbor bacteria"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Monofilament sutures are relatively"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Monofilament disadvantage",
+  "choices": [
+   "Does not hold knots as well",
+   "Causes more tissue damage",
+   "Harbors bacteria",
+   "Cannot be sterile"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "do not hold knots as well as multifilament sutures"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Healing by secondary intention involves",
+  "choices": [
+   "Closing the wound edges at the time of surgery by sutures",
+   "Leaving the wound open to heal from the inside out",
+   "A skin graft placed over the open wound",
+   "Staples applied to hold the wound edges together"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "The wound is left open and allowed to heal from the inner layer"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Dead space is eliminated by",
+  "choices": [
+   "Applying heat to the tissue before the closure",
+   "Packing the wound with air and covering it with a drape",
+   "Proper suturing, drains and pressure dressings",
+   "Leaving the area open and waiting for it to heal"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Dead space is eliminated by use of proper suturing techniques"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Knot tensile strength is measured by",
+  "choices": [
+   "Diameter of the strand in millimeters on the label",
+   "Color of the strand under the operating lights",
+   "Length of the strand before cutting the suture",
+   "Force in pounds before breaking"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Knot tensile strength is measured by the force in pounds"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Important suture box information includes",
+  "choices": [
+   "Size, material, needle type and size",
+   "Lot number only for tracking in case of a recall",
+   "Expiration date only, since the rest is on the chart",
+   "Cost of the suture and the manufacturer's name"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "The most important information that the surgical technologist should learn to look for"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Nylon suture is prepared by",
+  "choices": [
+   "Soaking it in saline until the memory has gone",
+   "Drawing it between gloved fingers to remove memory",
+   "Heating it on the back table with warm water",
+   "Cutting it into shorter lengths before use"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Nylon sutures should be drawn between gloved fingers"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "The needle holder is passed",
+  "choices": [
+   "Handle first, with the needle at the tip of the holder",
+   "Blindly while the surgeon looks at the field",
+   "With the needle pointed toward the surgeon's chest",
+   "With the needle pointed away from the surgeon's chest"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "the needle pointed toward the surgeon's chest"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Which needle causes more tissue damage?",
+  "choices": [
+   "Swaged",
+   "Cutting only",
+   "Taper",
+   "Eyed"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "The eyed needle causes more tissue damage"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Cutting needles are for",
+  "choices": [
+   "Tough tissue",
+   "Vessels",
+   "Delicate bowel",
+   "Fascia only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Cutting needles are used for tough"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Needles are loaded on the holder at",
+  "choices": [
+   "At the box lock of the holder at a right angle",
+   "Near the tip, 90 degrees",
+   "At the midpoint of the needle holder jaws",
+   "On the ratchets of the holder at forty-five degrees"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
+   "heading": "set at a 90-degree angle"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Red vessel loops are typically for",
+  "choices": [
+   "Veins",
+   "Ducts",
+   "Arteries",
+   "Nerves"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Typically, white and yellow loops are for nerves or ducts"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Blue vessel loops are typically for",
+  "choices": [
+   "Nerves",
+   "Arteries",
+   "Ducts",
+   "Veins"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "blue loops are for veins"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Plain gut is often preferred for",
+  "choices": [
+   "Subcutaneous closure",
+   "Fascia",
+   "Vessel anastomosis",
+   "Skin"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Plain gut is often the preferred suture material for subcutaneous closure"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Adhesive strips should be applied to",
+  "choices": [
+   "Bone at the site of the fracture before closure",
+   "Dry skin or benzoin-prepared skin",
+   "Wet skin that has not been cleaned or dried before",
+   "Skin with blood that is still seeping from the edge"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "They should be applied to dry skin or skin that has been prepared with tincture of benzoin"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A divided structure requires at least",
+  "choices": [
+   "Three",
+   "One clip",
+   "Two clips",
+   "Four"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "structure to be divided must have at least two individual clips"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q021",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Nondisposable staplers are assembled by",
+  "choices": [
+   "The circulator",
+   "The surgeon",
+   "The manufacturer",
+   "The ST at setup"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Nondisposable staplers must be assembled by the surgical technologist"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q022",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Autologous means",
+  "choices": [
+   "From the patient",
+   "From a single donor",
+   "From multiple donors",
+   "Synthetic"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "autologous donor"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q023",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Ligature reels are prepared by",
+  "choices": [
+   "Cutting it into thirty-inch lengths before the use",
+   "Pulling the end 2-3 in away",
+   "Tying the ends together to form a loop",
+   "Soaking it in saline to remove the memory"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "pulling it 2-3 in. away from the reel"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q024",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Retention suture ends",
+  "choices": [
+   "Run in the subcutaneous layer and are left buried",
+   "Are cut flush and absorbed by the subcutaneous layer",
+   "Come through the bridge and are tied at the middle",
+   "Are absorbed by the tissue within the first week"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Retention suture ends are brought up through holes"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u10-q025",
+  "event_id": "surgical-technologist",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Absorbable sutures should be absorbed",
+  "choices": [
+   "Never, since all sutures are removed by the surgeon",
+   "At exactly seven days after the surgery date",
+   "After one day when the skin edges have joined",
+   "When tissue no longer needs them"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
+   "heading": "Ideally, the absorbable sutures should be completely absorbed"
+  },
+  "objective_id": "o-hemo",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The thickest layer of an artery wall is the",
+  "choices": [
+   "Tunica media",
+   "Endothelium",
+   "Tunica adventitia",
+   "Tunica intima"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "The middle tunic is called the tunica media"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The outermost layer of a blood vessel is",
+  "choices": [
+   "Tunica intima",
+   "Tunica adventitia",
+   "Endocardium",
+   "Tunica media"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "The outer layer is called the tunica adventitia"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which layer is lined with endothelium?",
+  "choices": [
+   "Tunica adventitia",
+   "Serosa",
+   "Tunica intima",
+   "Tunica media"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "The inner tunic is called the tunica intima"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Vasa vasorum are",
+  "choices": [
+   "Capillaries that exchange gases within the lungs",
+   "Valves that prevent the backflow of blood in the veins",
+   "Nerves that travel along the walls of the arteries",
+   "Tiny vessels that nourish the arterial wall"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "vasa vasorum"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Valves in veins are formed from",
+  "choices": [
+   "Tunica intima",
+   "Muscle",
+   "Adventitia",
+   "Tunica media"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "flaplike valves made of thin layers of tunica intima"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The largest artery is the",
+  "choices": [
+   "Carotid",
+   "Aorta",
+   "Femoral",
+   "Pulmonary"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "The aorta, which is the largest artery in the body"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Which is a branch of the aortic arch?",
+  "choices": [
+   "Renal",
+   "Femoral",
+   "Brachiocephalic",
+   "Celiac"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists three.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "Three major arteries emerge from the aortic arch"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The valve between the left atrium and left ventricle is the",
+  "choices": [
+   "Tricuspid",
+   "Pulmonary",
+   "Aortic",
+   "Mitral"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "valve because it has two cusps"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The tricuspid valve lies between the",
+  "choices": [
+   "Right atrium and right ventricle",
+   "Left atrium and ventricle",
+   "Right ventricle and artery",
+   "Left ventricle and aorta"
+  ],
+  "correct_index": 0,
+  "explanation": "It is an AV valve.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "Atrioventricular valve (AV valve)"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Ventricles compared to atria have",
+  "choices": [
+   "No valves",
+   "A thicker myocardium",
+   "No septum",
+   "A thinner wall"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "Have a thicker myocardium than do atria"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The right lung has",
+  "choices": [
+   "Two lobes",
+   "One lobe",
+   "Three lobes",
+   "Four lobes"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "Right lung lobes"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The left lung has",
+  "choices": [
+   "Four",
+   "Three",
+   "One",
+   "Two lobes"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "Left lung: Two"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The thoracic aorta is the part of the descending aorta",
+  "choices": [
+   "Above the diaphragm",
+   "Below the diaphragm",
+   "At the arch",
+   "At the kidneys"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "thoracic aorta"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Which pleura lines the inner surface of the ribs?",
+  "choices": [
+   "Mesothelial",
+   "Parietal",
+   "Serous",
+   "Visceral"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "Parietal pleura"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Principal inspiratory muscles are",
+  "choices": [
+   "The sternocleidomastoid muscle alone, without the diaphragm",
+   "The trapezius and the latissimus dorsi muscles",
+   "Diaphragm and external intercostals",
+   "Internal intercostals and the rectus abdominis muscle"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "Diaphragm and"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The kidneys are located",
+  "choices": [
+   "In the pelvis",
+   "Intraperitoneally",
+   "In the thorax",
+   "Retroperitoneally"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch20-surgical-technology-genitourinary-surgery.md",
+   "heading": "The kidneys are located"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The nephron consists of",
+  "choices": [
+   "Renal corpuscle and renal tubule",
+   "Medullary pyramid and renal column of the kidney",
+   "Cortex and ureter of the urinary tract",
+   "Calyx and renal pelvis of the kidney"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch20-surgical-technology-genitourinary-surgery.md",
+   "heading": "renal tubule"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The glomerulus is",
+  "choices": [
+   "A tubule that carries the filtrate out of the kidney",
+   "A capillary network within Bowman's capsule",
+   "A nerve that supplies the cortex of the kidney",
+   "A duct that collects the urine from the pyramids"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch20-surgical-technology-genitourinary-surgery.md",
+   "heading": "glomerulus"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Renal columns lie between",
+  "choices": [
+   "Nephrons",
+   "Calyces",
+   "Medullary pyramids",
+   "Ureters"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch20-surgical-technology-genitourinary-surgery.md",
+   "heading": "renal columns"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The superior portion of the uterus is the",
+  "choices": [
+   "Os",
+   "Cervix",
+   "Isthmus",
+   "Fundus"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-technology-obstetric-and-gynecologic-surgery.md",
+   "heading": "called the fundus"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q021",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The coronary circumflex artery serves",
+  "choices": [
+   "The left atrium and left ventricle",
+   "Both ventricles of the heart through the anterior branch",
+   "The right atrium and the right ventricle of the heart",
+   "The lungs through the pulmonary branches of the heart"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "circumflex artery"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q022",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The interventricular septum divides",
+  "choices": [
+   "The atria",
+   "The ventricles",
+   "Lungs",
+   "The aorta"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "Are divided by the interventricular septum"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q023",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The blood-brain barrier is composed of",
+  "choices": [
+   "Fat that protects the neurons from injury or trauma",
+   "Bone that surrounds the delicate tissue of the brain",
+   "Tightly packed endothelial capillary cells",
+   "Muscle fibers surrounding the capillaries of the brain"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "blood-brain barrier"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q024",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Which procedure is a gastrojejunostomy with closed duodenal stump?",
+  "choices": [
+   "Whipple",
+   "Nissen",
+   "Billroth I",
+   "Billroth II"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
+   "heading": "Billroth II is the same except"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q001",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which muscle is part of the rotator cuff?",
+  "choices": [
+   "Supraspinatus",
+   "Trapezius",
+   "Biceps",
+   "Deltoid"
+  ],
+  "correct_index": 0,
+  "explanation": "The text lists four.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "The four muscles are the infraspinatus, teres minor"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q002",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The longest bone of the upper extremity is",
+  "choices": [
+   "Clavicle",
+   "Humerus",
+   "Ulna",
+   "Radius"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "The humerus is the longest and largest bone"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q003",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The glenoid cavity is on the",
+  "choices": [
+   "Humerus",
+   "Sternum",
+   "Scapula",
+   "Clavicle"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "glenoid cavity"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q004",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The surgical neck of the humerus is",
+  "choices": [
+   "The capitulum",
+   "The bicipital groove",
+   "The deltoid insertion",
+   "A common fracture site"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "surgical neck"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q005",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The shaft of a long bone is the",
+  "choices": [
+   "Diaphysis",
+   "Metaphysis",
+   "Periosteum",
+   "Epiphysis"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "diaphysis"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q006",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The capitulum articulates with the",
+  "choices": [
+   "Ulna",
+   "Radius",
+   "Scapula",
+   "Clavicle"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "capitulum"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q007",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The trochlea articulates with the",
+  "choices": [
+   "Humerus",
+   "Radius",
+   "Ulna",
+   "Scapula"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "trochlea"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q008",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The acetabulum receives the",
+  "choices": [
+   "Humeral head",
+   "Patella",
+   "Tibial plateau",
+   "Femoral head"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "acetabulum"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q009",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The atlas is",
+  "choices": [
+   "C1",
+   "T1",
+   "L1",
+   "C2"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "the atlas, which supports the skull"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q010",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "How many thoracic vertebrae are there?",
+  "choices": [
+   "5",
+   "12",
+   "10",
+   "7"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "There are 12 bones in the"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q011",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The sacrum is formed from",
+  "choices": [
+   "Two",
+   "Three fused bones",
+   "Five fused bones",
+   "Seven"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "The sacrum is formed by"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q012",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The nucleus pulposus is",
+  "choices": [
+   "The outer fibrous ring of the intervertebral disk",
+   "A nerve that exits the spinal canal at the disk",
+   "A ligament that runs along the front of the spine",
+   "The soft core of the intervertebral disk"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "nucleus pulposus"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q013",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The outermost meningeal layer is",
+  "choices": [
+   "Dura mater",
+   "Epidura",
+   "Pia mater",
+   "Arachnoid"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "The outermost layer, referred to as dura mater"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q014",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The meningeal layer closest to the brain is",
+  "choices": [
+   "Arachnoid",
+   "Pia mater",
+   "Falx",
+   "Dura mater"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "The layer closest to the brain is the pia mater"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q015",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The bony labyrinth includes",
+  "choices": [
+   "Incus and malleus bones of the middle ear in the skull",
+   "The eustachian tube that connects the ear and the throat",
+   "Vestibule, semicircular canals and cochlea",
+   "The tympanic membrane that separates the canal and middle ear"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch17-surgical-technology-otorhinolaryngologic-surgery.md",
+   "heading": "the vestibule"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q016",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The nasal cavity is divided by the",
+  "choices": [
+   "Turbinate",
+   "Uvula",
+   "Vomer only",
+   "Nasal septum"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch17-surgical-technology-otorhinolaryngologic-surgery.md",
+   "heading": "The nasal cavity is"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q017",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The muscle that closes the eyelids is the",
+  "choices": [
+   "Orbicularis oculi",
+   "Levator",
+   "Frontalis",
+   "Corrugator"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch19-surgical-technology-plastic-and-reconstructive-surgery.md",
+   "heading": "closes the eyelids"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q018",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The primary muscle that opens the eyelids is the",
+  "choices": [
+   "Orbicularis",
+   "Levator",
+   "Procerus",
+   "Masseter"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch19-surgical-technology-plastic-and-reconstructive-surgery.md",
+   "heading": "opens the"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q019",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The fallopian tube sections include",
+  "choices": [
+   "Os and cornu of the cervix near the vagina",
+   "Fundus and body of the uterus along the tube",
+   "Fimbria, ampulla, isthmus and intramural",
+   "Corpus and cervix of the uterus at the top"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-technology-obstetric-and-gynecologic-surgery.md",
+   "heading": "The fallopian tubes are divided into four sections"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q020",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The anterior chamber of the eye lies between",
+  "choices": [
+   "Retina and sclera",
+   "Iris and lens",
+   "Lens and retina",
+   "The cornea and iris"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch16-surgical-technology-ophthalmic-surgery.md",
+   "heading": "The anterior chamber is a space"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q021",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The hardest part of the tooth is",
+  "choices": [
+   "Enamel",
+   "Dentin",
+   "Cementum",
+   "Pulp"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch18-surgical-technology-oral-and-maxillofacial-surgery.md",
+   "heading": "enamel"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q022",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The tooth pulp contains",
+  "choices": [
+   "Cartilage that lines the joint of the jaw",
+   "Blood vessels, nerves and connective tissue",
+   "Enamel that covers the crown of the tooth",
+   "Bone that forms the socket of the alveolar process"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch18-surgical-technology-oral-and-maxillofacial-surgery.md",
+   "heading": "The pulp"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q023",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The cremaster muscle surrounds the",
+  "choices": [
+   "Uterus",
+   "Kidney",
+   "Spermatic cord",
+   "Bladder"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
+   "heading": "The cremaster muscle"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ }
+]
