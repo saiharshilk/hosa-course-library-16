@@ -1,0 +1,4748 @@
+[
+ {
+  "id": "ph-u1-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Puncturing a vein to obtain blood is:",
+  "choices": [
+   "Venipuncture",
+   "Arterial puncture",
+   "Dermal puncture",
+   "Aspiration"
+  ],
+  "correct_index": 0,
+  "explanation": "Venipuncture means a vein puncture.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "venipuncture"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The most important thing in healthcare delivery is:",
+  "choices": [
+   "Cost",
+   "Patient safety",
+   "Speed",
+   "Paperwork"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states nothing is more important than patient safety.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "patient safety"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "NAACLS and AMT set:",
+  "choices": [
+   "Hospital menu prices",
+   "Visiting hours for patients",
+   "Standards for approved programs",
+   "Laws on tube colors"
+  ],
+  "correct_index": 2,
+  "explanation": "They accredit and set standards.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "National Accrediting Agency"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Samples sent to an off-site lab go to a:",
+  "choices": [
+   "Pharmacy",
+   "Blood bank only",
+   "Dispensary",
+   "Reference laboratory"
+  ],
+  "correct_index": 3,
+  "explanation": "Off-site labs are reference laboratories.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "reference laboratory"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Eye contact during patient interaction:",
+  "choices": [
+   "Helps build trust",
+   "Is rude",
+   "Scares patients",
+   "Is unnecessary"
+  ],
+  "correct_index": 0,
+  "explanation": "Eye contact is a positive nonverbal response.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "eye contact"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Before entering a patient's room you should:",
+  "choices": [
+   "Pull the curtain back",
+   "Knock and wait for a response",
+   "Call the family first",
+   "Enter quickly to save time"
+  ],
+  "correct_index": 1,
+  "explanation": "Knocking avoids embarrassment.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "knock and wait for a response"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A patient asks if the draw will hurt. You should:",
+  "choices": [
+   "Say that it won't hurt",
+   "Refuse to answer the question",
+   "Tell the truth about a quick sting",
+   "Change the subject"
+  ],
+  "correct_index": 2,
+  "explanation": "Honesty builds trust.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "quick sting"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "If a patient is angry with you, you should:",
+  "choices": [
+   "Complain",
+   "Leave immediately",
+   "Argue back",
+   "Not take it personally"
+  ],
+  "correct_index": 3,
+  "explanation": "The text advises not to take it personally.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "do not take it personally"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Beliefs about a cultural group based on assumptions are:",
+  "choices": [
+   "Stereotypes",
+   "Facts",
+   "Laws",
+   "Policies"
+  ],
+  "correct_index": 0,
+  "explanation": "Stereotypes block communication.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "stereotypes"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A STAT test is one that is:",
+  "choices": [
+   "Done weekly",
+   "Needed immediately",
+   "Optional",
+   "Done the next day"
+  ],
+  "correct_index": 1,
+  "explanation": "STAT means urgent.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "STAT"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Blood should be centrifuged within:",
+  "choices": [
+   "2 days",
+   "6 hours",
+   "1 hour",
+   "1 day"
+  ],
+  "correct_index": 2,
+  "explanation": "The text gives 1 hour.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "within 45 minutes"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A tourniquet should stay on no longer than:",
+  "choices": [
+   "5 minutes",
+   "10 minutes",
+   "30 seconds only",
+   "1 minute"
+  ],
+  "correct_index": 3,
+  "explanation": "Longer use causes hemoconcentration.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "1 minute"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Fasting for a blood test usually means no food or drink for about:",
+  "choices": [
+   "8 to 12 hours",
+   "1 hour",
+   "30 minutes",
+   "3 days"
+  ],
+  "correct_index": 0,
+  "explanation": "Fasting lasts 8-12 hours, sometimes 16.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Fasting means"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A peak drug level is collected:",
+  "choices": [
+   "Just before the next dose",
+   "Shortly after the dose when level is highest",
+   "At any time of day",
+   "About 24 hours after the dose"
+  ],
+  "correct_index": 1,
+  "explanation": "Peak is the highest concentration.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "peak level"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Why avoid prelabeling tubes?",
+  "choices": [
+   "It saves too much time",
+   "The labels may fall off",
+   "It can lead to mislabeled specimens",
+   "The tubes may cost more"
+  ],
+  "correct_index": 2,
+  "explanation": "Interruptions and wrong-patient draws are risks.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "prelabeling"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q016",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which order requires immediate collection and testing?",
+  "choices": [
+   "Timed only",
+   "Standing",
+   "Routine",
+   "STAT"
+  ],
+  "correct_index": 3,
+  "explanation": "STAT is urgent.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "STAT"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q017",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A specimen that must be drawn at a set time, such as a drug peak, is called:",
+  "choices": [
+   "Timed",
+   "Routine",
+   "Random",
+   "Standing"
+  ],
+  "correct_index": 0,
+  "explanation": "Peak levels are timed.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "peak level"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q018",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A phlebotomist plans a round. Which comes first?",
+  "choices": [
+   "Paperwork",
+   "STAT and timed orders",
+   "Cleaning",
+   "Routine orders"
+  ],
+  "correct_index": 1,
+  "explanation": "Urgent orders take priority.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "STAT"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q019",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Why should glucose be collected in a gray tube?",
+  "choices": [
+   "It adds extra sugar to the sample",
+   "It makes blood clot faster",
+   "The glycolytic inhibitor stops glucose falling",
+   "It colors the plasma"
+  ],
+  "correct_index": 2,
+  "explanation": "Without it glucose results fall.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "glycolytic inhibitor"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q020",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A requisition shows \"fasting\". What should you confirm?",
+  "choices": [
+   "The patient's room number",
+   "The doctor's phone number",
+   "That the patient ate lunch",
+   "The patient has fasted 8 to 12 hours"
+  ],
+  "correct_index": 3,
+  "explanation": "Fasting status affects results.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Fasting means"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q021",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A drug trough is drawn:",
+  "choices": [
+   "Just before the next dose",
+   "Right after the dose",
+   "Any time",
+   "Next week"
+  ],
+  "correct_index": 0,
+  "explanation": "Troughs are the lowest levels before a dose.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "peak level"
+  },
+  "objective_id": "o-time",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "A code of ethics helps decide:",
+  "choices": [
+   "Schedules",
+   "Right from wrong",
+   "Tube colors",
+   "Prices"
+  ],
+  "correct_index": 1,
+  "explanation": "It is a set of value rules.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "code of ethics"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "A phlebotomist must keep patient information:",
+  "choices": [
+   "Shared with visitors",
+   "Posted",
+   "Confidential",
+   "Public"
+  ],
+  "correct_index": 2,
+  "explanation": "Confidentiality is a core duty.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "keep information confidential"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "In a lawsuit, the person bringing the suit is the:",
+  "choices": [
+   "Witness",
+   "Judge",
+   "Defendant",
+   "Plaintiff"
+  ],
+  "correct_index": 3,
+  "explanation": "The plaintiff files the suit.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "plaintiff"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Negligence means a professional:",
+  "choices": [
+   "Fails to perform as expected",
+   "Follows all rules",
+   "Is paid late",
+   "Is certified"
+  ],
+  "correct_index": 0,
+  "explanation": "It is neglect of expected standards.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Negli"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Who has the burden of proof in a complaint?",
+  "choices": [
+   "The phlebotomist being accused",
+   "The person filing the complaint",
+   "The employer of the phlebotomist",
+   "The laboratory director"
+  ],
+  "correct_index": 1,
+  "explanation": "The text says the filer bears it.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "burden of proof"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Never perform a procedure that you:",
+  "choices": [
+   "Have done before",
+   "Practiced during school",
+   "Are not fully trained to perform",
+   "Were told about once"
+  ],
+  "correct_index": 2,
+  "explanation": "Untrained attempts lead to negligence.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Never perform any procedures"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A patient refuses a draw. You should:",
+  "choices": [
+   "Draw anyway while they resist",
+   "Hold them down gently",
+   "Threaten to call security",
+   "Not restrain or badger them"
+  ],
+  "correct_index": 3,
+  "explanation": "Patients have a right to refuse.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "right to refuse"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Who should not translate for a patient, except in extreme emergencies?",
+  "choices": [
+   "Family members",
+   "Physicians",
+   "Certified interpreters",
+   "Nurses"
+  ],
+  "correct_index": 0,
+  "explanation": "Families may mistranslate.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Family should not be used"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which test usually needs written consent?",
+  "choices": [
+   "Glucose",
+   "HIV testing",
+   "Routine CBC",
+   "Hematocrit"
+  ],
+  "correct_index": 1,
+  "explanation": "HIV, drug and alcohol screens and surgery need consent.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "express written consent"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Refusing to draw certain patients is considered:",
+  "choices": [
+   "Good practice",
+   "Risk management",
+   "Discrimination",
+   "Policy"
+  ],
+  "correct_index": 2,
+  "explanation": "It can lead to liability.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "discrimination"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Patient information may be shared among professionals only:",
+  "choices": [
+   "For casual conversation",
+   "For research purposes",
+   "Out of curiosity",
+   "For the patient's treatment"
+  ],
+  "correct_index": 3,
+  "explanation": "Treatment purposes only.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "cannot be shared"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Each person who handles a legal specimen must:",
+  "choices": [
+   "Sign and date the form",
+   "Rewrite the label",
+   "Open the tube",
+   "Refrigerate it"
+  ],
+  "correct_index": 0,
+  "explanation": "That is chain of custody.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "chain-of-custody"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Drawing a legal test without consent or court order may lead to:",
+  "choices": [
+   "A performance bonus",
+   "Assault and battery charges",
+   "Extra training hours",
+   "No consequence at all"
+  ],
+  "correct_index": 1,
+  "explanation": "The test is also inadmissible.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "assault and battery"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Certification differs from licensure because it is:",
+  "choices": [
+   "Mandatory",
+   "Government issued",
+   "Voluntary",
+   "Required by law"
+  ],
+  "correct_index": 2,
+  "explanation": "Licensure is mandatory.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Certification is voluntary"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Being on a list kept by a nongovernmental agency is:",
+  "choices": [
+   "Licensure",
+   "Accreditation",
+   "Certification",
+   "Registration"
+  ],
+  "correct_index": 3,
+  "explanation": "Registration is a list, not certification.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Registration"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "How many patient identifiers are required before a draw?",
+  "choices": [
+   "At least two",
+   "None",
+   "One",
+   "Three always"
+  ],
+  "correct_index": 0,
+  "explanation": "Two identifiers are required.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "at least two patient identifiers"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which is an acceptable identifier?",
+  "choices": [
+   "Bed color",
+   "Birth date",
+   "Room number",
+   "Doctor's name"
+  ],
+  "correct_index": 1,
+  "explanation": "Room number is not allowed.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "name, birth date"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which is the best way to identify an inpatient?",
+  "choices": [
+   "Ask \"Are you Mr. X?\"",
+   "Read the sign on the door",
+   "Ask the patient to state their name",
+   "Ask a visitor who the patient is"
+  ],
+  "correct_index": 2,
+  "explanation": "Open-ended prompts avoid false yes answers.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Never ask"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "An unlabeled specimen reaches the lab. It is:",
+  "choices": [
+   "Tested anyway",
+   "Frozen",
+   "Labeled by the lab",
+   "Rejected and recollected"
+  ],
+  "correct_index": 3,
+  "explanation": "Policy requires rejection.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Unlabeled specimens"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "When should tubes be labeled?",
+  "choices": [
+   "After collection with the patient present",
+   "Before entering the patient's room",
+   "After a coffee break",
+   "Once back at the lab"
+  ],
+  "correct_index": 0,
+  "explanation": "Prelabeling risks mix-ups.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "prelabeling"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The patient has no ID band. You should:",
+  "choices": [
+   "Draw without an ID band",
+   "Wait until banded unless told otherwise",
+   "Use the room number instead",
+   "Skip the draw altogether"
+  ],
+  "correct_index": 1,
+  "explanation": "A supervisor may direct otherwise.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "identification band"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The wristband and EMR spell a name differently. You should:",
+  "choices": [
+   "Draw first and sort out later",
+   "Choose whichever you prefer",
+   "Find which spelling is correct",
+   "Ignore the difference"
+  ],
+  "correct_index": 2,
+  "explanation": "The correct spelling must match everywhere.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "spelling"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "If information on the band and requisition disagrees, you should:",
+  "choices": [
+   "Guess",
+   "Draw anyway",
+   "Cancel the test",
+   "Ask the nurse for help"
+  ],
+  "correct_index": 3,
+  "explanation": "Seek clarification.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "discrepancy"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Patient ID and specimen labeling are examples of:",
+  "choices": [
+   "Pre-examination variables",
+   "Post-examination variables",
+   "Examination variables",
+   "Quality control"
+  ],
+  "correct_index": 0,
+  "explanation": "They occur before testing.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "pre-examination variables"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "An EHR is:",
+  "choices": [
+   "A type of tube",
+   "An electronic health record",
+   "A lab test",
+   "A cleaning agent"
+  ],
+  "correct_index": 1,
+  "explanation": "It stores patient data.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "electronic health record"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Outpatients must be identified:",
+  "choices": [
+   "After testing",
+   "Not at all",
+   "Before registration",
+   "After billing"
+  ],
+  "correct_index": 2,
+  "explanation": "ID comes first.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Outpatients must be correctly identified"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Why does the label match the ID band and requisition?",
+  "choices": [
+   "To make the tube look neat",
+   "To save printer ink",
+   "For billing purposes only",
+   "To avoid a wrong-patient result"
+  ],
+  "correct_index": 3,
+  "explanation": "Mislabels cause dangerous errors.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "requisition form, the ID band"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Label placement on a tube: information on the left end is near the:",
+  "choices": [
+   "Cap end",
+   "Rim",
+   "Bottom",
+   "Middle"
+  ],
+  "correct_index": 0,
+  "explanation": "The left end sits near the cap.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "cap end"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Specimens for tests with special handling must be:",
+  "choices": [
+   "Treated like all others",
+   "Handled per facility policy",
+   "Discarded",
+   "Frozen"
+  ],
+  "correct_index": 1,
+  "explanation": "Special handling is required.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "special handling"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A good record is important because it:",
+  "choices": [
+   "Is entirely optional",
+   "Is for the patient's use only",
+   "May be the only account of an event",
+   "Replaces specimen labeling"
+  ],
+  "correct_index": 2,
+  "explanation": "Documentation protects care and the facility.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Good record keeping"
+  },
+  "objective_id": "o-clerical",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Biohazardous waste goes into:",
+  "choices": [
+   "Clear plastic bags",
+   "Regular office trash",
+   "Open waste bins",
+   "Red labeled bags or containers"
+  ],
+  "correct_index": 3,
+  "explanation": "Red labeled biohazard containers are required.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "red and are clearly labeled"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "A needlestick injury is a:",
+  "choices": [
+   "Percutaneous piercing wound",
+   "Burn",
+   "Cut with glass only",
+   "Allergic reaction"
+  ],
+  "correct_index": 0,
+  "explanation": "Needle points pierce the skin.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "needlestick injury"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "A sharps container must be:",
+  "choices": [
+   "Soft and flexible",
+   "Puncture resistant and leakproof",
+   "Open at the top",
+   "Made of cardboard"
+  ],
+  "correct_index": 1,
+  "explanation": "It must be rigid and sealed.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Sharps containers"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Sharps containers are discarded when:",
+  "choices": [
+   "Totally empty",
+   "Completely overflowing",
+   "Two-thirds to three-quarters full",
+   "Once a year"
+  ],
+  "correct_index": 2,
+  "explanation": "Overfilling risks needlesticks.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "two-thirds to three-quarters"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "RACE stands for:",
+  "choices": [
+   "Run, Alert, Call, Exit",
+   "Rescue, Assess, Cool, Evacuate",
+   "Read, Act, Check, Evacuate",
+   "Rescue, Alarm, Contain, Extinguish"
+  ],
+  "correct_index": 3,
+  "explanation": "It is the fire response sequence.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "RACE"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The most common fire in healthcare is a:",
+  "choices": [
+   "Trashcan fire",
+   "Chemical fire",
+   "Kitchen fire",
+   "Electrical fire"
+  ],
+  "correct_index": 0,
+  "explanation": "Trashcan fires are most likely.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "trashcan fire"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "When diluting acid you should:",
+  "choices": [
+   "Add water to acid",
+   "Add acid to water",
+   "Heat it first",
+   "Mix dry"
+  ],
+  "correct_index": 1,
+  "explanation": "Adding acid to water is safer.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "add the acid to water"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "GHS signal words are:",
+  "choices": [
+   "Caution or Notice",
+   "Stop or Go",
+   "Danger or Warning",
+   "Red or Green"
+  ],
+  "correct_index": 2,
+  "explanation": "Those two words show severity.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "signal word"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Where is chemical hazard information found?",
+  "choices": [
+   "On the tube",
+   "On the patient chart",
+   "On the wristband",
+   "On a safety data sheet"
+  ],
+  "correct_index": 3,
+  "explanation": "SDS lists hazards and handling.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "SDS"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Powdered latex gloves are:",
+  "choices": [
+   "Never used for phlebotomy",
+   "Used for children",
+   "Preferred",
+   "Required"
+  ],
+  "correct_index": 0,
+  "explanation": "Powder spreads latex allergens.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Powdered latex gloves"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which agency regulates workplace safety rules like bloodborne pathogens?",
+  "choices": [
+   "CMS",
+   "OSHA",
+   "FDA",
+   "CAP"
+  ],
+  "correct_index": 1,
+  "explanation": "OSHA sets the Bloodborne Pathogens Standard.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "OSHA"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A person is on fire. They should:",
+  "choices": [
+   "Fan flames",
+   "Pour water on face",
+   "Stop, drop and roll",
+   "Run"
+  ],
+  "correct_index": 2,
+  "explanation": "Stop, drop and roll smothers flames.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "stop, drop, and roll"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Hazard concerns should be reported to:",
+  "choices": [
+   "The patients involved",
+   "Visitors in the waiting area",
+   "The hospital cafeteria",
+   "Risk Management or Safety office"
+  ],
+  "correct_index": 3,
+  "explanation": "Facilities have a reporting office.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Risk Management"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The radiation symbol warns of:",
+  "choices": [
+   "Ionizing radiation",
+   "Biohazards",
+   "Electrical shock",
+   "Chemical spills"
+  ],
+  "correct_index": 0,
+  "explanation": "It is a visual hazard warning.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "radiation symbol"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Who is responsible for a lab safety program in a hospital?",
+  "choices": [
+   "Patients",
+   "A designated safety officer",
+   "The phlebotomist alone",
+   "Visitors"
+  ],
+  "correct_index": 1,
+  "explanation": "A safety officer implements it.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "safety officer"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q016",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The Needlestick Safety and Prevention Act aims to:",
+  "choices": [
+   "Set the colors of tube tops",
+   "Define fees for blood draws",
+   "Protect employees and patients from contaminated sharps",
+   "Regulate parking at the hospital"
+  ],
+  "correct_index": 2,
+  "explanation": "It targets sharps injury prevention.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Needlestick Safety and Prevention Act"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "The most critical step in preventing infections is:",
+  "choices": [
+   "Wearing a mask",
+   "Staying home",
+   "Using alcohol only",
+   "Hand hygiene"
+  ],
+  "correct_index": 3,
+  "explanation": "Hand hygiene is the key step.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "hand hygiene"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "A fomite is a:",
+  "choices": [
+   "Nonliving item that carries infection",
+   "A kind of virus particle",
+   "A type of bacterium",
+   "A form of vaccine"
+  ],
+  "correct_index": 0,
+  "explanation": "Contaminated objects transmit pathogens.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "fomite"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which disease spreads by airborne transmission?",
+  "choices": [
+   "Influenza",
+   "Tuberculosis",
+   "Rubella",
+   "Mumps"
+  ],
+  "correct_index": 1,
+  "explanation": "TB is airborne; the others are droplet-spread.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "airborne transmission"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which pair is spread by droplets?",
+  "choices": [
+   "HIV and HBV",
+   "TB and chickenpox",
+   "Influenza and mumps",
+   "MRSA and VRE"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists influenza, mumps, rubella.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "Droplet transmission"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "MRSA is resistant to:",
+  "choices": [
+   "Nothing",
+   "Penicillin only",
+   "Vancomycin only",
+   "Methicillin"
+  ],
+  "correct_index": 3,
+  "explanation": "MRSA means methicillin-resistant S. aureus.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "MRSA"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which is a bloodborne pathogen?",
+  "choices": [
+   "HIV",
+   "Rubella",
+   "Mumps",
+   "Chickenpox"
+  ],
+  "correct_index": 0,
+  "explanation": "HIV, HBV and HCV are bloodborne.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "bloodborne pathogens"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Surface disinfection uses a bleach dilution of:",
+  "choices": [
+   "Equal parts bleach and water",
+   "1 part bleach to 9 parts water",
+   "1 part bleach to 100 parts water",
+   "Undiluted household bleach"
+  ],
+  "correct_index": 1,
+  "explanation": "10% bleach made fresh daily.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "10% bleach"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "N95 respirators filter about:",
+  "choices": [
+   "Only bacteria in the air",
+   "About 50% of droplets",
+   "95% of particles 0.3 microns or larger",
+   "99.9% of all gases"
+  ],
+  "correct_index": 2,
+  "explanation": "The 95 means 95% filtration.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "N95"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Standard precautions apply to:",
+  "choices": [
+   "Only surgical patients",
+   "Only children",
+   "Only isolated patients",
+   "All patients"
+  ],
+  "correct_index": 3,
+  "explanation": "They apply to every patient.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "Standard precautions"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Entering an isolation room, you should never take in:",
+  "choices": [
+   "A full tray of phlebotomy equipment",
+   "The correct PPE",
+   "A pair of gloves",
+   "A face mask"
+  ],
+  "correct_index": 0,
+  "explanation": "Bring only necessary supplies.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "isolation room"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Double-bagging is used for:",
+  "choices": [
+   "Patient clothing and belongings",
+   "Contaminated waste from isolation rooms",
+   "Specimen tubes for the lab",
+   "Dirty linen from patients"
+  ],
+  "correct_index": 1,
+  "explanation": "Two bags protect handlers.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "double-bagging"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Droplet precautions require:",
+  "choices": [
+   "A full respirator at all times",
+   "No protective equipment",
+   "A mask on entering the room",
+   "A gown only"
+  ],
+  "correct_index": 2,
+  "explanation": "A mask is generally donned on entry.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Droplet precautions"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Contact precautions are for patients with:",
+  "choices": [
+   "Common colds in adults",
+   "Seasonal allergies",
+   "Broken bones",
+   "Multidrug-resistant organisms"
+  ],
+  "correct_index": 3,
+  "explanation": "MDROs spread by contact.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Contact precautions"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Which vaccination must employers offer free to at-risk staff?",
+  "choices": [
+   "Hepatitis B",
+   "Measles",
+   "Tetanus",
+   "Influenza"
+  ],
+  "correct_index": 0,
+  "explanation": "OSHA requires it.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "hepatitis B vaccination"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Why are artificial nails discouraged?",
+  "choices": [
+   "They tear gloves",
+   "They harbor gram-negative bacteria",
+   "They cost more than natural nails",
+   "They break easily on the job"
+  ],
+  "correct_index": 1,
+  "explanation": "The CDC advises against them.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "artificial nails"
+  },
+  "objective_id": "o-safety",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "The three parts of a medical term are:",
+  "choices": [
+   "Noun, verb, adverb",
+   "Stem, leaf, branch",
+   "Prefix, root, suffix",
+   "Letter, word, phrase"
+  ],
+  "correct_index": 2,
+  "explanation": "Terms are built from these parts.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "prefix, the word root, and the suffix"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "The study of body function is:",
+  "choices": [
+   "Pathology only",
+   "Anatomy",
+   "Histology",
+   "Physiology"
+  ],
+  "correct_index": 3,
+  "explanation": "Physiology means function.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "physiology"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "The anatomical position is:",
+  "choices": [
+   "Standing upright facing forward",
+   "Lying down on the back",
+   "Sitting in a chair",
+   "Standing and facing sideways"
+  ],
+  "correct_index": 0,
+  "explanation": "It is the reference position.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "anatomical position"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Supine means lying:",
+  "choices": [
+   "On the stomach",
+   "On the back",
+   "Standing",
+   "On the side"
+  ],
+  "correct_index": 1,
+  "explanation": "Supine is face up.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "supine"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Lateral means toward the:",
+  "choices": [
+   "Middle",
+   "Back",
+   "Side",
+   "Front"
+  ],
+  "correct_index": 2,
+  "explanation": "Lateral is the side.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "medial"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The diaphragm separates:",
+  "choices": [
+   "Cranial and spinal cavities",
+   "Ventral and dorsal",
+   "Pelvic and abdominal",
+   "Thoracic and abdominopelvic cavities"
+  ],
+  "correct_index": 3,
+  "explanation": "It divides chest from abdomen.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "diaphragm"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The largest organ of the body is the:",
+  "choices": [
+   "Skin",
+   "Heart",
+   "Liver",
+   "Brain"
+  ],
+  "correct_index": 0,
+  "explanation": "Skin is the largest organ.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "largest organ"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Tendons attach:",
+  "choices": [
+   "Skin to muscle",
+   "Muscle to bone",
+   "Nerve to bone",
+   "Bone to bone"
+  ],
+  "correct_index": 1,
+  "explanation": "Ligaments attach bone to bone.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "Tendons"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "How many body systems are described?",
+  "choices": [
+   "8",
+   "15",
+   "12",
+   "10"
+  ],
+  "correct_index": 2,
+  "explanation": "Twelve systems are listed.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "12 body systems"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which antibody is first made after exposure?",
+  "choices": [
+   "IgE",
+   "IgG",
+   "IgA",
+   "IgM"
+  ],
+  "correct_index": 3,
+  "explanation": "IgM is first.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "Immunoglobulin M"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A test panel is:",
+  "choices": [
+   "Tests for one organ or system",
+   "Tests for two or more systems",
+   "A single test",
+   "A tube type"
+  ],
+  "correct_index": 0,
+  "explanation": "Profiles cover two or more systems.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "test panel"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which abbreviation is error-prone?",
+  "choices": [
+   "mL",
+   "U for unit",
+   "PRN",
+   "mg"
+  ],
+  "correct_index": 1,
+  "explanation": "U can be mistaken for zero or four.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "error-prone abbreviation"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Electrolytes regulate:",
+  "choices": [
+   "Only the process of digestion",
+   "Only the sense of vision",
+   "Fluid balance, muscle contraction and nerve impulses",
+   "The color of the skin"
+  ],
+  "correct_index": 2,
+  "explanation": "They affect many functions.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "electrolytes"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Insulin is secreted by the:",
+  "choices": [
+   "Kidney",
+   "Thyroid",
+   "Liver",
+   "Pancreas"
+  ],
+  "correct_index": 3,
+  "explanation": "Insulin lowers blood glucose.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "insulin"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The three muscle types are:",
+  "choices": [
+   "Cardiac, smooth, skeletal",
+   "Red, white, pink",
+   "Fast, slow, strong",
+   "Voluntary only"
+  ],
+  "correct_index": 0,
+  "explanation": "These are the three types.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "cardiac, smooth, and skeletal"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which ventricle has the thickest myocardium?",
+  "choices": [
+   "Right",
+   "Left",
+   "Neither",
+   "Both equal"
+  ],
+  "correct_index": 1,
+  "explanation": "It pumps blood to the body.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "left ventricle has the thickest myocardium"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Arteries carry blood:",
+  "choices": [
+   "Toward the heart",
+   "Only to kidneys",
+   "Away from the heart",
+   "Only to lungs"
+  ],
+  "correct_index": 2,
+  "explanation": "Arteries are efferent.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "Arteries"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which vessels are used for routine phlebotomy?",
+  "choices": [
+   "Capillaries only",
+   "Arteries",
+   "Lymph",
+   "Veins"
+  ],
+  "correct_index": 3,
+  "explanation": "Veins are shallow and safer.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "veins considered more suitable"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The first-choice vein is the:",
+  "choices": [
+   "Median cubital",
+   "Cephalic",
+   "Basilic",
+   "Radial"
+  ],
+  "correct_index": 0,
+  "explanation": "It is large and well anchored.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "median cubital"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The second-choice vein is the:",
+  "choices": [
+   "Basilic",
+   "Cephalic",
+   "Median basilic",
+   "Femoral"
+  ],
+  "correct_index": 1,
+  "explanation": "Cephalic is well anchored but harder to feel.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "cephalic vein"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The valve between left atrium and ventricle is the:",
+  "choices": [
+   "Tricuspid",
+   "Aortic",
+   "Mitral",
+   "Pulmonary"
+  ],
+  "correct_index": 2,
+  "explanation": "Mitral is also called bicuspid.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "mitral"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Blood becomes oxygenated in the:",
+  "choices": [
+   "Liver",
+   "Kidneys",
+   "Brain",
+   "Lungs"
+  ],
+  "correct_index": 3,
+  "explanation": "Pulmonary circulation oxygenates blood.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "Pulmonary circulation"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Formed elements include:",
+  "choices": [
+   "RBCs, WBCs and platelets",
+   "Serum only",
+   "Water and salts only",
+   "Plasma proteins only"
+  ],
+  "correct_index": 0,
+  "explanation": "These are the cells.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "Formed elements"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A red blood cell lives about:",
+  "choices": [
+   "1 hour",
+   "120 days",
+   "1 year",
+   "10 days"
+  ],
+  "correct_index": 1,
+  "explanation": "The average is 120 days.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "120 days"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The most numerous white cells are:",
+  "choices": [
+   "Monocytes",
+   "Eosinophils",
+   "Neutrophils",
+   "Basophils"
+  ],
+  "correct_index": 2,
+  "explanation": "Neutrophils lead in adults.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "neutrophils"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Plasma is:",
+  "choices": [
+   "Clotted blood",
+   "A tube additive",
+   "The cell part of blood",
+   "The liquid part of blood"
+  ],
+  "correct_index": 3,
+  "explanation": "Plasma contains clotting factors.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "plasma"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Serum is:",
+  "choices": [
+   "Liquid from clotted blood",
+   "Plasma with clotting factors",
+   "Whole blood with cells",
+   "Packed red cells"
+  ],
+  "correct_index": 0,
+  "explanation": "Serum comes from clotted blood.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Serum"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Platelets are fragments of:",
+  "choices": [
+   "Plasma cells",
+   "Megakaryocytes",
+   "Red cells",
+   "Neutrophils"
+  ],
+  "correct_index": 1,
+  "explanation": "They come from megakaryocytes.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "megakaryocytes"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Type O red cells are called universal for:",
+  "choices": [
+   "Plasma",
+   "Rh",
+   "ABO donation",
+   "Platelets"
+  ],
+  "correct_index": 2,
+  "explanation": "Considering ABO only, O is a universal donor.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "universal donors"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Elevated bilirubin may suggest:",
+  "choices": [
+   "Colds",
+   "Allergies",
+   "Fractures",
+   "Liver problems"
+  ],
+  "correct_index": 3,
+  "explanation": "The liver processes bilirubin.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "bilirubin"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q016",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Rh-negative mother and Rh-positive fetus risk:",
+  "choices": [
+   "Antibody formation against fetal cells",
+   "No risk at all to the baby",
+   "Anemia in the mother",
+   "Hair loss in the mother"
+  ],
+  "correct_index": 0,
+  "explanation": "Antibodies can harm later pregnancies.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "Rh"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q017",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "B cells are responsible for:",
+  "choices": [
+   "Oxygen transport",
+   "Antibody production",
+   "Digestion",
+   "Clotting"
+  ],
+  "correct_index": 1,
+  "explanation": "B cells make antibodies.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "B cells"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which tube is first in the order of draw (non-culture)?",
+  "choices": [
+   "Lavender (EDTA)",
+   "Gray (fluoride)",
+   "Light blue (citrate)",
+   "Green (heparin)"
+  ],
+  "correct_index": 2,
+  "explanation": "After cultures and discard, citrate comes first.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Citrate (light blue)"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which tube is used for glucose?",
+  "choices": [
+   "Red",
+   "Lavender",
+   "Light blue",
+   "Gray"
+  ],
+  "correct_index": 3,
+  "explanation": "Gray contains a glycolytic inhibitor.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "gray-topped tube"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "A lavender tube contains:",
+  "choices": [
+   "EDTA",
+   "Heparin",
+   "Citrate",
+   "Clot activator"
+  ],
+  "correct_index": 0,
+  "explanation": "EDTA is the lavender additive.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "ethylenediaminetetraacetic acid"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Light-blue tubes are for:",
+  "choices": [
+   "Blood typing",
+   "Coagulation tests",
+   "Cholesterol",
+   "Glucose"
+  ],
+  "correct_index": 1,
+  "explanation": "Citrate tubes support coagulation tests.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "prothrombin time"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which tube must be drawn first regardless of order?",
+  "choices": [
+   "Lavender EDTA tube",
+   "Gray fluoride tube",
+   "Sterile blood culture",
+   "Green heparin tube"
+  ],
+  "correct_index": 2,
+  "explanation": "Cultures need sterile collection first.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "must be drawn first"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which tube follows light blue in the order of draw?",
+  "choices": [
+   "Lavender (EDTA)",
+   "Gray (fluoride)",
+   "Green (heparin)",
+   "Serum tube (red/clot activator)"
+  ],
+  "correct_index": 3,
+  "explanation": "Serum tubes come next.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Citrate (light blue)"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which is the last in the order of draw?",
+  "choices": [
+   "Gray",
+   "Light blue",
+   "Lavender",
+   "Green"
+  ],
+  "correct_index": 0,
+  "explanation": "Fluoride (gray) is last.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Citrate (light blue)"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Why does order of draw matter?",
+  "choices": [
+   "It matches the tube colors",
+   "Additive carryover can alter results",
+   "It is a rule with no real reason",
+   "It speeds the draw"
+  ],
+  "correct_index": 1,
+  "explanation": "Carryover contaminates.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "order of draw"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Adult 21-gauge needles are color-coded:",
+  "choices": [
+   "Yellow",
+   "Red",
+   "Green",
+   "Black"
+  ],
+  "correct_index": 2,
+  "explanation": "21 gauge is green.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "20 gauge (yellow)"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A tourniquet is placed:",
+  "choices": [
+   "1 inch above",
+   "On the opposite arm",
+   "At the wrist",
+   "3 to 4 inches above the site"
+  ],
+  "correct_index": 3,
+  "explanation": "It sits above the venipuncture site.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "3 to 4 inches"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Tourniquets should be:",
+  "choices": [
+   "New for each patient",
+   "Shared",
+   "Kept bedside always",
+   "Washed daily"
+  ],
+  "correct_index": 0,
+  "explanation": "CLSI and TJC require a new one per patient.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "new tourniquet be used on each patient"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A butterfly assembly should be discarded:",
+  "choices": [
+   "Into the regular trash",
+   "Needle first into the sharps container",
+   "After recapping the needle",
+   "By pulling the needle out by hand"
+  ],
+  "correct_index": 1,
+  "explanation": "Needle end first avoids sticks.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "needle end into the sharps container first"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Sodium citrate prevents clotting by:",
+  "choices": [
+   "Killing cells",
+   "Heating",
+   "Binding calcium",
+   "Adding heparin"
+  ],
+  "correct_index": 2,
+  "explanation": "Calcium is needed for clotting.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Sodium citrate"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A royal blue tube is used for:",
+  "choices": [
+   "Blood cultures",
+   "Hematocrit",
+   "Glucose",
+   "Trace element studies"
+  ],
+  "correct_index": 3,
+  "explanation": "Low trace metal content is required.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "royal blue"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A pink tube is used in the:",
+  "choices": [
+   "Blood bank",
+   "Chemistry",
+   "Coagulation",
+   "Urinalysis"
+  ],
+  "correct_index": 0,
+  "explanation": "Pink EDTA is for immunohematology.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Pink-Topped Tubes"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q016",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "A discard tube with a butterfly set helps:",
+  "choices": [
+   "Sterilize the tubes",
+   "Clear air so tubes fill correctly",
+   "Mix the additive",
+   "Label the tubes"
+  ],
+  "correct_index": 1,
+  "explanation": "Tubing air underfills the first tube.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "discard tube"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q017",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Alcohol is not used on the site for:",
+  "choices": [
+   "Cholesterol",
+   "Glucose",
+   "Blood alcohol levels",
+   "CBC"
+  ],
+  "correct_index": 2,
+  "explanation": "Alcohol may contaminate the result.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "blood alcohol levels"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q018",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Capillary action is:",
+  "choices": [
+   "Blood clotting in the tube",
+   "Cutting of the skin",
+   "Transfer of heat",
+   "Fluid drawn into a thin tube"
+  ],
+  "correct_index": 3,
+  "explanation": "Capillary tubes fill this way.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "capillary action"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A patient should never be drawn while:",
+  "choices": [
+   "Standing",
+   "Lying",
+   "Sitting",
+   "Reclining"
+  ],
+  "correct_index": 0,
+  "explanation": "Standing risks falls.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Never attempt a phlebotomy procedure on a patient who is standing"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which vein is the best choice?",
+  "choices": [
+   "Wrist veins",
+   "Median cubital",
+   "Hand veins",
+   "Leg veins"
+  ],
+  "correct_index": 1,
+  "explanation": "It is large and anchored.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "median cubital vein"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A tourniquet should not stay on longer than:",
+  "choices": [
+   "5 minutes",
+   "10 minutes",
+   "1 minute",
+   "30 minutes"
+  ],
+  "correct_index": 2,
+  "explanation": "Longer time causes hemoconcentration.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "1 minute"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "The needle angle is:",
+  "choices": [
+   "0 degrees",
+   "45 to 60 degrees",
+   "90 degrees",
+   "15 to 30 degrees"
+  ],
+  "correct_index": 3,
+  "explanation": "A shallow angle enters the vein.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "15- to 30-degree"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What is the maximum number of attempts?",
+  "choices": [
+   "Two",
+   "Five",
+   "Ten",
+   "One"
+  ],
+  "correct_index": 0,
+  "explanation": "Two attempts maximum per phlebotomist.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "two is the maximum"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Why let the alcohol dry?",
+  "choices": [
+   "It cools the skin",
+   "Wet alcohol burns and may hemolyze",
+   "It prevents later bruising",
+   "It makes blood clot"
+  ],
+  "correct_index": 1,
+  "explanation": "Burning pain and contamination result.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "burning sensation"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Veins on the anterior wrist are:",
+  "choices": [
+   "Preferred",
+   "First choice",
+   "Never used",
+   "Used for infants"
+  ],
+  "correct_index": 2,
+  "explanation": "Nerves are close.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "anterior side of the wrist"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Never draw above:",
+  "choices": [
+   "A bandage",
+   "A freckle",
+   "The elbow",
+   "An IV site"
+  ],
+  "correct_index": 3,
+  "explanation": "Above an IV contaminates results.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "above the IV site"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which feels hard and stringy?",
+  "choices": [
+   "A tendon",
+   "A nerve",
+   "A vein",
+   "An artery"
+  ],
+  "correct_index": 0,
+  "explanation": "Tendons are not elastic.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Tendons can also be mistaken"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The needle bevel should be:",
+  "choices": [
+   "Sideways",
+   "Up",
+   "Any direction",
+   "Down"
+  ],
+  "correct_index": 1,
+  "explanation": "Bevel up is standard.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "bevel up"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Why hold the skin taut?",
+  "choices": [
+   "To reduce pain only",
+   "To slow bleeding",
+   "So the vein doesn't roll",
+   "To numb the site"
+  ],
+  "correct_index": 2,
+  "explanation": "Taut skin anchors the vein.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "taut"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "After needle removal the patient should:",
+  "choices": [
+   "Bend the arm upward",
+   "Rub the site hard",
+   "Leave the area immediately",
+   "Apply gentle pressure on gauze"
+  ],
+  "correct_index": 3,
+  "explanation": "Do not bend the arm upward.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "not to bend the arm upward"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "If no blood appears and position seems right, the likely cause is:",
+  "choices": [
+   "Loss of tube vacuum",
+   "A tight tourniquet",
+   "Wrong needle color",
+   "Wrong tube color"
+  ],
+  "correct_index": 0,
+  "explanation": "Vacuum loss prevents flow.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "loss of tube vacuum"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Releasing the tourniquet once blood flows helps prevent:",
+  "choices": [
+   "Clotting",
+   "Hemoconcentration",
+   "Infection",
+   "Fainting"
+  ],
+  "correct_index": 1,
+  "explanation": "Prolonged stasis concentrates blood.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Release the tourniquet"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Adhesive bandages are avoided on:",
+  "choices": [
+   "All adults",
+   "Teenagers",
+   "Infants and small children",
+   "Adult athletes"
+  ],
+  "correct_index": 2,
+  "explanation": "Choking risk.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "aspirate and choke"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q016",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "A butterfly set is used when:",
+  "choices": [
+   "Only in the laboratory",
+   "Every time as a first choice",
+   "Only for glucose tests",
+   "Standard venipuncture cannot be done"
+  ],
+  "correct_index": 3,
+  "explanation": "It suits small or hand veins.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "butterfly needle set should be chosen only when"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q017",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Tubes filled from a syringe follow:",
+  "choices": [
+   "The order of draw",
+   "Any order",
+   "Alphabetical",
+   "Reverse order"
+  ],
+  "correct_index": 0,
+  "explanation": "The same order applies.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "transfer device"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "A bloody mass under the skin is a:",
+  "choices": [
+   "Abscess",
+   "Hematoma",
+   "Petechia",
+   "Ecchymosis"
+  ],
+  "correct_index": 1,
+  "explanation": "A hematoma is localized.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "hematoma"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Bruising that spreads is:",
+  "choices": [
+   "Scar",
+   "Clot",
+   "Ecchymosis",
+   "Hematoma"
+  ],
+  "correct_index": 2,
+  "explanation": "Ecchymosis can spread over a large area.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Ecchymosis"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A tourniquet left too long causes:",
+  "choices": [
+   "Coagulation",
+   "Anemia",
+   "Hemodilution",
+   "Hemoconcentration"
+  ],
+  "correct_index": 3,
+  "explanation": "Cell and chemical concentration rises.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Hemoconcentration"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Hemodilution is:",
+  "choices": [
+   "An increase in plasma water",
+   "Bruising",
+   "A decrease in water",
+   "A clot"
+  ],
+  "correct_index": 0,
+  "explanation": "It lowers concentrations.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "hemodilution"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A patient feels faint. You should:",
+  "choices": [
+   "Walk them out of the room",
+   "Lower head and arms and stay with them",
+   "Continue the draw",
+   "Leave to get help alone"
+  ],
+  "correct_index": 1,
+  "explanation": "Staying prevents falls.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "lower the patient"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "An accidental artery puncture needs pressure for at least:",
+  "choices": [
+   "1 minute",
+   "2 minutes",
+   "5 minutes",
+   "30 seconds"
+  ],
+  "correct_index": 2,
+  "explanation": "Arterial pressure is strong.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "firm pressure for at least 5 minutes"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "If a patient seizes you should first:",
+  "choices": [
+   "Hold them down tightly",
+   "Leave the room",
+   "Draw faster to finish",
+   "Stop and remove the needle"
+  ],
+  "correct_index": 3,
+  "explanation": "Safety first.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Seizures"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Probing is:",
+  "choices": [
+   "Moving the needle to find a vein",
+   "Mixing the tubes",
+   "A style of tourniquet",
+   "Pressing on the vein"
+  ],
+  "correct_index": 0,
+  "explanation": "Probing risks nerve damage.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "probing"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Alcohol allergy means you should use:",
+  "choices": [
+   "Alcohol anyway",
+   "Another antiseptic",
+   "No cleaning",
+   "Soap only"
+  ],
+  "correct_index": 1,
+  "explanation": "Choose an alternate antiseptic.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "allergy to alcohol"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Infants' hand veins are best drawn with:",
+  "choices": [
+   "Syringes only",
+   "Any tube",
+   "Smaller tubes",
+   "Large tubes"
+  ],
+  "correct_index": 2,
+  "explanation": "Small veins collapse with large vacuum.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "smaller vacuum tubes"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Additive reflux is:",
+  "choices": [
+   "Breakdown of red cells",
+   "Air bubbles in a tube",
+   "A clot in the needle",
+   "Backflow of additive into the patient"
+  ],
+  "correct_index": 3,
+  "explanation": "Reflux can harm patients.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "additive reflux"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Which complication may include petechiae?",
+  "choices": [
+   "Bleeding problems",
+   "Fainting",
+   "Allergy",
+   "Seizure"
+  ],
+  "correct_index": 0,
+  "explanation": "Petechiae are small bleeds.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "petechiae"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "When a child fears the needle, it is best to:",
+  "choices": [
+   "Tell them it will not hurt",
+   "Be honest and allow only a brief view",
+   "Hide the needle completely",
+   "Restrain them without talking"
+  ],
+  "correct_index": 1,
+  "explanation": "Honesty reduces anxiety.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "honest and direct"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Bleeding that does not stop means you should:",
+  "choices": [
+   "Send them home with a bandage",
+   "Remove the gauze to look",
+   "Keep pressure and not let them leave",
+   "Apply tape only"
+  ],
+  "correct_index": 2,
+  "explanation": "Never leave a bleeding patient.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "bleeding has stopped"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Fist pumping may raise:",
+  "choices": [
+   "Body temperature",
+   "Heart rate only",
+   "Glucose only",
+   "Potassium and cause hemoconcentration"
+  ],
+  "correct_index": 3,
+  "explanation": "The text names fist pumping.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "vigorously pumps"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Dermal puncture is preferred for:",
+  "choices": [
+   "Infants",
+   "Everyone",
+   "Elderly only",
+   "Athletes"
+  ],
+  "correct_index": 0,
+  "explanation": "Small veins collapse.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "preferred blood collection technique for infants"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The preferred site in infants under 1 year is the:",
+  "choices": [
+   "Finger",
+   "Heel",
+   "Great toe only",
+   "Earlobe"
+  ],
+  "correct_index": 1,
+  "explanation": "The heel is recommended until walking.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "heel is the recommended puncture site"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which finger is acceptable for an adult?",
+  "choices": [
+   "Pinkie",
+   "Thumb",
+   "Ring finger",
+   "Index finger"
+  ],
+  "correct_index": 2,
+  "explanation": "Third and fourth fingers are preferred.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "middle finger (third finger) and ring finger"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Puncturing the heel bone can cause:",
+  "choices": [
+   "Anemia",
+   "Fever only",
+   "Hemolysis",
+   "Osteomyelitis"
+  ],
+  "correct_index": 3,
+  "explanation": "Bone infection risk.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "osteomyelitis"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The puncture is made:",
+  "choices": [
+   "Across the fingerprint lines",
+   "Along the lines",
+   "At an angle",
+   "In the thumb crease"
+  ],
+  "correct_index": 0,
+  "explanation": "This lets blood drop well.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "across the fingerprint lines"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The first drop is wiped away because:",
+  "choices": [
+   "It stains",
+   "It contains tissue fluid",
+   "It is too red",
+   "It is sterile"
+  ],
+  "correct_index": 1,
+  "explanation": "Tissue fluid contaminates the sample.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "first drop"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Capillary blood has more:",
+  "choices": [
+   "Protein",
+   "Bilirubin",
+   "Glucose",
+   "Calcium"
+  ],
+  "correct_index": 2,
+  "explanation": "It is higher in glucose.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "higher in glucose"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Which test cannot be done by dermal puncture?",
+  "choices": [
+   "Hematocrit",
+   "CBC",
+   "Glucose",
+   "Blood culture"
+  ],
+  "correct_index": 3,
+  "explanation": "Cultures need a large sample.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "blood cultures and erythrocyte sedimentation rate"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Iatrogenic anemia is caused by:",
+  "choices": [
+   "Too much blood drawn",
+   "Genes",
+   "Infection",
+   "Poor diet"
+  ],
+  "correct_index": 0,
+  "explanation": "Frequent draws.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "iatrogenic anemia"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Losing more than 10% of blood volume risks:",
+  "choices": [
+   "Hemolysis",
+   "Exsanguination",
+   "Fever",
+   "Clotting"
+  ],
+  "correct_index": 1,
+  "explanation": "It can be life-threatening.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "exsanguination"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The lancet depth for adults is typically:",
+  "choices": [
+   "0.5 mm",
+   "5 mm",
+   "2.2 mm",
+   "10 mm"
+  ],
+  "correct_index": 2,
+  "explanation": "Devices are set near 2.2 mm.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "2.2 mm"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Why avoid the pinkie?",
+  "choices": [
+   "It is too thick to puncture",
+   "It is usually calloused",
+   "It is too small to puncture",
+   "Bone is close to the surface"
+  ],
+  "correct_index": 3,
+  "explanation": "Risk of bone puncture.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "pinkie"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Which patients may need capillary puncture instead?",
+  "choices": [
+   "Obese or thin-skinned adults",
+   "Every adult patient",
+   "Only infants",
+   "Only nurses"
+  ],
+  "correct_index": 0,
+  "explanation": "Difficult veins.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "obese or have thin skin"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Never puncture through:",
+  "choices": [
+   "A fresh puncture site",
+   "A previous puncture site",
+   "A site cleaned with alcohol",
+   "Dry gauze"
+  ],
+  "correct_index": 1,
+  "explanation": "Scar tissue risks infection.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "previous site"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Why let alcohol dry before puncture?",
+  "choices": [
+   "It makes the blood flow faster",
+   "It stops the bleeding",
+   "Wet alcohol can hemolyze the specimen",
+   "It sterilizes the lancet"
+  ],
+  "correct_index": 2,
+  "explanation": "Dry skin gives a good drop.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "allow the site to dry"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Bacteria in the blood is called:",
+  "choices": [
+   "Sepsis only",
+   "Anemia",
+   "Leukemia",
+   "Bacteremia"
+  ],
+  "correct_index": 3,
+  "explanation": "Normally blood is sterile.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "bacteremia"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Blood culture bottles include:",
+  "choices": [
+   "Aerobic and anaerobic",
+   "Red and gray",
+   "Citrate and EDTA",
+   "Serum only"
+  ],
+  "correct_index": 0,
+  "explanation": "Two bottles detect different organisms.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "aerobic"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The most important blood culture step is:",
+  "choices": [
+   "Choosing a tube",
+   "Cleaning the site",
+   "Labeling",
+   "Mixing"
+  ],
+  "correct_index": 1,
+  "explanation": "Skin flora must be removed.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "Cleaning the venipuncture site"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The friction scrub lasts at least:",
+  "choices": [
+   "1 hour",
+   "5 seconds",
+   "30 seconds",
+   "10 minutes"
+  ],
+  "correct_index": 2,
+  "explanation": "30 seconds is the minimum.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "friction rub"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Too little blood in a culture bottle can cause:",
+  "choices": [
+   "Hemolysis",
+   "A clot",
+   "A false-positive",
+   "A false-negative"
+  ],
+  "correct_index": 3,
+  "explanation": "Bacteria may not be detected.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "false-negative"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Hemoglobin A1c is ordered for:",
+  "choices": [
+   "Diabetes",
+   "Clotting",
+   "Infection",
+   "Anemia"
+  ],
+  "correct_index": 0,
+  "explanation": "It measures glycosylated hemoglobin.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "A1c"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Patients for a glucose tolerance test must be:",
+  "choices": [
+   "Full",
+   "Fasting",
+   "Sleeping",
+   "Dehydrated"
+  ],
+  "correct_index": 1,
+  "explanation": "Fast 8 to 12 hours.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "fasting for at least 8 to 12 hours"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Newborn screening blood is collected after:",
+  "choices": [
+   "1 month",
+   "1 week",
+   "24 hours of age",
+   "1 hour"
+  ],
+  "correct_index": 2,
+  "explanation": "At least 24 hours.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "24 hours"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Newborn screening uses a:",
+  "choices": [
+   "Slide",
+   "Serum tube",
+   "Plastic tube",
+   "Guthrie card"
+  ],
+  "correct_index": 3,
+  "explanation": "Blood is placed on filter paper.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "Guthrie card"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A thick smear is used to screen for:",
+  "choices": [
+   "Malaria",
+   "Diabetes",
+   "Anemia",
+   "Cancer"
+  ],
+  "correct_index": 0,
+  "explanation": "Thick smears detect parasites.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "Thick smears"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Blood bank specimens carry a:",
+  "choices": [
+   "Doctor name",
+   "Transfusion number",
+   "Room number",
+   "Date only"
+  ],
+  "correct_index": 1,
+  "explanation": "The number links patient, tube and units.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "transfusion number"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Pressure after an arterial puncture is held for at least:",
+  "choices": [
+   "2 minutes",
+   "1 minute",
+   "5 minutes",
+   "30 seconds"
+  ],
+  "correct_index": 2,
+  "explanation": "Arterial flow is forceful.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "minimum of 5 minutes"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "When drawing from a PICC or lock, what is discarded?",
+  "choices": [
+   "1 mL",
+   "The last tube",
+   "Nothing",
+   "The first 5 mL"
+  ],
+  "correct_index": 3,
+  "explanation": "It removes saline or heparin.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "first 5 mL"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Autologous donation means:",
+  "choices": [
+   "Donating for yourself",
+   "Plasma donation",
+   "Donating to a friend",
+   "Paid donation"
+  ],
+  "correct_index": 0,
+  "explanation": "It is the patient's own blood.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "autologous"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Arterial puncture may be performed only by:",
+  "choices": [
+   "Any phlebotomist",
+   "Professionally trained personnel",
+   "Students in training",
+   "Nurses aides"
+  ],
+  "correct_index": 1,
+  "explanation": "Training is required.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "until professionally trained"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-q016",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "PKU is retested at:",
+  "choices": [
+   "6 months of age",
+   "1 year of age",
+   "10 to 15 days of age",
+   "2 days of age"
+  ],
+  "correct_index": 2,
+  "explanation": "The text gives 10 to 15 days.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "10 to 15 days"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "stem": "Specimens should reach the lab within about:",
+  "choices": [
+   "Never",
+   "1 day",
+   "4 hours",
+   "45 minutes"
+  ],
+  "correct_index": 3,
+  "explanation": "The text gives 45 minutes.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "within 45 minutes"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "stem": "Centrifuging separates:",
+  "choices": [
+   "Cells from liquid",
+   "Gas from liquid",
+   "Proteins from fats",
+   "Serum from tube"
+  ],
+  "correct_index": 0,
+  "explanation": "Cells go to the bottom.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "centrifuges"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Typical centrifuge settings are:",
+  "choices": [
+   "10 rpm for 1 hour",
+   "1000 to 3000 rpm for 15 minutes",
+   "500 rpm for 1 minute",
+   "10000 rpm for 1 second"
+  ],
+  "correct_index": 1,
+  "explanation": "The text lists this range.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "1000 to 3000 rpm"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "A centrifuge must be:",
+  "choices": [
+   "Loaded with empty tubes only",
+   "Open",
+   "Balanced with caps on",
+   "Unbalanced"
+  ],
+  "correct_index": 2,
+  "explanation": "Unbalanced loads vibrate and break tubes.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "balanced"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Serum comes from tubes with:",
+  "choices": [
+   "Citrate",
+   "Heparin",
+   "EDTA",
+   "No anticoagulant"
+  ],
+  "correct_index": 3,
+  "explanation": "Serum is from clotted blood.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "serum is obtained"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "An aliquot is:",
+  "choices": [
+   "A portion transferred to a labeled tube",
+   "A tube cap or stopper",
+   "A whole specimen tube",
+   "A tube additive"
+  ],
+  "correct_index": 0,
+  "explanation": "It is a sub-sample.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "aliquoting"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Hemolysis is:",
+  "choices": [
+   "Underfilling",
+   "Red cell breakdown",
+   "Fat in blood",
+   "Clotting"
+  ],
+  "correct_index": 1,
+  "explanation": "It falsely raises potassium.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "hemolysis"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "QNS means:",
+  "choices": [
+   "Quality not standard",
+   "Quiet negative sample",
+   "Quantity not sufficient",
+   "Quick next sample"
+  ],
+  "correct_index": 2,
+  "explanation": "Too little blood.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "QNS"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Cloudy serum from fat is:",
+  "choices": [
+   "Icterus",
+   "Clotting",
+   "Hemolysis",
+   "Lipemia"
+  ],
+  "correct_index": 3,
+  "explanation": "Lipemia is excess fat.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "Lipemia"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "A blood alcohol site is cleaned with:",
+  "choices": [
+   "A nonalcohol disinfectant",
+   "Nothing",
+   "70% alcohol",
+   "Isopropyl wipe"
+  ],
+  "correct_index": 0,
+  "explanation": "Alcohol would invalidate the result.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "nonalcohol cleanser"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Cold agglutinin tubes must be kept:",
+  "choices": [
+   "On ice",
+   "Warm (not frozen)",
+   "Cold",
+   "Frozen"
+  ],
+  "correct_index": 1,
+  "explanation": "They need prewarming.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "cold agglutinins"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "stem": "Specimens in the mail are packaged with:",
+  "choices": [
+   "A single plastic bag",
+   "Packaging with no labels",
+   "Primary, secondary and outer containers",
+   "A paper envelope"
+  ],
+  "correct_index": 2,
+  "explanation": "Biohazard rules require layers.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "secondary container"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 3,
+  "stem": "Which is a reason to reject a specimen?",
+  "choices": [
+   "Proper order",
+   "Correct label",
+   "Correct fill",
+   "Underfilled citrate tube"
+  ],
+  "correct_index": 3,
+  "explanation": "Wrong additive ratio is rejected.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "additive-to-blood ratio"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 3,
+  "stem": "Before aliquoting you should:",
+  "choices": [
+   "Compare the transfer tube label with the original",
+   "Open all of the tubes first",
+   "Skip labeling to save time",
+   "Freeze the specimens"
+  ],
+  "correct_index": 0,
+  "explanation": "Matching prevents errors.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "properly labeled"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 3,
+  "stem": "Pre-examination variables are controlled by:",
+  "choices": [
+   "The doctor only",
+   "Collectors and transporters",
+   "The patient only",
+   "The lab only"
+  ],
+  "correct_index": 1,
+  "explanation": "Only those handling the specimen control them.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "only those collecting and transporting"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q001",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "stem": "A throat swab is collected from the:",
+  "choices": [
+   "Nostril",
+   "Mouth floor",
+   "Back of the throat",
+   "Ear"
+  ],
+  "correct_index": 2,
+  "explanation": "Throat swabs sample the throat.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "Throat swabs"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q002",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Which swab type is unacceptable for nasopharyngeal molecular tests?",
+  "choices": [
+   "Rayon",
+   "Dacron",
+   "Flocked synthetic",
+   "Cotton"
+  ],
+  "correct_index": 3,
+  "explanation": "Cotton may contaminate.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "Cotton or calcium alginate"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q003",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "stem": "A clean-catch midstream urine is used for:",
+  "choices": [
+   "Culture",
+   "Glucose only",
+   "Cholesterol",
+   "Blood count"
+  ],
+  "correct_index": 0,
+  "explanation": "It avoids contamination.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "clean-catch midstream"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q004",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "A 24-hour urine measures:",
+  "choices": [
+   "Color",
+   "Total amounts excreted",
+   "Cell counts only",
+   "A single spot"
+  ],
+  "correct_index": 1,
+  "explanation": "The full day volume matters.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "24-hour collection"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q005",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Urine not tested within 1 hour should be:",
+  "choices": [
+   "Frozen",
+   "Discarded",
+   "Refrigerated",
+   "Left out"
+  ],
+  "correct_index": 2,
+  "explanation": "Refrigeration preserves it.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "within 1 hour"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q006",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Semen collection requires abstinence of:",
+  "choices": [
+   "1 week",
+   "6 hours",
+   "1 hour",
+   "48 to 72 hours"
+  ],
+  "correct_index": 3,
+  "explanation": "The text gives 48-72 hours.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "48- to 72-hour"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q007",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "A waived test requires a:",
+  "choices": [
+   "Certificate of Waiver",
+   "FDA license",
+   "Physician license",
+   "PhD"
+  ],
+  "correct_index": 0,
+  "explanation": "CMS issues it.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "Certificate of Waiver"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q008",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "On a rapid test, both bands appearing means:",
+  "choices": [
+   "Negative",
+   "Positive",
+   "Unknown",
+   "Invalid"
+  ],
+  "correct_index": 1,
+  "explanation": "Test and control bands show positive.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "control band"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q009",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Only the control band means:",
+  "choices": [
+   "Positive",
+   "Invalid",
+   "Negative",
+   "Repeat"
+  ],
+  "correct_index": 2,
+  "explanation": "Control proves the test worked.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "only the control band"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q010",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "No bands means:",
+  "choices": [
+   "Negative",
+   "Weak positive",
+   "Positive",
+   "Invalid test"
+  ],
+  "correct_index": 3,
+  "explanation": "A missing control band invalidates it.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "invalid"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q011",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "POCT stands for:",
+  "choices": [
+   "Point-of-care testing",
+   "Public office clinical test",
+   "Primary output chemistry test",
+   "Patient order control test"
+  ],
+  "correct_index": 0,
+  "explanation": "It shortens turnaround.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "POCT"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q012",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "The ESR measures:",
+  "choices": [
+   "Clotting time",
+   "How fast red cells settle",
+   "Glucose",
+   "White cell count"
+  ],
+  "correct_index": 1,
+  "explanation": "It is an inflammation screen.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "erythrocyte sedimentation rate"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q013",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "stem": "Controls are used to:",
+  "choices": [
+   "Replace the need for calibration",
+   "Count the number of patients",
+   "Verify accuracy before patient tests",
+   "Label the specimen tubes"
+  ],
+  "correct_index": 2,
+  "explanation": "Out-of-range controls stop testing.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "controls"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q014",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 3,
+  "stem": "Calibration is:",
+  "choices": [
+   "Cleaning the equipment",
+   "Storing the control materials",
+   "Labeling the specimens",
+   "Ensuring equipment is accurate"
+  ],
+  "correct_index": 3,
+  "explanation": "It validates accuracy.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "Calibration"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q015",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 3,
+  "stem": "A Levey-Jennings chart shows:",
+  "choices": [
+   "Control results over time",
+   "Tube colors and sizes",
+   "Patient names and dates",
+   "Work schedules"
+  ],
+  "correct_index": 0,
+  "explanation": "It reveals shifts and trends.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "Levey-Jennings"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-q016",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 3,
+  "stem": "Corrective actions are taken when:",
+  "choices": [
+   "Never during a shift",
+   "Controls or temperatures are out of range",
+   "Only at random times",
+   "When all results are normal"
+  ],
+  "correct_index": 1,
+  "explanation": "They remove the cause.",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "corrective action"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ }
+]

@@ -1,0 +1,46 @@
+# Unit 14: non-blood specimens, waived testing, quality. Objective o-spec
+C|1|fact|o-spec|What swab material is used for cultures?|Synthetic swabs such as Dacron, rayon or calcium alginate|B14|Swabs are composed
+C|2|fact|o-spec|Which swabs are not acceptable for nasopharyngeal molecular tests?|Cotton and calcium alginate swabs|B14|Cotton or calcium alginate
+C|1|term|o-spec|What are throat swabs?|Samples taken from the back of the throat (for strep screen and culture)|B14|Throat swabs
+C|1|term|o-spec|What are nasal swabs?|Samples from the nares, used for S. aureus and SARS-CoV-2|B14|Nasal swabs
+C|2|fact|o-spec|What PPE for throat swabs?|Mask and eye protection because the patient may cough|B14|mask and eye protection
+C|1|term|o-spec|What is sputum?|Mucus from the respiratory airways used for diagnosis and culture|B14|Sputum
+C|2|fact|o-spec|What tests are done on stool specimens?|Culture, fecal fat, fecal hemoglobin and ova and parasites|B14|stool culture
+C|2|fact|o-spec|How is semen collected?|After 48 to 72 hours of abstinence, in a clean wide-mouthed container, delivered in 30 minutes|B14|48- to 72-hour
+C|2|fact|o-spec|Why no condom for semen collection?|Many contain spermicide|B14|spermicidal
+C|1|term|o-spec|What is a clean-catch midstream urine?|A urine specimen collected midstream for culture|B14|clean-catch midstream
+C|1|term|o-spec|What is a 24-hour urine collection?|All urine for a day, to measure total amounts of substances|B14|24-hour collection
+C|1|term|o-spec|What is a random urine?|A specimen collected at any time of day|B14|random void
+C|2|fact|o-spec|How soon must urine be tested or refrigerated?|Within 1 hour or refrigerated|B14|within 1 hour
+C|2|fact|o-spec|How full should a urine cup be?|About three-fourths full|B14|three-fourths full
+C|2|fact|o-spec|How are acid preservatives diluted?|Add the acid to the water|B14|add the acid to the water
+C|1|term|o-spec|What is a waived test?|A simple test, such as a rapid test, that requires a Certificate of Waiver|B15|Certificate of Waiver
+C|2|fact|o-spec|Who approves a Certificate of Waiver?|The CMS (Centers for Medicare & Medicaid Services)|B15|Centers for Medicare
+C|2|fact|o-spec|How are tests classified?|Waived, moderate complexity and high complexity|B15|High complexity tests
+C|2|term|o-spec|What is the ESR?|Erythrocyte sedimentation rate: how far RBCs fall in 1 hour|B15|erythrocyte sedimentation rate
+C|1|term|o-spec|What is a microhematocrit?|The percentage of red cells found by spinning a capillary tube|B15|microhematocrit
+C|2|fact|o-spec|How is a positive rapid test read?|Both test band and control band appear|B15|control band
+C|2|fact|o-spec|What does only a control band mean?|A negative result|B15|only the control band
+C|2|fact|o-spec|What does no control band mean?|The test is invalid|B15|invalid
+C|1|term|o-spec|What is POCT?|Point-of-care testing done near the patient to shorten turnaround time|B15|POCT
+C|1|term|o-spec|What is QA versus QC?|QA is the system that ensures quality; QC checks (controls) ensure reliable results|B12|quality assurance
+C|2|term|o-spec|What is calibration?|A procedure ensuring equipment gives accurate results|B12|Calibration
+C|2|term|o-spec|What are control materials for?|To verify test accuracy before running patient samples|B12|controls
+C|2|term|o-spec|What is a Levey-Jennings chart?|A graph of control results over time for visual review|B12|Levey-Jennings
+C|2|term|o-spec|What is an SOP?|Standard operating procedure: the written method for performing a task|B12|standard operating procedure
+Q|1|o-spec|A throat swab is collected from the:|Back of the throat|Nostril|Ear|Mouth floor|Throat swabs sample the throat.|B14|Throat swabs
+Q|2|o-spec|Which swab type is unacceptable for nasopharyngeal molecular tests?|Cotton|Dacron|Rayon|Flocked synthetic|Cotton may contaminate.|B14|Cotton or calcium alginate
+Q|1|o-spec|A clean-catch midstream urine is used for:|Culture|Glucose only|Blood count|Cholesterol|It avoids contamination.|B14|clean-catch midstream
+Q|2|o-spec|A 24-hour urine measures:|Total amounts excreted|Cell counts only|Color|A single spot|The full day volume matters.|B14|24-hour collection
+Q|2|o-spec|Urine not tested within 1 hour should be:|Refrigerated|Left out|Frozen|Discarded|Refrigeration preserves it.|B14|within 1 hour
+Q|2|o-spec|Semen collection requires abstinence of:|48 to 72 hours|1 hour|6 hours|1 week|The text gives 48-72 hours.|B14|48- to 72-hour
+Q|2|o-spec|A waived test requires a:|Certificate of Waiver|Physician license|PhD|FDA license|CMS issues it.|B15|Certificate of Waiver
+Q|2|o-spec|On a rapid test, both bands appearing means:|Positive|Negative|Invalid|Unknown|Test and control bands show positive.|B15|control band
+Q|2|o-spec|Only the control band means:|Negative|Positive|Invalid|Repeat|Control proves the test worked.|B15|only the control band
+Q|2|o-spec|No bands means:|Invalid test|Negative|Positive|Weak positive|A missing control band invalidates it.|B15|invalid
+Q|2|o-spec|POCT stands for:|Point-of-care testing|Public office clinical test|Patient order control test|Primary output chemistry test|It shortens turnaround.|B15|POCT
+Q|2|o-spec|The ESR measures:|How fast red cells settle|White cell count|Clotting time|Glucose|It is an inflammation screen.|B15|erythrocyte sedimentation rate
+Q|2|o-spec|Controls are used to:|Verify accuracy before patient tests|Replace calibration|Count patients|Label tubes|Out-of-range controls stop testing.|B12|controls
+Q|3|o-spec|Calibration is:|Ensuring equipment is accurate|Cleaning equipment|Storing controls|Labeling|It validates accuracy.|B12|Calibration
+Q|3|o-spec|A Levey-Jennings chart shows:|Control results over time|Patient names|Tube colors|Schedules|It reveals shifts and trends.|B12|Levey-Jennings
+Q|3|o-spec|Corrective actions are taken when:|Controls or temperatures are out of range|All is normal|Never|At random|They remove the cause.|B12|corrective action

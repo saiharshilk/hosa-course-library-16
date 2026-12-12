@@ -1,0 +1,90 @@
+[
+ {
+  "id": "rf01",
+  "category": "scope",
+  "severity": "high",
+  "status": "open",
+  "issue": "The second textbook (arterial puncture, urine and non-blood specimens, computers, professional behavior; about 1.6 MB) was not used, and McCall's Phlebotomy Essentials and AMT resources (named official references) are not in the repo. Real test items may differ in depth.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf02",
+  "category": "process",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Content was built from key-sentence digests of Booth and Mundt chapters 1-16, not full-chapter reads. Facts were checked only by keyword against the cited file. Instructor verification is needed.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf03",
+  "category": "weak-verification",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The validator only checks that a heading text occurs somewhere in the source file; generic phrases (for example 'STAT', 'hemolysis') do not prove location. Treat headings as approximate.",
+  "affects": "all units"
+ },
+ {
+  "id": "rf04",
+  "category": "thin-coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Time Management (8%) and Clerical Skills (4%) have little dedicated source text; cards for them reuse requisition, STAT, fasting and labeling facts from other chapters.",
+  "affects": "u1, u3"
+ },
+ {
+  "id": "rf05",
+  "category": "outdated",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Standards such as CLSI order of draw details, tube colors by manufacturer, and TJC requirements change; check current CLSI standards. The order of draw is taken from Booth Table 8-3/8-4 and the text list.",
+  "affects": "u8"
+ },
+ {
+  "id": "rf06",
+  "category": "unverified-fact",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Items to check against the book: minimum hemoglobin/hematocrit for autologous donation, 1000-3000 rpm centrifuge time, 'order of capillary draw: lavender first', semen collection details and the blood gas/ammonia ice transport note (the gray fluoride tube was the source).",
+  "affects": "u12, u13, u11, u14"
+ },
+ {
+  "id": "rf07",
+  "category": "conflict",
+  "severity": "low",
+  "status": "open",
+  "issue": "Text gives 'about 45 minutes to the lab / 1 hour to centrifuge' but facility policy and CLSI may differ; the text itself says to follow facility policy.",
+  "affects": "u1, u13"
+ },
+ {
+  "id": "rf08",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "HOSA guidelines and both phlebotomy textbooks are listed with license 'unknown' in manifest.csv. AMT videos are needs-manual and unused. See CREDITS.md.",
+  "affects": "CREDITS.md"
+ },
+ {
+  "id": "rf09",
+  "category": "answer-guessability",
+  "severity": "low",
+  "status": "open",
+  "issue": "About 21 questions still have a noticeably longer correct answer; answer positions are balanced.",
+  "affects": "questions"
+ },
+ {
+  "id": "rf10",
+  "category": "process",
+  "severity": "medium",
+  "status": "open",
+  "issue": "No schema/ or validate.py in the repo; local validator used. All items cite a source file; no general-knowledge items added. Counts: 344 cards, 226 questions, 3 mock tests (150 distinct).",
+  "affects": "process"
+ },
+ {
+  "id": "rf11",
+  "category": "unverified-fact",
+  "severity": "medium",
+  "status": "open",
+  "issue": "A few card details go slightly beyond the extracted sentences and need checking against the book: how to prevent additive reflux (tube below the site), 'wet alcohol can hemolyze', 'right to refuse' wording, and the 'order of priority for specimens' card (STAT then timed then routine; the text only says STAT specimens go immediately).",
+  "affects": "u1, u9, u10"
+ }
+]

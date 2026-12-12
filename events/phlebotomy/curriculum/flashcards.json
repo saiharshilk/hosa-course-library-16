@@ -1,0 +1,6538 @@
+[
+ {
+  "id": "ph-u1-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is venipuncture?",
+  "back": "Puncturing a vein to obtain blood",
+  "tags": [
+   "o-comm",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "venipuncture"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is dermal (capillary) puncture?",
+  "back": "Puncturing the skin to obtain blood",
+  "tags": [
+   "o-comm",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "dermal (capillary) puncture"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is the main job of a phlebotomist?",
+  "back": "Collecting and processing blood specimens, plus handling, packaging and routing specimens",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "properly packaging specimens"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is the most important thing in healthcare delivery?",
+  "back": "Patient safety",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "patient safety"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Which agencies set standards for phlebotomy programs?",
+  "back": "NAACLS and AMT (American Medical Technologists)",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "National Accrediting Agency"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is a reference laboratory?",
+  "back": "An off-site laboratory that performs tests on specimens collected elsewhere",
+  "tags": [
+   "o-comm",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "reference laboratory"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Where do phlebotomists work?",
+  "back": "Hospitals, outpatient clinics, physician offices, nursing homes, blood donor centers and patient homes",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "outpatient facilities"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What does professionalism include?",
+  "back": "Interest in healthcare, a standard of excellence, training, accountability and pride in work",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "Professionalism includes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Why are first impressions important?",
+  "back": "The patient is a customer who can choose to go elsewhere",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "First impressions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What nonverbal behavior builds trust?",
+  "back": "Maintaining eye contact",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "eye contact"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "How should a phlebotomist explain a procedure?",
+  "back": "In terms suited to the patient's age to gain confidence and cooperation",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "explaining procedures"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What should you do on entering a patient's room?",
+  "back": "Knock, wait for a response, and state who you are and why you are there",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "knock and wait for a response"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What do you say if asked whether a draw will hurt?",
+  "back": "The truth, such as \"You will feel a little quick sting\"",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "quick sting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What should you do if a patient or family is rude?",
+  "back": "Do not take it personally",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "do not take it personally"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is a stereotype?",
+  "back": "A belief about a cultural group, often based on assumptions, that can be a barrier to communication",
+  "tags": [
+   "o-comm",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "stereotypes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "How should multicultural patients be treated?",
+  "back": "Be aware of backgrounds without stereotyping; each patient is an individual",
+  "tags": [
+   "o-comm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-comm",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "multicultural"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is a STAT order?",
+  "back": "A test ordered to be done immediately",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "STAT"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "How soon should a blood specimen reach the lab and be centrifuged?",
+  "back": "Within about 45 minutes to the lab and centrifuged within 1 hour",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "within 45 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "How long may a tourniquet stay on during collection?",
+  "back": "No longer than 1 minute",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "1 minute"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is fasting for a blood test?",
+  "back": "Nothing to eat or drink (except small amounts of water) for 8 to 12 hours, sometimes up to 16",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Fasting means"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is a peak level?",
+  "back": "A specimen collected when the serum drug level is highest, shortly after a dose",
+  "tags": [
+   "o-time",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "peak level"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Why avoid prelabeling tubes?",
+  "back": "A STAT interruption or wrong patient could cause mislabeled tubes",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "prelabeling"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What should you do if a patient is not in the room?",
+  "back": "Check the nurses' station for their location and expected return",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "nurses’ station"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c024",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is the order of priority for specimens?",
+  "back": "STAT and timed collections come first, then routine; follow facility policy",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "STAT"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c025",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What should you check on a requisition for timing?",
+  "back": "Whether the test is STAT, timed, fasting or has special handling",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "examining all requisitions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c026",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is a timed collection?",
+  "back": "A specimen that must be drawn at a specific time, such as peak or trough drug levels",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "peak level"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-c027",
+  "event_id": "phlebotomy",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Why is time important for glucose?",
+  "back": "A tube without a glycolytic inhibitor gives a falling glucose result over time",
+  "tags": [
+   "o-time",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-time",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "glycolytic inhibitor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What is a code of ethics?",
+  "back": "Written or unwritten rules that specify values, actions and choices to help tell right from wrong",
+  "tags": [
+   "o-legal",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "code of ethics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What must a phlebotomist protect?",
+  "back": "Patient rights and confidentiality",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "keep information confidential"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What is a law?",
+  "back": "A rule of conduct prescribed and enforced by a controlling authority",
+  "tags": [
+   "o-legal",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Healthcare and the Law"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Who are the plaintiff and defendant?",
+  "back": "The plaintiff brings the lawsuit; the defendant is the person it is brought against",
+  "tags": [
+   "o-legal",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "plaintiff"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What is negligence?",
+  "back": "A professional neglects to perform in the manner the profession expects",
+  "tags": [
+   "o-legal",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Negli"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What must be shown for malpractice?",
+  "back": "Duty, breach, a legally recognized injury (damages) and cause",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Damages"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Who bears the burden of proof in a complaint?",
+  "back": "The patient or person filing the complaint",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "burden of proof"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What should you never do about training?",
+  "back": "Never perform a procedure you are not fully trained to do",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Never perform any procedures"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What must you ensure about consent?",
+  "back": "The patient understands what is about to take place",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "understands what is about to take place"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Who should not interpret for a patient?",
+  "back": "Family members, except in extreme emergencies",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Family should not be used"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Which procedures may need written consent?",
+  "back": "Drug and alcohol screens, surgical procedures and HIV testing",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "express written consent"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Can a patient refuse a blood draw?",
+  "back": "Yes; do not badger or restrain the patient",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "right to refuse"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What should you document when a patient refuses?",
+  "back": "The licensed practitioner informed, the date, time and your initials",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "licensed practitioner"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What if a policy puts your safety in jeopardy?",
+  "back": "Alert your supervisor first",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "alert your supervisor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Why is refusing to draw certain patients wrong?",
+  "back": "It is discrimination and can lead to discipline or liability",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "discrimination"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "When can patient information be shared?",
+  "back": "Only among professionals for the patient's treatment",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "cannot be shared"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is chain of custody?",
+  "back": "The legal procedure in which each handler of a specimen signs and dates the document",
+  "tags": [
+   "o-legal",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "chain-of-custody"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "How is a legal specimen protected?",
+  "back": "Locked container or tamperproof seal at all times",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "tamperproof"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What can happen if you draw a legal test without consent or court order?",
+  "back": "Charges of assault and battery, and the test is not admissible",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "assault and battery"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is certification versus licensure?",
+  "back": "Certification is voluntary; licensure is mandatory",
+  "tags": [
+   "o-legal",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Certification is voluntary"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is registration?",
+  "back": "Being on a list kept by a nongovernmental agency; not the same as certification",
+  "tags": [
+   "o-legal",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-legal",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Registration"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What must you check before drawing blood?",
+  "back": "The requisition (examine all requisitions carefully before collecting)",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "examining all requisitions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "How many patient identifiers are required?",
+  "back": "At least two (not including room number)",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "at least two patient identifiers"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Name acceptable patient identifiers.",
+  "back": "Name, birth date and medical record number",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "name, birth date"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What organization recommends two identifiers?",
+  "back": "The Joint Commission (National Patient Safety Goals)",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "The Joint Commission"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "How should you ask an inpatient to identify themselves?",
+  "back": "Ask them to state their name; never ask \"Are you Mr. X?\"",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Never ask"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Why not ask \"Are you Mr. Smith?\"",
+  "back": "A sedated or sleeping patient may answer yes to any question",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "heavy sleeper"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Where must the ID band information match?",
+  "back": "The requisition, the ID band and the specimen labels",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "requisition form, the ID band"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What if a patient has no ID band?",
+  "back": "Wait until the patient is banded unless a supervisor says otherwise",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "identification band"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What if the name differs between EMR and wristband?",
+  "back": "Find out which spelling is correct before collecting",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "spelling"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What should you do if there is a discrepancy?",
+  "back": "Ask the patient's nurse for help",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "discrepancy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What happens to unlabeled specimens?",
+  "back": "They are rejected and must be recollected",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Unlabeled specimens"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "When should tubes be labeled?",
+  "back": "After collection, with the patient present (not before)",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "prelabeling"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Where does label information go on the tube?",
+  "back": "The left end of the label is placed near the cap end",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "cap end"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is an EHR?",
+  "back": "Electronic health record: secure, real-time patient information shared across providers",
+  "tags": [
+   "o-clerical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "electronic health record"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What are pre-examination variables?",
+  "back": "Factors before testing such as patient ID and specimen labeling",
+  "tags": [
+   "o-clerical",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "pre-examination variables"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What should outpatient ID come before?",
+  "back": "Registration and test ordering",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "Outpatients must be correctly identified"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Which tests need special handling?",
+  "back": "The phlebotomist must know and follow facility policy for them",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "special handling"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What does the LIS do?",
+  "back": "Laboratory information system for logging and tracking specimens",
+  "tags": [
+   "o-clerical",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-clerical",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch01-chapter-1-phlebotomy-and-healthcare.md",
+   "heading": "laboratory information systems"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What are biohazards?",
+  "back": "Blood and body fluids, medical waste, and laboratory specimens and cultures",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "biohazards"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What bags hold biohazardous waste?",
+  "back": "Red bags or containers clearly labeled as biohazards",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "red and are clearly labeled"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is a needlestick injury?",
+  "back": "A percutaneous (through the skin) piercing wound caused by a needle point",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "needlestick injury"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "How are needlesticks prevented?",
+  "back": "Education, safety equipment and eliminating needles when possible",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "preventable"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What must a sharps container be?",
+  "back": "Rigid, leakproof, puncture resistant and marked with the biohazard symbol",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Sharps containers"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "When are sharps containers discarded?",
+  "back": "When two-thirds to three-quarters full",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "two-thirds to three-quarters"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What does the Bloodborne Pathogens Standard require from employers?",
+  "back": "Documented training for all employees and exposure procedures",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Bloodborne Pathogens Standard"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is the Needlestick Safety and Prevention Act?",
+  "back": "A law to protect employees and patients from contaminated sharps",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Needlestick Safety and Prevention Act"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Which agency regulates workplace safety?",
+  "back": "OSHA (Occupational Safety and Health Administration)",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "OSHA"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What does RACE stand for?",
+  "back": "Rescue, Alarm, Contain, Extinguish",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "RACE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is the most likely fire for healthcare workers?",
+  "back": "A trashcan fire",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "trashcan fire"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What should a person on fire do?",
+  "back": "Stop, drop and roll",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "stop, drop, and roll"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What are physical hazards in a lab?",
+  "back": "Allergens, chemicals, gas cylinders, electrical, fire, radiation, temperature and vacuum hazards",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Physical hazards"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is the rule for diluting acid?",
+  "back": "Add the acid to the water",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "add the acid to water"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What PPE is used with chemicals?",
+  "back": "Lab coat, gloves and a face shield or goggles; never pipet by mouth",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "face shield or goggles"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is the GHS?",
+  "back": "Globally Harmonized System for communicating chemical hazards (labels with signal word, pictogram, hazard statement)",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Globally Harmonized System"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What are the GHS signal words?",
+  "back": "\"Danger\" or \"Warning\"",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "signal word"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is an SDS?",
+  "back": "Safety data sheet; employees must know where it is kept",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "SDS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is the NFPA diamond used for?",
+  "back": "Quick hazard information in emergencies",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "NFPA diamond"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is the radiation symbol for?",
+  "back": "A visual warning of ionizing radiation; limit time in those areas",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "radiation symbol"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What should be done about powdered latex gloves?",
+  "back": "Never use them for phlebotomy",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Powdered latex gloves"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "Where is latex found in phlebotomy?",
+  "back": "Gloves, tourniquets, bandages and tape",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Natural rubber latex"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "Whom do you tell about a hazard?",
+  "back": "The safety officer or Risk Management/Safety and Security office",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "Risk Management"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-c024",
+  "event_id": "phlebotomy",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What are shelter-in-place drills for?",
+  "back": "Emergency readiness; employees must know their facility's emergency codes",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch02-chapter-2-safety-and-preparedness.md",
+   "heading": "shelter-in-place"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is a fomite?",
+  "back": "A nonliving item, such as a soiled dressing, that can carry infection",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "fomite"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is indirect contact?",
+  "back": "Touching a contaminated item before contact with a susceptible host",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "Indirect contact"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Name diseases spread by droplets.",
+  "back": "Influenza, mumps and rubella",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "Droplet transmission"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Name diseases spread by airborne transmission.",
+  "back": "Legionnaires' disease, varicella and tuberculosis",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "airborne transmission"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What are aerosols?",
+  "back": "Tiny airborne droplets that can carry microorganisms, such as when removing tube caps",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "aerosols"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is MRSA?",
+  "back": "A staph bacterium resistant to methicillin and other common antibiotics",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "MRSA"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is VRE?",
+  "back": "Vancomycin-resistant enterococci, passed by contact with people or surfaces",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "VRE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is C. diff?",
+  "back": "A spore-forming bacterium that causes diarrhea and survives long outside the body",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "C-diff"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is sepsis?",
+  "back": "A life-threatening body response to infection",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "Sepsis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is the most critical step to prevent HAIs?",
+  "back": "Hand hygiene",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "hand hygiene"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What does hand hygiene include?",
+  "back": "Handwashing and alcohol-based hand rubs",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "Hand hygiene includes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is the bleach solution for surface disinfection?",
+  "back": "10% bleach made fresh daily (1 part bleach to 9 parts water)",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "10% bleach"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What are bloodborne pathogens?",
+  "back": "Microbes in blood such as HIV, HCV and HBV",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "bloodborne pathogens"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Who mandates PPE use?",
+  "back": "OSHA",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "Occupational Safety and Health Administration"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What do N95 respirators filter?",
+  "back": "95% of airborne particles 0.3 microns or larger; must be NIOSH certified",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "N95"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Which precautions apply to every patient?",
+  "back": "Standard precautions (all body fluids except sweat)",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "Standard precautions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What PPE protects a patient in protective environment isolation?",
+  "back": "Gown, gloves and mask",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "PE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What must you never take into an isolation room?",
+  "back": "A tray of phlebotomy equipment",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "isolation room"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is double-bagging?",
+  "back": "Using two biohazard bags to remove contaminated waste from an isolation room",
+  "tags": [
+   "o-safety",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "double-bagging"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What does droplet precaution require?",
+  "back": "A mask on room entry for close contact",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Droplet precautions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What does contact precaution protect against?",
+  "back": "Multidrug-resistant organisms",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "Contact precautions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Why not wear artificial nails?",
+  "back": "They harbor more gram-negative bacteria and other pathogens",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch03-chapter-3-infection-control.md",
+   "heading": "artificial nails"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What vaccine must be offered free to at-risk employees?",
+  "back": "Hepatitis B",
+  "tags": [
+   "o-safety",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safety",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch16-chapter-16-practicing-professional-behavior.md",
+   "heading": "hepatitis B vaccination"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What are the three parts of a medical term?",
+  "back": "Prefix, word root and suffix (with a combining vowel when needed)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "prefix, the word root, and the suffix"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is the combining vowel?",
+  "back": "A letter (often o) inserted between word parts to ease pronunciation",
+  "tags": [
+   "o-term",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "combining vowel"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is anatomy?",
+  "back": "The study of the structure of the body",
+  "tags": [
+   "o-term",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "anatomy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is physiology?",
+  "back": "The study of the function of body structures",
+  "tags": [
+   "o-term",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "physiology"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What is homeostasis?",
+  "back": "A state of balance in the body",
+  "tags": [
+   "o-term",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "homeostasis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What are electrolytes?",
+  "back": "Ions that regulate fluid balance, muscle contraction and nerve impulses (such as Na+ and Cl-)",
+  "tags": [
+   "o-term",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "electrolytes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What does the anatomical position look like?",
+  "back": "Standing upright facing forward",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "anatomical position"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What does supine mean?",
+  "back": "Lying on the back",
+  "tags": [
+   "o-term",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "supine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What do medial and lateral mean?",
+  "back": "Medial is toward the middle; lateral is toward the side",
+  "tags": [
+   "o-term",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "medial"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What are the body planes?",
+  "back": "Sagittal, transverse and frontal (coronal)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "sagittal"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What muscle separates the thoracic and abdominopelvic cavities?",
+  "back": "The diaphragm",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "diaphragm"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What do the thoracic cavity organs include?",
+  "back": "Lungs, heart, esophagus and trachea",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "thoracic cavity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "How many body systems are there?",
+  "back": "Twelve",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "12 body systems"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is the largest organ of the body?",
+  "back": "The skin (integumentary system)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "largest organ"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What do tendons and ligaments do?",
+  "back": "Tendons attach muscle to bone; ligaments attach bone to bone",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "Tendons"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What are the three muscle types?",
+  "back": "Cardiac, smooth and skeletal",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "cardiac, smooth, and skeletal"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Which antibody is produced first after exposure?",
+  "back": "IgM",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "Immunoglobulin M"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What are the two divisions of the nervous system?",
+  "back": "The central nervous system (brain and spinal cord) and peripheral nervous system",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "central nervous system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What does insulin do?",
+  "back": "It is secreted by the pancreas and lowers blood glucose",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "insulin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What is a test panel versus a test profile?",
+  "back": "A panel tests one organ or system; a profile covers at least two systems",
+  "tags": [
+   "o-term",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch05-chapter-5-body-systems-and-related-laboratory-tests.md",
+   "heading": "test panel"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Why might an abbreviation be unsafe?",
+  "back": "Some, such as \"U\" for unit, are error-prone; TJC and ISMP list abbreviations not to use",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "error-prone abbreviation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What does PRN mean?",
+  "back": "As needed (as in a PRN position)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch04-chapter-4-medical-terminology-and-abbreviations.md",
+   "heading": "PRN"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which ventricle has the thickest wall?",
+  "back": "The left ventricle",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "left ventricle has the thickest myocardium"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Which valve is between the right atrium and ventricle?",
+  "back": "The tricuspid valve",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "tricuspid valve"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Which valve is between the left atrium and ventricle?",
+  "back": "The mitral (bicuspid) valve",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "mitral"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Name the three types of circulation.",
+  "back": "Coronary, pulmonary and systemic",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "coronary (heart), pulmonary (lungs), and systemic"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is deoxygenated blood?",
+  "back": "Blood with low oxygen and high carbon dioxide",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "deoxygenated"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Where is blood oxygenated?",
+  "back": "In the lungs (pulmonary circulation)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "Pulmonary circulation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What do arteries do?",
+  "back": "Carry blood away from the heart (efferent vessels)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "Arteries"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which vessels are best for phlebotomy?",
+  "back": "Veins, not arteries",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "veins considered more suitable"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What are the capillaries like?",
+  "back": "Single-layer vessels so small that cells pass in single file",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "single file"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Where are veins usually used for venipuncture?",
+  "back": "The antecubital fossa (elbow area)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "antecubital fossa"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What are the two common antecubital patterns?",
+  "back": "H pattern and M pattern",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "H pattern and the M pattern"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which vein is the first choice?",
+  "back": "The median cubital vein (large and well anchored)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "median cubital"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the second-choice vein?",
+  "back": "The cephalic vein (well anchored but harder to palpate)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "cephalic vein"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the third choice?",
+  "back": "The basilic or median basilic vein, which is more painful to puncture",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "median basilic vein"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What are the formed elements of blood?",
+  "back": "Red cells (erythrocytes), white cells (leukocytes) and platelets (thrombocytes)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "Formed elements"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is plasma?",
+  "back": "The straw-colored liquid part of blood, mostly water",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "plasma"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "How long do red blood cells live?",
+  "back": "About 120 days",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "120 days"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is phagocytosis?",
+  "back": "Leukocytes engulf and destroy foreign substances",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "phagocytosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Which white cells are most numerous?",
+  "back": "Neutrophils",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "neutrophils"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What do B cells do?",
+  "back": "Produce antibodies (humoral immunity)",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "B cells"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What are platelets?",
+  "back": "Fragments of megakaryocytes that help blood clot",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "megakaryocytes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is serum?",
+  "back": "The liquid portion of blood that has clotted",
+  "tags": [
+   "o-term",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Serum"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is bilirubin?",
+  "back": "A product of red cell destruction processed by the liver",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "bilirubin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c024",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Who are universal donors?",
+  "back": "Type O people, for red cells in the ABO group",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "universal donors"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-c025",
+  "event_id": "phlebotomy",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Why does Rh matter?",
+  "back": "An Rh-negative mother can make antibodies to Rh-positive fetal red cells",
+  "tags": [
+   "o-term",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-term",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "Rh"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is an evacuated tube?",
+  "back": "A closed-system tube containing a vacuum that draws blood in; several tubes can be filled from one venipuncture",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Evacuated tubes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What are the three venipuncture systems?",
+  "back": "Evacuated tube system, syringe and winged infusion (butterfly) set",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "winged infusion set"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What gauge sizes and colors are used for adult venipuncture?",
+  "back": "20 gauge (yellow), 21 gauge (green) and 22 gauge (black)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "20 gauge (yellow)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "How long is a butterfly needle?",
+  "back": "About 3/4 inch, with a safety shield",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Butterfly needles are typically"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "How should a butterfly be disposed of?",
+  "back": "Needle end first into the sharps container",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "needle end into the sharps container first"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Why not remove the needle from the holder?",
+  "back": "To prevent needlesticks; dispose of the whole assembly",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "should not be removed from the holder"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "How far above the site is a tourniquet placed?",
+  "back": "3 to 4 inches, tight enough to slow venous flow but not stop it",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "3 to 4 inches"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "How often should a tourniquet be replaced?",
+  "back": "A new tourniquet for each patient (CLSI/TJC); nonlatex preferred",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "new tourniquet be used on each patient"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "How big is the usual tourniquet?",
+  "back": "Soft and pliable, about 1 inch by 18 inches",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "1 inch wide by 18 inches long"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is 70% isopropyl alcohol?",
+  "back": "A bacteriostatic antiseptic that inhibits bacterial growth",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "bacteriostatic"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "When is alcohol not used on the site?",
+  "back": "Blood alcohol levels (use a non-alcohol cleanser)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "blood alcohol levels"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Which antiseptics are used for special procedures?",
+  "back": "Betadine, iodine or chlorhexidine gluconate",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "chlorhexidine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which tube type yields serum?",
+  "back": "A tube with no anticoagulant, in which blood clots before centrifuging",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Serum is the liquid portion"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Why is a clot activator added to plastic tubes?",
+  "back": "Blood clots more slowly in plastic",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "clot activator"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is an additive?",
+  "back": "A substance in a tube that acts as an anticoagulant, clot activator or preservative",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "additive"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "How should additive tubes be handled after collection?",
+  "back": "Inverted several times immediately; best to mix all tubes",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "inverted several times"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What additive is in a light-blue tube?",
+  "back": "Sodium citrate, which binds calcium to prevent clotting (coagulation tests)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Sodium citrate"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What must be true of a citrate tube?",
+  "back": "It must be filled to the draw line with full vacuum used",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "draw capacity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which tests use light-blue tubes?",
+  "back": "PT, APTT/PTT, fibrinogen and D-dimers",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "prothrombin time"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is in a lavender tube?",
+  "back": "EDTA (K2 or K3)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "ethylenediaminetetraacetic acid"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is the best tube for glucose?",
+  "back": "Gray (sodium fluoride, a glycolytic inhibitor)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "gray-topped tube"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What additive is in green-top tubes?",
+  "back": "Heparin, which inhibits thrombin",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "heparin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What are gold and red/black tubes?",
+  "back": "Serum separator tubes (SST) with clot activator and gel",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "SSTs"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c024",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What are royal blue tubes used for?",
+  "back": "Trace element and toxicology tests (very low metal contamination)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "royal blue"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c025",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is a pink tube used for?",
+  "back": "Blood bank (EDTA) typing, crossmatching and AABB-required labeling",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Pink-Topped Tubes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c026",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is the order of draw?",
+  "back": "Blood cultures, light blue (citrate), serum tubes, SST, plasma separator, green (heparin), lavender (EDTA), gray (fluoride)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Citrate (light blue)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c027",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Why is order of draw important?",
+  "back": "To prevent additive carryover that can change results",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "order of draw"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c028",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is a discard tube?",
+  "back": "A tube drawn first (such as a plain red) to clear air when using a butterfly before coagulation tubes",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "discard tube"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c029",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Which tube is drawn first regardless of order?",
+  "back": "Sterile blood culture tubes or bottles (SPS yellow)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "must be drawn first"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c030",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Why use a discard tube with a butterfly?",
+  "back": "Air in the tubing could underfill the first tube",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "discard tube"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c031",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What are lancets?",
+  "back": "Small cutting instruments controlling the depth of a dermal puncture",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Lancets"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c032",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is capillary action?",
+  "back": "A fluid being drawn into a very thin tube",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "capillary action"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-c033",
+  "event_id": "phlebotomy",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What are red-tipped capillary tubes used for?",
+  "back": "Hematocrit; coated with heparin",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "Red-tipped capillary tubes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What position is the patient in?",
+  "back": "Sitting or reclining; never perform phlebotomy on a standing patient",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Never attempt a phlebotomy procedure on a patient who is standing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is the most common position?",
+  "back": "Supine, lying on the back",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "supine position"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How should the arm be placed?",
+  "back": "Extended straight from the shoulder, not bent",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "extended in a straight line"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Where is the usual venipuncture site?",
+  "back": "The antecubital fossa",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "antecubital fossa"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Which vein is best?",
+  "back": "The median cubital vein, usually the largest and best anchored",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "median cubital vein"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What should you do before choosing a site?",
+  "back": "Check and palpate both arms",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "palpate both arms"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Why use a landmark on a vein?",
+  "back": "To find the selected site again after cleaning",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "landmark"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "How can tendons be told from veins?",
+  "back": "Tendons are hard and stringy and move with muscle; veins feel elastic",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Tendons can also be mistaken"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Which veins must never be used?",
+  "back": "Veins on the anterior wrist and hand (close to nerves)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "anterior side of the wrist"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Where are IV sites relative to the draw?",
+  "back": "Never above the IV site; the draw may be done below under policy",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "above the IV site"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "How can a BP cuff help find a vein?",
+  "back": "Inflate to between systolic and diastolic pressure",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "between the patient"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How is the site cleaned?",
+  "back": "With 70% alcohol using firm pressure, then allow it to dry",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "alcohol dries"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What if you attempt the stick before alcohol dries?",
+  "back": "It burns the patient and can hemolyze the sample",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "burning sensation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What needle angle?",
+  "back": "15 to 30 degrees to the vein",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "15- to 30-degree"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Why hold the skin taut?",
+  "back": "So the vein does not roll or move",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "taut"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Which way does the needle bevel face?",
+  "back": "Bevel up",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "bevel up"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is the maximum number of venipuncture attempts?",
+  "back": "Two attempts",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "two is the maximum"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is probing?",
+  "back": "Moving the needle around to find a vein; it can damage tissue or nerves",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "probing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "When do you release the tourniquet?",
+  "back": "Once blood flow starts, to minimize hemoconcentration",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Release the tourniquet"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What happens when a tube loses vacuum?",
+  "back": "Blood flow stops",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "vacuum"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What should you do before removing the needle?",
+  "back": "Release the tourniquet and remove the last tube",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Release the tourniquet"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What do you do right after needle removal?",
+  "back": "Engage the safety device and apply pressure with gauze",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "safety device"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How should the patient hold the site?",
+  "back": "Press gently (arm straight, not bent upward)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "not to bend the arm upward"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c024",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "When can the patient leave?",
+  "back": "Only after bleeding has stopped",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "bleeding has stopped"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c025",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "Who should not get adhesive bandages?",
+  "back": "Infants and small children (choking risk); also those allergic to adhesives",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "aspirate and choke"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c026",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "When is a butterfly chosen?",
+  "back": "When standard venipuncture cannot be done, such as hand veins",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "butterfly needle set should be chosen only when"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c027",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "How is a syringe draw begun?",
+  "back": "Plunger fully in, then venipuncture as usual",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "plunger is pushed completely in"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-c028",
+  "event_id": "phlebotomy",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "How are tubes filled from a syringe?",
+  "back": "Using a transfer device, in the same order of draw",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "transfer device"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What is a hematoma?",
+  "back": "A bloody mass formed when blood leaks beneath the skin and stays localized",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "hematoma"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What is ecchymosis?",
+  "back": "Bruising or discoloration from blood leaking under the skin that can spread widely",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Ecchymosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What is hemoconcentration?",
+  "back": "Water leaving the vessel so cells and chemicals become more concentrated",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Hemoconcentration"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What causes hemoconcentration?",
+  "back": "Fist pumping, tourniquet over 1 minute, or a tourniquet that is too tight",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "vigorously pumps"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is hemodilution?",
+  "back": "An increase in plasma water that lowers concentrations",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "hemodilution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What if a patient feels faint?",
+  "back": "Lower the head and arms, use a cold compress, and stay until help arrives",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "lower the patient"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is the first action if a patient seizes?",
+  "back": "Stop and remove the needle and protect the patient",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Seizures"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What if an artery is punctured by accident?",
+  "back": "Remove the tourniquet and needle, hold pressure at least 5 minutes, notify a nurse",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "firm pressure for at least 5 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What if no blood appears?",
+  "back": "Check needle position and vacuum; reposition rather than probe",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "repositioning a needle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is nerve injury a risk of?",
+  "back": "Deep probing or using wrist and hand veins",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch06-chapter-6-the-cardiovascular-system.md",
+   "heading": "nerve injury"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What should you do if a patient is allergic to alcohol?",
+  "back": "Use an alternate antiseptic",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "allergy to alcohol"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What if the vein collapses?",
+  "back": "Release the tourniquet and consider a smaller tube or butterfly",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "collapsing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What should be done for infants' veins?",
+  "back": "Use smaller tubes and a smaller needle than a butterfly if possible",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "smaller vacuum tubes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How should children be handled?",
+  "back": "Be honest and direct, let them see the needle briefly, and use restraint help",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "honest and direct"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What can be used for patients with fragile veins?",
+  "back": "Smaller gauge or butterfly with syringe, minimal tourniquet",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch08-chapter-8-blood-collection-equipment.md",
+   "heading": "fragile veins"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What patient complications can occur?",
+  "back": "Fainting, nausea, vomiting, seizures, bleeding, petechiae, hematomas and choking",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "Patient complications include fainting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is additive reflux?",
+  "back": "Backflow of tube additive into the patient's vein",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "additive reflux"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How to prevent reflux?",
+  "back": "Keep the tube below the site and fill tubes properly",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "additive reflux"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "Which patients need a restraining chair or arm board?",
+  "back": "Children who need immobilization",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "restraining chairs"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What if bleeding continues?",
+  "back": "Do not let the patient leave; keep pressure until it stops",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch09-chapter-9-venipuncture.md",
+   "heading": "bleeding has stopped"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What can alter results besides technique?",
+  "back": "Dehydration, fasting status, activity and posture",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch07-chapter-7-patient-and-specimen-requirements.md",
+   "heading": "dehydration"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Who is dermal puncture preferred for?",
+  "back": "Infants and very small children",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "preferred blood collection technique for infants"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Why is venipuncture hard in infants?",
+  "back": "Veins are too small to withstand tube vacuum without collapsing",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "difficult to locate a vein"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "Which adults may need dermal puncture?",
+  "back": "Obese or thin-skinned patients and those with difficult veins",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "obese or have thin skin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is a dermal specimen made of?",
+  "back": "Venous blood, arterial blood and interstitial fluid",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "interstitial fluid"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "How does capillary blood differ from venous?",
+  "back": "Higher glucose; lower electrolytes, total protein and bilirubin",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "higher in glucose"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "Which tests cannot be done by dermal puncture?",
+  "back": "Blood cultures and ESR (need large amounts)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "blood cultures and erythrocyte sedimentation rate"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Which fingers are used in adults?",
+  "back": "The middle (third) and ring (fourth) fingers",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "middle finger (third finger) and ring finger"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Which fingers should be avoided?",
+  "back": "Thumb, index finger (callused) and pinkie (close to bone)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "pinkie"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Which site is used in infants under 1 year?",
+  "back": "The heel (medial or lateral plantar surface)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "heel is the recommended puncture site"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "Why avoid the calcaneus?",
+  "back": "Puncturing the heel bone can cause osteomyelitis",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "osteomyelitis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "Which toe may be used?",
+  "back": "Only the great toe",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "great toe"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Which side of the finger is punctured?",
+  "back": "The side of the fingertip, palmar surface",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "side of the fingertip"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Which hand is usually used?",
+  "back": "The nondominant hand",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "nondominant hand"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is the lancet depth in infants?",
+  "back": "Less than 2.0 mm in premature infants; devices at 2.2 mm for adults and children over 8",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "2.2 mm"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "How should the puncture be oriented?",
+  "back": "Across the fingerprint lines",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "across the fingerprint lines"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Why wipe away the first drop?",
+  "back": "It contains tissue fluid that can alter results",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "first drop"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Why let the site dry?",
+  "back": "Alcohol can hemolyze the specimen",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "allow the site to dry"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "Should you puncture through a previous site?",
+  "back": "Never; scar tissue can become infected",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "previous site"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "How do you get more blood?",
+  "back": "Gently squeeze and release; do not milk hard",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "capillary refill"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is iatrogenic anemia?",
+  "back": "Anemia caused by drawing too much blood for tests",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "iatrogenic anemia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "How much loss can be life-threatening?",
+  "back": "More than 10% of total blood volume (exsanguination)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "exsanguination"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What order of draw for capillary tubes?",
+  "back": "Hematology tubes (lavender) are collected first to avoid clotting",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "order of draw"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "Why are safety devices used?",
+  "back": "Their blade retracts after use to prevent needlesticks",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch10-chapter-10-dermal-capillary-puncture.md",
+   "heading": "Safety dermal"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is bacteremia?",
+  "back": "Microorganisms in the blood (normally sterile)",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "bacteremia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What do blood cultures detect?",
+  "back": "Bacteria and yeast in the blood",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "Blood cultures detect"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "How are blood cultures collected?",
+  "back": "In aerobic and anaerobic bottles containing culture media",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "aerobic"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is the most important blood culture step?",
+  "back": "Cleaning the site with sterile technique",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "Cleaning the venipuncture site"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "How long is the friction scrub?",
+  "back": "At least 30 seconds, then do not touch the site",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "friction rub"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What if the site is touched?",
+  "back": "The entire cleaning procedure must be repeated",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "considered contaminated"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What causes false negatives in cultures?",
+  "back": "Too little blood collected",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "false-negative"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "How are multiple culture sets labeled?",
+  "back": "With draw location and order, such as #1 Lt hand",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "label each set"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is hemoglobin A1c?",
+  "back": "A test for glycosylated hemoglobin used when diabetes is suspected",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "A1c"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What must patients do before a glucose tolerance test?",
+  "back": "Fast for 8 to 12 hours",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "fasting for at least 8 to 12 hours"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "When can an OGTT continue?",
+  "back": "If the screening glucose is under 200 mg/dL",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "less than 200 mg/dL"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What should you prepare during an OGTT?",
+  "back": "Be ready to steady the patient and have a container for vomiting",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "nauseated"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "When is newborn screening blood collected?",
+  "back": "After the baby is at least 24 hours old",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "24 hours"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What card is used in newborn screening?",
+  "back": "A Guthrie (filter paper) card",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "Guthrie card"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "When is PKU retested?",
+  "back": "When the infant is 10 to 15 days old",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "10 to 15 days"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What shouldn't touch the paper?",
+  "back": "The skin or capillary tube, to avoid contamination",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "touch the paper"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is a blood smear used for?",
+  "back": "A CBC with differential; diagnosing anemia and leukemia",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "blood smears"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Which smear is used for malaria?",
+  "back": "A thick smear",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "Thick smears"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "When are slides labeled?",
+  "back": "After the blood film is made",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "labeled after"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What identifies blood bank specimens?",
+  "back": "A transfusion number on wristband, tube, requisition and blood product tag",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "transfusion number"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is autologous donation?",
+  "back": "The patient donates blood for their own later use",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "autologous"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is a minimum for donation?",
+  "back": "Hemoglobin at least 11 g or hematocrit 33% for autologous donation (per the text)",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "hematocrit at least 33%"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "How long to hold pressure after arterial puncture?",
+  "back": "At least 5 minutes",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "minimum of 5 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c024",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Who may do arterial puncture?",
+  "back": "Only professionally trained personnel",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "until professionally trained"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c025",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is a PICC?",
+  "back": "A catheter placed in an arm vein and threaded to a central vein",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "PICC"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c026",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What must be discarded when drawing from a lock or VAD?",
+  "back": "The first 5 mL",
+  "tags": [
+   "o-blood",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "first 5 mL"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u12-c027",
+  "event_id": "phlebotomy",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What is an arteriovenous fistula?",
+  "back": "A surgical shunt for hemodialysis; do not draw from that arm",
+  "tags": [
+   "o-blood",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-blood",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch13-chapter-13-special-phlebotomy-procedures.md",
+   "heading": "fistula"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "front": "Why is specimen handling important?",
+  "back": "Handling affects the accuracy of results, the lab and the patient",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "handled within the healthcare setting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "front": "What is the target for specimen delivery and centrifugation?",
+  "back": "Deliver within about 45 minutes and centrifuge within 1 hour",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "within 45 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "How are specimens shipped by mail or carrier?",
+  "back": "Primary container in absorbent material, secondary container, outer package with biohazard labels",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "secondary container"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "How are pneumatic tube specimens sent?",
+  "back": "Inside biohazard bags",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "pneumatic tube"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "What does a cold agglutinin tube need?",
+  "back": "Prewarming to 98.6 F (37 C) and keeping warm; never freeze",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "cold agglutinins"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "What happens if some specimens freeze?",
+  "back": "Hemolysis",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "hemolysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "front": "How is a blood alcohol site cleaned?",
+  "back": "With a nonalcohol disinfectant such as green soap or hydrogen peroxide",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "nonalcohol cleanser"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "How must a blood gas or ammonia specimen be sent?",
+  "back": "On ice and delivered STAT (as for gray fluoride tubes in ice water)",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "mixture of ice and water"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "front": "What is centrifugation?",
+  "back": "Spinning blood to separate cells (bottom) from liquid (top)",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "centrifuges"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "front": "What speed and time for most specimens?",
+  "back": "About 1000 to 3000 rpm for 15 minutes",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "1000 to 3000 rpm"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "front": "How must a centrifuge be loaded?",
+  "back": "Balanced, with caps on",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "balanced"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "What happens if it is unbalanced?",
+  "back": "It vibrates and makes noise; specimens may break",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "unbalanced"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "What does gel do in a separator tube?",
+  "back": "Forms a barrier between cells and serum or plasma",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "gel separator"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "Which tubes give serum after centrifuging?",
+  "back": "Red and gold tubes, which contain no anticoagulant",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "serum is obtained"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "What is an aliquot?",
+  "back": "A portion of a specimen transferred to a labeled transfer tube",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "aliquoting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "What check do you make before aliquoting?",
+  "back": "Compare the transfer tube label to the original specimen tube",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "properly labeled"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "front": "What is hemolysis?",
+  "back": "Breakdown of red blood cells that releases potassium and other contents, causing wrong results",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "hemolysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "front": "What is a QNS specimen?",
+  "back": "Quantity not sufficient: too little blood for the test",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "QNS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "What is the additive-to-blood ratio?",
+  "back": "The balance of additive to blood; underfilled tubes can be rejected",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "additive-to-blood ratio"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "What is lipemia?",
+  "back": "Excess fat in blood that makes plasma or serum cloudy",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "Lipemia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "What are causes of specimen rejection?",
+  "back": "Hemolysis, QNS, wrong order of draw, mislabeling, clots and underfilled tubes",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "specimen rejection"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 1,
+  "front": "What should you do if a recollect is needed?",
+  "back": "Apologize and explain a good specimen is needed",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "sorry that you need to collect"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u13-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u13",
+  "level": 2,
+  "front": "Who controls pre-examination variables?",
+  "back": "Those who collect and transport the specimen",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch11-chapter-11-blood-specimen-handling.md",
+   "heading": "only those collecting and transporting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c001",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What swab material is used for cultures?",
+  "back": "Synthetic swabs such as Dacron, rayon or calcium alginate",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "Swabs are composed"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c002",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "Which swabs are not acceptable for nasopharyngeal molecular tests?",
+  "back": "Cotton and calcium alginate swabs",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "Cotton or calcium alginate"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c003",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What are throat swabs?",
+  "back": "Samples taken from the back of the throat (for strep screen and culture)",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "Throat swabs"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c004",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What are nasal swabs?",
+  "back": "Samples from the nares, used for S. aureus and SARS-CoV-2",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "Nasal swabs"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c005",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "What PPE for throat swabs?",
+  "back": "Mask and eye protection because the patient may cough",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "mask and eye protection"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c006",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What is sputum?",
+  "back": "Mucus from the respiratory airways used for diagnosis and culture",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "Sputum"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c007",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "What tests are done on stool specimens?",
+  "back": "Culture, fecal fat, fecal hemoglobin and ova and parasites",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "stool culture"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c008",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "How is semen collected?",
+  "back": "After 48 to 72 hours of abstinence, in a clean wide-mouthed container, delivered in 30 minutes",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "48- to 72-hour"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c009",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "Why no condom for semen collection?",
+  "back": "Many contain spermicide",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "spermicidal"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c010",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What is a clean-catch midstream urine?",
+  "back": "A urine specimen collected midstream for culture",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "clean-catch midstream"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c011",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What is a 24-hour urine collection?",
+  "back": "All urine for a day, to measure total amounts of substances",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "24-hour collection"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c012",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What is a random urine?",
+  "back": "A specimen collected at any time of day",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "random void"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c013",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "How soon must urine be tested or refrigerated?",
+  "back": "Within 1 hour or refrigerated",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "within 1 hour"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c014",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "How full should a urine cup be?",
+  "back": "About three-fourths full",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "three-fourths full"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c015",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "How are acid preservatives diluted?",
+  "back": "Add the acid to the water",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch14-chapter-14-collection-of-non-blood-specimens.md",
+   "heading": "add the acid to the water"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c016",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What is a waived test?",
+  "back": "A simple test, such as a rapid test, that requires a Certificate of Waiver",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "Certificate of Waiver"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c017",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "Who approves a Certificate of Waiver?",
+  "back": "The CMS (Centers for Medicare & Medicaid Services)",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "Centers for Medicare"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c018",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "How are tests classified?",
+  "back": "Waived, moderate complexity and high complexity",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "High complexity tests"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c019",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "What is the ESR?",
+  "back": "Erythrocyte sedimentation rate: how far RBCs fall in 1 hour",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "erythrocyte sedimentation rate"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c020",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What is a microhematocrit?",
+  "back": "The percentage of red cells found by spinning a capillary tube",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "microhematocrit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c021",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "How is a positive rapid test read?",
+  "back": "Both test band and control band appear",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "control band"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c022",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "What does only a control band mean?",
+  "back": "A negative result",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "only the control band"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c023",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "What does no control band mean?",
+  "back": "The test is invalid",
+  "tags": [
+   "o-spec",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "invalid"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c024",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What is POCT?",
+  "back": "Point-of-care testing done near the patient to shorten turnaround time",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch15-chapter-15-waived-testing.md",
+   "heading": "POCT"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c025",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 1,
+  "front": "What is QA versus QC?",
+  "back": "QA is the system that ensures quality; QC checks (controls) ensure reliable results",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "quality assurance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c026",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "What is calibration?",
+  "back": "A procedure ensuring equipment gives accurate results",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "Calibration"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c027",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "What are control materials for?",
+  "back": "To verify test accuracy before running patient samples",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "controls"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c028",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "What is a Levey-Jennings chart?",
+  "back": "A graph of control results over time for visual review",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "Levey-Jennings"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ph-u14-c029",
+  "event_id": "phlebotomy",
+  "unit_id": "u14",
+  "level": 2,
+  "front": "What is an SOP?",
+  "back": "Standard operating procedure: the written method for performing a task",
+  "tags": [
+   "o-spec",
+   "term"
+  ],
+  "type": "term",
+  "objective_id": "o-spec",
+  "source": {
+   "file": "events/phlebotomy/sources/markdown/ch12-chapter-12-quality-essentials.md",
+   "heading": "standard operating procedure"
+  },
+  "support": "source"
+ }
+]
