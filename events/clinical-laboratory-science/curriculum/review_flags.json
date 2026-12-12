@@ -1,0 +1,66 @@
+[
+ {
+  "id": "rf01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "All textbook files are `copyrighted` in the manifest. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "rf02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Source chapters are very large (about 3.5 MB) and two-column merged text made most extracted sentences unusable; cards cover a small fraction of the material. Content came from key-sentence digests, not full chapter reads.",
+  "affects": "all"
+ },
+ {
+  "id": "rf03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "The 64-item Skill I instrument and equipment list is only lightly covered; most instruments have no card. Agar plate streaking steps (Skill VII) are not covered.",
+  "affects": "u3,u10"
+ },
+ {
+  "id": "rf04",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Normal reference values (CBC, differential, chemistry panels) are mostly absent from cards because they sat in merged tables.",
+  "affects": "u4,u9"
+ },
+ {
+  "id": "rf05",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Many questions test single facts; about 40 percent had distractors rewritten to remove an answer-length cue. Some heading phrases were shortened to match scrambled text.",
+  "affects": "all"
+ },
+ {
+  "id": "rf06",
+  "category": "validation",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source check only confirms the cited phrase occurs somewhere in the file; a few phrases are fragments such as 'Clinical Laboratory'.",
+  "affects": "all"
+ },
+ {
+  "id": "rf07",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "open",
+  "issue": "A few cards paraphrase from garbled sentences (e.g. specific gravity for newborns, rapid-test times). Verify against the chapters.",
+  "affects": "u6,u8,u11"
+ },
+ {
+  "id": "rf08",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
+  "affects": "all"
+ }
+]
