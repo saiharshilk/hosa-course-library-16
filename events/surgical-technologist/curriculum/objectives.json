@@ -1,0 +1,37 @@
+{
+ "event_id": "surgical-technologist",
+ "derived": false,
+ "authority": "HOSA Surgical Technologist Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-prof",
+   "title": "Profession of CST",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-env",
+   "title": "Physical Environment and Safety Standards",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-asep",
+   "title": "Surgical Asepsis and Sterility",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-inst",
+   "title": "Instrumentation, Equipment, and Supplies",
+   "weight_percent": 30
+  },
+  {
+   "id": "o-hemo",
+   "title": "Hemostasis, Wound Healing, and Wound Closure",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-anat",
+   "title": "Surgical Anatomy and Physiology",
+   "weight_percent": 20
+  }
+ ]
+}
