@@ -3135,6 +3135,557 @@
   "support": "source"
  },
  {
+  "id": "st-u7-c032",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is a Halstead forceps also called and what is it?",
+  "back": "Mosquito forceps; a small curved or straight clamp with fine tips and horizontal serrations",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "HALSTEAD FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c033",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the Halstead used for?",
+  "back": "Occluding bleeders in small or superficial wounds before cauterization or ligation",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "small or superficial wounds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c034",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "How do Crile and Kelly serrations differ?",
+  "back": "Crile: horizontal serrations run the full jaw length; Kelly: about half the length",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "CRILE FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c035",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the Rochester-Pean used for?",
+  "back": "Occluding larger vessels and tissue before ligation in a deeper wound or heavier tissue",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "ROCHESTER-PÉAN FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c036",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the Carmalt forceps pattern and common use?",
+  "back": "Crosshatch at the tips then vertical serrations; occludes larger vessels and tissue, and is often what the Kittner is loaded onto",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "CARMALT FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c037",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the angle of a Mixter forceps?",
+  "back": "A 45-degree angle clamp (Gemini/Lahey are 90-degree right-angle clamps)",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "MIXTER FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c038",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What are straight Mayo scissors used for?",
+  "back": "Cutting sutures (suture scissors)",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "STRAIGHT MAYO SCISSORS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c039",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What are curved Mayo scissors used for?",
+  "back": "Dissecting or undermining heavy fibrous tissue",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "CURVED MAYO SCISSORS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c040",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What are Metzenbaum scissors used for?",
+  "back": "Dissecting and undermining delicate tissues; longer and thinner than Mayo",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "CURVED METZENBAUM SCISSORS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c041",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Which blades fit the No. 3 knife handle?",
+  "back": "Blades no. 10, 11, 12 and 15 (the No. 7 handle also)",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "NO. 3 KNIFE HANDLE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c042",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the No. 3 long knife handle for?",
+  "back": "Precision cutting deep within a wound",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "NO. 3 LONG KNIFE HANDLE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c043",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What blade goes on the No. 4 handle?",
+  "back": "The no. 20 blade, for larger or deeper incisions in heavy tissue",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "NO. 4 KNIFE HANDLE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c044",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Describe the No. 15 blade and its use",
+  "back": "Narrow blade with a small rounded cutting edge for small precise incisions",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "NO. 15 BLADE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c045",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the Beaver handle?",
+  "back": "A round handle with a ball tip that screws in to tighten the blade",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "BEAVER HANDLE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c046",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the plain Adson tissue forceps used for?",
+  "back": "Grasping delicate tissue; fine tips with horizontal serrations",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "PLAIN ADSON TISSUE FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c047",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "How are toothed Adson teeth arranged?",
+  "back": "Two small teeth on one side and one on the other that fit together",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "TOOTHED ADSON TISSUE FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c048",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What are Brown-Adson forceps?",
+  "back": "Two rows of multiple interlocking teeth each side; for superficial delicate tissue, plastic or hand surgery",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "BROWN-ADSON TISSUE FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c049",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What are Bonney forceps?",
+  "back": "Heavy tissue forceps with 1x2 interlocking teeth; used in obstetrics and orthopedics",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "BONNEY TISSUE FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c050",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What are Ferris-Smith forceps nicknamed and used for?",
+  "back": "\"Big ugly's\"; grasp heavy tissue, muscle and bone in orthopedic, spinal and obstetric surgery",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "FERRIS-SMITH TISSUE FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c051",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is an Allis forceps used for?",
+  "back": "Lifting, holding and retracting slippery dense tissue (fine interlocking teeth)",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "ALLIS FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c052",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is a Babcock forceps used for?",
+  "back": "Atraumatic grasping of delicate structures such as ureters, fallopian tubes, bowel, ovaries and appendix",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "BABCOCK FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c053",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is a Kocher (Ochsner) forceps used for?",
+  "back": "Grasping tough, fibrous, slippery tissue such as muscle and fascia (1x2 large teeth)",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "KOCHER FORCEPS"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c054",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is a Doyen clamp?",
+  "back": "An intestinal clamp with smooth inner jaws used to clamp bowel during resection",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "DOYEN INTESTINAL CLAMP"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c055",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What is a Richardson-Eastman retractor?",
+  "back": "A handheld double-ended retractor with laterally curved blades for retracting wound edges",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "RICHARDSON-EASTMAN RETRACTOR"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c056",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What is a Deaver retractor?",
+  "back": "A flat strip shaped like a question mark for deep retraction of organs and viscera",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "DEAVER RETRACTOR"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c057",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What is a Harrington (Sweetheart) retractor?",
+  "back": "A blade ending in a heart shape, used deep in the abdomen, often to retract liver and intestine",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "HARRINGTON RETRACTOR"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c058",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What is a Weitlaner retractor?",
+  "back": "A self-retaining ringed retractor with a ratchet that holds wound edges open",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "WEITLANER RETRACTOR"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c059",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What does the Poole suction tip consist of?",
+  "back": "An outer sheath and inner cannula; used to suction large amounts of fluid from a cavity",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "POOLE SUCTION TIP"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u7-c060",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What needle holder is heavy?",
+  "back": "Mayo-Hegar (heavy needles); Crile-Wood is for delicate to intermediate needles",
+  "tags": [
+   "o-inst",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inst",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "MAYO-HEGAR NEEDLE HOLDER"
+  },
+  "support": "source"
+ },
+ {
   "id": "st-u8-c001",
   "event_id": "surgical-technologist",
   "unit_id": "u8",
@@ -5092,6 +5643,139 @@
   "support": "source"
  },
  {
+  "id": "st-u11-c026",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "How does deoxygenated blood from the heart wall return?",
+  "back": "Through coronary veins into the coronary sinus and then the right atrium",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "Deoxygenated blood is returned to the right atrium through coronary veins"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u11-c027",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "Where does systemic venous blood empty?",
+  "back": "Into the superior and inferior vena cava and then the right atrium",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "Venous blood is then emptied into the inferior and superior vena cava"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u11-c028",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What does the external carotid artery supply?",
+  "back": "Structures of the neck and head external to the skull",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "The external carotid artery supplies structures in the neck and head"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u11-c029",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is a hernial sac?",
+  "back": "The outpouching of peritoneum; the orifice is the defect in the abdominal wall",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
+   "heading": "hernial orifice is the defect in the abdominal wall"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u11-c030",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What organ is commonly traumatized and removed in emergency surgery?",
+  "back": "The spleen",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
+   "heading": "The spleen is commonly traumatized and removed during emergency surgery"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u11-c031",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What are stomas formed from?",
+  "back": "An end or loop of ileum (ileostomy) or colon (colostomy)",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
+   "heading": "Stomas are created from either an end section or loop of the ileum"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u11-c032",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "When is stage one of labor complete?",
+  "back": "When the cervix is fully dilated",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-technology-obstetric-and-gynecologic-surgery.md",
+   "heading": "Stage one begins with the onset of true labor"
+  },
+  "support": "source"
+ },
+ {
   "id": "st-u12-c001",
   "event_id": "surgical-technologist",
   "unit_id": "u12",
@@ -5582,6 +6266,196 @@
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch18-surgical-technology-oral-and-maxillofacial-surgery.md",
    "heading": "The pulp"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c027",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Where is the ACL attached?",
+  "back": "To the posterior lateral condyle of the femur and a midline notch of the tibia between the condyles",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "The anterior cruciate ligament (ACL) is attached to the posterior lateral condyle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c028",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Where is the fibula?",
+  "back": "On the lateral side of the lower leg",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "The fibula is located"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c029",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What type of bone is the patella?",
+  "back": "A sesamoid bone",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "patella is a type of sesamoid bone"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c030",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What does the periosteum do?",
+  "back": "Serves as a layer of defense against infection of bone",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "layer of defense"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c031",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "Where is red bone marrow found in adults?",
+  "back": "In cancellous bone at the ends of long bones, sternum, ribs and vertebrae",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "red bone marrow is found in the cancellous bone"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c032",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What is the tympanic membrane called in the text?",
+  "back": "A window to the middle ear",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch17-surgical-technology-otorhinolaryngologic-surgery.md",
+   "heading": "The translucent tympanic membrane is regarded as a window to the middle ear"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c033",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What is the only bony structure of the larynx?",
+  "back": "The hyoid",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch17-surgical-technology-otorhinolaryngologic-surgery.md",
+   "heading": "The only bony structure in the larynx is the hyoid"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c034",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "Which brain lobes does the supine position expose?",
+  "back": "Frontal, parietal and temporal",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "Supine is the most common approach"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c035",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "Where is cerebrospinal fluid located in the ventricles?",
+  "back": "In the lateral ventricles and third and fourth ventricles",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "hydrocephalus"
+  },
+  "support": "source"
+ },
+ {
+  "id": "st-u12-c036",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What canal drains aqueous fluid?",
+  "back": "The canal of Schlemm",
+  "tags": [
+   "o-anat",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-anat",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch16-surgical-technology-ophthalmic-surgery.md",
+   "heading": "Schlemm canal"
   },
   "support": "source"
  }

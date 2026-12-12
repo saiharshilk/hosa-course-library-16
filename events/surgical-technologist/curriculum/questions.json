@@ -3255,18 +3255,543 @@
   "support": "source"
  },
  {
+  "id": "st-u7-q029",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which clamp is also called a mosquito forceps?",
+  "choices": [
+   "Carmalt",
+   "Doyen",
+   "Rochester-Pean",
+   "Halstead"
+  ],
+  "correct_index": 3,
+  "explanation": "Halstead is the small mosquito clamp with fine tips.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "HALSTEAD FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q030",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Crile and Kelly forceps differ in that",
+  "choices": [
+   "Crile serrations run the full jaw length and Kelly's about half",
+   "Kelly has crosshatch tips and Crile has vertical serrations",
+   "Kelly is a right-angle clamp and Crile is straight only",
+   "Crile has teeth and Kelly has none at all"
+  ],
+  "correct_index": 0,
+  "explanation": "The text describes the serration lengths.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "KELLY FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q031",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which clamp has a 45-degree angle?",
+  "choices": [
+   "Allis",
+   "Mixter",
+   "Kelly",
+   "Babcock"
+  ],
+  "correct_index": 1,
+  "explanation": "The Mixter is a 45-degree angle clamp.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "MIXTER FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q032",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Straight Mayo scissors are used mainly to",
+  "choices": [
+   "Dissect delicate tissue",
+   "Open the uterus",
+   "Cut sutures",
+   "Cut bone"
+  ],
+  "correct_index": 2,
+  "explanation": "They are suture scissors.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "STRAIGHT MAYO SCISSORS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q033",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which scissors are longer and thinner for delicate tissue?",
+  "choices": [
+   "Wire scissors",
+   "Straight Mayo",
+   "Curved Mayo",
+   "Metzenbaum"
+  ],
+  "correct_index": 3,
+  "explanation": "Metzenbaum is for delicate tissue.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "CURVED METZENBAUM SCISSORS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q034",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The No. 4 knife handle is used with which blade?",
+  "choices": [
+   "No. 20",
+   "No. 15",
+   "No. 12",
+   "No. 11"
+  ],
+  "correct_index": 0,
+  "explanation": "It carries the larger blades for heavy tissue.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "NO. 4 KNIFE HANDLE"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q035",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which blade is narrow with a small rounded cutting edge for small precise incisions?",
+  "choices": [
+   "No. 20",
+   "No. 15",
+   "No. 12",
+   "No. 10"
+  ],
+  "correct_index": 1,
+  "explanation": "The text describes the no. 15.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "NO. 15 BLADE"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q036",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which knife handle is used for precision cutting deep within a wound?",
+  "choices": [
+   "Beaver",
+   "No. 3 short",
+   "No. 3 long",
+   "No. 4"
+  ],
+  "correct_index": 2,
+  "explanation": "The long no. 3 handle reaches deeper.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "NO. 3 LONG KNIFE HANDLE"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q037",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which handle has a ball tip that screws in to tighten the blade?",
+  "choices": [
+   "No. 3",
+   "No. 7",
+   "No. 4",
+   "Beaver"
+  ],
+  "correct_index": 3,
+  "explanation": "The Beaver handle is round with a screw tip.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "BEAVER HANDLE"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q038",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which forceps has fine teeth, two on one side and one on the other?",
+  "choices": [
+   "Toothed Adson",
+   "Russian",
+   "Brown-Adson",
+   "Bonney"
+  ],
+  "correct_index": 0,
+  "explanation": "The text describes this tooth pattern.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "TOOTHED ADSON TISSUE FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q039",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which tissue forceps is nicknamed \"big ugly's\"?",
+  "choices": [
+   "Singley",
+   "Ferris-Smith",
+   "Adson",
+   "Russian"
+  ],
+  "correct_index": 1,
+  "explanation": "The nickname is listed for Ferris-Smith.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "FERRIS-SMITH TISSUE FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q040",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which forceps is atraumatic for grasping ureters, fallopian tubes and appendix?",
+  "choices": [
+   "Kocher",
+   "Carmalt",
+   "Babcock",
+   "Bonney"
+  ],
+  "correct_index": 2,
+  "explanation": "It has a flared rounded hollow end.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "BABCOCK FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q041",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which forceps are used on tough, fibrous tissue like fascia?",
+  "choices": [
+   "Adson",
+   "Halstead",
+   "Babcock",
+   "Kocher"
+  ],
+  "correct_index": 3,
+  "explanation": "Kocher forceps have 1x2 teeth.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "KOCHER FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q042",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which forceps has multiple fine interlocking teeth for slippery dense tissue?",
+  "choices": [
+   "Allis",
+   "Russian",
+   "Babcock",
+   "Plain Adson"
+  ],
+  "correct_index": 0,
+  "explanation": "The Allis lifts and holds dense tissue.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "ALLIS FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q043",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The Doyen is used to",
+  "choices": [
+   "Dilate the bile duct",
+   "Clamp bowel during resection",
+   "Hold a needle",
+   "Retract the liver"
+  ],
+  "correct_index": 1,
+  "explanation": "It is an intestinal clamp.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "DOYEN INTESTINAL CLAMP"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q044",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which retractor is shaped like a question mark for deep organ retraction?",
+  "choices": [
+   "Senn",
+   "Weitlaner",
+   "Deaver",
+   "Volkman"
+  ],
+  "correct_index": 2,
+  "explanation": "The Deaver is a flat curved strip.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "DEAVER RETRACTOR"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q045",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which retractor has a heart-shaped end to retract the liver?",
+  "choices": [
+   "Murphy",
+   "Gelpi",
+   "Ribbon",
+   "Harrington"
+  ],
+  "correct_index": 3,
+  "explanation": "It is also called the Sweetheart.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "HARRINGTON RETRACTOR"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q046",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which retractor is double-ended with laterally curved blades?",
+  "choices": [
+   "Richardson-Eastman",
+   "Weitlaner",
+   "Bookwalter",
+   "Gelpi"
+  ],
+  "correct_index": 0,
+  "explanation": "The text describes this design.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch03-surgical-instrumentation-general-instruments.md",
+   "heading": "RICHARDSON-EASTMAN RETRACTOR"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q047",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which retractor is self-retaining with ratcheted shanks and finger rings?",
+  "choices": [
+   "Deaver",
+   "Weitlaner",
+   "Parker",
+   "Senn"
+  ],
+  "correct_index": 1,
+  "explanation": "It holds wound edges open.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "WEITLANER RETRACTOR"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q048",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which clamp is often what the Kittner is loaded onto?",
+  "choices": [
+   "Babcock",
+   "Mixter",
+   "Carmalt",
+   "Halstead"
+  ],
+  "correct_index": 2,
+  "explanation": "The text says so.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "CARMALT FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q049",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which needle holder suits heavy needles?",
+  "choices": [
+   "Ryder",
+   "Crile-Wood",
+   "Halsey",
+   "Mayo-Hegar"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "MAYO-HEGAR NEEDLE HOLDER"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q050",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The Rochester-Pean is used for",
+  "choices": [
+   "Occluding larger vessels in deep wounds",
+   "Retracting skin",
+   "Cutting sutures",
+   "Suctioning"
+  ],
+  "correct_index": 0,
+  "explanation": "The text describes heavier jaws.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "ROCHESTER-PÉAN FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q051",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The Bonney forceps are used for",
+  "choices": [
+   "Delicate vessels",
+   "Grasping heavy tissue, muscle or bone",
+   "Dressing application",
+   "Suturing"
+  ],
+  "correct_index": 1,
+  "explanation": "They are used in obstetrics and orthopedics.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "BONNEY TISSUE FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q052",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The Brown-Adson forceps have",
+  "choices": [
+   "Ring jaws",
+   "A single smooth tip",
+   "Two rows of multiple interlocking teeth each side",
+   "Hooked tips"
+  ],
+  "correct_index": 2,
+  "explanation": "The text describes the teeth.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "BROWN-ADSON TISSUE FORCEPS"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
+  "id": "st-u7-q053",
+  "event_id": "surgical-technologist",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The Poole suction tip has",
+  "choices": [
+   "A single plastic tube",
+   "A balloon tip",
+   "A stylet only",
+   "An outer sheath and inner cannula"
+  ],
+  "correct_index": 3,
+  "explanation": "The text describes two components.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch02-surgical-instrumentation-basic-instruments.md",
+   "heading": "POOLE SUCTION TIP"
+  },
+  "objective_id": "o-inst",
+  "support": "source"
+ },
+ {
   "id": "st-u8-q001",
   "event_id": "surgical-technologist",
   "unit_id": "u8",
   "level": 1,
   "stem": "Surgical drapes primarily",
   "choices": [
+   "Isolate the operative site from contaminants",
    "Support the weight of instruments on the Mayo stand",
    "Absorb blood and fluids from the operative field",
-   "Warm the patient by holding heat during the case",
-   "Isolate the operative site from contaminants"
+   "Warm the patient by holding heat during the case"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "They serve as a barrier.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3282,12 +3807,12 @@
   "level": 1,
   "stem": "Surgical sponges contain a radiopaque strip so they can be",
   "choices": [
-   "Located by X-ray if left in a wound",
    "Counted by weight on the scale at the end of the case",
+   "Located by X-ray if left in a wound",
    "Cut into smaller pieces for use in small wounds",
    "Sterilized again between uses on the same patient"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3304,11 +3829,11 @@
   "stem": "Urinary catheters are sized by",
   "choices": [
    "Ounces",
-   "The French scale",
    "The gauge",
+   "The French scale",
    "Inches"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3326,10 +3851,10 @@
   "choices": [
    "Air",
    "Saline from an IV",
-   "Sterile water",
-   "Lidocaine"
+   "Lidocaine",
+   "Sterile water"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "A syringe with sterile water is used.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3345,12 +3870,12 @@
   "level": 2,
   "stem": "A cholangiocatheter is used to",
   "choices": [
+   "Inject dye into the common bile duct for X-rays",
    "Provide dialysis for the patient with kidney failure",
    "Inflate a balloon to hold a drain in the bladder",
-   "Drain the stomach after surgery on the digestive tract",
-   "Inject dye into the common bile duct for X-rays"
+   "Drain the stomach after surgery on the digestive tract"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3366,12 +3891,12 @@
   "level": 2,
   "stem": "Which catheter is placed for peritoneal dialysis?",
   "choices": [
-   "Tenckhoff",
    "Foley",
+   "Tenckhoff",
    "Hickman",
    "Whistle tip"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3388,11 +3913,11 @@
   "stem": "Drains are used to",
   "choices": [
    "Deliver contrast dye to the vessels before imaging",
-   "Evacuate air and fluid from wounds",
    "Close the wound edges at the end of the procedure",
+   "Evacuate air and fluid from wounds",
    "Suction smoke from the operative site during the case"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3410,10 +3935,10 @@
   "choices": [
    "Passive wick that moves fluid by capillary action",
    "Penrose drain placed through a stab wound at the site",
-   "Chest tube with water-seal drainage",
-   "Gauze packing placed in the wound after closure"
+   "Gauze packing placed in the wound after closure",
+   "Chest tube with water-seal drainage"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3429,12 +3954,12 @@
   "level": 2,
   "stem": "Lower extremity tourniquet pressure is generally",
   "choices": [
+   "Higher than systolic pressure by one-half the value",
    "Equal to the systolic blood pressure of the patient",
    "Half of the systolic blood pressure of the patient",
-   "Fixed at one hundred millimeters of mercury",
-   "Higher than systolic pressure by one-half the value"
+   "Fixed at one hundred millimeters of mercury"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3450,12 +3975,12 @@
   "level": 2,
   "stem": "Newer dermatomes and dermabraders are powered by",
   "choices": [
-   "Compressed nitrogen",
    "Batteries only",
+   "Compressed nitrogen",
    "Steam",
    "Carbon dioxide"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3472,11 +3997,11 @@
   "stem": "Microscope magnification is changed by",
   "choices": [
    "The surgeon's voice only",
-   "A foot-controlled zoom lens",
    "The circulator",
+   "A foot-controlled zoom lens",
    "A hand crank"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3494,10 +4019,10 @@
   "choices": [
    "Only items that are rarely used during the procedure",
    "Only the drapes and towels used to square the site",
-   "Items to initiate surgery and those used frequently",
-   "Duplicate items that are kept in reserve for the case"
+   "Duplicate items that are kept in reserve for the case",
+   "Items to initiate surgery and those used frequently"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
@@ -3513,12 +4038,12 @@
   "level": 2,
   "stem": "On the Mayo stand, items are stacked",
   "choices": [
+   "In order of use with the first on top",
    "Alphabetically so that each item is easy to find",
    "By weight with the heaviest items placed on the bottom",
-   "By size from the largest to the smallest item",
-   "In order of use with the first on top"
+   "By size from the largest to the smallest item"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
@@ -3534,12 +4059,12 @@
   "level": 2,
   "stem": "Sterile supplies should be opened",
   "choices": [
-   "Far from doors and close to incision time",
    "Once the patient is in the room",
+   "Far from doors and close to incision time",
    "Near the door",
    "At the start of the shift"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
@@ -3556,11 +4081,11 @@
   "stem": "When a light source is not in use it should be",
   "choices": [
    "Off at the wall",
-   "On standby",
    "On full",
+   "On standby",
    "Covered with towel"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "This prevents fire risk.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
@@ -3578,10 +4103,10 @@
   "choices": [
    "Gauze 4x4",
    "Cottonoids",
-   "Laparotomy sponges",
-   "Peanuts"
+   "Peanuts",
+   "Laparotomy sponges"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
@@ -3597,12 +4122,12 @@
   "level": 3,
   "stem": "Dilators are arranged",
   "choices": [
+   "Smallest to largest and lubricated",
    "Randomly on the back table for the surgeon to choose",
    "Largest to smallest and left dry before the case",
-   "In order of the surgeon's preference and unlubricated",
-   "Smallest to largest and lubricated"
+   "In order of the surgeon's preference and unlubricated"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
@@ -3618,12 +4143,12 @@
   "level": 3,
   "stem": "A major (laparotomy) set is needed for a cholecystectomy because it",
   "choices": [
-   "Has the basic instruments for exposure and closure of the abdomen",
    "Is smaller than a minor set and used for small cases",
+   "Has the basic instruments for exposure and closure of the abdomen",
    "Includes a drill and the saw blades for the work",
    "Contains the laparoscope and the camera for the procedure"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3640,11 +4165,11 @@
   "stem": "The instrument count is recorded by",
   "choices": [
    "The patient, who confirms before the incision",
-   "The circulator, as confirmed by the ST",
    "The anesthesia provider, who verifies at closing",
+   "The circulator, as confirmed by the ST",
    "The surgeon, who reads the numbers from the sheet"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3662,10 +4187,10 @@
   "choices": [
    "Used only for skin closure with a cutting needle",
    "Not counted, since they are removed before closing",
-   "Radiopaque and included in the count",
-   "Absorbable and left in the patient's wound"
+   "Absorbable and left in the patient's wound",
+   "Radiopaque and included in the count"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -3681,12 +4206,12 @@
   "level": 3,
   "stem": "A nerve stimulator works by",
   "choices": [
+   "Causing tissue movement near a nerve",
    "Cauterizing the tissue near the nerve to mark it",
    "Numbing the nerve so that the surgeon can cut",
-   "Cooling the nerve so that the surgeon can see it",
-   "Causing tissue movement near a nerve"
+   "Cooling the nerve so that the surgeon can see it"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3702,12 +4227,12 @@
   "level": 3,
   "stem": "Occlusive dressings are",
   "choices": [
-   "Airtight and watertight",
    "Fully absorbent",
+   "Airtight and watertight",
    "Self-adhesive only",
    "Open weave"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3724,11 +4249,11 @@
   "stem": "Small suction tips are furnished with a stylet to",
   "choices": [
    "Increase the suction pressure available in the tip",
-   "Facilitate cleaning of obstructions",
    "Sterilize the lumen between the uses on the patient",
+   "Facilitate cleaning of obstructions",
    "Heat the tip so that clots do not form there"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3746,10 +4271,10 @@
   "choices": [
    "Nothing, since all items are kept on the Mayo stand",
    "Only scalpels and the sharps used for the incision",
-   "Items not essential to start, duplicates and infrequently used items",
-   "Only the suction tubing and the cautery cord"
+   "Only the suction tubing and the cautery cord",
+   "Items not essential to start, duplicates and infrequently used items"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch15-surgical-instrumentation-surgical-setups.md",
@@ -3765,12 +4290,12 @@
   "level": 3,
   "stem": "Incise drape adhesive hold requires",
   "choices": [
+   "Dry, prepped skin",
    "Blood present",
    "Hairy skin",
-   "Wet skin",
-   "Dry, prepped skin"
+   "Wet skin"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3786,12 +4311,12 @@
   "level": 3,
   "stem": "Instrument sets are standardized according to",
   "choices": [
-   "The type of procedure and the facility's needs",
    "The type of anesthesia used for the patient",
+   "The type of procedure and the facility's needs",
    "The age of the instruments in the department",
    "The surgeon's height and the size of the room"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch10-surgical-technology-instrumentation-equipment-and-supplies.md",
@@ -3808,11 +4333,11 @@
   "stem": "The most common inherited clotting deficiency is",
   "choices": [
    "Anemia",
-   "Hemophilia",
    "Leukemia",
+   "Hemophilia",
    "Thrombosis"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -3830,10 +4355,10 @@
   "choices": [
    "Defibrillation",
    "Calling the family",
-   "A patent airway",
-   "Compressions"
+   "Compressions",
+   "A patent airway"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -3849,12 +4374,12 @@
   "level": 1,
   "stem": "During an OR code, the ST's primary function is to",
   "choices": [
+   "Protect the sterile field",
    "Perform compressions",
    "Record the code",
-   "Draw blood",
-   "Protect the sterile field"
+   "Draw blood"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -3870,12 +4395,12 @@
   "level": 1,
   "stem": "The recommended compression rate is",
   "choices": [
-   "At least 100 per minute",
    "30 per minute",
+   "At least 100 per minute",
    "60 per minute",
    "At least 140 per minute"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -3892,11 +4417,11 @@
   "stem": "If spine injury is suspected the airway is opened with",
   "choices": [
    "A finger sweep of the mouth before any breaths",
-   "A jaw thrust without head movement",
    "Neck extension with the head turned to the side",
+   "A jaw thrust without head movement",
    "Head tilt-chin lift with the neck extended fully"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -3914,10 +4439,10 @@
   "choices": [
    "Every 2 seconds",
    "Every minute",
-   "Every 6 to 8 seconds",
-   "After every 30 compressions"
+   "After every 30 compressions",
+   "Every 6 to 8 seconds"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -3933,12 +4458,12 @@
   "level": 2,
   "stem": "The first-line drug for severe anaphylaxis is",
   "choices": [
+   "Epinephrine",
    "Diphenhydramine",
    "Steroids",
-   "Heparin",
-   "Epinephrine"
+   "Heparin"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -3954,12 +4479,12 @@
   "level": 2,
   "stem": "If a hemolytic transfusion reaction is suspected",
   "choices": [
-   "Stop the transfusion and send a sample to the blood bank",
    "Continue the transfusion and monitor the vital signs",
+   "Stop the transfusion and send a sample to the blood bank",
    "Slow the rate of the transfusion and observe the patient",
    "Give heparin and keep the same unit running"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -3976,11 +4501,11 @@
   "stem": "Blood products are identified by",
   "choices": [
    "The pharmacist",
-   "Two individuals",
    "One individual",
+   "Two individuals",
    "The patient"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -3998,10 +4523,10 @@
   "choices": [
    "Only the bag and the expiration date on the label",
    "Only the consent form and the anesthesia record",
-   "The bag tag, armband and chart",
-   "Only the physician's order and the surgeon's preference"
+   "Only the physician's order and the surgeon's preference",
+   "The bag tag, armband and chart"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4017,12 +4542,12 @@
   "level": 2,
   "stem": "Suction must be available",
   "choices": [
+   "Until the patient leaves the room",
    "Only during closure of the incision",
    "Only while the surgeon is incising the skin",
-   "Only during the prep and draping of the patient",
-   "Until the patient leaves the room"
+   "Only during the prep and draping of the patient"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4038,12 +4563,12 @@
   "level": 2,
   "stem": "The laser provides hemostasis by",
   "choices": [
-   "Cutting and coagulating with little surrounding destruction",
    "Chemical clotting of the blood by an agent",
+   "Cutting and coagulating with little surrounding destruction",
    "Cooling of the tissue to slow the blood flow",
    "Mechanical pressure applied to the bleeding vessel"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4060,11 +4585,11 @@
   "stem": "The ultrasonic scalpel consists of",
   "choices": [
    "A cautery pad placed on the patient's thigh",
-   "A single-use titanium blade attached to a handpiece and generator",
    "A disposable laser fiber attached to a generator",
+   "A single-use titanium blade attached to a handpiece and generator",
    "A reusable steel blade attached to a battery handpiece"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4082,10 +4607,10 @@
   "choices": [
    "Compressions are slower",
    "CPR is avoided",
-   "A backboard may be used for CPR",
-   "Compressions are shallower"
+   "Compressions are shallower",
+   "A backboard may be used for CPR"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4101,12 +4626,12 @@
   "level": 2,
   "stem": "The lead federal agency in a declared emergency is",
   "choices": [
+   "FEMA",
    "CDC",
    "OSHA",
-   "AST",
-   "FEMA"
+   "AST"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4122,12 +4647,12 @@
   "level": 3,
   "stem": "The CDC lists which as most likely bioweapons?",
   "choices": [
-   "Anthrax and smallpox",
    "Measles",
+   "Anthrax and smallpox",
    "Influenza",
    "Polio"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4144,11 +4669,11 @@
   "stem": "DMATs are",
   "choices": [
    "Defibrillator Medical Aid Teams of the hospital",
-   "Disaster Medical Assistance Teams",
    "Dialysis Medical Assistance Teams for emergencies",
+   "Disaster Medical Assistance Teams",
    "Dental Assistant Medical Technicians for the facility"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4166,10 +4691,10 @@
   "choices": [
    "Reducing the intravenous fluids and the oxygen",
    "Warming the patient with blankets and a heater",
-   "Stopping anesthesia and giving 100% oxygen",
-   "Increasing the anesthetic concentration and the fluids"
+   "Increasing the anesthetic concentration and the fluids",
+   "Stopping anesthesia and giving 100% oxygen"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch09-surgical-technology-surgical-pharmacology-and-anesthesia.md",
@@ -4185,12 +4710,12 @@
   "level": 3,
   "stem": "The maintenance dose of dantrolene is",
   "choices": [
+   "1 mg/kg",
    "0.1 mg/kg",
    "10 mg/kg",
-   "100 mg/kg",
-   "1 mg/kg"
+   "100 mg/kg"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch09-surgical-technology-surgical-pharmacology-and-anesthesia.md",
@@ -4206,12 +4731,12 @@
   "level": 3,
   "stem": "Cryoprecipitate may be used if",
   "choices": [
-   "Fibrinogen is extremely low",
    "PT is normal",
+   "Fibrinogen is extremely low",
    "Platelets are high",
    "Hemoglobin is high"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4228,11 +4753,11 @@
   "stem": "The compression:breath ratio for newborns is",
   "choices": [
    "30:2",
-   "3:1",
    "5:1",
+   "3:1",
    "15:2"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states 3:1.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4250,10 +4775,10 @@
   "choices": [
    "Age",
    "Sex",
-   "An outside source",
-   "Genetics"
+   "Genetics",
+   "An outside source"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch08-surgical-technology-hemostasis-emergency-situations-and-all-hazar.md",
@@ -4269,12 +4794,12 @@
   "level": 1,
   "stem": "Dehiscence is",
   "choices": [
+   "Separation of wound edges",
    "Bleeding from the vessels beneath the suture line",
    "Infection of the wound edges within the first week",
-   "A buildup of scar tissue along the incision line",
-   "Separation of wound edges"
+   "A buildup of scar tissue along the incision line"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4290,12 +4815,12 @@
   "level": 1,
   "stem": "Warmth and redness in inflammation result from",
   "choices": [
-   "Arterial dilatation increasing blood flow",
    "Clotting of the blood vessels around the incision",
+   "Arterial dilatation increasing blood flow",
    "Bacteria that are growing within the wound edges",
    "Pain receptors that are being irritated by the sutures"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4312,11 +4837,11 @@
   "stem": "The largest surgical suture size is",
   "choices": [
    "#1",
-   "#5",
    "#0",
+   "#5",
    "#10"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4334,10 +4859,10 @@
   "choices": [
    "2",
    "0",
-   "3-0",
-   "1"
+   "1",
+   "3-0"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4353,12 +4878,12 @@
   "level": 1,
   "stem": "Monofilament sutures",
   "choices": [
+   "Do not readily harbor bacteria",
    "Hold knots better than multifilament sutures do",
    "Are braided and carry bacteria in the strands",
-   "Have high drag as they pass through the tissue",
-   "Do not readily harbor bacteria"
+   "Have high drag as they pass through the tissue"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4374,12 +4899,12 @@
   "level": 2,
   "stem": "Monofilament disadvantage",
   "choices": [
-   "Does not hold knots as well",
    "Causes more tissue damage",
+   "Does not hold knots as well",
    "Harbors bacteria",
    "Cannot be sterile"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4396,11 +4921,11 @@
   "stem": "Healing by secondary intention involves",
   "choices": [
    "Closing the wound edges at the time of surgery by sutures",
-   "Leaving the wound open to heal from the inside out",
    "A skin graft placed over the open wound",
+   "Leaving the wound open to heal from the inside out",
    "Staples applied to hold the wound edges together"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4418,10 +4943,10 @@
   "choices": [
    "Applying heat to the tissue before the closure",
    "Packing the wound with air and covering it with a drape",
-   "Proper suturing, drains and pressure dressings",
-   "Leaving the area open and waiting for it to heal"
+   "Leaving the area open and waiting for it to heal",
+   "Proper suturing, drains and pressure dressings"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4437,12 +4962,12 @@
   "level": 2,
   "stem": "Knot tensile strength is measured by",
   "choices": [
+   "Force in pounds before breaking",
    "Diameter of the strand in millimeters on the label",
    "Color of the strand under the operating lights",
-   "Length of the strand before cutting the suture",
-   "Force in pounds before breaking"
+   "Length of the strand before cutting the suture"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4458,12 +4983,12 @@
   "level": 2,
   "stem": "Important suture box information includes",
   "choices": [
-   "Size, material, needle type and size",
    "Lot number only for tracking in case of a recall",
+   "Size, material, needle type and size",
    "Expiration date only, since the rest is on the chart",
    "Cost of the suture and the manufacturer's name"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4480,11 +5005,11 @@
   "stem": "Nylon suture is prepared by",
   "choices": [
    "Soaking it in saline until the memory has gone",
-   "Drawing it between gloved fingers to remove memory",
    "Heating it on the back table with warm water",
+   "Drawing it between gloved fingers to remove memory",
    "Cutting it into shorter lengths before use"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4502,10 +5027,10 @@
   "choices": [
    "Handle first, with the needle at the tip of the holder",
    "Blindly while the surgeon looks at the field",
-   "With the needle pointed toward the surgeon's chest",
-   "With the needle pointed away from the surgeon's chest"
+   "With the needle pointed away from the surgeon's chest",
+   "With the needle pointed toward the surgeon's chest"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4521,12 +5046,12 @@
   "level": 2,
   "stem": "Which needle causes more tissue damage?",
   "choices": [
+   "Eyed",
    "Swaged",
    "Cutting only",
-   "Taper",
-   "Eyed"
+   "Taper"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4542,12 +5067,12 @@
   "level": 2,
   "stem": "Cutting needles are for",
   "choices": [
-   "Tough tissue",
    "Vessels",
+   "Tough tissue",
    "Delicate bowel",
    "Fascia only"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4564,11 +5089,11 @@
   "stem": "Needles are loaded on the holder at",
   "choices": [
    "At the box lock of the holder at a right angle",
-   "Near the tip, 90 degrees",
    "At the midpoint of the needle holder jaws",
+   "Near the tip, 90 degrees",
    "On the ratchets of the holder at forty-five degrees"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch12-surgical-technology-surgical-case-management.md",
@@ -4586,10 +5111,10 @@
   "choices": [
    "Veins",
    "Ducts",
-   "Arteries",
-   "Nerves"
+   "Nerves",
+   "Arteries"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4605,12 +5130,12 @@
   "level": 2,
   "stem": "Blue vessel loops are typically for",
   "choices": [
+   "Veins",
    "Nerves",
    "Arteries",
-   "Ducts",
-   "Veins"
+   "Ducts"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4626,12 +5151,12 @@
   "level": 3,
   "stem": "Plain gut is often preferred for",
   "choices": [
-   "Subcutaneous closure",
    "Fascia",
+   "Subcutaneous closure",
    "Vessel anastomosis",
    "Skin"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4648,11 +5173,11 @@
   "stem": "Adhesive strips should be applied to",
   "choices": [
    "Bone at the site of the fracture before closure",
-   "Dry skin or benzoin-prepared skin",
    "Wet skin that has not been cleaned or dried before",
+   "Dry skin or benzoin-prepared skin",
    "Skin with blood that is still seeping from the edge"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4670,10 +5195,10 @@
   "choices": [
    "Three",
    "One clip",
-   "Two clips",
-   "Four"
+   "Four",
+   "Two clips"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4689,12 +5214,12 @@
   "level": 3,
   "stem": "Nondisposable staplers are assembled by",
   "choices": [
+   "The ST at setup",
    "The circulator",
    "The surgeon",
-   "The manufacturer",
-   "The ST at setup"
+   "The manufacturer"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4710,12 +5235,12 @@
   "level": 3,
   "stem": "Autologous means",
   "choices": [
-   "From the patient",
    "From a single donor",
+   "From the patient",
    "From multiple donors",
    "Synthetic"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4732,11 +5257,11 @@
   "stem": "Ligature reels are prepared by",
   "choices": [
    "Cutting it into thirty-inch lengths before the use",
-   "Pulling the end 2-3 in away",
    "Tying the ends together to form a loop",
+   "Pulling the end 2-3 in away",
    "Soaking it in saline to remove the memory"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4754,10 +5279,10 @@
   "choices": [
    "Run in the subcutaneous layer and are left buried",
    "Are cut flush and absorbed by the subcutaneous layer",
-   "Come through the bridge and are tied at the middle",
-   "Are absorbed by the tissue within the first week"
+   "Are absorbed by the tissue within the first week",
+   "Come through the bridge and are tied at the middle"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4773,12 +5298,12 @@
   "level": 3,
   "stem": "Absorbable sutures should be absorbed",
   "choices": [
+   "When tissue no longer needs them",
    "Never, since all sutures are removed by the surgeon",
    "At exactly seven days after the surgery date",
-   "After one day when the skin edges have joined",
-   "When tissue no longer needs them"
+   "After one day when the skin edges have joined"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch11-surgical-technology-wound-healing-sutures-needles-and-stapling-de.md",
@@ -4794,12 +5319,12 @@
   "level": 1,
   "stem": "The thickest layer of an artery wall is the",
   "choices": [
-   "Tunica media",
    "Endothelium",
+   "Tunica media",
    "Tunica adventitia",
    "Tunica intima"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -4816,11 +5341,11 @@
   "stem": "The outermost layer of a blood vessel is",
   "choices": [
    "Tunica intima",
-   "Tunica adventitia",
    "Endocardium",
+   "Tunica adventitia",
    "Tunica media"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -4838,10 +5363,10 @@
   "choices": [
    "Tunica adventitia",
    "Serosa",
-   "Tunica intima",
-   "Tunica media"
+   "Tunica media",
+   "Tunica intima"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -4857,12 +5382,12 @@
   "level": 1,
   "stem": "Vasa vasorum are",
   "choices": [
+   "Tiny vessels that nourish the arterial wall",
    "Capillaries that exchange gases within the lungs",
    "Valves that prevent the backflow of blood in the veins",
-   "Nerves that travel along the walls of the arteries",
-   "Tiny vessels that nourish the arterial wall"
+   "Nerves that travel along the walls of the arteries"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -4878,12 +5403,12 @@
   "level": 1,
   "stem": "Valves in veins are formed from",
   "choices": [
-   "Tunica intima",
    "Muscle",
+   "Tunica intima",
    "Adventitia",
    "Tunica media"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -4900,11 +5425,11 @@
   "stem": "The largest artery is the",
   "choices": [
    "Carotid",
-   "Aorta",
    "Femoral",
+   "Aorta",
    "Pulmonary"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -4922,10 +5447,10 @@
   "choices": [
    "Renal",
    "Femoral",
-   "Brachiocephalic",
-   "Celiac"
+   "Celiac",
+   "Brachiocephalic"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text lists three.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -4941,12 +5466,12 @@
   "level": 2,
   "stem": "The valve between the left atrium and left ventricle is the",
   "choices": [
+   "Mitral",
    "Tricuspid",
    "Pulmonary",
-   "Aortic",
-   "Mitral"
+   "Aortic"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
@@ -4962,12 +5487,12 @@
   "level": 2,
   "stem": "The tricuspid valve lies between the",
   "choices": [
-   "Right atrium and right ventricle",
    "Left atrium and ventricle",
+   "Right atrium and right ventricle",
    "Right ventricle and artery",
    "Left ventricle and aorta"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "It is an AV valve.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
@@ -4984,11 +5509,11 @@
   "stem": "Ventricles compared to atria have",
   "choices": [
    "No valves",
-   "A thicker myocardium",
    "No septum",
+   "A thicker myocardium",
    "A thinner wall"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
@@ -5006,10 +5531,10 @@
   "choices": [
    "Two lobes",
    "One lobe",
-   "Three lobes",
-   "Four lobes"
+   "Four lobes",
+   "Three lobes"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
@@ -5025,12 +5550,12 @@
   "level": 2,
   "stem": "The left lung has",
   "choices": [
+   "Two lobes",
    "Four",
    "Three",
-   "One",
-   "Two lobes"
+   "One"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
@@ -5046,12 +5571,12 @@
   "level": 2,
   "stem": "The thoracic aorta is the part of the descending aorta",
   "choices": [
-   "Above the diaphragm",
    "Below the diaphragm",
+   "Above the diaphragm",
    "At the arch",
    "At the kidneys"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -5068,11 +5593,11 @@
   "stem": "Which pleura lines the inner surface of the ribs?",
   "choices": [
    "Mesothelial",
-   "Parietal",
    "Serous",
+   "Parietal",
    "Visceral"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
@@ -5090,10 +5615,10 @@
   "choices": [
    "The sternocleidomastoid muscle alone, without the diaphragm",
    "The trapezius and the latissimus dorsi muscles",
-   "Diaphragm and external intercostals",
-   "Internal intercostals and the rectus abdominis muscle"
+   "Internal intercostals and the rectus abdominis muscle",
+   "Diaphragm and external intercostals"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
@@ -5109,12 +5634,12 @@
   "level": 3,
   "stem": "The kidneys are located",
   "choices": [
+   "Retroperitoneally",
    "In the pelvis",
    "Intraperitoneally",
-   "In the thorax",
-   "Retroperitoneally"
+   "In the thorax"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch20-surgical-technology-genitourinary-surgery.md",
@@ -5130,12 +5655,12 @@
   "level": 3,
   "stem": "The nephron consists of",
   "choices": [
-   "Renal corpuscle and renal tubule",
    "Medullary pyramid and renal column of the kidney",
+   "Renal corpuscle and renal tubule",
    "Cortex and ureter of the urinary tract",
    "Calyx and renal pelvis of the kidney"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch20-surgical-technology-genitourinary-surgery.md",
@@ -5152,11 +5677,11 @@
   "stem": "The glomerulus is",
   "choices": [
    "A tubule that carries the filtrate out of the kidney",
-   "A capillary network within Bowman's capsule",
    "A nerve that supplies the cortex of the kidney",
+   "A capillary network within Bowman's capsule",
    "A duct that collects the urine from the pyramids"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch20-surgical-technology-genitourinary-surgery.md",
@@ -5174,10 +5699,10 @@
   "choices": [
    "Nephrons",
    "Calyces",
-   "Medullary pyramids",
-   "Ureters"
+   "Ureters",
+   "Medullary pyramids"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch20-surgical-technology-genitourinary-surgery.md",
@@ -5193,12 +5718,12 @@
   "level": 3,
   "stem": "The superior portion of the uterus is the",
   "choices": [
+   "Fundus",
    "Os",
    "Cervix",
-   "Isthmus",
-   "Fundus"
+   "Isthmus"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch15-surgical-technology-obstetric-and-gynecologic-surgery.md",
@@ -5214,12 +5739,12 @@
   "level": 3,
   "stem": "The coronary circumflex artery serves",
   "choices": [
-   "The left atrium and left ventricle",
    "Both ventricles of the heart through the anterior branch",
+   "The left atrium and left ventricle",
    "The right atrium and the right ventricle of the heart",
    "The lungs through the pulmonary branches of the heart"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -5236,11 +5761,11 @@
   "stem": "The interventricular septum divides",
   "choices": [
    "The atria",
-   "The ventricles",
    "Lungs",
+   "The ventricles",
    "The aorta"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
@@ -5258,10 +5783,10 @@
   "choices": [
    "Fat that protects the neurons from injury or trauma",
    "Bone that surrounds the delicate tissue of the brain",
-   "Tightly packed endothelial capillary cells",
-   "Muscle fibers surrounding the capillaries of the brain"
+   "Muscle fibers surrounding the capillaries of the brain",
+   "Tightly packed endothelial capillary cells"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
@@ -5277,16 +5802,163 @@
   "level": 3,
   "stem": "Which procedure is a gastrojejunostomy with closed duodenal stump?",
   "choices": [
+   "Billroth II",
    "Whipple",
    "Nissen",
-   "Billroth I",
-   "Billroth II"
+   "Billroth I"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
    "heading": "Billroth II is the same except"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q025",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Blood from the coronary veins returns to the right atrium through the",
+  "choices": [
+   "Left atrium",
+   "Coronary sinus",
+   "Pulmonary vein",
+   "Aortic arch"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch22-surgical-technology-cardiothoracic-surgery.md",
+   "heading": "Deoxygenated blood is returned to the right atrium through coronary veins"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q026",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Systemic venous blood is deposited into which chamber?",
+  "choices": [
+   "Left ventricle",
+   "Left atrium",
+   "Right atrium",
+   "Right ventricle"
+  ],
+  "correct_index": 2,
+  "explanation": "The vena cavae empty into it.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "Venous blood is then emptied into the inferior and superior vena cava"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q027",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "The external carotid artery supplies",
+  "choices": [
+   "The heart wall",
+   "The arm",
+   "The brain",
+   "Neck and head structures external to the skull"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch23-surgical-technology-peripheral-vascular-surgery.md",
+   "heading": "The external carotid artery supplies structures in the neck and head"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q028",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A hernial sac is",
+  "choices": [
+   "An outpouching of the peritoneum",
+   "The abdominal wall defect",
+   "A muscle layer",
+   "A ligament"
+  ],
+  "correct_index": 0,
+  "explanation": "The orifice is the wall defect.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
+   "heading": "hernial orifice is the defect in the abdominal wall"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q029",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Which organ is commonly traumatized and removed in emergency surgery?",
+  "choices": [
+   "Pancreas",
+   "Spleen",
+   "Gallbladder",
+   "Appendix"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
+   "heading": "The spleen is commonly traumatized and removed during emergency surgery"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q030",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "An ileostomy is a stoma created from",
+  "choices": [
+   "The colon",
+   "The jejunum",
+   "The ileum",
+   "The stomach"
+  ],
+  "correct_index": 2,
+  "explanation": "A colostomy uses colon.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
+   "heading": "Stomas are created from either an end section or loop of the ileum"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u11-q031",
+  "event_id": "surgical-technologist",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Stage one of labor is complete when",
+  "choices": [
+   "Contractions begin",
+   "The membranes rupture",
+   "The baby is delivered",
+   "The cervix is fully dilated"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch15-surgical-technology-obstetric-and-gynecologic-surgery.md",
+   "heading": "Stage one begins with the onset of true labor"
   },
   "objective_id": "o-anat",
   "support": "source"
@@ -5770,6 +6442,216 @@
   "source": {
    "file": "events/surgical-technologist/sources/markdown/ch14-surgical-technology-general-surgery.md",
    "heading": "The cremaster muscle"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q024",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The ACL attaches to the femur and the",
+  "choices": [
+   "Fibula",
+   "Patella",
+   "Humerus",
+   "Tibia"
+  ],
+  "correct_index": 3,
+  "explanation": "It attaches in a notch between the tibial condyles.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "The anterior cruciate ligament (ACL) is attached to the posterior lateral condyle"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q025",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The fibula lies on the",
+  "choices": [
+   "Lateral side of the lower leg",
+   "Anterior of the knee",
+   "Medial side of the thigh",
+   "Posterior of the foot"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "The fibula is located"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q026",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The patella is a type of",
+  "choices": [
+   "Irregular bone",
+   "Sesamoid bone",
+   "Long bone",
+   "Flat bone"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "patella is a type of sesamoid bone"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q027",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The periosteum helps defend bone against",
+  "choices": [
+   "Fracture",
+   "Calcium loss",
+   "Infection",
+   "Arthritis"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "layer of defense"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q028",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "In adults, red marrow is found in",
+  "choices": [
+   "The skull cartilage",
+   "The joint capsule",
+   "The shaft cavity of long bones",
+   "Cancellous bone at long bone ends, sternum, ribs, vertebrae"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch21-surgical-technology-orthopedic-surgery.md",
+   "heading": "red bone marrow is found in the cancellous bone"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q029",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The tympanic membrane is regarded as a",
+  "choices": [
+   "Window to the middle ear",
+   "Part of the cochlea",
+   "Barrier to the inner ear",
+   "Part of the vestibule"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch17-surgical-technology-otorhinolaryngologic-surgery.md",
+   "heading": "The translucent tympanic membrane is regarded as a window to the middle ear"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q030",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The only bony structure in the larynx is the",
+  "choices": [
+   "Cricoid",
+   "Hyoid",
+   "Epiglottis",
+   "Thyroid"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch17-surgical-technology-otorhinolaryngologic-surgery.md",
+   "heading": "The only bony structure in the larynx is the hyoid"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q031",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The supine position exposes which lobes?",
+  "choices": [
+   "Occipital only",
+   "Brain stem",
+   "Frontal, parietal and temporal",
+   "Cerebellum"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "Supine is the most common approach"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q032",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "CSF is found in which brain spaces?",
+  "choices": [
+   "The cisterns only",
+   "The cortex",
+   "The sinuses",
+   "The lateral, third and fourth ventricles"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch24-surgical-technology-neurosurgery.md",
+   "heading": "hydrocephalus"
+  },
+  "objective_id": "o-anat",
+  "support": "source"
+ },
+ {
+  "id": "st-u12-q033",
+  "event_id": "surgical-technologist",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Aqueous fluid drains through the",
+  "choices": [
+   "Canal of Schlemm",
+   "Retinal artery",
+   "Optic nerve",
+   "Lacrimal duct"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/surgical-technologist/sources/markdown/ch16-surgical-technology-ophthalmic-surgery.md",
+   "heading": "Schlemm canal"
   },
   "objective_id": "o-anat",
   "support": "source"
