@@ -1,0 +1,5168 @@
+[
+ {
+  "id": "ot-u1-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which is one of the seven core values of occupational therapy?",
+  "choices": [
+   "Prudence",
+   "Competition",
+   "Efficiency",
+   "Authority"
+  ],
+  "correct_index": 0,
+  "explanation": "The seven are altruism, dignity, equality, freedom, justice, truth and prudence.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "altruism, dignity, equality, freedom, justice, truth,"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Unselfish concern for the welfare of others describes",
+  "choices": [
+   "Freedom",
+   "Altruism",
+   "Equality",
+   "Prudence"
+  ],
+  "correct_index": 1,
+  "explanation": "The text defines altruism this way.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Altruism_ is the unselfish concern"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Valuing the inherent worth and uniqueness of each person is the value of",
+  "choices": [
+   "Justice",
+   "Truth",
+   "Dignity",
+   "Prudence"
+  ],
+  "correct_index": 2,
+  "explanation": "Dignity is shown by empathy and respect.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Dignity_ emphasizes the importance of valuing the inherent worth"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which value requires that all people have the same fundamental rights and opportunities?",
+  "choices": [
+   "Altruism",
+   "Truth",
+   "Freedom",
+   "Equality"
+  ],
+  "correct_index": 3,
+  "explanation": "Equality is shown by fairness and impartiality.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Equality_ requires that all individuals be perceived"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Letting a client exercise choice, independence and self-direction reflects the value of",
+  "choices": [
+   "Freedom",
+   "Dignity",
+   "Prudence",
+   "Justice"
+  ],
+  "correct_index": 0,
+  "explanation": "Freedom allows choice and self-direction.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Freedom_ allows the individual to exercise choice"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Being governing and disciplining oneself through reason, with judiciousness and discretion, is",
+  "choices": [
+   "Equality",
+   "Prudence",
+   "Truth",
+   "Altruism"
+  ],
+  "correct_index": 1,
+  "explanation": "The text defines prudence this way.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Prudence_ is the ability to govern and discipline oneself"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which phrase uses person-first language?",
+  "choices": [
+   "The fishing schizophrenic",
+   "The schizophrenic who likes fishing",
+   "A man who has schizophrenia and enjoys fishing",
+   "A schizophrenic man"
+  ],
+  "correct_index": 2,
+  "explanation": "Person-first language names the person first.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "The use of person-first language requires"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The text says the best introduction of a son who has a disability is the one that",
+  "choices": [
+   "Uses a short label for the condition to save time",
+   "Mentions the disability to explain his behavior to coworkers",
+   "Names the son first and the disability as his main identity",
+   "Names the son and describes his interests without leading with the disability"
+  ],
+  "correct_index": 3,
+  "explanation": "The third statement lists his interests only.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Of course, the third statement is the best choice"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What makes OT unique among health professions, according to the text?",
+  "choices": [
+   "Using information to help people become self-sufficient in daily activities",
+   "Prescribing medication and procedures to treat the diagnosis",
+   "Providing only counseling for mental health concerns",
+   "Performing surgery to correct the structural problem"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this about OT clinical reasoning.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "What makes occupational therapy unique among health care professions"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The core values come from which document?",
+  "choices": [
+   "The Patient Care Partnership of the American Hospital Association",
+   "Core Values and Attitudes of Occupational Therapy Practice",
+   "The Occupational Therapy Practice Framework: Domain and Process",
+   "The NBCOT 2008 Practice Analysis executive summary"
+  ],
+  "correct_index": 1,
+  "explanation": "The text cites Kanny, 1993.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Core Values and Attitudes of Occupational Therapy Practice"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The core values form the foundation of",
+  "choices": [
+   "The billing system for services",
+   "The licensing exam scoring",
+   "The moral guide OTs use in clinical decisions",
+   "The insurance reimbursement rules"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "These values are the foundation of the belief system"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The philosophical assumptions guide therapists to provide",
+  "choices": [
+   "Therapy aimed only at correcting the physical impairment",
+   "Treatment directed mainly by the physician's diagnosis and orders",
+   "Services limited to the clinic or hospital setting",
+   "Client-centered therapy that meets the needs of the client and society"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "The philosophical assumptions of the profession guide"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Each individual can only be understood within the context of",
+  "choices": [
+   "Family, friends, community and cultural groups",
+   "Treatment history and the referral from the physician",
+   "Diagnosis, laboratory values and the medical record only",
+   "Age and gender as the main defining factors"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this assumption.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Each individual can only be understood within the context"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Evidence-based practice means",
+  "choices": [
+   "Using the newest equipment on the market for every client",
+   "Basing care on evidence of the effectiveness of each treatment approach",
+   "Using only the therapist's past experience to choose treatment",
+   "Selecting whichever treatments the client prefers to try"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "There has been a call to action in the health professions"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "One reason evidence-based practice can be hard in OT is",
+  "choices": [
+   "Clients routinely refuse treatments that research supports",
+   "Evidence is never published for any occupational therapy approach",
+   "Group averages may not represent the unique person being treated",
+   "Therapists are not trained to read or use research findings"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists limited resources and averages.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "First, it is limited by an insufficient number of resources"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "In OT, occupation means",
+  "choices": [
+   "Activities done only for exercise and physical fitness",
+   "Tasks done only when assigned by a supervisor or teacher",
+   "Paid work done only in a job setting outside the home",
+   "Involvement in purposeful activity, including leisure, rest and self-care"
+  ],
+  "correct_index": 3,
+  "explanation": "The text says occupation is a broader concept than work.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Occupation, then, means more than just work"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The health-illness continuum is judged by",
+  "choices": [
+   "Ability to engage in activities that meet needs and assume desired roles",
+   "The results of laboratory tests and imaging alone",
+   "The number of medications taken and visits made each month",
+   "The length of the hospital stay after the diagnosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "The continuum between health and illness is dynamic"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The NBCOT table lists which as the most cited neurologic condition?",
+  "choices": [
+   "Cerebral palsy",
+   "Stroke",
+   "Low vision",
+   "Parkinson's disease"
+  ],
+  "correct_index": 1,
+  "explanation": "Stroke is at 24%.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Most Frequently Cited Conditions Treated by Occupational Therapists"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Which statement shows the value of truth?",
+  "choices": [
+   "Letting the client make every choice without any guidance",
+   "Treating all clients identically regardless of circumstance",
+   "Being accountable, honest and accurate in attitudes and actions",
+   "Avoiding any disagreement with the client or the family"
+  ],
+  "correct_index": 2,
+  "explanation": "The text defines truth this way.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Truth_ requires that we be faithful to facts and reality"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u1-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Which value upholds fairness, equity and objectivity?",
+  "choices": [
+   "Dignity",
+   "Freedom",
+   "Altruism",
+   "Justice"
+  ],
+  "correct_index": 3,
+  "explanation": "The text defines justice this way.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Justice_ places value on the upholding"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which is one of the six aspects of the Practice Framework?",
+  "choices": [
+   "Client factors",
+   "Treatment factors",
+   "Billing factors",
+   "Insurance factors"
+  ],
+  "correct_index": 0,
+  "explanation": "Client factors is one of the six.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "The Framework is organized into six aspects"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Habits, routines and roles make up",
+  "choices": [
+   "Performance skills",
+   "Performance patterns",
+   "Client factors",
+   "Activity demands"
+  ],
+  "correct_index": 1,
+  "explanation": "The text defines performance patterns this way.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Performance patterns_ are the habits, routines, and roles"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Motor, process and communication/interaction skills are",
+  "choices": [
+   "Areas of occupation",
+   "Contexts",
+   "Performance skills",
+   "Performance patterns"
+  ],
+  "correct_index": 2,
+  "explanation": "They are the categories of performance skills.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Performance skills_ are features of what a person does"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which is an area of occupation?",
+  "choices": [
+   "Required actions for completing a task",
+   "Habits and routines the person has adopted",
+   "Body structures and body functions of the client",
+   "Instrumental activities of daily living"
+  ],
+  "correct_index": 3,
+  "explanation": "IADL is an area of occupation.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "The areas include activities of daily living"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which is a context in the Framework?",
+  "choices": [
+   "Virtual",
+   "Process",
+   "Cognitive",
+   "Motor"
+  ],
+  "correct_index": 0,
+  "explanation": "The contexts include virtual.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Those conditions include cultural, physical, social, personal, spiritual, temporal and virtual contexts"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which describes activity demands?",
+  "choices": [
+   "The client's diagnosis, age and medical history for the task",
+   "The objects used, space, social demands, sequencing and timing required for a task",
+   "The client's habits, routines and roles at home and work",
+   "The therapist's evaluation tools and scoring methods used"
+  ],
+  "correct_index": 1,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Activity demands_ are the aspects of the task"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Client factors include",
+  "choices": [
+   "Contexts and environments around the person only",
+   "Objects and space demands of the activity only",
+   "Body functions, body structures, and values, beliefs and spirituality",
+   "Habits and routines the person has developed only"
+  ],
+  "correct_index": 2,
+  "explanation": "Figure 1.1 lists them.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Values, Beliefs"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "The domain of the Practice Framework defines",
+  "choices": [
+   "The research methods the profession uses to test treatments",
+   "The licensing steps therapists complete in each state",
+   "The billing codes occupational therapy practitioners must use",
+   "The area of human activity to which OT is applied"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "The domain defines the area of human activity"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "The focus of the OT process is on",
+  "choices": [
+   "Engagement in occupation to support participation in life",
+   "Curing the underlying disease so symptoms are no longer present",
+   "Teaching exercise programs and no other kind of activity",
+   "Replacing the physician's medical plan with a therapy plan"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "The focus of the process is on the use of and the enhancement of engagement in occupation"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "The ultimate concern of the Framework is",
+  "choices": [
+   "Whether the medical diagnosis has been confirmed by tests",
+   "Whether the person can do necessary and desired daily tasks",
+   "Whether every client factor measures as normal on testing",
+   "Whether the family agrees with the treatment plan chosen"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "the ultimate concern is whether the individual is able to perform necessary"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Attention span in the Framework is evaluated",
+  "choices": [
+   "In isolation with a single test, apart from daily tasks",
+   "Only through observation of the client's sleep patterns",
+   "Within the person's patterns and context, such as driving or a meeting",
+   "Only by a physician during the medical examination"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "attention span required to work on an assembly line"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A common first step in clinical reasoning is",
+  "choices": [
+   "Billing the visit",
+   "Writing the discharge plan",
+   "Choosing the equipment",
+   "Understanding the person's diagnosis"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Understanding the diagnosis with which the individual presents is often the first step"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Each condition chapter in the text includes",
+  "choices": [
+   "Etiology, signs and symptoms, course and prognosis and medical management",
+   "Only case study scores and outcome measures for clients",
+   "Only billing guidance and documentation requirements",
+   "Only treatment protocols and exercise programs for the condition"
+  ],
+  "correct_index": 0,
+  "explanation": "The text outlines the structure.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "First, there are descriptions and definitions followed by information about the etiology"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "The effect of a condition on a person also depends on",
+  "choices": [
+   "The therapy setting where the person receives services",
+   "Age, developmental stage, health status and environment",
+   "The diagnosis alone, whatever the person's circumstances",
+   "The physician's preference for treatment of the diagnosis"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "age, developmental stage, health status"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The occupational performance approach is used to",
+  "choices": [
+   "Choose billing categories and document for payment",
+   "Order changes in medication and monitor the doses",
+   "Identify and prioritize problems as a basis for the intervention plan",
+   "Diagnose the medical condition and decide on medication"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "set a priority for problems in occupational performance"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Body functions listed include",
+  "choices": [
+   "Only sensory functions such as vision and hearing",
+   "Only mental functions such as attention and memory",
+   "Only motor functions needed for movement and strength",
+   "Mental, sensory, neuromusculoskeletal and cardiovascular functions"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists them.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Includes mental, sensory, neuromusculoskeletal"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Intervention may focus on context, areas of occupation or client factors depending on",
+  "choices": [
+   "The needs of the individual at the time",
+   "The facility's policy about which areas to address",
+   "The diagnosis alone, whatever else is going on",
+   "The therapist's preference for a favorite approach"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "The extent to which intervention is focused on the context"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Clinical reasoning merges",
+  "choices": [
+   "Nursing duties with therapy goals for the client",
+   "Science learned with the art of practice",
+   "Billing with documentation requirements for the facility",
+   "Medication management with exercise for the client"
+  ],
+  "correct_index": 1,
+  "explanation": "The Lindsey case frames it this way.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "merge the science she has learned with the art of practice"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The 2008 NBCOT practice analysis had a response rate of",
+  "choices": [
+   "20%",
+   "50%",
+   "90%",
+   "75%"
+  ],
+  "correct_index": 2,
+  "explanation": "1,156 of 1,283 responded.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "response rate of 90%"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u2-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Case studies in the text give",
+  "choices": [
+   "A final diagnosis that guides all further medical decisions",
+   "A medication list used in treating the condition",
+   "A billing example for the condition's treatment codes",
+   "A starting point to discuss how a condition affects daily functioning"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "At the end of each chapter is a discussion of at least one case study"
+  },
+  "objective_id": "o-model",
+  "support": "source"
+ },
+ {
+  "id": "ot-u3-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "When putting on a shirt one-handed, which sleeve goes on first?",
+  "choices": [
+   "The sleeve for the weak side",
+   "The sleeve for the strong side",
+   "Either sleeve",
+   "The collar side"
+  ],
+  "correct_index": 0,
+  "explanation": "The patient finds the weak side sleeve first.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Instructed the patient to find the sleeve for the weak side"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "In shirt dressing, the patient leans forward and hangs the weak arm",
+  "choices": [
+   "Behind the back",
+   "Between the legs",
+   "Over the shoulder",
+   "Across the chest"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet specifies between the legs.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Had patient lean forward and hang their right arm"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "The sock aid starts with the sock",
+  "choices": [
+   "Inside out on the foot",
+   "Rolled up the ankle",
+   "Bunched at the end of the aid",
+   "Folded in half on the floor"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "bunched at the end of the sock aid"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "When using the sock aid, the patient holds the",
+  "choices": [
+   "The heel of the foot and pulls the sock up the leg",
+   "The toes of the sock with the sock aid",
+   "The sock and drops it onto the floor in front of him",
+   "Straps and lowers the aid to the floor"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Had the patient hold onto the straps of the sock aid"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Going from floor to standing, the patient first crawls to",
+  "choices": [
+   "A sturdy chair",
+   "The nearest wall",
+   "A bed",
+   "A low stool"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "crawl on their hands and knees to a sturdy chair"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "In floor-to-stand, which leg's foot is placed flat first?",
+  "choices": [
+   "The weaker leg",
+   "The stronger leg",
+   "Either leg",
+   "Neither"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "lift the stronger leg and place the foot flat on the floor"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Going from standing to the floor, the patient lowers onto the",
+  "choices": [
+   "Stronger knee first",
+   "Both knees together",
+   "Weaker knee first",
+   "Hip first"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Had the patient lower onto their weaker knee"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The pulse for the heart rate skill is felt",
+  "choices": [
+   "At the neck with a thumb pressed against the artery",
+   "At the elbow with a closed fist held against the skin",
+   "At the ankle with a watch strapped to the leg",
+   "On the groove below the thumb with two fingers"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Showed a patient how to put 2 fingers at the base of their thumb"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The heart rate in the skill is counted for",
+  "choices": [
+   "One minute",
+   "Five minutes",
+   "Ten seconds",
+   "Fifteen seconds"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states one minute.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "clock with a second hand"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The patient should take the heart rate",
+  "choices": [
+   "Only before the activity",
+   "Before and after the activity",
+   "Only after the activity",
+   "Only during rest"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Coached patient to repeat after exercise"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The diagonal lift is used for objects under",
+  "choices": [
+   "100 pounds",
+   "10 pounds",
+   "25 pounds",
+   "50 pounds"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Demonstrated the diagonal lift for medium weight objects, under 25 lbs"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "During a diagonal lift the patient",
+  "choices": [
+   "Holds the object at arm's length to avoid strain",
+   "Lifts using the back muscles while keeping the legs straight",
+   "Bends at the waist and twists to reach the object",
+   "Keeps the back straight and lifts by extending the legs"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Back remained straight"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "When carrying an object, the patient should",
+  "choices": [
+   "Carry it between mid-thigh and mid-chest and pivot on the feet",
+   "Hold it at arm's length with the elbows locked",
+   "Twist at the waist to turn toward the new location",
+   "Carry it on one shoulder to free the other hand"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Carried object within mid-thigh to mid-chest"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Proper sitting posture places the head",
+  "choices": [
+   "Tilted to one side to rest on a supporting hand",
+   "Centered above the shoulders and hips",
+   "Forward of the shoulders to look at the work surface",
+   "Resting on the chest to relax the neck muscles"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "the head is centered"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Proper sitting places the feet",
+  "choices": [
+   "On tiptoe",
+   "Tucked behind the knees",
+   "Flat on the floor or footrest",
+   "Crossed under the chair"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Briefed patient that feet are flat on the floor or footrest of chair"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Proper sitting places the knees",
+  "choices": [
+   "Fully flexed to 90 degrees under the seat",
+   "Above the hips",
+   "Crossed over each other",
+   "Slightly below the hips and slightly extended"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "position knees slightly below hips and slightly extended"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Which stretch is part of the stretch break?",
+  "choices": [
+   "Tilting the ear toward each shoulder",
+   "Touching the toes while seated on the floor",
+   "Hanging from a bar",
+   "Rolling the head in full circles"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet lists ear to shoulder.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Informed the patient to tilt ear to left shoulder and then to right shoulder"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u3-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "The 3-month-old's occupations are described as",
+  "choices": [
+   "Driving and shopping for the household each week",
+   "Play exploration, socialization and functional communication",
+   "Cooking, cleaning and home management for the family",
+   "Work and school tasks with set deadlines each day"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "the occupations of a 3-month-old infant"
+  },
+  "objective_id": "o-act",
+  "support": "source"
+ },
+ {
+  "id": "ot-u3-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Which is listed among the areas of occupation?",
+  "choices": [
+   "Habits",
+   "Virtual context",
+   "Rest and sleep",
+   "Body structures"
+  ],
+  "correct_index": 2,
+  "explanation": "Table 1.1 lists rest and sleep.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Rest and sleep"
+  },
+  "objective_id": "o-act",
+  "support": "source"
+ },
+ {
+  "id": "ot-u3-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Which hand-hygiene step is on every skill sheet?",
+  "choices": [
+   "Putting on sterile gloves before touching the patient",
+   "Wearing a mask during every instruction step",
+   "Wearing a gown and eye protection for each client",
+   "Washing hands or using alcohol-based hand rub"
+  ],
+  "correct_index": 3,
+  "explanation": "Every sheet lists hand hygiene.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Washed hands or used alcohol-based hand-rub for hand hygiene"
+  },
+  "objective_id": "o-act",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u4-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "A hemorrhagic stroke is caused by",
+  "choices": [
+   "A ruptured blood vessel or aneurysm",
+   "A seizure",
+   "A blood clot blocking a vessel",
+   "A drop in blood sugar"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "Hemorrhagic strokes are caused by a rupture in a blood vessel or an aneurysm"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "When imaging is inconclusive, the most reliable way to diagnose subarachnoid hemorrhage is",
+  "choices": [
+   "A chest x-ray to look for fluid in the lungs",
+   "Lumbar puncture with CSF analysis",
+   "A blood pressure check taken in both arms",
+   "A hearing test completed in the sound booth"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "lumbar puncture with analysis of the CSF is the most reliable method"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Small strokes and TIAs are important because they",
+  "choices": [
+   "Always cause permanent paralysis",
+   "Only occur in children",
+   "Warn that a more serious stroke may occur",
+   "Never need treatment"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "small strokes are important warning signs"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "People with heart disease have what stroke risk compared with people with normal hearts?",
+  "choices": [
+   "Half",
+   "The same",
+   "Slightly less",
+   "More than twice"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "people with heart disease have more than twice the risk of stroke"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Hypertension is difficult to detect because",
+  "choices": [
+   "Its symptoms are vague and easily attributed to other causes",
+   "It affects only older adults and never younger ones",
+   "It always causes severe pain that sends people to the doctor",
+   "It has no effect on the blood vessels of the brain"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "Symptoms of hypertension are not clearly identifiable"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A drop attack is",
+  "choices": [
+   "Loss of consciousness with seizures that last several minutes",
+   "A sudden loss of postural control with collapse while conscious",
+   "A slow fall caused by fatigue after standing for a while",
+   "A fall caused by low blood sugar in a person with diabetes"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "Drop attacks in which there is a sudden loss of motor and postural control"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Aspirin after a TIA",
+  "choices": [
+   "Replaces surgery in all cases",
+   "Increases the risk of stroke",
+   "Lowers the risk of further stroke",
+   "Cures the underlying blockage"
+  ],
+  "correct_index": 2,
+  "explanation": "The text gives 15% to 58% reduction.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "Aspirin has been shown to reduce the risk of further stroke"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Secondary complications after stroke",
+  "choices": [
+   "Are rare and minor",
+   "Always resolve alone",
+   "Only occur in hemorrhagic stroke",
+   "Can be more disabling than the stroke itself"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "Secondary complications are important to recovery and rehabilitation"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "CT is most useful for diagnosing stroke caused by",
+  "choices": [
+   "Hemorrhage",
+   "Diabetes",
+   "Recent infarction",
+   "Sleep apnea"
+  ],
+  "correct_index": 0,
+  "explanation": "CT may be normal in recent infarction.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "It is most useful in the diagnosis of stroke caused by hemorrhage"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Acquired brain injury is damage that",
+  "choices": [
+   "Results from a degenerative disease that worsens slowly",
+   "Occurs after birth and is not congenital or degenerative",
+   "Follows a stroke and no other cause of damage",
+   "Is present at birth because of a congenital condition"
+  ],
+  "correct_index": 1,
+  "explanation": "The WHO definition.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "Acquired brain injury (ABI) is defined by the World Health Organization"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The most common cause of severe TBI is",
+  "choices": [
+   "Falls from a standing height, usually at home",
+   "Sports and recreation injuries in young people",
+   "Motor vehicle accidents",
+   "Assaults and violence in the community"
+  ],
+  "correct_index": 2,
+  "explanation": "Falls cause most TBI overall.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "Falls are the most common cause of TBI"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The most common preventable cause of hospital death in TBI is",
+  "choices": [
+   "Pneumonia that follows a long period in bed",
+   "Seizures that continue after the injury occurs",
+   "Infection from wounds and tubes placed in the hospital",
+   "Pulmonary emboli from DVT"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "DVT can give rise to pulmonary emboli"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Diffuse axonal injury affects the",
+  "choices": [
+   "Parasagittal white matter, corpus callosum, brainstem and cerebellum",
+   "The skin and muscle layers over the skull",
+   "The spinal cord only, causing paralysis below the injury",
+   "Peripheral nerves of the arms and legs only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "Structures sensitive to diffuse axonal injury (DAI) include the parasagittal white matter"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Level I of the LCFS is",
+  "choices": [
+   "Confused agitated behavior that includes fighting",
+   "Dense unresponsiveness to all external stimuli",
+   "Automatic and robot-like behavior with poor judgment",
+   "Purposeful and appropriate behavior in a familiar setting"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "Level I of the LCFS is a period of dense unresponsiveness"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Which drug is commonly prescribed for spasticity after brain injury?",
+  "choices": [
+   "Aspirin",
+   "Warfarin",
+   "Baclofen",
+   "Insulin"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists baclofen, tizanidine, dantrolene.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "Commonly prescribed medications include baclofen, tizanidine, dantrolene"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The most common pain in brain tumor patients is",
+  "choices": [
+   "Abdominal pain",
+   "Back pain",
+   "Chest pain",
+   "Headache"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "Headache is the most common type of pain experienced"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The sensory organ most commonly damaged after trauma is the",
+  "choices": [
+   "External ear",
+   "Nose",
+   "Tongue",
+   "Eye"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "The external ear is the most commonly damaged sensory organ"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Even with the same deficit, the impact of disability",
+  "choices": [
+   "Is identical for everyone who has the same deficit",
+   "Depends on the person's life situation",
+   "Can be predicted from the CT scan findings",
+   "Depends only on the person's age at the time"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch09-cerebrovascular-accident.md",
+   "heading": "is different, depending on the"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Which side effect is common with radiation therapy?",
+  "choices": [
+   "Hair growth",
+   "Weight gain only",
+   "Fatigue",
+   "Increased energy"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists fatigue, fever/chills and sore mouth.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "Common side effects of radiation therapy"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u4-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Vision problems after brain injury include",
+  "choices": [
+   "Only glaucoma",
+   "Only color blindness",
+   "Only cataracts",
+   "Diplopia, ptosis and nystagmus"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch12-acquired-brain-injury.md",
+   "heading": "These deficits include binocular, oculomotor"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Quadriplegia results from damage to",
+  "choices": [
+   "The cervical cord segments",
+   "The thoracic cord segments",
+   "The lumbar cord segments",
+   "The sacral cord segments"
+  ],
+  "correct_index": 0,
+  "explanation": "It affects all four extremities.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "Quadriplegia refers to lost or limited function of all extremities"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which is a sign of autonomic dysreflexia?",
+  "choices": [
+   "Cold dry skin with a slow pulse and shallow breathing",
+   "Sudden pounding headache with sweating and flushing",
+   "Low blood pressure with pallor and a cold clammy feeling",
+   "Slow gradual fatigue that develops over several weeks"
+  ],
+  "correct_index": 1,
+  "explanation": "The text lists these signs.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "Signs to look for include a sudden, pounding headache"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Why must autonomic dysreflexia be managed promptly?",
+  "choices": [
+   "It causes only temporary discomfort that passes alone",
+   "It causes permanent skin damage over bony areas",
+   "Blood pressure can rise dramatically, risking stroke or death",
+   "It causes bone loss in the legs and the hips"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "there is risk of stroke or death if the situation is ignored or mismanaged"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "A person with suspected SCI should be",
+  "choices": [
+   "Given range of motion exercises to prevent stiffness",
+   "Sat upright in a chair to help with breathing",
+   "Walked to the car to be transported to the hospital",
+   "Immobilized with a backboard and neck brace before transport"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "immobilized with a backboard and neck brace before transport"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Lower motor neuron injuries cause",
+  "choices": [
+   "Flaccid paralysis, atrophy and absent reflexes",
+   "Spastic paralysis with brisk reflexes",
+   "Normal reflexes",
+   "Increased muscle tone"
+  ],
+  "correct_index": 0,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "LMN injuries are characterized by"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "The best treatment of UTI in SCI is",
+  "choices": [
+   "Reduced fluid intake to limit how often the bladder fills",
+   "Prevention with a voiding schedule and clean technique",
+   "Long-term antibiotics taken daily to stop infection",
+   "Waiting for symptoms before any treatment is begun"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "The best treatment of UTI is prevention"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which area is at risk of pressure injury in SCI?",
+  "choices": [
+   "The muscle bellies of the thighs and upper arms",
+   "The palms and fingertips from gripping the wheelchair",
+   "Sacrum, ischium, calcaneus and scapula",
+   "The forehead and the earlobes from lying on pillows"
+  ],
+  "correct_index": 2,
+  "explanation": "Bony prominences are at risk.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "bony prominences (e.g., the sacrum, ischium, calcaneus, and scapula)"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Assuming upright position slowly helps avoid",
+  "choices": [
+   "Skin tears",
+   "Contractures",
+   "Spasticity",
+   "Orthostatic symptoms"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "assuming an upright position slowly"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "The most common joint disease in the upper extremity is",
+  "choices": [
+   "Osteoarthritis",
+   "Lupus",
+   "Rheumatoid arthritis",
+   "Gout"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "Osteoarthritis is the most common joint disease in the upper extremity"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Common fractures from falls include the",
+  "choices": [
+   "Skull and jaw bones from head injuries",
+   "Humerus, wrist, pelvis and hip",
+   "The spine only from twisting movements",
+   "Fingers and toes from catching on objects"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "The most common fractures that result from falls"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Pale or bluish skin, absent radial pulse and severe pain after a fracture suggest",
+  "choices": [
+   "Healing",
+   "Infection",
+   "Ischemia",
+   "Dehydration"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists these signs.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "Signs of ischemia include pale or bluish skin"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "A hemiarthroplasty replaces",
+  "choices": [
+   "The knee joint including the tibia and femur surfaces",
+   "The entire hip joint including the socket and the femur",
+   "The acetabulum socket only, leaving the femoral head",
+   "The femoral head and neck with a metal prosthesis"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "A hemiarthroplasty is a partial joint replacement"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A wrist splint after ORIF is used for",
+  "choices": [
+   "2 to 6 weeks or until union",
+   "6 months, until the bone has fully remodeled",
+   "1 day, until the swelling has gone down",
+   "1 year, as the strength returns to the wrist"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "a wrist splint should be used for 2 to 6 weeks"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "After hip surgery therapists encourage clients to avoid",
+  "choices": [
+   "Sitting in a chair for meals and activities",
+   "Hip rotation to protect the surgical hip",
+   "Walking with a walker for short distances daily",
+   "Taking pain medication prescribed after the operation"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "avoid hip rotation in general to ensure that the surgical hip is protected"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Early osteoporosis usually",
+  "choices": [
+   "Causes severe pain",
+   "Causes swelling",
+   "Has no symptoms",
+   "Causes fever"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "In the early stages of osteoporosis, symptoms are not usually present"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The most common cause of burns is",
+  "choices": [
+   "Scalding",
+   "Electricity",
+   "Chemicals",
+   "Fire or flame"
+  ],
+  "correct_index": 3,
+  "explanation": "Flame is 42%.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch13-burns.md",
+   "heading": "fire/flame inury (42%)"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The Parkland formula gives",
+  "choices": [
+   "4 mL/kg per percent burn for the first 24 hours",
+   "10 mL/kg per percent burn",
+   "2 mL/kg per percent burn for 12 hours",
+   "1 L per hour"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch13-burns.md",
+   "heading": "According to the Baxter (Parkland) formula"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The most common cause of death in the acute phase of burns is",
+  "choices": [
+   "Dehydration",
+   "Sepsis",
+   "Stroke",
+   "Heart attack"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch13-burns.md",
+   "heading": "the most common cause of death is sepsis"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Burn splints are used to",
+  "choices": [
+   "Replace dressings",
+   "Increase blood flow",
+   "Prevent contracture deformities",
+   "Apply compression for edema only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch13-burns.md",
+   "heading": "Splints are constructed to prevent the formation of contracture deformities"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A mesh graft differs from a sheet graft because it",
+  "choices": [
+   "Is made of synthetic material",
+   "Is placed on the face only",
+   "Is thicker",
+   "Has small holes so it can be expanded"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch13-burns.md",
+   "heading": "A mesh graft is a graft that has small holes"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u5-q021",
+  "event_id": "occupational-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Bouchard's nodes occur at the",
+  "choices": [
+   "Proximal interphalangeal joints",
+   "Wrist",
+   "Elbow",
+   "Distal interphalangeal joints"
+  ],
+  "correct_index": 0,
+  "explanation": "Heberden's are distal.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "Bouchard"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Insulin is a hormone made by the",
+  "choices": [
+   "Thyroid",
+   "Pancreas",
+   "Kidney",
+   "Liver"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch11-diabetes.md",
+   "heading": "Insulin is a hormone produced by the pancreas"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Diabetes is diagnosed with a fasting glucose of",
+  "choices": [
+   "100 mg/dL",
+   "80 mg/dL",
+   "126 mg/dL or higher",
+   "110 mg/dL"
+  ],
+  "correct_index": 2,
+  "explanation": "The text gives 126 mg/dL.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch11-diabetes.md",
+   "heading": "fasting blood glucose level is"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "The three classic symptoms of diabetes are",
+  "choices": [
+   "Chest pain, nausea and sweating",
+   "Fever, cough and rash",
+   "Tremor, rigidity and bradykinesia",
+   "Polyuria, polydipsia and polyphagia"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists them.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch11-diabetes.md",
+   "heading": "polyuria, polydipsia, polyphagia"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A major limit on glycemic control in type 1 diabetes is",
+  "choices": [
+   "The risk of hypoglycemia",
+   "The cost of insulin",
+   "Poor sleep",
+   "Weight loss"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch11-diabetes.md",
+   "heading": "Risk of hypoglycemia is a major limiting factor"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Type 1 patients should monitor glucose",
+  "choices": [
+   "Only when the person feels ill or has symptoms",
+   "Three to four times per day",
+   "Once a week before the visit with the physician",
+   "Once a month when the supplies are replaced"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch11-diabetes.md",
+   "heading": "monitor glucose levels three to four times per day"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Autonomic neuropathy in diabetes leads to",
+  "choices": [
+   "Thicker nails with an increase in hair growth",
+   "Increased sweating only, without any effect on skin",
+   "Dry, cracked skin prone to ulceration",
+   "Oily skin with increased sweating in the hands and feet"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch11-diabetes.md",
+   "heading": "Autonomic neuropathy results in dry, cracked skin"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Active smoking in a person with diabetes",
+  "choices": [
+   "Lowers blood sugar levels during the first hour",
+   "Has no effect on cardiovascular risk in people with diabetes",
+   "Improves blood flow to the legs and the feet",
+   "Doubles the risk of cardiovascular disease"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch11-diabetes.md",
+   "heading": "Active smoking doubles the risk of CVD"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which is a controllable CAD risk factor?",
+  "choices": [
+   "Smoking",
+   "Sex",
+   "Age",
+   "Family history"
+  ],
+  "correct_index": 0,
+  "explanation": "The text lists smoking, obesity, diabetes, cholesterol.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch10-cardiopulmonary-disorders.md",
+   "heading": "Smoking, obesity, diabetes, and high cholesterol"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which risk factors can't be controlled?",
+  "choices": [
+   "Diabetes and cholesterol",
+   "Family history and age",
+   "Smoking and exercise",
+   "Obesity and diet"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch10-cardiopulmonary-disorders.md",
+   "heading": "Family history and age are risk factors that cannot be controlled"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The most common causes of CHF are",
+  "choices": [
+   "Diabetes and anemia",
+   "Stroke and seizure",
+   "CAD and hypertension",
+   "Pneumonia and asthma"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch10-cardiopulmonary-disorders.md",
+   "heading": "the most common causes are CAD and HTN"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The most common source of lung irritants in chronic bronchitis is",
+  "choices": [
+   "Dust",
+   "Chemicals",
+   "Air pollution",
+   "Cigarette smoke"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch10-cardiopulmonary-disorders.md",
+   "heading": "By far the most common source of irritants is cigarette smoke"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Coughing should not be totally stopped because it",
+  "choices": [
+   "Removes excess mucus from the airways",
+   "Lowers blood pressure during periods of rest at night",
+   "Improves sleep by tiring the respiratory muscles",
+   "Strengthens the heart muscle through the repeated effort"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch10-cardiopulmonary-disorders.md",
+   "heading": "coughing is an important mechanism for removing excess mucus"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Pneumonia exposure that occurs in the community is called",
+  "choices": [
+   "Aspiration pneumonia",
+   "Community-acquired pneumonia",
+   "Chronic pneumonia",
+   "Hospital-acquired pneumonia"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch10-cardiopulmonary-disorders.md",
+   "heading": "called community-acquired pneumonia"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "AMD causes loss of",
+  "choices": [
+   "Peripheral vision",
+   "Night vision only",
+   "Central vision",
+   "Color vision only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch18-low-vision-disorders.md",
+   "heading": "AMD results in loss of central vision"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The most common cause of low vision after 40 includes",
+  "choices": [
+   "Corneal scarring, color blindness and nearsightedness",
+   "Retinal tears, migraines and dry eye problems",
+   "Infections of the eyelid, tear duct and the conjunctiva",
+   "Macular degeneration, glaucoma and cataracts"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch18-low-vision-disorders.md",
+   "heading": "the three most common causes of low vision for people who are over 40"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The most common glaucoma in Western cultures is",
+  "choices": [
+   "Open-angle",
+   "Neovascular",
+   "Congenital",
+   "Angle-closure"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch18-low-vision-disorders.md",
+   "heading": "Open-angle glaucoma is the most common form of glaucoma in Western cultures"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Low vision increases the risk of",
+  "choices": [
+   "Increased social participation and community involvement",
+   "Depression, isolation and falls",
+   "Better balance and faster recovery from illness",
+   "Improved memory and attention in daily activities"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch18-low-vision-disorders.md",
+   "heading": "increase the risk of depression, social isolation, fall injuries"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The most common site of TB infection is the",
+  "choices": [
+   "Liver",
+   "Skin",
+   "Lung",
+   "Kidney"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch19-infectious-diseases.md",
+   "heading": "The most common site of infection is the lung"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "HIV Stage 3 (AIDS) requires a T cell count below",
+  "choices": [
+   "1000",
+   "500",
+   "50",
+   "200"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch19-infectious-diseases.md",
+   "heading": "The official criteria for a diagnosis of HIV Stage 3"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Which blood test screens for HIV antibodies?",
+  "choices": [
+   "ELISA",
+   "PSA",
+   "CBC",
+   "A1c"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch19-infectious-diseases.md",
+   "heading": "ELISA, is a sensitive screening test"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q021",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Which is a common route of HIV transmission?",
+  "choices": [
+   "Coughing",
+   "Injection drug use",
+   "Casual contact",
+   "Shared meals"
+  ],
+  "correct_index": 1,
+  "explanation": "The text lists it.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch19-infectious-diseases.md",
+   "heading": "Most common routes of transmission include unprotected sex"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u6-q022",
+  "event_id": "occupational-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "About what share of type 2 patients are obese?",
+  "choices": [
+   "5%",
+   "20%",
+   "80%",
+   "50%"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch11-diabetes.md",
+   "heading": "80% of people with type 2 diabetes are obese"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Progressive neurological disorders are",
+  "choices": [
+   "Short-term conditions that resolve with rest and treatment",
+   "Injuries to the spine that follow a major accident",
+   "Infections of the brain that respond to antibiotics",
+   "Chronic CNS diseases that cause function to deteriorate over time"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch14-progressive-neurological-disorders.md",
+   "heading": "PNDs are a group of diseases that affect various areas of the central nervous system"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Demyelination in MS",
+  "choices": [
+   "Forms plaques that slow impulse conduction",
+   "Increases nerve speed so that signals travel faster",
+   "Repairs the damaged axons along the nerve pathways",
+   "Strengthens muscles by building the fibers of the nerve"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch14-progressive-neurological-disorders.md",
+   "heading": "Demyelination of the neurons in the CNS results in scar tissue formation"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Optic neuritis causes",
+  "choices": [
+   "Gradual hearing loss in the affected ear over months",
+   "Sudden vision loss with pain behind the eye",
+   "Seizures that begin in one hand and spread",
+   "Resting tremor of the hands and the head"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch14-progressive-neurological-disorders.md",
+   "heading": "Sudden loss of vision with pain in or behind the eye"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which is a primary symptom of Parkinson's disease?",
+  "choices": [
+   "Intention tremor",
+   "Flaccid paralysis",
+   "Resting tremor",
+   "Aphasia"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists four primary symptoms.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch14-progressive-neurological-disorders.md",
+   "heading": "resting tremor, rigidity, bradykinesia, or postural instability"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Bradykinesia means",
+  "choices": [
+   "Loss of speech",
+   "Excess movement",
+   "Loss of sensation",
+   "Slowness of movement"
+  ],
+  "correct_index": 3,
+  "explanation": "It is a primary symptom of PD.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch14-progressive-neurological-disorders.md",
+   "heading": "resting tremor, rigidity, bradykinesia, or postural instability"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Stage III of Parkinson's disease is marked by",
+  "choices": [
+   "Bilateral signs with impaired balance",
+   "Complete wheelchair dependence for all mobility",
+   "Unilateral signs only, with normal balance",
+   "No symptoms and no change in daily function"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch14-progressive-neurological-disorders.md",
+   "heading": "Stage III: Signs of PD are bilateral and balance is impaired"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A pallidotomy destroys part of the",
+  "choices": [
+   "Frontal lobe",
+   "Globus pallidus",
+   "Cerebellum",
+   "Hippocampus"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch14-progressive-neurological-disorders.md",
+   "heading": "A pallidotomy is a surgical procedure"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which is a common feature of ALS?",
+  "choices": [
+   "Joint swelling and stiffness in the small joints of the hands",
+   "Resting tremor of the hands without muscle weakness",
+   "Progressive muscle loss with difficulty speaking and swallowing",
+   "Sudden hearing loss that begins in one ear"
+  ],
+  "correct_index": 2,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch14-progressive-neurological-disorders.md",
+   "heading": "Progressive loss of muscle movement, spasticity"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "RA is characterized by",
+  "choices": [
+   "Single episode",
+   "Steady constant improvement",
+   "Sudden onset only",
+   "Flare-ups and remissions"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch15-rheumatic-diseases.md",
+   "heading": "RA is frequently characterized by exacerbations"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "The most common cervical disorder in RA is",
+  "choices": [
+   "Atlantoaxial subluxation",
+   "Herniated disk",
+   "Whiplash",
+   "Scoliosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch15-rheumatic-diseases.md",
+   "heading": "The most common disorder is subluxation of the atlantoaxial joint"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Characteristic foot manifestations of RA include",
+  "choices": [
+   "Clubfoot and foot drop from nerve injury",
+   "Claw toes, hammer toes and hallux valgus",
+   "Flat feet and fallen arches in both of the feet",
+   "Bunions and plantar warts on the soles of the feet"
+  ],
+  "correct_index": 1,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch15-rheumatic-diseases.md",
+   "heading": "Characteristic manifestations of the feet include claw toes"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Dry eyes that feel like sand are",
+  "choices": [
+   "A sign of stroke",
+   "A sign of cataract",
+   "Part of the RA syndrome",
+   "A sign of glaucoma"
+  ],
+  "correct_index": 2,
+  "explanation": "The text mentions this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch15-rheumatic-diseases.md",
+   "heading": "as if they have sand in them"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "In rheumatic disease it is important to focus on",
+  "choices": [
+   "Surgery as the first choice for every affected joint",
+   "The laboratory results and imaging findings in the chart",
+   "Complete rest and avoiding all use of the joints",
+   "The context where daily activities are performed"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch15-rheumatic-diseases.md",
+   "heading": "It is important to focus on the context in which the individual must perform daily activities"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Muscular dystrophy involves a lack of",
+  "choices": [
+   "Dystrophin",
+   "Dopamine",
+   "Insulin",
+   "Myelin"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch21-muscular-dystrophy.md",
+   "heading": "lack, or absence, of the structural protein dystrophin"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Initial MD symptoms include",
+  "choices": [
+   "Vision loss and hearing loss in early childhood",
+   "Delayed motor development and proximal weakness",
+   "Seizures that begin in one hand and then spread",
+   "Resting tremor and slowed movement of the limbs"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch21-muscular-dystrophy.md",
+   "heading": "Initial symptoms include are delayed motor development"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "EDMD is unique because",
+  "choices": [
+   "It affects only girls from the time of birth",
+   "It has no genetic cause and starts in adulthood",
+   "Contractures appear before significant weakness",
+   "It resolves on its own as the person ages"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch21-muscular-dystrophy.md",
+   "heading": "formation of muscle contractures before any significant muscle weakness"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Tight heel cords can cause",
+  "choices": [
+   "Visual changes",
+   "Sleep disturbance",
+   "Foot drop",
+   "Toe walking and falls"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch21-muscular-dystrophy.md",
+   "heading": "Tightness of the heel cords may result in toe walking"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "People with MD are at high risk of",
+  "choices": [
+   "Pneumonia and respiratory infections",
+   "Anemia from poor absorption of iron in the diet",
+   "Dehydration from an inability to swallow liquids",
+   "Hearing loss and balance problems from the nerve damage"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch21-muscular-dystrophy.md",
+   "heading": "high risk for pneumonia and other respiratory infections"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Daily care for someone with MD includes",
+  "choices": [
+   "Avoiding all stretching",
+   "Careful skin inspection",
+   "High-protein diets only",
+   "Strict bed rest"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch21-muscular-dystrophy.md",
+   "heading": "Careful skin inspection should be incorporated"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "If one child has MD, who should be tested?",
+  "choices": [
+   "Only the child's doctors",
+   "No one",
+   "All siblings and parents",
+   "Only the mother"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch21-muscular-dystrophy.md",
+   "heading": "all siblings and parents should be tested"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q021",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The obesity risk in MD results from",
+  "choices": [
+   "A genetic tendency to gain weight and nothing more",
+   "Side effects of medication only, in all cases",
+   "Overeating alone, without any link to movement",
+   "Lack of mobility and loss of muscle function"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch21-muscular-dystrophy.md",
+   "heading": "People with MD are at high risk for obesity"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u7-q022",
+  "event_id": "occupational-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "About what share of MS patients have a progressive course with no remissions?",
+  "choices": [
+   "About 15%",
+   "About 1%",
+   "About 90%",
+   "About 50%"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch14-progressive-neurological-disorders.md",
+   "heading": "Approximately 15% experience the progressive pattern"
+  },
+  "objective_id": "o-phys",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Bipolar I disorder involves swings between",
+  "choices": [
+   "Sleep and wake",
+   "Mania and depression",
+   "Psychosis and sanity",
+   "Anxiety and calm"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "BPD I is characterized by mood swings"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "A mixed episode includes",
+  "choices": [
+   "Psychosis without any changes in mood at all",
+   "Only depression for two weeks with no mania",
+   "Manic and depressive symptoms almost daily for at least a week",
+   "Only mania for a whole month with no low mood"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "A mixed episode is characterized by the presence of both manic and major depressive symptoms"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "MDD and BPD are believed to result from",
+  "choices": [
+   "A single stressful event in the person's life",
+   "Poor parenting during early childhood and nothing else",
+   "One single gene that causes the illness in all cases",
+   "A combination of biologic, genetic and psychosocial factors"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "Both MDD and BDP are widely believed to result from a complex combination"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "For a mood disorder, symptoms must",
+  "choices": [
+   "Represent a significant change that interferes with daily living",
+   "Be present since birth and never change over time",
+   "Appear only at night and never during the day",
+   "Last exactly one day and then resolve without effect"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "Symptoms must represent a significant change in typical functioning"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Childhood depression carries a recurrence risk of",
+  "choices": [
+   "90% in adolescence and early adulthood",
+   "30% to 50% in adolescence and early adulthood",
+   "5% in adolescence, rarely after that point",
+   "0% because childhood depression does not return"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "Childhood depression carries a higher risk for recurrence"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Early treatment of bipolar disorder is associated with",
+  "choices": [
+   "More side effects",
+   "No change",
+   "A better prognosis",
+   "A worse prognosis"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "early treatment is associated with a better prognosis"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Mood stabilizers must be monitored so they don't",
+  "choices": [
+   "Cause allergic reactions in people sensitive to them",
+   "Lower the person's body temperature at night",
+   "Cause hair loss in the first weeks of use",
+   "Cause an episode at the opposite end of the spectrum"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "Monitoring of medication use is important"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "ECT is usually given",
+  "choices": [
+   "In a series over days or weeks",
+   "Daily for years",
+   "Only at night",
+   "As a single treatment"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "ECT is usually administered in a series"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Anhedonia and avolition in depression",
+  "choices": [
+   "Increase work productivity through greater drive",
+   "Lower motivation and the ability to work",
+   "Improve concentration for tasks that need attention",
+   "Increase the need for sleep and nothing more"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "anhedonia, avolition, and cognitive difficulties"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Distractibility and impulsivity in mania can",
+  "choices": [
+   "Improve self-care",
+   "Improve social participation",
+   "Interfere with the quality of self-care",
+   "Have no effect"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "Symptoms of distractibility, impulsivity, and psychomotor disturbances"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Occupational therapists",
+  "choices": [
+   "Diagnose all of the anxiety disorders they see in clinics",
+   "Perform ECT under the supervision of a physician",
+   "Prescribe antianxiety medication when it is needed",
+   "Do not make psychiatric diagnoses but need to understand the criteria"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "occupational therapists do not make psychiatric diagnoses"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A panic attack involves at least",
+  "choices": [
+   "Four symptoms peaking within 10 minutes",
+   "One symptom lasting an hour or more before it fades",
+   "Two symptoms lasting a full day with slow onset",
+   "Six symptoms lasting a week with gradual onset"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "appear quickly and peak within 10 minutes"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The most common anxiety disorder is",
+  "choices": [
+   "Social phobia",
+   "Specific phobia",
+   "PTSD",
+   "OCD"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "being the most common anxiety disorder"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The most useful intervention for OCD is",
+  "choices": [
+   "Medication alone, without any behavioral practice",
+   "Hospitalization for several months at a time",
+   "Exposure and response prevention",
+   "Rest and isolation until the symptoms go away"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "Exposure and response prevention has been identified as the most useful intervention"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "OCD often goes without treatment for",
+  "choices": [
+   "1 week",
+   "1 month",
+   "3 months",
+   "5 to 10 years"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "as many as 5 to 10 years after the initial onset"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "PTSD is often comorbid with",
+  "choices": [
+   "Depression and suicide risk",
+   "Diabetes and thyroid disease as the major link",
+   "Anemia and low blood pressure as the major link",
+   "Hearing loss and balance problems in older age"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "suicide risk associated with this diagnosis"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Benzodiazepine side effects include",
+  "choices": [
+   "Improved balance and better memory in older adults",
+   "Sedation, memory impairment and abuse potential",
+   "Increased alertness and faster reaction time",
+   "Weight loss and improved coordination"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "Side effects of benzodiazepines include sedation"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Anxiety can cause which cardiovascular/respiratory symptoms?",
+  "choices": [
+   "Chest wall pain only",
+   "Bradycardia and apnea",
+   "Tachycardia and hyperventilation",
+   "Low blood pressure only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "symptoms include tachycardia and hyperventilation"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "OT intervention for lifelong anxiety focuses on",
+  "choices": [
+   "Avoiding all stress",
+   "Eliminating all symptoms",
+   "Medication management",
+   "Meaningful daily routines"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "occupational therapy intervention can be focused toward the development or reestablishment of meaningful daily routines"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u8-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Mood stabilizer side effects include",
+  "choices": [
+   "Sedation, weight gain and tremors",
+   "Improved vision",
+   "Hair gain",
+   "Increased appetite only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch05-mood-disorders.md",
+   "heading": "Potential side effects include sedation, weight gain, tremors"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Schizophrenia can be",
+  "choices": [
+   "Cured with therapy",
+   "Treated but not cured",
+   "Cured with medication",
+   "Prevented by vaccination"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "Schizophrenia is a progressive disorder that can be treated, but not cured"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A bizarre delusion is",
+  "choices": [
+   "A loss of speech after a stroke or brain injury",
+   "A fear of a specific object or a situation",
+   "A belief in events that are clearly impossible",
+   "A false sensory perception such as hearing voices"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "Bizarre delusions are characterized by beliefs of events that are clearly impossible"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which is a less common hallucination?",
+  "choices": [
+   "Visual",
+   "Verbal",
+   "Auditory",
+   "Olfactory"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists olfactory, tactile and gustatory.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "Other, less common forms of hallucinations include olfactory"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Lack of insight can lead to",
+  "choices": [
+   "Resistance to treatment",
+   "Lower symptoms",
+   "Increased participation",
+   "Faster recovery"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "This lack of insight can lead to resistance to treatment"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which type is believed to have a better prognosis?",
+  "choices": [
+   "Catatonic type",
+   "Paranoid type",
+   "Disorganized type",
+   "Undifferentiated type"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "Persons with paranoid-type schizophrenia are believed to have a better prognosis"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "People who develop insight into their illness are at greater risk of",
+  "choices": [
+   "Delusions that become more bizarre and fixed",
+   "Mania and a sharp rise in energy and mood",
+   "Depression or demoralization",
+   "Seizures that start suddenly without warning"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "Individuals who develop insight into the severity of their illness"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The prodromal phase includes",
+  "choices": [
+   "Full recovery and return to the earlier level of function",
+   "Severe catatonia with a complete loss of movement",
+   "Stable remission without any further treatment",
+   "Suspiciousness, brief hallucinations and perceptual difficulties"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "Late-emerging symptoms in the prodromal phase"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Over time with repeated episodes",
+  "choices": [
+   "Negative and cognitive symptoms become more prominent",
+   "All symptoms resolve completely in later life",
+   "Positive symptoms intensify and become harder to control",
+   "Symptoms become identical from one person to another"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "negative and cognitive symptoms may become more prominent"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which symptoms persist even when medication controls positive symptoms?",
+  "choices": [
+   "Delusions",
+   "Cognitive impairments",
+   "Paranoia",
+   "Hallucinations"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "cognitive impairments, such as executive functions and abstract reasoning"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "First-generation antipsychotics work by",
+  "choices": [
+   "Increasing serotonin",
+   "Boosting acetylcholine",
+   "Blocking dopamine receptors",
+   "Blocking sodium channels"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "blocking dopamine receptors"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Developmental trauma disorder describes",
+  "choices": [
+   "A genetic condition present from birth in the child",
+   "A learning disorder that affects only reading skills",
+   "A form of intellectual disability caused by a gene",
+   "Symptoms in trauma-exposed children not captured by PTSD alone"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "exhibit several forms of posttraumatic symptoms and signs not captured"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Most inflicted abuse is committed by",
+  "choices": [
+   "Parents",
+   "Teachers",
+   "Peers",
+   "Strangers"
+  ],
+  "correct_index": 0,
+  "explanation": "The text says over 75%.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "Over 75% of inflicted abuse is a result of parental action"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The share of abused children less than 1 year old is",
+  "choices": [
+   "10%",
+   "67%",
+   "25%",
+   "90%"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "67% of abused children are less than 1 year old"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The three insecure attachment types are",
+  "choices": [
+   "Secure, loose and tight as styles of bonding",
+   "Passive, active and mixed as styles of bonding",
+   "Avoidant, ambivalent and disorganized",
+   "Anxious, calm and open as styles of bonding"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "avoidant, ambivalent, and disorganized"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Prolonged cortisol secretion causes",
+  "choices": [
+   "Improved resilience and stronger responses to stress",
+   "Better sleep and fewer problems with attention",
+   "Faster growth and earlier puberty in all children",
+   "Immunologic and neurologic changes"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "prolonged cortisol secretion results in significant physiologic changes"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Medication for trauma should be used",
+  "choices": [
+   "With trauma-specific treatment, not alone",
+   "Alone as the first-line treatment in all cases",
+   "Never, because medication is not helpful in trauma",
+   "Only in adults and not in children at any age"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "Medication should only be used in conjunction with trauma-specific treatment"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Repeated trauma results in",
+  "choices": [
+   "Reduced anxiety and better sleep through the night",
+   "Hyperarousal and exaggerated startle",
+   "Lower arousal and a calm response to sudden noises",
+   "Improved attention and persistence in school"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "Multiple exposures to violence and trauma result in autonomic"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Prognosis after trauma depends on",
+  "choices": [
+   "The medication prescribed after the abuse alone",
+   "The child's age at placement in foster care alone",
+   "Neurobiologic damage and resiliency factors",
+   "The type of school the child attends afterwards"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "neurobiologic damage and resiliency factors"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Which is a self-harm behavior noted?",
+  "choices": [
+   "Excessive sleeping during the day and at night",
+   "Withdrawal from friends as the only coping behavior",
+   "Overeating as the only coping behavior",
+   "Cutting, picking or burning the skin"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists these.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "cutting, picking"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u9-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Why might people with schizophrenia refuse a medication?",
+  "choices": [
+   "Side effects, risk, inconvenience and cost",
+   "It is too inexpensive to be taken seriously",
+   "It was never prescribed by a physician",
+   "They feel too well to need it any longer"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "not a favored medication"
+  },
+  "objective_id": "o-well",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "The most common ischemic injury in premature infants is",
+  "choices": [
+   "Microcephaly",
+   "Periventricular leukomalacia",
+   "Hydrocephalus",
+   "Anoxic encephalopathy"
+  ],
+  "correct_index": 1,
+  "explanation": "It occurs in white matter next to the ventricles.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch02-cerebral-palsy.md",
+   "heading": "The most common type of ischemic injury in the premature infant"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Twin births increase the probability of CP by",
+  "choices": [
+   "1%",
+   "50%",
+   "400%",
+   "10%"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch02-cerebral-palsy.md",
+   "heading": "There is a 400% increase in the probability of cerebral palsy in twin births"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "In 20% to 30% of early-onset CP cases the cause is",
+  "choices": [
+   "Prematurity",
+   "Genetic",
+   "Maternal infection",
+   "Unknown"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch02-cerebral-palsy.md",
+   "heading": "The cause remains unknown in 20% to 30% of cases"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Athetosis is characterized by",
+  "choices": [
+   "Fluctuating tone and excessive movement",
+   "Rigidity",
+   "Hypertonicity and restricted movement",
+   "Flaccidity"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch02-cerebral-palsy.md",
+   "heading": "Whereas spasticity is characterized by hypertonicity"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Athetoid CP results from involvement of the",
+  "choices": [
+   "Cerebellum",
+   "Basal ganglia",
+   "Frontal lobe",
+   "Spinal cord"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch02-cerebral-palsy.md",
+   "heading": "This type results from basal ganglia involvement"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Most children with diplegia",
+  "choices": [
+   "Use wheelchairs only and never walk with devices",
+   "Cannot walk and need a wheelchair for all mobility",
+   "Walk independently, some with devices",
+   "Walk with no devices or help at any time"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states 80% to 90%.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch02-cerebral-palsy.md",
+   "heading": "Approximately 80% to 90% of children with diplegia will walk independently"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Eating difficulties in CP increase the risk of",
+  "choices": [
+   "Obesity",
+   "Dehydration only",
+   "Anemia only",
+   "Aspiration"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch02-cerebral-palsy.md",
+   "heading": "Eating difficulties can result in increased risk of aspiration"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Autism characteristics typically emerge between",
+  "choices": [
+   "12 and 36 months",
+   "5 and 8 years",
+   "Adolescence",
+   "0 and 6 months"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch03-autism-spectrum-disorders.md",
+   "heading": "noticeably emerge between 12 and 36 months of age"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "The only ASD with a known single-gene cause is",
+  "choices": [
+   "PDD-NOS",
+   "Rett's disorder",
+   "Autistic disorder",
+   "Asperger's"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch03-autism-spectrum-disorders.md",
+   "heading": "stands alone as the only ASD"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "The first core symptom of autism is",
+  "choices": [
+   "Sensory seeking in noisy and crowded places",
+   "Repetitive movement and unusual interests in objects",
+   "Difficulty in social interaction",
+   "Aggression toward others when routines change"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch03-autism-spectrum-disorders.md",
+   "heading": "The first of the core symptoms, difficulty in social interaction"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Parents' most common initial concern in autism is",
+  "choices": [
+   "Hearing loss",
+   "Vision",
+   "Gross motor delay",
+   "Language delay"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch03-autism-spectrum-disorders.md",
+   "heading": "Marked delays and deviations are noted in language development"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Echolalia is",
+  "choices": [
+   "Repeating others' utterances",
+   "Whispering when anxious or in a new setting",
+   "Loss of speech after a period of normal talking",
+   "Rapid speech with a loud and pressured tone"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch03-autism-spectrum-disorders.md",
+   "heading": "echolalia"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "No single treatment works for all children with autism because",
+  "choices": [
+   "The treatments have not been proven in any study",
+   "No two children present with the same symptoms",
+   "Families commonly refuse the treatments offered",
+   "Medicine fails to help any child with autism"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch03-autism-spectrum-disorders.md",
+   "heading": "no two children with autism present with the same set of symptoms"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Disrupted routines in autism often result in",
+  "choices": [
+   "Reduced anxiety",
+   "Improved sleep",
+   "Temper tantrums",
+   "Better learning"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch03-autism-spectrum-disorders.md",
+   "heading": "temper tantrums that often result from disrupted routines"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "ID adaptive behavior limitation is at least",
+  "choices": [
+   "Three standard deviations below the mean on the test",
+   "Zero standard deviations from the mean on the test",
+   "One standard deviation below the mean on the test",
+   "Two standard deviations below the mean"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch04-intellectual-disability.md",
+   "heading": "at least two standard deviations below the mean"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Down syndrome is caused by",
+  "choices": [
+   "An extra 21st chromosome",
+   "A missing X",
+   "A single gene on X",
+   "Maternal infection"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch04-intellectual-disability.md",
+   "heading": "Down syndrome is generally caused by an extra 21st chromosome"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Accepted ID prevalence is about",
+  "choices": [
+   "0.1%",
+   "2.5%",
+   "10%",
+   "25%"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch04-intellectual-disability.md",
+   "heading": "accept a prevalence of 2.5%"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Pervasive support means support",
+  "choices": [
+   "Only during a crisis, then withdrawn afterwards",
+   "Only at school, during the hours of the school day",
+   "In all life areas and environments daily",
+   "Only occasionally, when a crisis arises at home"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch04-intellectual-disability.md",
+   "heading": "Pervasive support refers to the need for support in all life areas"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Most cases of intellectual disability are",
+  "choices": [
+   "Reversible",
+   "Progressive",
+   "Cured by age 18",
+   "Nonprogressive"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch04-intellectual-disability.md",
+   "heading": "Most cases of ID are nonprogressive"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Adaptive skills should be assessed",
+  "choices": [
+   "In all performance contexts",
+   "Only at home where the child is most comfortable",
+   "Only in clinics where the best testing equipment is",
+   "Only at school where the child is most often tested"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch04-intellectual-disability.md",
+   "heading": "should be assessed in all of the"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u10-q021",
+  "event_id": "occupational-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Fragile X results from",
+  "choices": [
+   "Birth trauma that injures the brain at delivery",
+   "A mutation at the fragile site on the X chromosome",
+   "Lead exposure in the first years of life",
+   "An extra copy of chromosome 21 in each cell"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch04-intellectual-disability.md",
+   "heading": "fragile X syndrome is the result of a mutation"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The most prevalent dementia is",
+  "choices": [
+   "Frontotemporal dementia",
+   "Vascular dementia",
+   "Alzheimer's disease",
+   "Lewy body dementia"
+  ],
+  "correct_index": 2,
+  "explanation": "The text gives about 70% of cases.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "AD is the most common form of dementia and accounts for about 70%"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The second most common dementia is",
+  "choices": [
+   "Alzheimer's",
+   "HIV dementia",
+   "Parkinson's",
+   "Vascular dementia"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "vascular dementia is second to AD"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Delirium without clear cause may signal",
+  "choices": [
+   "An asymptomatic urinary tract infection",
+   "A stroke that has just occurred in the person",
+   "Dehydration from not drinking enough fluids",
+   "A brain tumor that is growing slowly in the head"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "An asymptomatic urinary tract infection is often suspected when a delirium occurs"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Late-onset AD is associated with",
+  "choices": [
+   "A viral infection",
+   "The apolipoprotein E gene",
+   "The dystrophin gene",
+   "The insulin gene"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "polymorphism in the apolipoprotein E gene"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Early AD signs can be mistaken for",
+  "choices": [
+   "Seizures",
+   "Stroke",
+   "Normal aging",
+   "Depression only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "the first signs can be mistaken for normal aging"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Vascular dementia progression can be slowed by",
+  "choices": [
+   "Antihistamine drugs taken daily as a preventive",
+   "Bed rest and avoiding any physical activity",
+   "Repeated cognitive tests to track memory loss",
+   "Controlling cardiovascular risk factors"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "Controlling the risk factors and treating cardiovascular disease"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "First management strategies for AD behavior are",
+  "choices": [
+   "Psychological interventions and caregiver training",
+   "Medication to control the behavior as soon as it appears",
+   "Physical restraints to keep the person from harm",
+   "Hospitalization at the first sign of agitation"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "psychological interventions and caregiver training should be the first management strategies"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A dementia course is characterized by",
+  "choices": [
+   "Fluctuating levels of consciousness",
+   "Gradual onset and continuing decline",
+   "Sudden onset and recovery",
+   "Rapid improvement"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "gradual onset and continuing cognitive decline"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "In delirium, medications to withdraw include",
+  "choices": [
+   "Antibiotics, which treat infection in the urinary tract",
+   "Fluids, which are given to prevent dehydration",
+   "Sedatives and CNS-acting drugs",
+   "Vitamins, which are used to support nutrition"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "withdraw any sedatives or most medications that act on the central nervous system"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "AD symptom treatment targets",
+  "choices": [
+   "Blood sugar and insulin dosing",
+   "Hearing and vision in older age",
+   "Heart rate and blood pressure during exercise",
+   "Cognitive decline, psychiatric symptoms and behavior"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "Symptom treatment targets cognitive decline"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "In middle-stage AD, the person can no longer",
+  "choices": [
+   "Differentiate days",
+   "Eat",
+   "Speak any words",
+   "Walk"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "can no longer differentiate days"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A compensation for shopping is",
+  "choices": [
+   "Using cash only and avoiding any cards",
+   "Shopping in the neighborhood and using a card",
+   "Shopping online only, with deliveries to the home",
+   "Avoiding shopping altogether to reduce confusion"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "Compensations can include shopping only in the neighborhood"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Vascular dementia symptoms include",
+  "choices": [
+   "Tremor and rigidity with slowed movement",
+   "Paralysis on one side of the body only",
+   "Amnesia, aphasia, apraxia and executive dysfunction",
+   "Vision loss with eye pain and blurring"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "amnesia, receptive or expressive aphasia"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Low vision is which cause of impaired function over 70?",
+  "choices": [
+   "Second most common",
+   "Most common",
+   "Rare",
+   "Third most common"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch18-low-vision-disorders.md",
+   "heading": "Low vision is the third most common cause of impaired function"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Fractures from falls in older adults are most common at the",
+  "choices": [
+   "Humerus, wrist, pelvis and hip",
+   "The toes, from stubbing and tripping",
+   "The spine only, from twisting movements",
+   "The skull and the bones of the face"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "The most common fractures that result from falls"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "With weakened bone, an older adult should",
+  "choices": [
+   "Avoid all activity to prevent any chance of falls",
+   "Practice joint protection and fall prevention",
+   "Wear a rigid brace every day to protect the bones",
+   "Stop taking calcium and vitamin D supplements"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "extra caution in joint protection and fall prevention"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Pneumonia risk with age",
+  "choices": [
+   "Disappears after the age of sixty-five",
+   "Falls, with less chance of hospitalization or death",
+   "Rises: greater chance of hospitalization or death",
+   "Stays the same at every age"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch10-cardiopulmonary-disorders.md",
+   "heading": "the older the person with this diagnosis"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Hyperglycemia mortality in elders is usually due to",
+  "choices": [
+   "Age alone",
+   "Exercise",
+   "Diet",
+   "A comorbid condition"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch11-diabetes.md",
+   "heading": "Mortality from hyperglycemia increases with age"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Behavior consequences should be managed so that",
+  "choices": [
+   "Uncooperative behavior is not reinforced",
+   "All behavior is punished to discourage repeats",
+   "The person is isolated until the behavior stops",
+   "All behavior is ignored whatever its cause"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch08-dementia.md",
+   "heading": "incooperative behavior"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u11-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Bone density screenings are useful for",
+  "choices": [
+   "Diagnosing arthritis",
+   "Osteopenia, which is reversible",
+   "Heart disease",
+   "Diagnosing stroke"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "As osteopenia is a reversible condition"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q001",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "At the beginning of a HOSA skill, the competitor should",
+  "choices": [
+   "Begin the activity and wash hands afterward",
+   "Skip the greeting and begin the skill right away",
+   "Wash hands or use alcohol-based rub",
+   "Put on sterile gloves and a gown before beginning"
+  ],
+  "correct_index": 2,
+  "explanation": "Hand hygiene starts every sheet.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Washed hands or used alcohol-based hand-rub for hand hygiene"
+  },
+  "objective_id": "o-eth",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u12-q002",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "At the end of a skill, the competitor should",
+  "choices": [
+   "Remove the patient's gown",
+   "Wash the equipment",
+   "Leave the room",
+   "Perform hand hygiene again"
+  ],
+  "correct_index": 3,
+  "explanation": "Hand hygiene is also last.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Washed hands or used alcohol-based hand-rub for hand hygiene"
+  },
+  "objective_id": "o-eth",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u12-q003",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The patient is identified to",
+  "choices": [
+   "Confirm the right person before instruction",
+   "Obtain written consent for treatment",
+   "Check insurance coverage for the visit",
+   "Start the billing process for the session"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet requires it.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Identified the patient"
+  },
+  "objective_id": "o-eth",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u12-q004",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The value emphasizing empathy and respect for each person is",
+  "choices": [
+   "Freedom",
+   "Dignity",
+   "Prudence",
+   "Truth"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Dignity_ emphasizes the importance of valuing the inherent worth"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q005",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The value of upholding fairness and objectivity is",
+  "choices": [
+   "Altruism",
+   "Freedom",
+   "Justice",
+   "Prudence"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-thinking-like-an-ot.md",
+   "heading": "Justice_ places value on the upholding"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q006",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Safe body mechanics for lifting include",
+  "choices": [
+   "Twisting at the waist to turn with the load",
+   "Carrying the load on one shoulder to free a hand",
+   "Lifting with the back muscles and straight legs",
+   "No bending or twisting; pivot on the feet"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "No bending or twisting was noted, instead pivoted on feet"
+  },
+  "objective_id": "o-eth",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u12-q007",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Loads should not be carried",
+  "choices": [
+   "On one shoulder, under one arm or in one hand",
+   "Between mid-thigh and mid-chest, close to the body",
+   "At mid-chest height, with both hands",
+   "Close to the body, using both arms evenly"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "No carrying loads on one shoulder, under an arm, or in one hand"
+  },
+  "objective_id": "o-eth",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u12-q008",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Skills must be completed on the correct side based on",
+  "choices": [
+   "The therapist's dominant hand",
+   "The scenario's weak side",
+   "The equipment layout",
+   "The patient's preference"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch01-01-occupational-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill completed on the correct side based on scenario weak side"
+  },
+  "objective_id": "o-eth",
+  "support": "guidelines"
+ },
+ {
+  "id": "ot-u12-q009",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Autonomic dysreflexia ignored can cause",
+  "choices": [
+   "Skin rash",
+   "Hearing loss",
+   "Stroke or death",
+   "Weight gain"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "there is risk of stroke or death if the situation is ignored or mismanaged"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q010",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "An undetected DVT may cause",
+  "choices": [
+   "Infection of the skin",
+   "Fracture",
+   "Spasticity",
+   "Embolism and death"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "An undetected and unmanaged DVT may result in an embolism"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q011",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "To prevent pressure injury, protect",
+  "choices": [
+   "Bony prominences",
+   "Fingers only",
+   "Hair",
+   "Muscle bellies"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "bony prominences"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q012",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Surfaces that carry sputum should be cleaned",
+  "choices": [
+   "Only when they are visibly dirty or stained",
+   "With a disinfectant between clients",
+   "Weekly during the scheduled deep cleaning",
+   "Once a day at the end of the work shift"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch19-infectious-diseases.md",
+   "heading": "should be cleaned with an appropriate disinfectant between clients"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q013",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Ethically, a client at risk of HIV must",
+  "choices": [
+   "Kept uninformed to avoid causing the person distress",
+   "Told by a family member instead of the therapist",
+   "Be informed of the risk to self and others",
+   "Not told about the risk to avoid stigma"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch19-infectious-diseases.md",
+   "heading": "Ethically and legally, she must be informed"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q014",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Discretion is important for children with infection to",
+  "choices": [
+   "Increase activity",
+   "Avoid treatment",
+   "Hide their diagnosis from parents",
+   "Prevent negative social consequences"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch19-infectious-diseases.md",
+   "heading": "Discretion will be important to keep the children from suffering negative social consequences"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q015",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "OT practitioners follow orthopedic precautions by",
+  "choices": [
+   "Working with the referring physician on protocol",
+   "Using their own protocol and ignoring the physician",
+   "Ignoring the precautions once the client feels better",
+   "Letting the client decide which precautions to follow"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "should work closely with the referring physician for the appropriate protocol and precautions"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q016",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "A hip precaution after surgery is to avoid",
+  "choices": [
+   "Standing",
+   "Hip rotation",
+   "Walking",
+   "Sitting"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch17-orthopedics.md",
+   "heading": "avoid hip rotation in general"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q017",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Lack of insight can lead to",
+  "choices": [
+   "Faster recovery",
+   "Better cooperation",
+   "Resistance to treatment",
+   "No change"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch06-schizophrenia-and-other-psychotic-disorders.md",
+   "heading": "This lack of insight can lead to resistance to treatment"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q018",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Child abuse data are affected by",
+  "choices": [
+   "Overreporting",
+   "No bias",
+   "Perfect accuracy",
+   "A large underreporting bias"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch20-developmental-trauma-disorder.md",
+   "heading": "a large underreporting bias is inherent in the data"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q019",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The therapist should acknowledge",
+  "choices": [
+   "The validity of the client's perspective on recovery",
+   "Only the family's view about the recovery",
+   "Only the test scores recorded in the chart",
+   "Only the physician's prognosis about the recovery"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch16-spinal-cord-injury.md",
+   "heading": "the validity, of the client"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "ot-u12-q020",
+  "event_id": "occupational-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Intervention length for anxiety should be",
+  "choices": [
+   "Fixed at the same length for all clients",
+   "Considered carefully by the clinician",
+   "Limited to a single session for every client",
+   "Unlimited, so the person can receive as much as needed"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/occupational-therapy/sources/markdown/ch07-anxiety-disorders.md",
+   "heading": "Clinicians should be mindful regarding the length of intervention"
+  },
+  "objective_id": "o-eth",
+  "support": "source"
+ }
+]

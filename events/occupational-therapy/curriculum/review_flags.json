@@ -1,0 +1,90 @@
+[
+ {
+  "id": "rf01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The textbook and guidelines files all have license `unknown`; confirm before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "rf02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Models of practice (10% of the test) are covered only through the AOTA Practice Framework in ch01; models such as MOHO, PEO, biomechanical, and others are not in the sources, so u2 is thin. CONFIRMED by full-text search: MOHO, PEO and biomechanical/rehabilitative models do not appear in ch01, ch05, ch08, ch09 or ch17.",
+  "affects": "u2"
+ },
+ {
+  "id": "rf03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "The other official reference (O'Brien and Conners, Introduction to Occupational Therapy) is not in the repo. Profession and ethics topics rely on one short chapter.",
+  "affects": "u1,u12"
+ },
+ {
+  "id": "rf04",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Activity analysis and safety content comes mainly from HOSA skill sheets and the framework's activity-demands list; no source teaches activity analysis steps directly.",
+  "affects": "u3,u12"
+ },
+ {
+  "id": "rf05",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Content came from key-sentence digests, not full chapter reads. Many questions test single facts; about half had distractors rewritten to remove an answer-length cue.",
+  "affects": "all"
+ },
+ {
+  "id": "rf06",
+  "category": "conflict",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The text is an older edition (2008 Practice Framework, DSM-IV era, term 'mental retardation' in some tables). Terminology and statistics may be outdated against current OT practice.",
+  "affects": "u1,u2,u10"
+ },
+ {
+  "id": "rf07",
+  "category": "validation",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source check only confirms the cited phrase occurs somewhere in the file, not that the claim is true.",
+  "affects": "all"
+ },
+ {
+  "id": "rf08",
+  "category": "coverage",
+  "severity": "low",
+  "status": "open",
+  "issue": "Lifespan coverage is limited to the conditions in the text; adolescent and general pediatric development are not covered. Skills videos were not used.",
+  "affects": "u10,u11"
+ },
+ {
+  "id": "rf09",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
+  "affects": "all"
+ },
+ {
+  "id": "rf10",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "RESOLVED by full-text check: twin-birth CP risk 400%, MS progressive pattern about 15%, Hoehn and Yahr stage III, Parkland 4 mL/kg per percent burn, LCFS level I, panic attack peak in 10 minutes, specific phobia most common, diabetes glucose cutoffs, AD about 70% of dementia, autism emergence at 12-36 months, ID prevalence 2.5% and the lifting rules in the HOSA sheet are all stated in the cited files. Note: the chapter gives vascular dementia as about 17% in one place and 10-20% in another; both are in the text.",
+  "affects": "u4,u5,u6,u7,u8,u10,u11"
+ },
+ {
+  "id": "rf11",
+  "category": "conflict",
+  "severity": "low",
+  "status": "open",
+  "issue": "The spinal cord chapter says ASIA prefers the term 'tetraplegia' over 'quadriplegia'; the cards use 'quadriplegia' as the text defines it.",
+  "affects": "u5"
+ }
+]
