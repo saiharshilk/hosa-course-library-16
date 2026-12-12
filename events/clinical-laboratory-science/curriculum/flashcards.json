@@ -1,0 +1,5151 @@
+[
+ {
+  "id": "cl-u1-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What does CLIA '88 regulate?",
+  "back": "Clinical laboratory testing standards; a revision of the Clinical Laboratory Improvement Amendments",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Clinical Laboratory"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What credential suffix may a certified scientist cite?",
+  "back": "The certifying body, e.g. MLS(ASCP)",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "MLS(ASCP)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is the foremost objective in the laboratory?",
+  "back": "Maintaining the safety and well-being of the patient",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "the foremost objective"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What must employees be informed of?",
+  "back": "Their employer's privacy policies",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Employ"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Why might a hospital not release patient information?",
+  "back": "Privacy rules prevent confirming a patient's presence",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "would not release information about Louis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What do laboratory workers need under pressure?",
+  "back": "Speed, accuracy and precision",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "speed, accuracy, and precision"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What required CLIA certificate is needed for Medicare funds?",
+  "back": "A CLIA certificate to perform certain tests",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "To receive federal Medicare and Medicaid funds, laboratories must obtain a CLIA certificate"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What does a QC program ensure?",
+  "back": "That personnel are proficient and results are reliable",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "ensure that personnel are proficient"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is accuracy?",
+  "back": "The closeness of a measured value to its true value",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Accuracy refers to the closeness of a measured value"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What must clinical laboratories establish for each method?",
+  "back": "Allowable control limits",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "must establish the allowable control limits for each analytical method"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What are internal check systems called?",
+  "back": "Quality control, run with the patient samples",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Use of these internal check systems"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Why should maintenance tasks be performed?",
+  "back": "To prevent errors",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Such an error can usually be prevented by per"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What should be recorded on a laboratory specimen?",
+  "back": "Patient identification, source and time of collection",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "must record the patient identification, source of the specimen and time of collection"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Who should train POCT technicians?",
+  "back": "One department responsible for training all",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Why is it important for one department to be responsible for"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is the role of the CDC and OSHA?",
+  "back": "Promoting safety in healthcare institutions",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "promoting safety in healthcare institutions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "What is the name for tests at the patient site?",
+  "back": "Point-of-care testing (POCT)",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "point-of-care testing (POCT)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "What should a laboratory do for abnormal critical results?",
+  "back": "Alert physicians and/or nursing staff",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "to alert physicians and/or nursing staff of the test results"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "What does the lab do with SOPs?",
+  "back": "Follow the facility's standard operating procedure manual",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "standard operating procedure (SOP) manual"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "What are clinical laboratory locations other than hospitals?",
+  "back": "Physician offices, independent labs, clinics and others",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "List three locations of clinical laboratory facilities"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "What is a profession for a laboratory scientist?",
+  "back": "Medical laboratory scientist (MLS)",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "medical laboratory scientist (MLS)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What do Standard Precautions require?",
+  "back": "Treating all blood and body fluids as potentially infectious",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Standard Precautions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "When were Standard Precautions issued in their 1996 form?",
+  "back": "1996",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "reason for issuing Standard Precautions in 1996"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What must warning labels identify?",
+  "back": "All biohazards",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Warning labels and signs must be used to identify all"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What is an exposure incident?",
+  "back": "Needlestick, splash to mucous membranes or aerosol exposure",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Exposure incidents can include needlesticks"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What action follows a needlestick?",
+  "back": "Report and treat immediately according to the exposure control plan",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "ACTION TO TAKE IN CASE OF"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What must be available for chemical splashes?",
+  "back": "An eyewash station",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "An eyewash station must be"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What must be used to remove hot items from an autoclave?",
+  "back": "Insulated gloves, tongs or heat-proof gloves",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Insulated gloves should be worn"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "When must hands be cleaned?",
+  "back": "Following the institution's hand hygiene policy",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Employees must follow their institution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What does OSHA's 1983 rule address?",
+  "back": "Hazardous chemical exposure",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "In 1983, OSHA issued a rule intended to provide further pro"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What does an MSDS include?",
+  "back": "Types of gloves for the chemical, spill and storage information",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "MSDS information includes the types of"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What glassware may be used?",
+  "back": "Only glassware free of chips and cracks",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Only glassware that is free of chips and cracks"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Who responds to spills?",
+  "back": "Only appropriately trained personnel",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Only appropriately"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What must be done before a lab worker handles blood?",
+  "back": "Safety training completed and documented in writing",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "The safety training must be completed and"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is sterilization?",
+  "back": "Killing or inactivation of all living organisms and viruses",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Sterilization refers to the killing or inactivation of all living"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is the PPE order for gown, mask, gloves?",
+  "back": "Gown, then mask, then gloves; remove gloves first, then gown, then mask",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Untied the waist ties"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "How long is hand rub applied?",
+  "back": "At least 15 seconds covering all surfaces",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "rubbed hands together vigorously for at least"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "How should gloves be removed?",
+  "back": "Folded down and turned inside out without touching the outside",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Removed the gloves by folding them down and turning them inside out"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "How is the faucet turned on?",
+  "back": "Using a paper towel, which is then discarded",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "using a paper towel to turn the faucet handle"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "How should the gown be removed?",
+  "back": "Pull down from the neck, slipping hands into the sleeves, touching only the inside",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Removed gown by pulling down from the neck"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "How is a mask removed?",
+  "back": "Untie bottom ties first, then top ties",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Untied bottom ties first"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-c021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "What PPE for splashing blood?",
+  "back": "Gown, mask or face shield and eye protection",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Put on gloves, gown, mask or face shield"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-c022",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Where is a clean-up of microbiology work done?",
+  "back": "Work areas wiped frequently with disinfectant, and after any spill",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "work areas should be wiped frequently with disinfectant"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-c023",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "What happens to skin injuries in the micro lab?",
+  "back": "Immediately cleansed and an appropriate antibiotic applied",
+  "tags": [
+   "o-safe",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-safe",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Any skin injuries should immediately be thor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What is a dilution?",
+  "back": "A solution made less concentrated",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "A dilution is a solution that is made less concentrated"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "How are percent solutions made?",
+  "back": "Dissolving a weight of solute in 100 mL of solution",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Percent solutions can be made by dissolving a specific weight of a solute"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What is the dilution factor?",
+  "back": "The reciprocal of the dilution",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "dilution factor, which is the reciprocal of the dilution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What concentration is physiological saline?",
+  "back": "0.85 percent",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "100 mL of 0.85% saline"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What are pipets?",
+  "back": "Open-ended glass or plastic tubes used to measure liquids",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Pipets are open-ended glass or plastic tubes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What does Class A glassware indicate?",
+  "back": "Meets standards of precision and accuracy",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "dards of precision and accuracy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What base unit is the gram?",
+  "back": "The metric base unit of mass",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "the gram (g) is the"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What does TD stand for?",
+  "back": "To deliver, as in a TD pipet",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "TD (to = deliver)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How should a balance read when empty?",
+  "back": "Zero (0)",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "scale should read zero (0) when the"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What must a balance tube match in a centrifuge?",
+  "back": "The sample tubes in volume and liquid density",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "The balance tube must be identical to the sample tubes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is reagent grade water?",
+  "back": "CLRW, prepared just before use to avoid absorbing gases",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "CLRW should not be stored"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What must water baths be?",
+  "back": "Filled to the appropriate level",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Water baths must be filled to the"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What must be done before using electrical equipment?",
+  "back": "Unplug it before maintenance",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Unplug electrical equipment before"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is a serial dilution tube 9 example?",
+  "back": "1 part in 512 parts of the original serum",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "only 1 part in 512 parts is serum from the original sample"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is a 1:100 dilution?",
+  "back": "Total volume of 2.0 mL contains 0.02 mL sample and 1.98 mL diluent",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "represents a 1:100 dilution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "How is percent converted to a decimal?",
+  "back": "Remove the percent sign and divide by 100",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch13-medical-math.md",
+   "heading": "Divide by 100 to convert to a decimal"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "What is 5% of a solution?",
+  "back": "5 g in every 100 mL",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch13-medical-math.md",
+   "heading": "5 g of boric acid in every 100 mL of solution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "What does dividing by 1,000 do?",
+  "back": "Move the decimal three places left",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch13-medical-math.md",
+   "heading": "Dividing by 1,000 means moving the decimal point three places to the left"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "Why use measuring containers appropriate to the task?",
+  "back": "Accuracy of measurement",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "The measur"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "How do you average readings?",
+  "back": "Add the values and divide by the number of readings",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch13-medical-math.md",
+   "heading": "an average number of slides per hour can be calculated"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-c021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "Why check measurement accuracy?",
+  "back": "Reference ranges assess a patient's condition",
+  "tags": [
+   "o-math",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-math",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "(normal) values to aid in assessing a patient"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What are the formed elements of blood?",
+  "back": "Red blood cells, white blood cells and platelets",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "The formed elements of blood"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Which anticoagulant is used most often in hematology?",
+  "back": "EDTA (ethylenediaminetetraacetic acid)",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "ethylenediaminetetraacetic acid"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Which cells are granulocytes?",
+  "back": "Neutrophils, basophils and eosinophils",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "neutrophils, basophils, and eosinophils are called granulocytes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "When do eosinophils and basophils increase?",
+  "back": "In allergic conditions",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Eosinophils and basophils increase"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What size are normocytic RBCs?",
+  "back": "6 to 8 micrometers in diameter",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "6 to 8 um in diameter"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What does a CBC include?",
+  "back": "Hemoglobin, hematocrit, RBC count, WBC count, differential and RBC indices",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "hemoglobin, hematocrit, red blood cell"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What do platelets do?",
+  "back": "Help stop bleeding by forming a plug at the injury",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "They help stop bleeding by forming a plug"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What symptoms accompany anemia?",
+  "back": "Fatigue, pallor and shortness of breath",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "fatigue, pallor, and short"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What do RBC indices estimate?",
+  "back": "The size and hemoglobin content of the RBC population",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "The red cell indices estimate the size and"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is anisocytosis?",
+  "back": "The presence of markedly different RBC sizes",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "anisocyto"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What causes macrocytes?",
+  "back": "Vitamin B12 or folic acid deficiency and liver disease",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Macrocytes are produced in conditions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is neutrophilia?",
+  "back": "An abnormal increase in neutrophils, a type of leukocytosis",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Neutrophilia is a type of leukocytosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is thrombocytopenia?",
+  "back": "A low platelet count",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Thrombocytopenia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What is leukopenia?",
+  "back": "A decrease below normal in WBCs, as in some viral infections",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Leukopenia can be caused by certain viral infections"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "Why must hemoglobin reagents be handled carefully?",
+  "back": "They contain hazardous chemicals such as cyanide or azide",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "hemoglobin reagents contain hazardous chemicals such as cyanide or azide"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "How close should two microhematocrit values be?",
+  "back": "Within 2 percent",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "should not vary by more than"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "How should a hemacytometer be stored?",
+  "back": "Covered in a dust-free place",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "stored covered in a dust-free location"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "How are platelets diluted for counting?",
+  "back": "In a fluid that lyses red blood cells",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Blood for platelet counts must also be diluted in a fluid that lyses red blood cells"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "How should a stained smear appear?",
+  "back": "Pinkish-blue",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "A properly stained smear should appear pinkish-blue"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What does a good smear look like?",
+  "back": "Cells evenly distributed, with a thin end where RBCs do not overlap",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "should be evenly distributed"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "How long should a reticulocyte stain incubate?",
+  "back": "At least 15 minutes at room temperature",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "incubated at room tem"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-c022",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "How big is the drop for a blood film?",
+  "back": "About 2 mm, like a match head, about 3/4 inch from the end",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "approximately 2 mm in diameter, or the size of a match head"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u4-c023",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "At what angle is the spreader held?",
+  "back": "30 to 35 degrees",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Held the spreader slide at a 30-35 degree angle"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u4-c024",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "How long should the finished smear be?",
+  "back": "About 1.5 inches, smooth and thin with even margins",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "approximately 1 ½ inches long"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u4-c025",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What stain is used in the HOSA skill?",
+  "back": "Wright's stain with buffer or distilled water in equal amount",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Stained with Wright’s stain"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u4-c026",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What shows stain is well mixed?",
+  "back": "An oily green sheen",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "oily, green sheen"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u5-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is hemostasis?",
+  "back": "The process of stopping the loss of blood",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Hemostasis, the process of stopping the loss ofblood"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What does PT measure?",
+  "back": "Extrinsic coagulation pathway function",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "The prothrombin time is a measure of extrinsic coagulation pathway function"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What does APTT measure?",
+  "back": "Intrinsic coagulation pathway function",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "the APTT is a test of"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What anticoagulant is used for coagulation tests?",
+  "back": "3.2 percent sodium citrate",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "3.2% sodium citrate"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What blood-to-anticoagulant ratio is used?",
+  "back": "9:1 (2.7 mL blood with 0.3 mL citrate)",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "9:1 blood-to-anticoagulant ratio"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What vitamin do some factors require?",
+  "back": "Vitamin K",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "vitamin K is required for these factors"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is warfarin?",
+  "back": "A vitamin K antagonist anticoagulant",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Warfarin is a vitamin K antagonist"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Which drugs are antiplatelet?",
+  "back": "Aspirin and clopidogrel",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "antiplatelet drugs aspirin and clopidogrel"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is the normal Ivy bleeding time?",
+  "back": "2 to 9 minutes",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "reference range for the Ivy bleeding time is 2 to 9 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What does the INR do?",
+  "back": "Standardizes prothrombin time results",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "international normalized ratio (INR)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is the typical APTT?",
+  "back": "About 29 seconds, range 24 to 34",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "29 sec"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What does a D-dimer mark?",
+  "back": "Fibrinolysis of cross-linked fibrin",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "only as a result of lysis of the cross-linked fibrin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What can a D-dimer test help detect?",
+  "back": "Pulmonary embolism risk (potentially lethal)",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Pulmonary embolism is a potentially lethal condition"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "How low can the D-dimer test detect?",
+  "back": "80 ng/mL",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "as low as 80 nanograms"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What does the ACT test use?",
+  "back": "A cartridge with a clotting activator such as kaolin",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "ACT cartridge containing a clotting activator such as kaolin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What do platelets do on injury?",
+  "back": "Adhere, then aggregate",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "platelet adhesion"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What two steps end clotting?",
+  "back": "Prothrombin to thrombin, then fibrinogen to fibrin",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "of fibrinogen to fibrin by the enzyme thrombin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "Why are emboli dangerous?",
+  "back": "They can lodge in the brain, lungs and other organs",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Emboli are especially dangerous"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What did Quick propose?",
+  "back": "The prothrombin test",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "proposed a test he called the prothrombin test"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "How are results checked?",
+  "back": "Normal and abnormal controls are run like patient samples",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Normal and abnor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "Where is waste discarded?",
+  "back": "Biohazard and sharps containers",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "appropriate biohazard"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-c022",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What does aspirin do to platelets?",
+  "back": "Inhibits within 45 minutes",
+  "tags": [
+   "o-heme",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-heme",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "This inhibition begins"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What are antigens?",
+  "back": "Foreign substances such as molecules, viruses, blood cells, tumor cells, bacteria or fungi",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "These antigens can"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What do B lymphocytes do?",
+  "back": "Produce antibodies and are responsible for humoral immunity",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "B lymphocytes produce antibodies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What are the two types of specific immunity?",
+  "back": "Humoral and cell-mediated",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "The two types of specific immunity are humoral immunity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is specific immunity?",
+  "back": "A response that recognizes and remembers antigens",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Specific immunity is the type of immune response that recognizes and remembers"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which antibody is in highest concentration?",
+  "back": "IgG, which lasts long",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "IgG is the antibody in highest concentration in blood"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What does IgM indicate when detected?",
+  "back": "Acute disease or recent exposure",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "detection of IgM indicates acute disease"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which antibody reacts best in agglutination?",
+  "back": "IgM, because of its large size and multivalent binding",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "IgM is the antibody class that reacts best in aggluti"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What does IgE cause?",
+  "back": "Allergic reactions",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "IgE Allergic reactions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What is each Ig monomer made of?",
+  "back": "Two heavy chains and two light chains",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "2 H chains and 2 L chains"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Why is newborn immunity called passive?",
+  "back": "The infant did not produce the antibodies",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "called passive immunity because the"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What is an allergy?",
+  "back": "An exaggerated immune response",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "an allergy such as hay fever"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What are qualitative tests?",
+  "back": "Tests with a positive or negative result",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "these are called qualitative tests"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What does immunoblotting detect for HIV?",
+  "back": "Patient antibodies to the p24 antigen",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "detects patientclassic test"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "How is mononucleosis detected?",
+  "back": "Heterophile antibodies; closely associated with EBV",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "presence of heterophile antibodies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What is the preferred specimen for hCG?",
+  "back": "First morning urine",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "the first urine voided in the morning is the preferred specimen"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What if an hCG test is negative?",
+  "back": "Repeat on a first morning specimen",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "negative tests should be repeated"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "How is a negative hCG shown?",
+  "back": "Absence of a colored line in the test region",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Absence of a colored line in the test re"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "When are rapid test results invalid?",
+  "back": "If read after the specified time, e.g. 10 minutes",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "10 minutes, the results are invalid"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "How do agglutination and precipitation differ?",
+  "back": "Agglutination clumps cells; precipitation forms visible complexes of soluble antigen",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Compare the principles of tests based on agglutination and precipitation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "What must be done with test components?",
+  "back": "Discard used components in biohazard containers",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Used test components must be discarded into appropriate biohazard"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "What do dispensers and droppers require?",
+  "back": "Use only once and discard",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Dispensers, droppers, and stirrers must be"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c022",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "What does the RF test show?",
+  "back": "Semiquantitative RF titers can be done on positive samples",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "A semi-quantitative RF test should be performed"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c023",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "What is the nonspecific response?",
+  "back": "The inflammatory response with complement",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "inflammatory response, a nonspecific response"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-c024",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "Which classic test detects syphilis?",
+  "back": "A test for Treponema pallidum",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "diagnosis of Treponema"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What do blood group antigens sit on?",
+  "back": "Red blood cells",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "The blood group antigens are present on red blood cells"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which blood is transfused?",
+  "back": "The same ABO group as the patient",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "transfused with blood of the same ABO blood group"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Who discovered ABO groups?",
+  "back": "Karl Landsteiner",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Karl Landsteiner"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is a crossmatch?",
+  "back": "A compatibility test between donor and patient before transfusion",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "or compatibility testing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "How long must donors wait between whole blood donations?",
+  "back": "At least 8 weeks (56 days)",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Blood donors must wait a minimum of 8 weeks (56 days)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What does reverse grouping do?",
+  "back": "Confirms forward grouping",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Reverse grouping should agree with results of forward"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "How are slide reactions recorded?",
+  "back": "Positive (+) or negative (0)",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "recorded as positive (+) or negative (0)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "How are grouping reagents handled?",
+  "back": "As potentially infectious, since most come from human blood",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "all reagents must be handled as if potentially"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is Rh null?",
+  "back": "An extremely rare type lacking all Rh antigens",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "One extremely rare Rh type is called Rh null"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What does agglutination in gel look like?",
+  "back": "Cells remain at the top of the column",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Agglutinated cells will not travel through the gel"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What antisera are used?",
+  "back": "Anti-A, anti-B and anti-D (Rh)",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "anti-A and anti-B), Rh D and control"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What must blood bank quality assessment include?",
+  "back": "Observing reagent expiration dates and using controls",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Observing reagent expiration dates"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What equipment is in the blood bank?",
+  "back": "Freezers, water baths and centrifuges needing monitoring",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "freezers, water baths, centrifuges"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What should the slide be labeled with?",
+  "back": "The patient's name, on a two-well slide",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "labeled the slide with the patient’s name"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u7-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What happened after AIDS emerged?",
+  "back": "Safety of transfusion became a concern",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "About this time the first cases of"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What must be done with blood components?",
+  "back": "Stored within a narrow temperature range",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "components must be stored within a very narrow temperature"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What surfaces need cleaning in the blood bank?",
+  "back": "Disposable supplies used and surfaces disinfected frequently",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Disposable supplies should be used, and surfaces"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What should happen after a test?",
+  "back": "Return reagents to storage and discard supplies in biohazard",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "simulated blood, reagents"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u7-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What PPE is used in ABO grouping?",
+  "back": "Gloves, with hand hygiene before and after",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "hands or used alcohol-based hand-rub for hand hygiene and put on gloves"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u7-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "Why is a transfusion potentially lifesaving?",
+  "back": "It replaces blood components for the patient",
+  "tags": [
+   "o-immu",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-immu",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "transfusion is a potentially lifesaving event"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What are the three physical urine tests?",
+  "back": "Color, transparency (clarity) and specific gravity",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "transparency, and specific gravity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What pigment gives urine its yellow-amber color?",
+  "back": "Urochrome",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "urochrome"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What carries urine from kidney to bladder?",
+  "back": "The ureter",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "a ureter, a funnel-shaped tube"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is the preferred routine specimen?",
+  "back": "A midstream early-morning specimen",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "The preferred specimen is a midstream early morning specimen"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What specimen is needed for culture?",
+  "back": "A clean-catch urine",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "A clean-catch urine specimen is required if urine is to be"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What are 24-hour containers like?",
+  "back": "Opaque, 3 to 4 L capacity",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "3- to 4-L capacity and should be opaque"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is the renal threshold of glucose?",
+  "back": "160 to 180 mg/dL",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "the renal threshold of glu"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is the adult urine volume per 24 hours?",
+  "back": "750 to 2,000 mL",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "Adult 750-2,000"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Where should urine go first if culture is needed?",
+  "back": "To microbiology, before routine urinalysis",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "the urine must be sent to the microbiology department first for culture"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What temperature should urine be before testing?",
+  "back": "Ambient, 21 to 25 degrees C",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "ambient temperature (21° to 25°C)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What does a refractometer measure?",
+  "back": "Specific gravity through the refractive index",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "measures specific gravity optically"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is used to check a refractometer?",
+  "back": "Solutions of known specific gravity such as 5 percent NaCl (1.022)",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "5% NaCl (1.022)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is the reagent strip also called?",
+  "back": "A dipstick or biochemical analysis",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "Reagent strip analysis is also called biochemical"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What are ketones?",
+  "back": "Products of fat metabolism when the body burns fat instead of sugar",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "ketones are produced"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What is bilirubin?",
+  "back": "A breakdown product of hemoglobin from old red cells",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "Bilirubin is a hemoglobin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What pH colors occur on the strip?",
+  "back": "Yellow-orange for acid to green-blue for alkaline",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "yellow-orange for acid urine to green-blue for alkaline urine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What does microalbuminuria indicate?",
+  "back": "Early renal disease or damage, e.g. in diabetes",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "is an indicator of early renal disease"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What does the protein pad miss?",
+  "back": "Globulins (SSA turbidity is used)",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "the protein reagent pad is not a good"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What are granular casts?",
+  "back": "Remnants of disintegrated cells embedded in protein",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "A granular cast contains remnants of disintegrated cells"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What are cholesterol crystals?",
+  "back": "Colorless, flat plates with notched corners",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "Cholesterol crystals are colorless, flat plates with notched"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "Should microorganisms be in normal urine?",
+  "back": "No",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "Microorganisms should not be present in normal urine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-c022",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "How much urine is used in the HOSA skill?",
+  "back": "About 10 mL mixed into a conical centrifuge tube",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "approximately 10 mL into a clear, conical"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u8-c023",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "How is refractometer specific gravity tested first?",
+  "back": "One drop of distilled water on the glass plate",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Placed 1 drop of distilled water on the glass plate"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u8-c024",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "How should a refractometer be cleaned?",
+  "back": "With lens paper and disinfectant",
+  "tags": [
+   "o-ua",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ua",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Cleaned refractometer using lens paper"
+  },
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u9-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is clinical chemistry?",
+  "back": "The branch of laboratory medicine measuring chemicals in body fluids",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Clinical chemistry is"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is glycogenolysis?",
+  "back": "Stored glycogen converted to glucose when blood glucose is low",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "stored glycogen is converted to glucose in a process called glycoge"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is reactive hypoglycemia?",
+  "back": "Pancreatic cells overreact after a meal",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Reactive isi"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What cholesterol level is high risk?",
+  "back": "240 mg/dL or above",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Total cholesterol of 240 mg/dL or above"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Which tests need a fasting specimen?",
+  "back": "Cholesterol, fractions and triglycerides",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Cholesterol, cholesterol fractions and triglycerides should be"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What do high triglycerides do to plasma?",
+  "back": "Make it milky",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Increased blood levels of triglycerides"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is creatinine?",
+  "back": "A waste product of creatine",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Creatinine is a waste product of creatine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What does BNP show?",
+  "back": "A hormone released mainly by the heart useful for prognosis",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "B-type natriuretic peptide (BNP) is a hormone"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What does a thyroid profile include?",
+  "back": "Free or total T4, T3 and TSH",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Thyroid profiles or endocrine panels will"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is acidosis?",
+  "back": "Blood pH below 7.35",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Acidosis occurs when the blood pH falls below 7.35"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is the normal anion gap?",
+  "back": "10 to 17 mmol/L",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "The normal anion gap is 10 to 17 mmol/L"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is a STAT test?",
+  "back": "One that must be performed immediately",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "STAT test, meaning it must be performed"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What do photometers display?",
+  "back": "Absorbance (A) or percent transmittance (%T)",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "either absorbance (A) or percent transmittance (%T)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What must match the analytical method in photometry?",
+  "back": "The wavelength used",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "the wavelength used in the photometer must be"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is serum separated from?",
+  "back": "Cells, as soon as possible",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Separation of serum or plasma from cells should be performed"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "Why use clean, dry sample cups?",
+  "back": "Avoid contaminating or diluting samples",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "be clean and dry"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What is the normal HbA1c range?",
+  "back": "4.0 to 5.6 percent; 5.7-6.4 is prediabetes; 6.5 or above is diabetes",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "a common normal range is 4.0–5.6 percent"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "Which glucose result diagnoses diabetes?",
+  "back": "Fasting 126 mg/dL or higher",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "glucose level is"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "How is glucose measured by many meters?",
+  "back": "Via gluconic acid and H2O2 proportional to glucose",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "The resulting concentrations of gluconic acid"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What must lab requisitions specify?",
+  "back": "Whether the specimen is random, fasting or special",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "The laboratory requisition will specify whether the specimen can be random or must be a fasting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What automation advantage exists?",
+  "back": "Rapid results and less operator calibration",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Produce rapid results"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c022",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "Who should open an analyzer case?",
+  "back": "Only a person trained in maintenance",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "The outside case should never be removed except by a per"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c023",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What do QC packs contain?",
+  "back": "Tri-level controls loaded into the instrument",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "containing tri-level controls"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c024",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What risk factors raise heart risk with cholesterol?",
+  "back": "Hypertension, smoking and family history",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "hypertension, smoking"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-c025",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "Where does glucose reabsorption occur in the kidney?",
+  "back": "In the proximal tubules (water in proximal and distal tubules)",
+  "tags": [
+   "o-chem",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chem",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "glucose reabsorp"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What does the Gram stain do?",
+  "back": "Stains bacteria differentially by cell wall composition",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "The Gram stain is a procedure that stains bacteria differentially"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What swabs should be used and why?",
+  "back": "Rayon or Dacron; cotton fibers are toxic to some bacteria",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "specimens must be collected on"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Why use metal-shaft swabs sometimes?",
+  "back": "Resins in some woods can destroy organisms",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "resins in some woods"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What is aseptic technique?",
+  "back": "Safe work practices that prevent contamination",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Aseptic technique incorporates safe"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "How is an agar plate streaked?",
+  "back": "An inoculating loop spreads material to produce isolated colonies",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "An inoculating loop is used to spread the inoculated material"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What are coccobacilli?",
+  "back": "Rods so short they look round",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "called coccobacilli"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What does a swab smear need?",
+  "back": "A labeled slide with the patient's identification code",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "a microscope slide is labeled with the"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What must be done to oil immersion lenses?",
+  "back": "Keep clean and in good condition",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Oil-immersion microscope lenses must be kept clean"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is a wound?",
+  "back": "Any opening or break in soft tissue",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "A wound is any opening or break in the soft tissue"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What should not be used for stool cultures?",
+  "back": "Diapers, which often contain bacteriostatic chemicals",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "should not be collected in disposable diapers"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How are specimens labeled?",
+  "back": "On the container with patient barcode or name",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "labeled on the side of the container"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What must be in the collection manual?",
+  "back": "Instructions and acceptance criteria",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "collection manual will"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What media grow urinary pathogens?",
+  "back": "EMB or MAC agar",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "grow on EMB or MAC"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What must media contain?",
+  "back": "Ingredients required for bacterial growth",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "the ingredients required to"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "Why is a strep throat culture done?",
+  "back": "Untreated strep complications can be serious",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "complications of an untreated streptococcal infection"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What is a false-negative rapid strep consequence?",
+  "back": "Missed infection; a throat culture should follow",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "a throat culture should be performed if the result"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "When should STD specimens be collected in males?",
+  "back": "Before the urine specimen",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "specimens for the STD tests should be"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What does the O&P test include?",
+  "back": "Microscopic exam of fecal wet mounts and a stained smear",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "The O & P test includes microscopic examination"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "How are fungi identified?",
+  "back": "Depending on whether they grow as a mold or yeast",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Identification techniques for medically important fungi"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What PPE is worn?",
+  "back": "Gloves, eye protection and a fluid-resistant lab coat",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Appropriate personal protective equipment (PPE), such as gloves eye protection"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "How is the loop sterilized?",
+  "back": "Carefully to avoid aerosol formation",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "care must be taken to prevent aerosol formation when the inocu"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-c022",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What must be wiped frequently?",
+  "back": "Work areas, and after any spill or splash",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "work areas should be wiped frequently with disinfectant"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is MRSA?",
+  "back": "Methicillin-resistant Staphylococcus aureus",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "methicillin-resistant Staphylococcus aureus (MRSA)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is the 1918 flu death toll?",
+  "back": "More than 500,000 in the US and about 50 million worldwide",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "more than 500,000 deaths in the United States and an estimated 50 million"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What PPE for varicella?",
+  "back": "Patient in a private room if possible",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "The patient should be placed in"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is needed per patient contact?",
+  "back": "A clean pair of gloves",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "A clean pair of gloves must be used for each patient contact"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is C. difficile linked to?",
+  "back": "Antibiotic therapy that removes normal intestinal flora",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "difficile; however, antibiotic therapy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "How long should hand washing continue?",
+  "back": "Until hands are completely dry; avoid hot water",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "repeated exposure to hot"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What does the hand hygiene guideline say?",
+  "back": "Follow the institution's hand hygiene policy",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Employees must follow their institution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What transmission precautions exist?",
+  "back": "Standard plus contact, droplet and airborne",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "transmission-based precautions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What does the Internet research exercise ask?",
+  "back": "Which transmission-based precautions apply to a chosen condition",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Use the Internet to determine which"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What does pandemic influenza mean?",
+  "back": "Worldwide spread of a flu strain",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "PANDEMIC INFLUENZA"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is saline wet prep used for?",
+  "back": "Finding organisms in vaginal specimens quickly",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Saline Wet Preparation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "How fast are STD rapid tests?",
+  "back": "Most results in about 30 minutes",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "most results can be"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is MTM?",
+  "back": "Modified Thayer-Martin plate examined after overnight incubation",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "After overnight incubation, the MTM plate"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What samples go to a reference lab?",
+  "back": "Specialized, advanced or rarely requested tests",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "be sent to a reference laboratory"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What is penicillin resistance due to?",
+  "back": "Alterations in penicillin-binding cell wall proteins",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "penicillin binding"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What does the 1950s history show?",
+  "back": "Penicillin-resistant staph strains emerged",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "by the 1950s penicillin-resistant"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "Why are gram-negative and positive stains important?",
+  "back": "Guide antibiotic choice and identification",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Gram stain"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What does HIV rapid testing do?",
+  "back": "Detects antibodies to HIV-1; a negative after exposure needs repeat",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Rapid tests are available for detection of BV"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "How is disease spread controlled?",
+  "back": "By following guidelines and isolation",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "It is important to control disease spread"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What is the consequence of transport media?",
+  "back": "Maintain viability of organisms during transport",
+  "tags": [
+   "o-micro",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-micro",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "The transfer must be accomplished without contamination of the specimen or loss of viability"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is a pathogenic parasite?",
+  "back": "One that causes disease in healthy individuals",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Parasites that cause"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is a biological vector?",
+  "back": "A vector essential to the parasite's life cycle",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "A biological vector is a vector that is also"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What do arthropods include?",
+  "back": "Arachnids such as spiders, ticks and mites",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Arthropods include arachnids such as spiders, ticks, and mites"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is the most common tapeworm infection in the US?",
+  "back": "The dwarf tapeworm Hymenolepis nana",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "The most common tapeworm infection in the United States"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What are other blood parasites?",
+  "back": "Trypanosomes and Babesia",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Other blood parasites include the trypanosomes, Babesia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Where does the malarial parasite live?",
+  "back": "Inside red blood cells",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Because the malarial parasite infects red"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What does Cyclospora cause?",
+  "back": "Cyclosporiasis",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Cyclosporiasis is caused by infection with Cyclospora"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is the Guinea worm lesion?",
+  "back": "A painful burning skin blister",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "a painful, burning skin blister"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What must fecal specimens not be contaminated with?",
+  "back": "Soap, water or urine",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Fecal specimens should not be contaminated with soap"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What must a parasitology fecal container show?",
+  "back": "Patient name and date and time of collection",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "The specimen container must be labeled with the patient"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Where are fecal specimens processed?",
+  "back": "In a fume hood",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Specimens should be processed in a fume hood"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "How are mailed fecal specimens sent?",
+  "back": "In fixative, labeled",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "should be placed in fixative and appropriately labeled"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What iodine solutions are used?",
+  "back": "Weak iodine such as Lugol's, D'Antoni's or Dobell and O'Connor's",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "A weak iodine solution such as Lugol"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What are saline wet mounts good for?",
+  "back": "Finding motile trophozoites in fresh specimens",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Saline wet mounts are particularly useful to aid in finding motile"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Which disease is nationally notifiable?",
+  "back": "Giardiasis",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Giardiasis is a nationally notifiable disease"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "How is a pinworm swab collected?",
+  "back": "Press sticky tape to the perianal area on arising, before bathing",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Obtain specimen by gently touching the sticky surface of the tape"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "How is an ocular micrometer calibrated?",
+  "back": "With a stage micrometer for each objective, divisions as small as 10 micrometers",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "the scale must be calibrated for each objective by focusing on a stage micrometer"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "How many thick smears for malaria?",
+  "back": "At least two",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "A minimum of two thick smears should be prepared"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "How is the malaria smear fixed?",
+  "back": "Absolute methanol for 30 to 60 seconds",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "absolute methanol for 30 to"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What stain is used for blood parasites?",
+  "back": "Giemsa stain",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "The stock Giemsa solution"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "Should venipuncture blood be anticoagulated?",
+  "back": "No",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "the blood should not be anticoagulated"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c022",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "How often should malaria samples be collected?",
+  "back": "At several intervals over 2 to 3 days",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Collection at several intervals over a period of 2 to 3 days"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c023",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What patient history is key to malaria?",
+  "back": "Recent travel",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "these patients should be questioned about their recent travel history"
+  },
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-c024",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "Do free-living amebae infect often?",
+  "back": "Rarely, but infection is very serious and often fatal",
+  "tags": [
+   "o-para",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-para",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "when humans do acquire an infection with a free"
+  },
+  "support": "source"
+ }
+]

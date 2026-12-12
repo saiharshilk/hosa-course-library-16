@@ -1,0 +1,4916 @@
+[
+ {
+  "id": "cl-u1-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "CLIA '88 is",
+  "choices": [
+   "A federal law regulating clinical laboratory testing",
+   "A drug rule written by the FDA for pharmacies",
+   "A blood bank standard for donors and storage",
+   "A hospital policy that applies only to one facility"
+  ],
+  "correct_index": 0,
+  "explanation": "The text describes it as a revision of the Clinical Laboratory Improvement Amendments.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Clinical Laboratory"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The foremost objective in the laboratory is",
+  "choices": [
+   "Saving money on tests and supplies for the institution",
+   "Maintaining the safety and well-being of the patient",
+   "Speed of results for every physician request",
+   "Training new students on each shift"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "the foremost objective"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Laboratory staff work under pressure with",
+  "choices": [
+   "Luck and guesses when results are unclear",
+   "Long delays that let staff double-check everything",
+   "Speed, accuracy and precision",
+   "Complete freedom from supervision"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "speed, accuracy, and precision"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "A scientist's credential MLS(ASCP) shows",
+  "choices": [
+   "A college major",
+   "A driver's license",
+   "A union",
+   "Certification by ASCP"
+  ],
+  "correct_index": 3,
+  "explanation": "The text gives this example.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "MLS(ASCP)"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Accuracy means",
+  "choices": [
+   "Closeness of a measurement to the true value",
+   "The speed at which a result is reported",
+   "Repeating the same test several times in a row",
+   "The cost of running the test each time"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Accuracy refers to the closeness of a measured value"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Control limits must be set",
+  "choices": [
+   "Once for the lab",
+   "For each analytical method",
+   "By patients",
+   "Never"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "must establish the allowable control limits for each analytical method"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "To receive Medicare funds, labs need",
+  "choices": [
+   "A hospital name",
+   "A pharmacy",
+   "A CLIA certificate",
+   "A new building"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "To receive federal Medicare and Medicaid funds, laboratories must obtain a CLIA certificate"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The CDC and OSHA promote",
+  "choices": [
+   "Advertising of testing services",
+   "Hiring and staffing of laboratories",
+   "Billing practices for healthcare services",
+   "Safety in healthcare institutions"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "promoting safety in healthcare institutions"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A specimen record includes",
+  "choices": [
+   "Patient ID, source and time of collection",
+   "The color of the specimen container only",
+   "The weather and the temperature of the room",
+   "The doctor's age and the nurse's name"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "must record the patient identification, source of the specimen and time of collection"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Employees must be informed of",
+  "choices": [
+   "The lunch menu of the cafeteria",
+   "The employer's privacy policies",
+   "The sales plan of the reagent vendor",
+   "The yearly budget of the hospital"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Employ"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A QC program ensures",
+  "choices": [
+   "Tests are cheaper and run faster each day",
+   "Staff can relax between control runs",
+   "Personnel are proficient and results reliable",
+   "Laboratory space grows as more tests are added"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "ensure that personnel are proficient"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Critical results should be",
+  "choices": [
+   "Ignored until the end of the shift",
+   "Filed in the chart for the next review",
+   "Held for a day before anyone is told",
+   "Reported to physicians or nursing staff"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "to alert physicians and/or nursing staff of the test results"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Point-of-care testing is done",
+  "choices": [
+   "At the patient site",
+   "Only by mail",
+   "Only by doctors",
+   "Only in space labs"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "point-of-care testing (POCT)"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Procedures are documented in the",
+  "choices": [
+   "Menu",
+   "SOP manual",
+   "Calendar",
+   "Newspaper"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "standard operating procedure (SOP) manual"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Internal check systems are",
+  "choices": [
+   "Hiring",
+   "Safety",
+   "Quality control",
+   "Billing"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Use of these internal check systems"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u1-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Preventive maintenance helps",
+  "choices": [
+   "Slow tests",
+   "Waste time",
+   "Cause errors",
+   "Prevent errors"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Such an error can usually be prevented by per"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Standard Precautions treat all blood and body fluids as",
+  "choices": [
+   "Potentially infectious",
+   "Sterile and ready for use at once",
+   "Harmless unless the patient is ill",
+   "Safe and free of risk to the worker"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Standard Precautions"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Biohazards must be identified by",
+  "choices": [
+   "Sound",
+   "Warning labels and signs",
+   "Smell",
+   "Color of the walls"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Warning labels and signs must be used to identify all"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "An exposure incident includes",
+  "choices": [
+   "Walking down the hall to the next room",
+   "Reading a laboratory report at a desk",
+   "A needlestick or a splash to mucous membranes",
+   "Sitting in a break room during lunch"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Exposure incidents can include needlesticks"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The lab must have a(n)",
+  "choices": [
+   "Piano",
+   "Pool",
+   "Library",
+   "Eyewash station"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "An eyewash station must be"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "To remove hot items from an autoclave use",
+  "choices": [
+   "Insulated gloves or tongs",
+   "Paper towels folded into thick pads",
+   "Bare hands to move the item quickly",
+   "A cloth towel from the supply closet"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Insulated gloves should be worn"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "OSHA's 1983 rule addressed",
+  "choices": [
+   "Wage and overtime standards",
+   "Hazardous chemical exposure",
+   "Parking and building access rules",
+   "Dress code and uniform standards"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "In 1983, OSHA issued a rule intended to provide further pro"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "An MSDS tells which gloves suit",
+  "choices": [
+   "The shift",
+   "The room",
+   "The chemical in use",
+   "The patient"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "MSDS information includes the types of"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Glassware used must be",
+  "choices": [
+   "Wet inside to keep specimens moist",
+   "Old and well used so it is familiar",
+   "Colored on the outside for easy sorting",
+   "Free of chips and cracks"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Only glassware that is free of chips and cracks"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Safety training must be completed",
+  "choices": [
+   "And documented before working",
+   "Orally with no record kept",
+   "Never, since it is optional",
+   "After one year on the job"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "The safety training must be completed and"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Sterilization means",
+  "choices": [
+   "Cooling items to slow growth",
+   "Killing all living organisms and viruses",
+   "Reducing some of the bacteria on a surface",
+   "Washing items with soap and water"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Sterilization refers to the killing or inactivation of all living"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Waterless handrub is applied for at least",
+  "choices": [
+   "1 second",
+   "2 minutes",
+   "15 seconds",
+   "10 minutes"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "rubbed hands together vigorously for at least"
+  },
+  "objective_id": "o-safe",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Gloves are removed by",
+  "choices": [
+   "Shaking",
+   "Cutting",
+   "Pulling off by the fingertips",
+   "Folding down and turning inside out"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Removed the gloves by folding them down and turning them inside out"
+  },
+  "objective_id": "o-safe",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The faucet is turned on",
+  "choices": [
+   "Using a paper towel",
+   "After gloves",
+   "Bare hands",
+   "Elbow only"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "using a paper towel to turn the faucet handle"
+  },
+  "objective_id": "o-safe",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "A gown is removed by",
+  "choices": [
+   "Cutting it off with scissors",
+   "Pulling down from the neck, touching only the inside",
+   "Shaking it off with both arms",
+   "Pulling it up and over the head"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Removed gown by pulling down from the neck"
+  },
+  "objective_id": "o-safe",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "When removing a mask, untie",
+  "choices": [
+   "Top ties first",
+   "Both together",
+   "Bottom ties first",
+   "Neither"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Untied bottom ties first"
+  },
+  "objective_id": "o-safe",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "For splashing blood wear",
+  "choices": [
+   "Nothing, since splashing rarely happens",
+   "A hat only, to keep hair clean",
+   "Gloves only, since gowns are not needed",
+   "Gown, mask or face shield and eyewear"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Put on gloves, gown, mask or face shield"
+  },
+  "objective_id": "o-safe",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u2-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Only who should respond to spills?",
+  "choices": [
+   "Appropriately trained personnel",
+   "Patients or visitors in the area",
+   "The first person to find the spill",
+   "Anyone nearby who sees the spill"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Only appropriately"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Skin injuries in the micro lab should be",
+  "choices": [
+   "Ignored",
+   "Cleansed immediately and treated",
+   "Reported next week",
+   "Covered by gloves only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Any skin injuries should immediately be thor"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u2-q019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Work areas are wiped with disinfectant",
+  "choices": [
+   "Never, unless a patient complains",
+   "Weekly, whether needed or not",
+   "Frequently and after spills",
+   "Once a year during the inspection"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "work areas should be wiped frequently with disinfectant"
+  },
+  "objective_id": "o-safe",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "A dilution is",
+  "choices": [
+   "A gas",
+   "A stronger solution",
+   "A solid",
+   "A less concentrated solution"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "A dilution is a solution that is made less concentrated"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "A percent solution is made by dissolving",
+  "choices": [
+   "A weight of solute in 100 mL",
+   "A weight of solute in a full liter",
+   "A volume of 1 L of solute in the container",
+   "A volume of 10 mL of solute in the container"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Percent solutions can be made by dissolving a specific weight of a solute"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Physiological saline is",
+  "choices": [
+   "85 percent",
+   "0.85 percent",
+   "8.5 percent",
+   "0.0085 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "100 mL of 0.85% saline"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "The dilution factor is",
+  "choices": [
+   "Unrelated",
+   "Equal to the dilution",
+   "The reciprocal of the dilution",
+   "Always 1"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "dilution factor, which is the reciprocal of the dilution"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A TD pipet is calibrated",
+  "choices": [
+   "To contain",
+   "To heat",
+   "To mix",
+   "To deliver"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "TD (to = deliver)"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "An empty balance pan should read",
+  "choices": [
+   "Zero",
+   "Negative",
+   "One",
+   "Ten"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "scale should read zero (0) when the"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A centrifuge balance tube must match",
+  "choices": [
+   "The color and label of the sample tubes",
+   "The sample tubes in volume and density",
+   "Nothing, since the weight does not matter",
+   "Only the length of the sample tubes"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "The balance tube must be identical to the sample tubes"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A 1:100 dilution totals",
+  "choices": [
+   "0.2 mL in the example given",
+   "20 mL in the example given",
+   "2.0 mL in the example",
+   "200 mL in the example given"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "represents a 1:100 dilution"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "In a serial dilution, tube 9 contains",
+  "choices": [
+   "1 part in 9",
+   "All serum",
+   "1 part in 100",
+   "1 part in 512"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "only 1 part in 512 parts is serum from the original sample"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Water baths must be",
+  "choices": [
+   "Filled to the right level",
+   "Dry",
+   "Empty",
+   "Covered with wax"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Water baths must be filled to the"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "CLRW should",
+  "choices": [
+   "Be frozen",
+   "Be prepared just before use",
+   "Be stored for months",
+   "Be colored"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "CLRW should not be stored"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "To convert a percent to a decimal",
+  "choices": [
+   "Subtract 1",
+   "Add 100",
+   "Divide by 100",
+   "Multiply by 100"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch13-medical-math.md",
+   "heading": "Divide by 100 to convert to a decimal"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "A 5 percent solution is",
+  "choices": [
+   "0.5 g per 100 mL",
+   "5 g per 1,000 mL",
+   "50 g per 100 mL",
+   "5 g per 100 mL"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch13-medical-math.md",
+   "heading": "5 g of boric acid in every 100 mL of solution"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Dividing by 1,000 moves the decimal",
+  "choices": [
+   "Three places left",
+   "One place left",
+   "Two places right",
+   "Three places right"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch13-medical-math.md",
+   "heading": "Dividing by 1,000 means moving the decimal point three places to the left"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Class A glassware meets",
+  "choices": [
+   "Size rules for the container",
+   "Standards of precision and accuracy",
+   "Color rules for the markings",
+   "Cost limits set by the supplier"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "dards of precision and accuracy"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Pipets are",
+  "choices": [
+   "Closed bottles used to store liquids",
+   "Heaters used to warm reagents",
+   "Open-ended tubes used to measure liquid",
+   "Filters used to clean the water"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Pipets are open-ended glass or plastic tubes"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Before electrical maintenance",
+  "choices": [
+   "Wear wet gloves",
+   "Spray water",
+   "Open the case while on",
+   "Unplug the equipment"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Unplug electrical equipment before"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u3-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Averages are found by",
+  "choices": [
+   "Adding values and dividing by the number",
+   "Multiplying all the values together",
+   "Subtracting the smallest from the largest",
+   "Guessing from the first value"
+  ],
+  "correct_index": 0,
+  "explanation": "The text uses an hourly slides example.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch13-medical-math.md",
+   "heading": "an average number of slides per hour can be calculated"
+  },
+  "objective_id": "o-math",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The formed elements of blood are",
+  "choices": [
+   "Antibodies and enzymes only",
+   "RBCs, WBCs and platelets",
+   "Plasma and serum fluid alone",
+   "Water and salts of the blood only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "The formed elements of blood"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The anticoagulant used most often in hematology is",
+  "choices": [
+   "Heparin",
+   "Citrate",
+   "EDTA",
+   "Oxalate"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "ethylenediaminetetraacetic acid"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which is a granulocyte?",
+  "choices": [
+   "Monocyte",
+   "Platelet",
+   "Lymphocyte",
+   "Neutrophil"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "neutrophils, basophils, and eosinophils are called granulocytes"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Eosinophils and basophils increase in",
+  "choices": [
+   "Allergic conditions",
+   "Starvation",
+   "Dehydration",
+   "Anemia"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Eosinophils and basophils increase"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Normocytic RBCs are",
+  "choices": [
+   "1 to 2 micrometers",
+   "6 to 8 micrometers",
+   "50 micrometers",
+   "20 to 30 micrometers"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "6 to 8 um in diameter"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Anemia causes",
+  "choices": [
+   "Joint pain with swelling at night",
+   "Fever and rash over the whole body",
+   "Fatigue, pallor and shortness of breath",
+   "A cough with no other symptoms"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "fatigue, pallor, and short"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "RBC indices estimate",
+  "choices": [
+   "The time the blood takes to clot",
+   "The number of platelets in the sample",
+   "The type of white cell present",
+   "Cell size and hemoglobin content"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "The red cell indices estimate the size and"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Anisocytosis means",
+  "choices": [
+   "Markedly different RBC sizes",
+   "A low platelet count in the blood",
+   "Large white cells in the smear",
+   "Clots forming in the tube"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "anisocyto"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Macrocytes are produced in",
+  "choices": [
+   "Exercise and healthy diet",
+   "B12 or folate deficiency",
+   "Iron excess and dehydration of the body",
+   "High blood pressure and heart disease"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Macrocytes are produced in conditions"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Thrombocytopenia is",
+  "choices": [
+   "High plasma",
+   "Low RBC",
+   "A low platelet count",
+   "A high WBC"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Thrombocytopenia"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Hemoglobin reagents contain",
+  "choices": [
+   "Salt",
+   "Water",
+   "Sugar",
+   "Cyanide or azide"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "hemoglobin reagents contain hazardous chemicals such as cyanide or azide"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Two microhematocrit values should differ by no more than",
+  "choices": [
+   "2 percent",
+   "0.1 percent",
+   "20 percent",
+   "50 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "should not vary by more than"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Platelets are diluted in a fluid that",
+  "choices": [
+   "Preserves RBCs",
+   "Lyses red blood cells",
+   "Stains WBCs",
+   "Clots blood"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "Blood for platelet counts must also be diluted in a fluid that lyses red blood cells"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "A properly stained smear appears",
+  "choices": [
+   "Yellow",
+   "Black",
+   "Pinkish-blue",
+   "Green"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "A properly stained smear should appear pinkish-blue"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "On a good smear cells are",
+  "choices": [
+   "Overlapping so no single cell can be seen",
+   "Clumped together in the center only",
+   "Absent from the thin end of the slide",
+   "Evenly distributed with a thin end"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "should be evenly distributed"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "A hemacytometer is stored",
+  "choices": [
+   "Covered and dust-free",
+   "In sunlight",
+   "Uncovered",
+   "Wet"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch02-basic-hematology.md",
+   "heading": "stored covered in a dust-free location"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u4-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "For a blood film, hold the spreader at",
+  "choices": [
+   "180 degrees",
+   "30 to 35 degrees",
+   "10 degrees",
+   "90 degrees"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Held the spreader slide at a 30-35 degree angle"
+  },
+  "objective_id": "o-heme",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u4-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "A smear should be about",
+  "choices": [
+   "6 inches long",
+   "10 inches long",
+   "1.5 inches long",
+   "0.5 inch long"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "approximately 1 ½ inches long"
+  },
+  "objective_id": "o-heme",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u4-q019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The blood drop for a smear is about",
+  "choices": [
+   "1 inch across and covering half the slide",
+   "2 cm across and covering the slide",
+   "A drop that fills the whole slide",
+   "2 mm, the size of a match head"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "approximately 2 mm in diameter, or the size of a match head"
+  },
+  "objective_id": "o-heme",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u4-q020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Wright's stain is mixed with",
+  "choices": [
+   "Buffer or distilled water in equal amount",
+   "Bleach in equal amount with the stain",
+   "Alcohol in equal amount with the stain",
+   "Saline in equal amount with the stain"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Stained with Wright’s stain"
+  },
+  "objective_id": "o-heme",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u4-q021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Properly mixed stain shows",
+  "choices": [
+   "Red color",
+   "An oily green sheen",
+   "Bubbles",
+   "Clear liquid"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "oily, green sheen"
+  },
+  "objective_id": "o-heme",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u5-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Hemostasis is",
+  "choices": [
+   "The breakdown of blood cells in the spleen",
+   "The movement of blood through the heart",
+   "The process of stopping blood loss",
+   "The formation of new blood cells in bone"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Hemostasis, the process of stopping the loss ofblood"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "The prothrombin time tests the",
+  "choices": [
+   "Hemoglobin",
+   "Intrinsic pathway",
+   "Platelets",
+   "Extrinsic pathway"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "The prothrombin time is a measure of extrinsic coagulation pathway function"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "The APTT tests the",
+  "choices": [
+   "Intrinsic pathway",
+   "Extrinsic pathway",
+   "Plasma color",
+   "RBCs"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "the APTT is a test of"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "The anticoagulant for coagulation tests is",
+  "choices": [
+   "EDTA, the usual hematology anticoagulant",
+   "3.2 percent sodium citrate",
+   "Heparin, the usual chemistry anticoagulant",
+   "Oxalate, used for glucose tests"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "3.2% sodium citrate"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "The blood-to-anticoagulant ratio is",
+  "choices": [
+   "1:9",
+   "5:5",
+   "9:1",
+   "1:1"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "9:1 blood-to-anticoagulant ratio"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Warfarin is",
+  "choices": [
+   "A vitamin",
+   "A platelet",
+   "A clotting activator",
+   "A vitamin K antagonist"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Warfarin is a vitamin K antagonist"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Antiplatelet drugs include",
+  "choices": [
+   "Aspirin and clopidogrel",
+   "Warfarin and other vitamin K antagonists",
+   "Heparin and other anticoagulants",
+   "Vitamin K and its supplements"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "antiplatelet drugs aspirin and clopidogrel"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "The normal Ivy bleeding time is",
+  "choices": [
+   "20 to 90 minutes",
+   "2 to 9 minutes",
+   "2 to 9 seconds",
+   "1 hour"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "reference range for the Ivy bleeding time is 2 to 9 minutes"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "A typical APTT mean is about",
+  "choices": [
+   "10 minutes",
+   "2 seconds",
+   "29 seconds",
+   "90 seconds"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "29 sec"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "D-dimers result from",
+  "choices": [
+   "Breakdown of red blood cells in the spleen",
+   "Loss of vitamin K from the diet",
+   "Clumping of platelets at the injury site",
+   "Lysis of cross-linked fibrin"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "only as a result of lysis of the cross-linked fibrin"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Pulmonary embolism is",
+  "choices": [
+   "Potentially lethal",
+   "Always mild",
+   "Harmless",
+   "Not a clot"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Pulmonary embolism is a potentially lethal condition"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The D-dimer test detects levels as low as",
+  "choices": [
+   "800 ng/mL",
+   "80 ng/mL",
+   "8 mg/mL",
+   "8 ng/mL"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "as low as 80 nanograms"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The ACT cartridge contains",
+  "choices": [
+   "An anticoagulant such as citrate",
+   "A dye for staining the cells",
+   "A clotting activator such as kaolin",
+   "Plain water to dilute the sample"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "ACT cartridge containing a clotting activator such as kaolin"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Emboli are dangerous because they",
+  "choices": [
+   "Heal wounds quickly and keep the blood moving",
+   "Make clots dissolve before they form",
+   "Turn the blood red and thin it",
+   "Lodge in small vessels of brain and lungs"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Emboli are especially dangerous"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Prothrombin ratio is",
+  "choices": [
+   "Patient PT divided by normal mean",
+   "Patient PT multiplied by two",
+   "A value that is never used in testing",
+   "Normal mean minus the patient PT"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "The prothrombin ratio is obtained by dividing"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The fibrinogen-to-fibrin step uses",
+  "choices": [
+   "Heparin",
+   "Thrombin",
+   "Citrate",
+   "Vitamin K"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "of fibrinogen to fibrin by the enzyme thrombin"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Used coagulation materials go into",
+  "choices": [
+   "Regular trash after the test is done",
+   "The sink with running water",
+   "Biohazard and sharps containers",
+   "A drawer until the end of the shift"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "appropriate biohazard"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Controls for coagulation tests are",
+  "choices": [
+   "Skipped when the results look normal",
+   "Optional for point-of-care tests",
+   "Run once a month by a supervisor",
+   "Run like patient samples"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "Normal and abnor"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u5-q019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Aspirin inhibits platelets beginning within",
+  "choices": [
+   "45 minutes",
+   "45 seconds",
+   "45 days",
+   "45 hours"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch03-basic-hemostasis.md",
+   "heading": "This inhibition begins"
+  },
+  "objective_id": "o-heme",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Antigens can be",
+  "choices": [
+   "Only water and salts in the body",
+   "Viruses, bacteria, tumor cells or fungi",
+   "Only food particles in the gut",
+   "Only heat and light energy"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "These antigens can"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "B cells are responsible for",
+  "choices": [
+   "Hearing",
+   "Digestion",
+   "Humoral immunity",
+   "Clotting"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "B lymphocytes produce antibodies"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "The two types of specific immunity are",
+  "choices": [
+   "Fast and slow",
+   "Red and white",
+   "Active and quiet",
+   "Humoral and cell-mediated"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "The two types of specific immunity are humoral immunity"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "The antibody in highest concentration is",
+  "choices": [
+   "IgG",
+   "IgA",
+   "IgE",
+   "IgM"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "IgG is the antibody in highest concentration in blood"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "IgM detection indicates",
+  "choices": [
+   "Allergy",
+   "Acute disease",
+   "Old infection",
+   "Vaccination only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "detection of IgM indicates acute disease"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The best agglutinating antibody is",
+  "choices": [
+   "IgD",
+   "IgG",
+   "IgM",
+   "IgE"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "IgM is the antibody class that reacts best in aggluti"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "IgE is associated with",
+  "choices": [
+   "Agglutination only",
+   "Long immunity",
+   "Complement",
+   "Allergic reactions"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "IgE Allergic reactions"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Newborn immunity is passive because",
+  "choices": [
+   "The infant did not make the antibodies",
+   "It is lifelong and cell-mediated",
+   "It is produced by the infant's own B cells",
+   "It is inherited through the genes"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "called passive immunity because the"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "An allergy is",
+  "choices": [
+   "A lack of any immune response",
+   "An exaggerated immune response",
+   "A vaccine given to children",
+   "A type of bacteria in the gut"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "an allergy such as hay fever"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "An Ig monomer has",
+  "choices": [
+   "Four heavy chains and four light chains",
+   "One heavy chain and no light chains",
+   "2 heavy and 2 light chains",
+   "No chains, only carbohydrate"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "2 H chains and 2 L chains"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The preferred specimen for hCG is",
+  "choices": [
+   "Blood only",
+   "Afternoon urine",
+   "Saliva",
+   "First morning urine"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "the first urine voided in the morning is the preferred specimen"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A negative hCG test should be",
+  "choices": [
+   "Repeated on first morning urine",
+   "Thrown out and the patient retested at once",
+   "Accepted as final without any repeat",
+   "Frozen until the next day for review"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "negative tests should be repeated"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Mononucleosis is detected by",
+  "choices": [
+   "Hemoglobin levels in the blood sample",
+   "Heterophile antibodies",
+   "Insulin levels in the blood sample",
+   "Ketones in the urine sample"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "presence of heterophile antibodies"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Immunoblotting for HIV detects",
+  "choices": [
+   "Platelets in the specimen",
+   "Glucose in the specimen",
+   "Antibodies to p24 antigen",
+   "Red blood cells in the specimen"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "detects patientclassic test"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Rapid test results read after the time limit are",
+  "choices": [
+   "Accepted",
+   "Better",
+   "Doubled",
+   "Invalid"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "10 minutes, the results are invalid"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Qualitative tests give",
+  "choices": [
+   "Positive or negative results",
+   "Weights of the specimen",
+   "Colors only, with no meaning",
+   "Numbers with exact concentrations"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "these are called qualitative tests"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Used test components go into",
+  "choices": [
+   "The cabinet",
+   "Biohazard containers",
+   "Regular trash",
+   "The sink"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Used test components must be discarded into appropriate biohazard"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Dispensers and droppers are",
+  "choices": [
+   "Washed and kept for the next shift",
+   "Shared between patients to save supplies",
+   "Used once and discarded",
+   "Reused for the next patient after rinsing"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Dispensers, droppers, and stirrers must be"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The inflammatory response is",
+  "choices": [
+   "Cellular memory",
+   "Specific",
+   "Learned",
+   "Nonspecific"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "inflammatory response, a nonspecific response"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u6-q020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A classic test for syphilis targets",
+  "choices": [
+   "Treponema pallidum",
+   "Escherichia coli",
+   "HIV",
+   "Plasmodium"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "diagnosis of Treponema"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Blood group antigens are on",
+  "choices": [
+   "Plasma only",
+   "Red blood cells",
+   "Platelets",
+   "WBCs"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "The blood group antigens are present on red blood cells"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "A patient should receive blood of",
+  "choices": [
+   "Only O",
+   "A random group",
+   "The same ABO group",
+   "Any group"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "transfused with blood of the same ABO blood group"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Karl Landsteiner is known for",
+  "choices": [
+   "The microscope",
+   "The X-ray",
+   "Penicillin",
+   "The ABO blood groups"
+  ],
+  "correct_index": 3,
+  "explanation": "The text asks about his contribution.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Karl Landsteiner"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Donors must wait between whole blood donations at least",
+  "choices": [
+   "8 weeks (56 days)",
+   "1 year",
+   "2 days",
+   "1 week"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Blood donors must wait a minimum of 8 weeks (56 days)"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A crossmatch is",
+  "choices": [
+   "A stain used on blood smears",
+   "Compatibility testing",
+   "A culture of bacteria from blood",
+   "A count of cells in a sample"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "or compatibility testing"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Reverse grouping should",
+  "choices": [
+   "Differ from the forward grouping result",
+   "Be skipped when forward grouping is clear",
+   "Agree with forward grouping",
+   "Be optional in a blood bank"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Reverse grouping should agree with results of forward"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Slide reactions are recorded as",
+  "choices": [
+   "A to Z",
+   "High or low",
+   "Red or blue",
+   "+ or 0"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "recorded as positive (+) or negative (0)"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Grouping reagents are handled as",
+  "choices": [
+   "Potentially infectious",
+   "Safe, since they are made in the lab",
+   "Toxic, but not infectious",
+   "Sterile, so no care is needed"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "all reagents must be handled as if potentially"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Rh null cells lack",
+  "choices": [
+   "ABO antigens",
+   "All known Rh antigens",
+   "Nuclei",
+   "Hemoglobin"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "One extremely rare Rh type is called Rh null"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "In a gel test, agglutinated cells",
+  "choices": [
+   "Dissolve",
+   "Fall to the bottom",
+   "Stay at the top",
+   "Turn blue"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Agglutinated cells will not travel through the gel"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "ABO grouping uses antisera",
+  "choices": [
+   "Anti-Fya only, from a research kit",
+   "Anti-K only, from a rare donor",
+   "Anti-C and anti-E from the same donor",
+   "Anti-A and anti-B (plus Rh D)"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "anti-A and anti-B), Rh D and control"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Blood bank QA includes",
+  "choices": [
+   "Checking reagent expiration dates",
+   "Ignoring the controls to save time",
+   "Guessing results for rare types",
+   "Using shortcuts when the lab is busy"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Observing reagent expiration dates"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Blood components must be stored",
+  "choices": [
+   "At any temperature",
+   "In a narrow temperature range",
+   "Frozen always",
+   "In the sun"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "components must be stored within a very narrow temperature"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "The ABO slide is labeled with",
+  "choices": [
+   "The doctor",
+   "Nothing",
+   "The patient's name",
+   "The date only"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "labeled the slide with the patient’s name"
+  },
+  "objective_id": "o-immu",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u7-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "After ABO grouping discard disposables into",
+  "choices": [
+   "The sink",
+   "Regular trash",
+   "A drawer",
+   "A biohazard receptacle"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "disposable labware into appropriate biohazard"
+  },
+  "objective_id": "o-immu",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u7-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Before ABO grouping, the competitor",
+  "choices": [
+   "Performs hand hygiene and puts on gloves",
+   "Eats a meal and begins the test",
+   "Wears a hat and begins the test",
+   "Skips PPE and begins the test"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "hands or used alcohol-based hand-rub for hand hygiene and put on gloves"
+  },
+  "objective_id": "o-immu",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u7-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "A transfusion is",
+  "choices": [
+   "Never needed",
+   "Potentially lifesaving",
+   "Always harmless",
+   "Experimental"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "transfusion is a potentially lifesaving event"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Blood bank surfaces are",
+  "choices": [
+   "Painted a bright color for safety",
+   "Left alone until the end of the month",
+   "Disinfected frequently",
+   "Waxed once a year for protection"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "Disposable supplies should be used, and surfaces"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Equipment in the blood bank includes",
+  "choices": [
+   "Beds and wheelchairs",
+   "Pianos and music stands",
+   "Ovens, stoves and kilns",
+   "Freezers, water baths and centrifuges"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch04-basic-immunology-and-immunohematology.md",
+   "heading": "freezers, water baths, centrifuges"
+  },
+  "objective_id": "o-immu",
+  "support": "source"
+ },
+ {
+  "id": "cl-u7-q020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Unused reagents are",
+  "choices": [
+   "Returned to proper storage",
+   "Thrown in the sink",
+   "Shared",
+   "Mixed"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "simulated blood, reagents"
+  },
+  "objective_id": "o-immu",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u8-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The physical examination of urine includes",
+  "choices": [
+   "Culture, casts and crystals",
+   "Color, clarity and specific gravity",
+   "Glucose, protein and ketones",
+   "Only the microscopic examination"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "transparency, and specific gravity"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Urine's yellow color comes from",
+  "choices": [
+   "Bilirubin",
+   "Ketones",
+   "Urochrome",
+   "Hemoglobin"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "urochrome"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The ureter carries urine from",
+  "choices": [
+   "Bladder to outside",
+   "Heart to lung",
+   "Liver to kidney",
+   "Kidney to bladder"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "a ureter, a funnel-shaped tube"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "The preferred routine urine specimen is",
+  "choices": [
+   "Midstream early morning",
+   "First stream",
+   "Random",
+   "Last of day"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "The preferred specimen is a midstream early morning specimen"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A culture requires a",
+  "choices": [
+   "Random cup",
+   "Clean-catch specimen",
+   "24-hour jug",
+   "Timed specimen"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "A clean-catch urine specimen is required if urine is to be"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A 24-hour container is",
+  "choices": [
+   "Paper",
+   "Clear, 10 mL",
+   "Opaque, 3 to 4 L",
+   "Metal"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "3- to 4-L capacity and should be opaque"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "The renal threshold of glucose is",
+  "choices": [
+   "1 mg/dL",
+   "500 mg/dL",
+   "10 to 20 mg/dL",
+   "160 to 180 mg/dL"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "the renal threshold of glu"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Adult urine output per day is",
+  "choices": [
+   "750 to 2,000 mL",
+   "10 L",
+   "50 mL",
+   "100 mL"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "Adult 750-2,000"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Urine is tested at",
+  "choices": [
+   "A hot temperature, straight from the heater",
+   "Ambient temperature, 21 to 25 C",
+   "60 C, in a warm bath to speed testing",
+   "0 C, in a freezer to keep it fresh"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "ambient temperature (21° to 25°C)"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Urine for culture goes first to",
+  "choices": [
+   "Billing",
+   "Chemistry",
+   "Microbiology",
+   "Hematology"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "the urine must be sent to the microbiology department first for culture"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A refractometer measures specific gravity by",
+  "choices": [
+   "Color",
+   "Weight",
+   "Smell",
+   "Refractive index"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "measures specific gravity optically"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Ketones are produced when the body burns",
+  "choices": [
+   "Fat",
+   "Water",
+   "Protein only",
+   "Sugar"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "ketones are produced"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Bilirubin is a breakdown product of",
+  "choices": [
+   "Creatinine",
+   "Hemoglobin",
+   "Insulin",
+   "Glucose"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "Bilirubin is a hemoglobin"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Microalbuminuria suggests",
+  "choices": [
+   "Dehydration only",
+   "Infection only",
+   "Early renal damage",
+   "Normal function"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "is an indicator of early renal disease"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "A granular cast contains",
+  "choices": [
+   "Sugar crystals from the diet",
+   "Only water with no cells",
+   "Clear glass fragments from the container",
+   "Remnants of cells in protein"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "A granular cast contains remnants of disintegrated cells"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Microorganisms in normal urine",
+  "choices": [
+   "Should not be present",
+   "Are normal",
+   "Are required",
+   "Are common"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "Microorganisms should not be present in normal urine"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u8-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "In the HOSA urine skill, about how much urine is poured into the tube?",
+  "choices": [
+   "100 mL",
+   "10 mL",
+   "1 mL",
+   "1 L"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "approximately 10 mL into a clear, conical"
+  },
+  "objective_id": "o-ua",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u8-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Before testing urine on a refractometer, place",
+  "choices": [
+   "Oil to make the plate easier to clean",
+   "Urine only, without any water",
+   "One drop of distilled water on the glass",
+   "Bleach to sterilize the glass"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Placed 1 drop of distilled water on the glass plate"
+  },
+  "objective_id": "o-ua",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u8-q019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The refractometer is cleaned with",
+  "choices": [
+   "A paper towel and plain water",
+   "Soap and a stiff brush",
+   "Alcohol and a cotton ball",
+   "Lens paper and disinfectant"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-01-clinical-laboratory-science-hosa-competitive-event-guidelines-2026-.md",
+   "heading": "Cleaned refractometer using lens paper"
+  },
+  "objective_id": "o-ua",
+  "support": "guidelines"
+ },
+ {
+  "id": "cl-u8-q020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The protein reagent pad poorly detects",
+  "choices": [
+   "Globulins",
+   "Glucose",
+   "Albumin",
+   "Ketones"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch05-urinalysis.md",
+   "heading": "the protein reagent pad is not a good"
+  },
+  "objective_id": "o-ua",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Total cholesterol of 240 mg/dL or higher is",
+  "choices": [
+   "Impossible",
+   "High risk",
+   "Low",
+   "Normal"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Total cholesterol of 240 mg/dL or above"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Cholesterol and triglycerides are measured on a",
+  "choices": [
+   "Urine",
+   "Random",
+   "Fasting specimen",
+   "Stool"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Cholesterol, cholesterol fractions and triglycerides should be"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "High triglycerides make plasma",
+  "choices": [
+   "Green",
+   "Red",
+   "Clear",
+   "Milky"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Increased blood levels of triglycerides"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Creatinine is a waste product of",
+  "choices": [
+   "Creatine",
+   "Glucose",
+   "Bile",
+   "Insulin"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Creatinine is a waste product of creatine"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Glycogenolysis converts",
+  "choices": [
+   "Fat to ketones",
+   "Glycogen to glucose",
+   "Glucose to fat",
+   "Protein to urea"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "stored glycogen is converted to glucose in a process called glycoge"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Acidosis occurs when blood pH is below",
+  "choices": [
+   "7.0",
+   "7.45",
+   "7.35",
+   "8.0"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Acidosis occurs when the blood pH falls below 7.35"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The normal anion gap is",
+  "choices": [
+   "50 to 60 mmol/L",
+   "100 mmol/L",
+   "1 to 2 mmol/L",
+   "10 to 17 mmol/L"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "The normal anion gap is 10 to 17 mmol/L"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A STAT test must be",
+  "choices": [
+   "Performed immediately",
+   "Delayed until the next shift for batching",
+   "Skipped when the sample volume is low",
+   "Repeated three times before reporting"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "STAT test, meaning it must be performed"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Photometers display",
+  "choices": [
+   "Weight and volume of the sample tube",
+   "Absorbance or percent transmittance",
+   "Color and smell of the sample",
+   "The time of day and the doctor's name"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "either absorbance (A) or percent transmittance (%T)"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A thyroid profile includes",
+  "choices": [
+   "Insulin",
+   "Glucose",
+   "TSH and T3/T4",
+   "Cholesterol"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Thyroid profiles or endocrine panels will"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Sample cups must be",
+  "choices": [
+   "Dirty",
+   "Colored",
+   "Wet",
+   "Clean and dry"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "be clean and dry"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Prediabetes HbA1c is",
+  "choices": [
+   "5.7 to 6.4 percent",
+   "6.5+",
+   "10+",
+   "4.0 to 5.6"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "a common normal range is 4.0–5.6 percent"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Diabetes is diagnosed with a fasting glucose of",
+  "choices": [
+   "110 mg/dL on a fasting sample",
+   "126 mg/dL or higher",
+   "100 mg/dL on a fasting sample",
+   "90 mg/dL on a fasting sample"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "glucose level is"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The wavelength in a photometer must",
+  "choices": [
+   "Be random so results vary from run to run",
+   "Be switched off during the measurement",
+   "Match the analytical method",
+   "Be white light only, whatever the method"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "the wavelength used in the photometer must be"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "The requisition specifies",
+  "choices": [
+   "The patient's meal choices and the menu",
+   "The hospital's visiting hours",
+   "The doctor's phone number and the room",
+   "Random, fasting or special specimen"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "The laboratory requisition will specify whether the specimen can be random or must be a fasting"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Only trained persons may",
+  "choices": [
+   "Remove an analyzer's outside case",
+   "Clean the lid of the instrument",
+   "Read the screen during a test",
+   "Use the instrument buttons during a run"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "The outside case should never be removed except by a per"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "QC packs contain",
+  "choices": [
+   "Reagent strips",
+   "Tri-level controls",
+   "Water",
+   "Patient samples"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "containing tri-level controls"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "BNP is a hormone released mainly by",
+  "choices": [
+   "The brain",
+   "The liver",
+   "The heart",
+   "The kidney"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "B-type natriuretic peptide (BNP) is a hormone"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Separation of serum from cells should be",
+  "choices": [
+   "Skipped",
+   "Frozen first",
+   "Delayed a day",
+   "Done promptly"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Separation of serum or plasma from cells should be performed"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Total cholesterol is measured on a",
+  "choices": [
+   "Fasting specimen",
+   "Urine specimen",
+   "Stool specimen",
+   "Random specimen after a meal"
+  ],
+  "correct_index": 0,
+  "explanation": "Fasting avoids dietary effects.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Total cholesterol of 240 mg/dL or above"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "A cholesterol of 240 mg/dL or above indicates",
+  "choices": [
+   "A diagnosis of diabetes",
+   "High risk for heart disease",
+   "Low risk for heart disease",
+   "A normal range with no concern"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "Total cholesterol of 240 mg/dL or above"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q022",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Electrolyte tests are often",
+  "choices": [
+   "Run once a year as part of an audit",
+   "Run weekly with the regular batch",
+   "Ordered STAT and run at the point of care",
+   "Never ordered in a hospital"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch06-basic-clinical-chemistry.md",
+   "heading": "STAT test, meaning it must be performed"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u9-q023",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "HbA1c at or above 6.5 indicates",
+  "choices": [
+   "Anemia",
+   "Prediabetes",
+   "Normal",
+   "Diabetes"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch20-laboratory-assistant-skills.md",
+   "heading": "A reading above 6.5 indicates diabetes"
+  },
+  "objective_id": "o-chem",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "The Gram stain differentiates bacteria by",
+  "choices": [
+   "Cell wall composition",
+   "Color of the plate",
+   "Smell",
+   "Size only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "The Gram stain is a procedure that stains bacteria differentially"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Specimens should be collected on",
+  "choices": [
+   "Cotton always",
+   "Rayon or Dacron swabs",
+   "Paper",
+   "Wood only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "specimens must be collected on"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Cotton fibers are",
+  "choices": [
+   "Required for every swab collected",
+   "Ideal for all specimen types",
+   "Toxic to some bacteria",
+   "Sterile and the best choice for cultures"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "specimens must be collected on"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "An inoculating loop is used to",
+  "choices": [
+   "Weigh the colonies on the plate",
+   "Measure the pH of the culture medium",
+   "Cut the agar into sections for testing",
+   "Produce isolated colonies"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "An inoculating loop is used to spread the inoculated material"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Coccobacilli are",
+  "choices": [
+   "Very short rods that look round",
+   "Spores that survive heating",
+   "Spiral shaped bacteria with tails",
+   "Viruses that are too small to see"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "called coccobacilli"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Stool for culture should not come from",
+  "choices": [
+   "Fresh samples",
+   "Disposable diapers",
+   "Clean containers",
+   "Sterile cups"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "should not be collected in disposable diapers"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A wound is",
+  "choices": [
+   "A bruise under the skin",
+   "An infection of the lungs",
+   "Any opening or break in soft tissue",
+   "A bone fracture in the leg"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "A wound is any opening or break in the soft tissue"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "UTI pathogens grow on",
+  "choices": [
+   "Water",
+   "Salt",
+   "Blood only",
+   "EMB or MAC agar"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "grow on EMB or MAC"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Oil-immersion lenses must be",
+  "choices": [
+   "Kept clean",
+   "Dry",
+   "Wet",
+   "Sprayed"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Oil-immersion microscope lenses must be kept clean"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Specimens are labeled",
+  "choices": [
+   "On the lid only, so it can be removed",
+   "On the container side with patient ID",
+   "On the outer bag only",
+   "Not at all, since the tube is clear"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "labeled on the side of the container"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A strep throat test is important because",
+  "choices": [
+   "It is inexpensive for the laboratory",
+   "It is optional for most patients",
+   "Untreated infection has serious complications",
+   "It is quick and easy to perform"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "complications of an untreated streptococcal infection"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A negative rapid strep may need",
+  "choices": [
+   "A second dose",
+   "Discard",
+   "Nothing",
+   "A throat culture"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "a throat culture should be performed if the result"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "STD specimens in males are collected",
+  "choices": [
+   "Before urine",
+   "After urine",
+   "Next week",
+   "At bedtime"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "specimens for the STD tests should be"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "The O&P test examines",
+  "choices": [
+   "Blood and serum chemistry results",
+   "Fecal wet mounts and stained smears",
+   "Saliva and sputum samples",
+   "Urine and its sediment cells"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "The O & P test includes microscopic examination"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Fungi grow as",
+  "choices": [
+   "Virus",
+   "Spore only",
+   "Mold or yeast",
+   "Prion"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Identification techniques for medically important fungi"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Work areas are wiped",
+  "choices": [
+   "Never, unless a patient complains",
+   "Weekly, whether needed or not",
+   "Once a year during inspection",
+   "Frequently and after spills"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "work areas should be wiped frequently with disinfectant"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Aseptic technique prevents",
+  "choices": [
+   "Contamination",
+   "Staining",
+   "Growth always",
+   "Reading"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Aseptic technique incorporates safe"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "PPE includes",
+  "choices": [
+   "Nothing, since infection risk is low",
+   "Gloves, eye protection and a lab coat",
+   "Shorts and sandals for comfort",
+   "A hat only for hair control"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Appropriate personal protective equipment (PPE), such as gloves eye protection"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u10-q019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Aerosols are avoided when",
+  "choices": [
+   "Labeling",
+   "Walking",
+   "Sterilizing the loop",
+   "Reading a plate"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "care must be taken to prevent aerosol formation when the inocu"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "MRSA stands for",
+  "choices": [
+   "Mycobacterium rapid strep A",
+   "Methyl red strep agar",
+   "Multiple resistant strep A",
+   "Methicillin-resistant Staphylococcus aureus"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "methicillin-resistant Staphylococcus aureus (MRSA)"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The 1918 influenza killed in the US more than",
+  "choices": [
+   "500,000",
+   "5 million",
+   "5,000",
+   "50"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "more than 500,000 deaths in the United States and an estimated 50 million"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "A clean pair of gloves is used",
+  "choices": [
+   "Once a week",
+   "For each patient contact",
+   "Only at night",
+   "Once a day"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "A clean pair of gloves must be used for each patient contact"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "C. difficile follows",
+  "choices": [
+   "Vaccination against influenza",
+   "Exposure to bright sunlight",
+   "Antibiotic therapy removing normal flora",
+   "Exercise and physical activity"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "difficile; however, antibiotic therapy"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Hand washing uses",
+  "choices": [
+   "Boiling water to kill the germs",
+   "Ice water to keep hands cool",
+   "No water, only a dry rub",
+   "Not too hot water, until hands are dry"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "repeated exposure to hot"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Rare tests are sent to",
+  "choices": [
+   "A reference laboratory",
+   "A school",
+   "A pharmacy",
+   "The janitor"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "be sent to a reference laboratory"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Rapid STD tests give results in about",
+  "choices": [
+   "3 months",
+   "30 minutes",
+   "30 days",
+   "3 weeks"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "most results can be"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A varicella patient is placed",
+  "choices": [
+   "With other patients",
+   "Outside",
+   "In a private room if possible",
+   "In the hall"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "The patient should be placed in"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Penicillin resistance came from",
+  "choices": [
+   "Changes in the room's temperature",
+   "Vitamins and minerals in the diet",
+   "Heat and light exposure of the culture",
+   "Penicillin-binding protein changes"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "penicillin binding"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "By the 1950s,",
+  "choices": [
+   "Penicillin-resistant strains had appeared",
+   "No resistance had ever been seen",
+   "Vaccines had ended all infection",
+   "All strains were killed by the new drugs"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "by the 1950s penicillin-resistant"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Transport media must maintain",
+  "choices": [
+   "Color",
+   "Organism viability",
+   "Heat",
+   "Growth only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "The transfer must be accomplished without contamination of the specimen or loss of viability"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Hand hygiene follows",
+  "choices": [
+   "Personal habit",
+   "No rule",
+   "The institution's policy",
+   "Patient request"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch01-the-clinical-laboratory.md",
+   "heading": "Employees must follow their institution"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The MTM plate is examined",
+  "choices": [
+   "Never, because it is not read",
+   "After a month of storage",
+   "Immediately after inoculation",
+   "After overnight incubation"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "After overnight incubation, the MTM plate"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A pandemic is",
+  "choices": [
+   "A worldwide spread of disease",
+   "A vaccine given each year",
+   "A local outbreak in one town",
+   "A rash seen only in children"
+  ],
+  "correct_index": 0,
+  "explanation": "The text mentions pandemic influenza.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "PANDEMIC INFLUENZA"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Transmission-based precautions are",
+  "choices": [
+   "Used in place of standard precautions",
+   "Added to standard precautions",
+   "Unrelated to standard precautions",
+   "Optional for most infections"
+  ],
+  "correct_index": 1,
+  "explanation": "The text mentions them.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "transmission-based precautions"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A saline wet prep is a",
+  "choices": [
+   "A culture grown for several days",
+   "A Gram stain done on a slide",
+   "Quick look for organisms",
+   "A vaccine given as a shot"
+  ],
+  "correct_index": 2,
+  "explanation": "The text mentions it.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Saline Wet Preparation"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Rapid test negative after exposure needs",
+  "choices": [
+   "No further action",
+   "A vaccine",
+   "Isolation",
+   "A second test"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "a negative test must be followed by a second test"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u11-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Gram stain results help",
+  "choices": [
+   "Identify organisms",
+   "Cure disease",
+   "Cook",
+   "Dye hair"
+  ],
+  "correct_index": 0,
+  "explanation": "The text discusses it.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch07-basic-clinical-microbiology.md",
+   "heading": "Gram stain"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q001",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "A pathogenic parasite",
+  "choices": [
+   "Never causes disease in any host",
+   "Causes disease in healthy people",
+   "Lives only on plants and not in animals",
+   "Is a type of vitamin in the gut"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Parasites that cause"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q002",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Arthropods include",
+  "choices": [
+   "Worms and flukes of the gut",
+   "Bacteria and viruses of the blood",
+   "Spiders, ticks and mites",
+   "Fungi and molds of the skin"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Arthropods include arachnids such as spiders, ticks, and mites"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q003",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The most common US tapeworm is",
+  "choices": [
+   "Ascaris",
+   "Taenia solium",
+   "Fasciola",
+   "Hymenolepis nana"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "The most common tapeworm infection in the United States"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q004",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Malarial parasites infect",
+  "choices": [
+   "Red blood cells",
+   "Bone",
+   "Platelets",
+   "White cells"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Because the malarial parasite infects red"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q005",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Fecal specimens must not be contaminated with",
+  "choices": [
+   "Air from the room",
+   "Soap, water or urine",
+   "Feces from the same patient",
+   "Light from the window"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Fecal specimens should not be contaminated with soap"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q006",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Fecal specimens are processed in",
+  "choices": [
+   "A hallway",
+   "A bathroom",
+   "A fume hood",
+   "A kitchen"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Specimens should be processed in a fume hood"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q007",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Mailed specimens go in",
+  "choices": [
+   "Water",
+   "Nothing",
+   "Alcohol only",
+   "Fixative"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "should be placed in fixative and appropriately labeled"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q008",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Weak iodine solutions include",
+  "choices": [
+   "Lugol's",
+   "Bleach",
+   "Saline",
+   "Water"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "A weak iodine solution such as Lugol"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q009",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Saline wet mounts show",
+  "choices": [
+   "Cysts only",
+   "Motile trophozoites",
+   "Eggs only",
+   "Dead cells"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Saline wet mounts are particularly useful to aid in finding motile"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q010",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Giardiasis is",
+  "choices": [
+   "Rare in the US",
+   "Not reportable",
+   "Nationally notifiable",
+   "Viral"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Giardiasis is a nationally notifiable disease"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q011",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Cyclosporiasis is caused by",
+  "choices": [
+   "Plasmodium",
+   "Ascaris",
+   "Giardia",
+   "Cyclospora"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Cyclosporiasis is caused by infection with Cyclospora"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q012",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "A pinworm tape swab is taken",
+  "choices": [
+   "On arising before bathing",
+   "At night just before going to bed",
+   "After a bath in the evening",
+   "After meals during the day"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Obtain specimen by gently touching the sticky surface of the tape"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q013",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Ocular micrometers are calibrated with",
+  "choices": [
+   "A balance",
+   "A stage micrometer",
+   "A ruler",
+   "A scale"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "the scale must be calibrated for each objective by focusing on a stage micrometer"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q014",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "For malaria prepare at least",
+  "choices": [
+   "No smears",
+   "One thin smear",
+   "Two thick smears",
+   "Five smears"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "A minimum of two thick smears should be prepared"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q015",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Malaria smears are fixed in",
+  "choices": [
+   "Saline",
+   "Bleach",
+   "Water",
+   "Absolute methanol"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "absolute methanol for 30 to"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q016",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Malaria blood from venipuncture should be",
+  "choices": [
+   "Not anticoagulated",
+   "Anticoagulated",
+   "Boiled",
+   "Frozen"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "the blood should not be anticoagulated"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q017",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Malaria specimens may be collected over",
+  "choices": [
+   "1 hour",
+   "2 to 3 days",
+   "2 to 3 years",
+   "2 to 3 minutes"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "Collection at several intervals over a period of 2 to 3 days"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q018",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Malaria patients should be asked about",
+  "choices": [
+   "Diet",
+   "Sleep",
+   "Recent travel",
+   "Hobbies"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "these patients should be questioned about their recent travel history"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q019",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Free-living ameba infection is",
+  "choices": [
+   "Never fatal",
+   "Common and mild",
+   "Treatable always",
+   "Rare but very serious"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "when humans do acquire an infection with a free"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q020",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The Guinea worm causes",
+  "choices": [
+   "A painful burning skin blister",
+   "Hair loss on the scalp",
+   "A cough with fever and chest pain",
+   "Diarrhea only, with no skin signs"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "a painful, burning skin blister"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ },
+ {
+  "id": "cl-u12-q021",
+  "event_id": "clinical-laboratory-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "A biological vector is",
+  "choices": [
+   "A medicine used to treat infection",
+   "Essential to the parasite's life cycle",
+   "A stain used to see parasites",
+   "Unimportant to the parasite's life cycle"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/clinical-laboratory-science/sources/markdown/ch08-basic-parasitology.md",
+   "heading": "A biological vector is a vector that is also"
+  },
+  "objective_id": "o-para",
+  "support": "source"
+ }
+]
