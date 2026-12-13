@@ -1,0 +1,66 @@
+[
+ {
+  "id": "rf01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Egan's chapters are `copyrighted` in the manifest. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "rf02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "The source is very large and advanced (about 7 MB); only a few sentences per chapter were used. Normal-value tables (ABG, PFT, ventilator settings) and drug dosing are mostly absent.",
+  "affects": "all"
+ },
+ {
+  "id": "rf03",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Round Two skill steps (basic airway management, isolation garments, newborn assessment, oximetry) are only partly covered.",
+  "affects": "u5,u9,u10"
+ },
+ {
+  "id": "rf04",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Many questions test single facts; about half had distractors rewritten to remove an answer-length cue. Some stems end mid-sentence.",
+  "affects": "all"
+ },
+ {
+  "id": "rf05",
+  "category": "validation",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source check only confirms the cited phrase occurs somewhere in the file, not that the claim is true; 9 phrases were shortened to match text with merged columns.",
+  "affects": "all"
+ },
+ {
+  "id": "rf06",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Some cards come from case-study sentences in the chapters; verify cards that cite rules of thumb or specific numbers against the chapter text.",
+  "affects": "u8,u10"
+ },
+ {
+  "id": "rf07",
+  "category": "conflict",
+  "severity": "low",
+  "status": "open",
+  "issue": "CPR content reflects a specific guideline year; ACLS facts may differ from current guidance.",
+  "affects": "u10"
+ },
+ {
+  "id": "rf08",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
+  "affects": "all"
+ }
+]

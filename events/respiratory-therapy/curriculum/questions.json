@@ -1,0 +1,4517 @@
+[
+ {
+  "id": "rt-u1-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The ARCF was established in",
+  "choices": [
+   "1970",
+   "1995",
+   "1920",
+   "2010"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch01-respiratory-care-early-history-of-respiratory-care.md",
+   "heading": "Established in 1970 by the AARC, the ARCF is a not-for-profit charitable foundation"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The most common state licensure entry credential is the",
+  "choices": [
+   "RN",
+   "CRT",
+   "MD",
+   "PhD"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch02-respiratory-care-the-profession-of-respiratory-care.md",
+   "heading": "For most states, this is the CRT credential"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Clinical RTs also respond to",
+  "choices": [
+   "Only billing calls and supply orders",
+   "Only teaching of new students on the unit",
+   "Rapid-response alerts and codes",
+   "Only research projects and committee work"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch02-respiratory-care-the-profession-of-respiratory-care.md",
+   "heading": "Clinical staff are first-line providers of respiratory care"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Healthcare value is",
+  "choices": [
+   "Cost divided by quality",
+   "Quality plus cost",
+   "Cost times quality",
+   "Quality divided by cost"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch03-respiratory-care-quality-patient-safety-and-communication.md",
+   "heading": "quality of care divided by the cost of care"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Six Sigma is based on the belief that",
+  "choices": [
+   "Improvement is always possible and systematic",
+   "Quality is fixed and should never be changed",
+   "Processes cannot be improved once they are set",
+   "Improvement happens only by random chance"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch03-respiratory-care-quality-patient-safety-and-communication.md",
+   "heading": "The Six Sigma method also is based on the belief that improvement to existing processes is always possible"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Common communication channels are",
+  "choices": [
+   "Touch only",
+   "Sight and hearing",
+   "Smell and taste",
+   "Telepathy"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch03-respiratory-care-quality-patient-safety-and-communication.md",
+   "heading": "The most common channels involve sight and hearing"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Paraphrasing is",
+  "choices": [
+   "Ignoring what the other person has said",
+   "Interrupting to give your own opinion first",
+   "Repeating the response in your own words",
+   "Writing down only the final words spoken"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch03-respiratory-care-quality-patient-safety-and-communication.md",
+   "heading": "Paraphrasing, or repeating the other’s response in one’s own words"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Patients should be treated as",
+  "choices": [
+   "Subjects",
+   "Passive recipients",
+   "Customers only",
+   "Equal partners"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch03-respiratory-care-quality-patient-safety-and-communication.md",
+   "heading": "Patients feel much more important if they are treated as an equal partner"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Equipment from home is first checked by",
+  "choices": [
+   "A qualified electrical expert",
+   "A visitor who is familiar with the device",
+   "A nurse's aide on the unit",
+   "The patient who brought it into the hospital"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch03-respiratory-care-quality-patient-safety-and-communication.md",
+   "heading": "this equipment should first be checked by the hospital’s qualified electrical expert"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "In a patient-area fire, staff must",
+  "choices": [
+   "Wait",
+   "Know what to do",
+   "Leave without a plan",
+   "Call the patient"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch03-respiratory-care-quality-patient-safety-and-communication.md",
+   "heading": "If you identify a fire in a patient care area, you must know what to do"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "TJC seeks input from RTs through",
+  "choices": [
+   "Telephone surveys of random therapists",
+   "Nothing, since the accreditor does not ask",
+   "Public comment on proposed standards",
+   "Annual lotteries held by the accreditor"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch02-respiratory-care-the-profession-of-respiratory-care.md",
+   "heading": "from RTs through a public comment period"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Mechanical ventilation via a tube always carries",
+  "choices": [
+   "No risk when it is done correctly",
+   "Only added cost for the hospital",
+   "Only benefits for the patient being treated",
+   "Potential for complications"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch01-respiratory-care-early-history-of-respiratory-care.md",
+   "heading": "there is always the potential for one or more serious complications"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Acute care hospitals provide",
+  "choices": [
+   "Episodic, cutting-edge life support",
+   "Only home care services for the community",
+   "Only rehabilitation programs for outpatients",
+   "Only education programs for new graduates"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch02-respiratory-care-the-profession-of-respiratory-care.md",
+   "heading": "Acute care hospitals will continue to provide episodic"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Equipment must be",
+  "choices": [
+   "Replaced every year whether it works or not",
+   "Safety checked and maintained regularly",
+   "Used until it fails and then repaired",
+   "Hidden away until it is needed in an emergency"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch02-respiratory-care-the-profession-of-respiratory-care.md",
+   "heading": "equipment must be safety checked and specific maintenance procedures must be performed"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The 1600s scientists include",
+  "choices": [
+   "Pasteur",
+   "Fleming",
+   "Galileo and Newton",
+   "Lister"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch01-respiratory-care-early-history-of-respiratory-care.md",
+   "heading": "Accomplished scientists from this period include Kepler, Bacon, Galileo, Pascal, Hooke, and Newton"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The ARCF is a",
+  "choices": [
+   "Government agency that licenses therapists",
+   "Drug company that makes inhalers",
+   "Hospital that trains respiratory students",
+   "Not-for-profit charitable foundation"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch01-respiratory-care-early-history-of-respiratory-care.md",
+   "heading": "Established in 1970 by the AARC, the ARCF is a not-for-profit charitable foundation"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u1-q017",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Entry-level licensure is moving toward the",
+  "choices": [
+   "RRT credential",
+   "LPN",
+   "CNA",
+   "MA"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch02-respiratory-care-the-profession-of-respiratory-care.md",
+   "heading": "For most states, this is the CRT credential"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Infections acquired in the hospital are called",
+  "choices": [
+   "Congenital",
+   "HAI or nosocomial",
+   "Community-acquired",
+   "Chronic"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "hospitalacquired (HAI) or nosocomial infections"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Healthcare personnel should receive",
+  "choices": [
+   "No vaccines at all in healthcare work",
+   "Only the yearly influenza vaccine",
+   "The adult acellular pertussis vaccine",
+   "Only the measles, mumps and rubella vaccine"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "adult acellular pertussis vaccine"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Gloves are changed when",
+  "choices": [
+   "Only once a week at the weekly cleaning",
+   "Never, since one pair lasts the whole shift",
+   "Only at the end of the day",
+   "Moving from contaminated to clean sites"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "If moving from a contaminated body site to a clean body site, gloves should be changed"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The first step in reprocessing equipment is",
+  "choices": [
+   "Cleaning",
+   "Packaging",
+   "Sterilizing",
+   "Storing"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "Cleaning is the first step in all reprocessing of equipment"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Open suctioning uses",
+  "choices": [
+   "A piece of gauze held in the gloved hand",
+   "A fresh sterile single-use catheter",
+   "A clean towel wrapped around the tube",
+   "A reused catheter rinsed with saline"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "a fresh, sterile, single-use catheter should be used on each patient"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Needles are discarded",
+  "choices": [
+   "On the counter until the end of the shift",
+   "In a bag carried by the therapist",
+   "In a sharps container at the point of use",
+   "In the regular trash near the bedside"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "Needles and other single-use sharp instruments should be discarded"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Coughing patients should",
+  "choices": [
+   "Hold their breath until the cough passes",
+   "Cough freely into the air of the room",
+   "Leave the room until the coughing stops",
+   "Cover the nose and mouth with tissues"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "They should be required to cover their mouths and noses with tissues when coughing"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "The civil law best related to respiratory care is",
+  "choices": [
+   "Tort law",
+   "Criminal law",
+   "Contract law only",
+   "Tax law"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch05-respiratory-care-ethical-and-legal-implications-of-practice.md",
+   "heading": "The category of civil law that is best related to respiratory care is called tort law"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A patient has the right to",
+  "choices": [
+   "Stay in the hospital as long as they wish",
+   "Refuse treatment and be informed of consequences",
+   "Skip consent forms for routine care",
+   "Demand any drug they like on request"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch05-respiratory-care-ethical-and-legal-implications-of-practice.md",
+   "heading": "the patient has the right to refuse treatment"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Employer liability needs an act within",
+  "choices": [
+   "A different job",
+   "Any setting",
+   "The scope of employment",
+   "A holiday"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch05-respiratory-care-ethical-and-legal-implications-of-practice.md",
+   "heading": "the act must be within the scope of employment"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A primary malpractice defense is",
+  "choices": [
+   "The weather on the day of the event",
+   "The age of the patient involved",
+   "The size of the hospital where care happened",
+   "Lack of medical causation"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch05-respiratory-care-ethical-and-legal-implications-of-practice.md",
+   "heading": "always be a lack of medical causation"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Disinfectant choices follow",
+  "choices": [
+   "Manufacturer instructions for use",
+   "The color of the product label",
+   "The lowest cost of the product available",
+   "Staff preference for the product they like"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "the device manufacturer’s instructions for use should be reviewed"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Airborne infection isolation applies to agents spread by",
+  "choices": [
+   "Water",
+   "Tiny aerosol particles",
+   "Contact only",
+   "Food"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "Airborne infection isolation (AII) refers to isolation techniques"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Accessing a neighbor's record is",
+  "choices": [
+   "Allowed",
+   "Helpful",
+   "A privacy violation",
+   "Required"
+  ],
+  "correct_index": 2,
+  "explanation": "The text uses this example.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch05-respiratory-care-ethical-and-legal-implications-of-practice.md",
+   "heading": "check the neighbor’s file on the computer system"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "New equipment requires",
+  "choices": [
+   "Storage",
+   "Nothing",
+   "Removal",
+   "Training"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch04-respiratory-care-principles-of-infection-prevention-and-control.md",
+   "heading": "Training should also be provided when new equipment"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u2-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "An injured party may",
+  "choices": [
+   "Turn to the courts",
+   "Only apologize",
+   "Bill the hospital",
+   "Do nothing"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch05-respiratory-care-ethical-and-legal-implications-of-practice.md",
+   "heading": "the injured party may turn to the courts"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Solids keep their shape because of",
+  "choices": [
+   "Heat applied to the material",
+   "Strong attractive forces",
+   "Gravity pulling the atoms down",
+   "Pressure pushing from the outside"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch06-respiratory-care-physical-principles-of-respiratory-care.md",
+   "heading": "Solids maintain their shape because their atoms are kept in place"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "The pressure of one gas in a mixture is its",
+  "choices": [
+   "Total pressure",
+   "Gauge pressure",
+   "Partial pressure",
+   "Vapor pressure"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch06-respiratory-care-physical-principles-of-respiratory-care.md",
+   "heading": "The pressure exerted by a single gas in a mixture is called its partial pressure"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Condensation is",
+  "choices": [
+   "Liquid into vapor",
+   "Gas into solid",
+   "Solid into gas",
+   "Vapor turning into liquid"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch06-respiratory-care-physical-principles-of-respiratory-care.md",
+   "heading": "even slight cooling of the gas causes its water vapor to turn back into the liquid state"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Archimedes principle says buoyant force equals",
+  "choices": [
+   "The weight of displaced fluid",
+   "The object's weight",
+   "Volume",
+   "Pressure"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch06-respiratory-care-physical-principles-of-respiratory-care.md",
+   "heading": "According to the Archimedes principle, this buoyant force must equal the weight of the fluid displaced"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Surface tension affects",
+  "choices": [
+   "Pulse",
+   "Relative alveolar sizes",
+   "Temperature",
+   "Blood pressure"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch06-respiratory-care-physical-principles-of-respiratory-care.md",
+   "heading": "Surface tension plays an important role in determining the relative sizes of connected alveoli"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Velocity measures",
+  "choices": [
+   "Volume of fluid in a container",
+   "Mass of the fluid in a given space",
+   "Linear distance per unit time",
+   "Pressure of the fluid at a point"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch06-respiratory-care-physical-principles-of-respiratory-care.md",
+   "heading": "velocity is a measure of linear distance traveled by the fluid per unit of time"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Physiologic saline is",
+  "choices": [
+   "9 percent sodium chloride",
+   "0.09 percent sodium chloride",
+   "90 percent sodium chloride",
+   "0.9 percent sodium chloride"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch13-respiratory-care-solutions-body-fluids-and-electrolytes.md",
+   "heading": "tonicity equal to a 0.9% solution of sodium chloride"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A pH change from 7 to 6 raises [H+] by",
+  "choices": [
+   "A factor of 10",
+   "Hundred",
+   "Half",
+   "Two"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch13-respiratory-care-solutions-body-fluids-and-electrolytes.md",
+   "heading": "pH decreasing from 7.00 to 6.00"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Edema can follow",
+  "choices": [
+   "Fasting",
+   "Lower colloid osmotic pressure",
+   "Dehydration",
+   "Higher oncotic pressure"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch13-respiratory-care-solutions-body-fluids-and-electrolytes.md",
+   "heading": "Edema can be caused by other factors such as a decrease in colloid osmotic pressure"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "In respiratory acidosis the kidneys",
+  "choices": [
+   "Stop working",
+   "Excrete bicarbonate",
+   "Retain or make bicarbonate",
+   "Make acid"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch13-respiratory-care-solutions-body-fluids-and-electrolytes.md",
+   "heading": "the kidneys retain or produce HCO"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Medical air compressors supply at least",
+  "choices": [
+   "1000 L/min",
+   "1 L/min",
+   "10 L/min",
+   "100 L/min at 50 psig"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch41-respiratory-care-storage-and-delivery-of-medical-gases.md",
+   "heading": "at least 100 L/min"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Cylinder color codes are",
+  "choices": [
+   "Not standardized internationally",
+   "Standard in every country in the world",
+   "A legal requirement set by every nation",
+   "Always green for oxygen everywhere"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch41-respiratory-care-storage-and-delivery-of-medical-gases.md",
+   "heading": "color codes are not standardized internationally"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Normal solutions are used in",
+  "choices": [
+   "Cooking",
+   "Titration",
+   "Dialysis",
+   "Sterilizing"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch13-respiratory-care-solutions-body-fluids-and-electrolytes.md",
+   "heading": "normal solutions are often used as standards"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Latent heat of fusion changes",
+  "choices": [
+   "Gas to liquid with a drop in temperature",
+   "Temperature only, with no change of state",
+   "Solid to liquid without temperature change",
+   "Liquid to gas without temperature change"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch06-respiratory-care-physical-principles-of-respiratory-care.md",
+   "heading": "the latent heat of fusion is defined as the number of calories required"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Gas mixture density needs",
+  "choices": [
+   "Only temperature",
+   "Only volume",
+   "Nothing",
+   "The fraction of each gas"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch06-respiratory-care-physical-principles-of-respiratory-care.md",
+   "heading": "the percentage or fraction of each gas in the mixture must be known"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u3-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Solute content can be found by",
+  "choices": [
+   "Ratio, w/v or percent",
+   "Weight only",
+   "Color",
+   "Guess"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch13-respiratory-care-solutions-body-fluids-and-electrolytes.md",
+   "heading": "solute content of a solution using ratio, weight/volume, and percent methods"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "External respiration is",
+  "choices": [
+   "The use of oxygen inside the cells",
+   "Exchange between alveoli and capillaries",
+   "Exchange of gases between blood and tissue cells",
+   "The rate and depth of breathing"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch09-respiratory-care-the-respiratory-system.md",
+   "heading": "This exchange between the alveolar gas and the pulmonary capillaries is called external respiration"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The angle of Louis is the",
+  "choices": [
+   "Apex",
+   "Hilum",
+   "Sternal angle",
+   "Carina"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch09-respiratory-care-the-respiratory-system.md",
+   "heading": "known as the sternal angle; it is also known as the angle of Louis"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Right mainstem intubation is common because",
+  "choices": [
+   "The right bronchus is longer than the left",
+   "The right bronchus is shorter than the left",
+   "The right bronchus is narrower than the left",
+   "The right bronchus branches at a lower angle"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch09-respiratory-care-the-respiratory-system.md",
+   "heading": "The right bronchus’s lower angle branching"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Cardiac output is",
+  "choices": [
+   "Blood pumped per minute",
+   "Heart rate only",
+   "Blood pressure",
+   "Stroke volume only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch10-respiratory-care-the-cardiovascular-system.md",
+   "heading": "called cardiac output (CO)"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The Frank-Starling law concerns",
+  "choices": [
+   "The lungs' response to inflation",
+   "The heart's response to filling",
+   "The brain's response to oxygen levels",
+   "The kidneys' response to blood volume"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch10-respiratory-care-the-cardiovascular-system.md",
+   "heading": "Starling’s law of the heart, also known as the Frank-Starling law"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "CO rises with HR up to about",
+  "choices": [
+   "60 to 80 beats/min and then it falls",
+   "240 beats/min and then it rises",
+   "160-180 beats/min",
+   "100 beats/min and then it plateaus"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch10-respiratory-care-the-cardiovascular-system.md",
+   "heading": "up to an HR of 160e180 beats/min"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Pericarditis is",
+  "choices": [
+   "A valve problem in the heart",
+   "A lung infection from bacteria",
+   "A clot in a coronary artery",
+   "Inflammation of the pericardium"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch10-respiratory-care-the-cardiovascular-system.md",
+   "heading": "Inflammation of the pericardium results in a clinical condition called pericarditis"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Hysteresis is the difference between",
+  "choices": [
+   "Inspiratory and expiratory pressure-volume curves",
+   "The right lung and the left lung",
+   "Two breaths taken in sequence",
+   "Two gases in a mixture"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch11-respiratory-care-ventilation.md",
+   "heading": "hysteresis refers to the difference between inspiratory and expiratory pressure"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Interstitial fibrosis causes",
+  "choices": [
+   "Hyperinflation",
+   "Increased lung stiffness",
+   "Collapse",
+   "Increased compliance"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch11-respiratory-care-ventilation.md",
+   "heading": "Interstitial fibrosis is characterized by an increase in connective tissue"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "PECO2 is less than PaCO2 due to",
+  "choices": [
+   "Altitude",
+   "Hemoglobin",
+   "Dead space",
+   "Temperature"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch11-respiratory-care-ventilation.md",
+   "heading": "PECO2 is always less than PaCO2"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Carbonic anhydrase speeds",
+  "choices": [
+   "Clotting",
+   "Glucose breakdown",
+   "Digestion",
+   "The CO2 and water reaction"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch12-respiratory-care-gas-exchange-and-transport.md",
+   "heading": "an enzyme catalyst called carbonic anhydrase"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "O2 content needs enough",
+  "choices": [
+   "Normal hemoglobin",
+   "Plasma",
+   "Platelets",
+   "White cells"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch12-respiratory-care-gas-exchange-and-transport.md",
+   "heading": "there also must be enough normal Hb in the blood"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Alveolar shunt can be caused by",
+  "choices": [
+   "A healthy diet with fluids",
+   "COPD or hypoventilation",
+   "Exercise and normal sleep",
+   "Cold weather and wind"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch12-respiratory-care-gas-exchange-and-transport.md",
+   "heading": "Alveolar shunts can be caused by chronic obstructive pulmonary disease"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Chemoreceptors respond to",
+  "choices": [
+   "Sodium",
+   "Temperature only",
+   "Blood H+ concentration",
+   "Glucose"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch15-respiratory-care-regulation-of-breathing.md",
+   "heading": "specialized nerve structures called chemoreceptors"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Apneustic breathing suggests",
+  "choices": [
+   "Pneumonia",
+   "Anxiety",
+   "Asthma",
+   "Pontine damage"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch15-respiratory-care-regulation-of-breathing.md",
+   "heading": "Apneustic breathing is a sign of damage to the pontine center"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "PaCO2 falls 1 mm Hg, cerebral blood flow falls",
+  "choices": [
+   "3 percent",
+   "50 percent",
+   "30 percent",
+   "0.3 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch15-respiratory-care-regulation-of-breathing.md",
+   "heading": "there is a 3% reduction in cerebral blood flow"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q017",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Emphysema causes",
+  "choices": [
+   "Spasm",
+   "Loss of elastic recoil",
+   "Stiff lungs",
+   "Fluid overload"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch11-respiratory-care-ventilation.md",
+   "heading": "loss of normal tissue elastic recoil"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q018",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The hilum is",
+  "choices": [
+   "The base of the lung at the bottom",
+   "A branch of the right bronchus",
+   "The medial lung opening",
+   "The apex of the lung at the top"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch09-respiratory-care-the-respiratory-system.md",
+   "heading": "known as the hilum"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q019",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "About one-third of fetal lung fluid clears through",
+  "choices": [
+   "Crying and the first breath",
+   "Suctioning of the airway",
+   "Feeding in the first hour",
+   "Chest compression in the birth canal"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch09-respiratory-care-the-respiratory-system.md",
+   "heading": "approximately one-third of the lung fluid is cleared"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q020",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Pulmonary blood flow is lowest at the",
+  "choices": [
+   "Apex",
+   "Mid-lung",
+   "Base",
+   "Hilum"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch09-respiratory-care-the-respiratory-system.md",
+   "heading": "pulmonary blood flow decreases approximately linearly"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u4-q021",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "CO is raised by",
+  "choices": [
+   "A lower HR at all levels",
+   "Higher HR in a healthy heart up to a point",
+   "Cold exposure of the body",
+   "Low blood volume in the circulation"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch10-respiratory-care-the-cardiovascular-system.md",
+   "heading": "up to an HR of 160e180 beats/min"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "The Modified Borg scale rates",
+  "choices": [
+   "Pain",
+   "Anxiety",
+   "Dyspnea",
+   "Sleep"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch16-respiratory-care-bedside-assessment-of-the-patient.md",
+   "heading": "The Modified Borg Dyspnea Scale"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Tachypnea is a rate above",
+  "choices": [
+   "40 breaths/min",
+   "10 breaths/min",
+   "12 breaths/min",
+   "20 breaths/min"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch16-respiratory-care-bedside-assessment-of-the-patient.md",
+   "heading": "Tachypnea is defined as a respiratory rate greater than 20 breaths/min"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "An inadequate cough can cause",
+  "choices": [
+   "Atelectasis and pneumonia",
+   "Hearing loss and dizziness",
+   "Fever and chills only",
+   "A rash and joint pain"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch16-respiratory-care-bedside-assessment-of-the-patient.md",
+   "heading": "An inadequate cough often results in atelectasis"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "First clue to adverse treatment reactions",
+  "choices": [
+   "Hunger after treatment",
+   "Abnormal vital signs",
+   "A rash on the skin",
+   "Fatigue after treatment"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch16-respiratory-care-bedside-assessment-of-the-patient.md",
+   "heading": "abnormal vital signs are the first clue of adverse reactions to treatment"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Percussion is not done over",
+  "choices": [
+   "The abdomen",
+   "The apex",
+   "Bone or breasts",
+   "The back"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch16-respiratory-care-bedside-assessment-of-the-patient.md",
+   "heading": "Percussion over the bony structures and over the breasts"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Upper airway obstruction prolongs",
+  "choices": [
+   "Both",
+   "Neither",
+   "Expiratory time",
+   "Inspiratory time"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch16-respiratory-care-bedside-assessment-of-the-patient.md",
+   "heading": "extrathoracic upper airway obstruction (e.g., epiglottitis or croup) results in a prolonged inspiratory time"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "JVD can accompany",
+  "choices": [
+   "Left heart failure",
+   "Fever",
+   "Asthma",
+   "Pneumonia"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch16-respiratory-care-bedside-assessment-of-the-patient.md",
+   "heading": "Other conditions associated with JVD include left heart failure"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Leukocytosis is",
+  "choices": [
+   "Low platelets",
+   "A high WBC count",
+   "A low WBC count",
+   "A high RBC count"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch17-respiratory-care-interpreting-clinical-and-laboratory-data.md",
+   "heading": "Leukocytosis is a significant elevation in the WBC count"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Normal lymphocyte differential is",
+  "choices": [
+   "60 to 70",
+   "5 to 10",
+   "30 to 45 percent",
+   "80 to 90"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch17-respiratory-care-interpreting-clinical-and-laboratory-data.md",
+   "heading": "the normal lymphocyte differential is 30% to 45%"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "A normal D-dimer is most useful to",
+  "choices": [
+   "Predict them",
+   "Treat them",
+   "Diagnose them",
+   "Rule out DVT or PE"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch17-respiratory-care-interpreting-clinical-and-laboratory-data.md",
+   "heading": "the D-dimer test is more useful to rule out a DVTor PE"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "One lab finding must be",
+  "choices": [
+   "Combined with others",
+   "Ignored",
+   "Used alone",
+   "Doubled"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch17-respiratory-care-interpreting-clinical-and-laboratory-data.md",
+   "heading": "it is just one clinical finding, which must be combined with many others"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Pulse and respiration counts must be within",
+  "choices": [
+   "5 of the judge's count",
+   "2 of the judge's count",
+   "10 of the judge's count",
+   "1 of the judge's count"
+  ],
+  "correct_index": 1,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch01-01-respiratory-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "within +/- 2 of judge’s count"
+  },
+  "objective_id": "o-assess",
+  "support": "guidelines"
+ },
+ {
+  "id": "rt-u5-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The BP cuff is centered over the",
+  "choices": [
+   "Femoral",
+   "Radial artery",
+   "Brachial artery",
+   "Carotid"
+  ],
+  "correct_index": 2,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch01-01-respiratory-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Placed the center of the cuff above the brachial artery"
+  },
+  "objective_id": "o-assess",
+  "support": "guidelines"
+ },
+ {
+  "id": "rt-u5-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "When counting respirations keep the",
+  "choices": [
+   "The eyes closed during the count",
+   "The hand off the wrist so the pulse stops",
+   "The patient talking to the therapist",
+   "Pulse position so the patient is unaware"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch01-01-respiratory-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Continued pulse position to keep patient unaware of counting"
+  },
+  "objective_id": "o-assess",
+  "support": "guidelines"
+ },
+ {
+  "id": "rt-u5-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Plasma monitoring gives",
+  "choices": [
+   "Limited indirect cellular information",
+   "Direct data about tissue oxygen",
+   "Complete and direct cellular data",
+   "No useful data about the cells"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch17-respiratory-care-interpreting-clinical-and-laboratory-data.md",
+   "heading": "monitoring blood plasma abnormalities provides important but limited indirect information"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The anion gap exists because",
+  "choices": [
+   "Cations are not routinely measured",
+   "Some anions are not routinely measured",
+   "It is only a made-up rule",
+   "Water is added to the sample"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch17-respiratory-care-interpreting-clinical-and-laboratory-data.md",
+   "heading": "The normal anion gap occurs because sulfate, phosphate, and organic anions"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q017",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Occupational history identifies",
+  "choices": [
+   "Pay rate and work hours",
+   "The tools used on the job",
+   "Inhaled exposures like asbestos and silica",
+   "The employer's name only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch16-respiratory-care-bedside-assessment-of-the-patient.md",
+   "heading": "A detailed occupational history also is important"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u5-q018",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Air-filled lung makes speech",
+  "choices": [
+   "Louder and clearer than normal",
+   "Absent completely",
+   "Unchanged from normal speech",
+   "Quieter and less clear"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch16-respiratory-care-bedside-assessment-of-the-patient.md",
+   "heading": "normal, air-filled lung tissue alters sound transmission"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Normal blood pH is",
+  "choices": [
+   "7.35 to 7.45",
+   "7.0 to 7.2",
+   "7.8 to 8.0",
+   "6.8 to 7.0"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch14-respiratory-care-acid-base-balance.md",
+   "heading": "a narrow pH range of 7.35 to 7.45"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Metabolic alkalosis is caused by",
+  "choices": [
+   "Retention of carbon dioxide in the lungs",
+   "Losing fixed acid or gaining bicarbonate",
+   "Low oxygen levels in the blood",
+   "A fever from infection"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch14-respiratory-care-acid-base-balance.md",
+   "heading": "metabolic alkalosis"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "CO2 elimination is crucial because",
+  "choices": [
+   "It cools the blood as it circulates",
+   "It is a rare event in healthy people",
+   "Metabolism makes large amounts of CO2",
+   "It is a toxic gas with no other effects"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch14-respiratory-care-acid-base-balance.md",
+   "heading": "The elimination of CO2 is crucial"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Infant heel capillary sampling avoids",
+  "choices": [
+   "Infection of the skin",
+   "Pain from the needle stick",
+   "Bleeding from the heel",
+   "Nerve and bone damage"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch19-respiratory-care-analysis-and-monitoring-of-gas-exchange.md",
+   "heading": "The heel’s posterior medial or lateral curvature"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The Allen test checks",
+  "choices": [
+   "Ulnar collateral flow",
+   "The oxygen saturation of the blood",
+   "The pulse rate at the wrist",
+   "The blood pressure in the arm"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch19-respiratory-care-analysis-and-monitoring-of-gas-exchange.md",
+   "heading": "estimate adequacy of ulnar artery collateral blood flow"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Pulse oximetry rule is",
+  "choices": [
+   "Never use the monitor on a patient",
+   "Treat the patient, not the monitor",
+   "Treat the monitor and not the patient",
+   "Ignore the patient and trust the numbers"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch19-respiratory-care-analysis-and-monitoring-of-gas-exchange.md",
+   "heading": "treat the patient, not the monitor"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Bubbles in a gas sample can",
+  "choices": [
+   "Lower PaCO2",
+   "Clot blood",
+   "Raise PaO2",
+   "Lower pH"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch19-respiratory-care-analysis-and-monitoring-of-gas-exchange.md",
+   "heading": "small air bubbles can increase PaO2"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Oximetry follows the",
+  "choices": [
+   "Dalton's law",
+   "Boyle's law",
+   "Henry's law",
+   "Lambert-Beer law"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch19-respiratory-care-analysis-and-monitoring-of-gas-exchange.md",
+   "heading": "known as the Lambert-Beer law"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "FEV1 is",
+  "choices": [
+   "Volume exhaled in the first second",
+   "Residual volume left after exhaling",
+   "Total lung volume after a full breath",
+   "Vital capacity from a slow breath"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch20-respiratory-care-pulmonary-function-testing.md",
+   "heading": "FEV1 is a measurement of the volume exhaled in the first second of FVC"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Increased FRC is called",
+  "choices": [
+   "Restriction",
+   "Hyperinflation",
+   "Collapse",
+   "Air trapping"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch20-respiratory-care-pulmonary-function-testing.md",
+   "heading": "Increased FRC is called hyperinflation"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "TLC in restrictive disease is",
+  "choices": [
+   "Normal",
+   "Increased",
+   "Reduced",
+   "Absent"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch20-respiratory-care-pulmonary-function-testing.md",
+   "heading": "TLC is always reduced in restrictive lung diseases"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Lung function declines after age",
+  "choices": [
+   "5",
+   "50",
+   "80",
+   "20 to 25"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch20-respiratory-care-pulmonary-function-testing.md",
+   "heading": "Normal pulmonary function predictably declines with age older than 20"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Air-fluid levels are",
+  "choices": [
+   "Straight level interfaces on imaging",
+   "Shadows made by the heart",
+   "Curved lines caused by blood vessels",
+   "Artifacts from movement of the patient"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch21-respiratory-care-review-of-thoracic-imaging.md",
+   "heading": "These straight, level interfaces between air and fluid are called air-fluid levels"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "RTs check x-rays for",
+  "choices": [
+   "Dates of the exam",
+   "ETT and line positions",
+   "Insurance codes and names",
+   "Radiology fees"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch21-respiratory-care-review-of-thoracic-imaging.md",
+   "heading": "determine the position of the endotracheal tube, chest tubes"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The Q wave is",
+  "choices": [
+   "The P wave",
+   "The T wave",
+   "The first downward wave",
+   "The first upward"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch18-respiratory-care-interpreting-the-electrocardiogram.md",
+   "heading": "If the first wave of the complex is negative (downward), it is labeled the Q wave"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Sinus bradycardia is",
+  "choices": [
+   "Rate over 100 and otherwise normal",
+   "An irregular rhythm with no pattern",
+   "Absent pulse with no rhythm",
+   "Rate under 60, otherwise normal"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch18-respiratory-care-interpreting-the-electrocardiogram.md",
+   "heading": "sinus bradycardia"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q017",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "The most lethal arrhythmia is",
+  "choices": [
+   "Ventricular fibrillation",
+   "Sinus bradycardia",
+   "PACs",
+   "PVCs"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch18-respiratory-care-interpreting-the-electrocardiogram.md",
+   "heading": "VF is the most life-threatening arrhythmia"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u6-q018",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Nuclear medicine uses",
+  "choices": [
+   "Visible light to make the image",
+   "Radioactive material",
+   "Magnetic fields to make the image",
+   "Sound waves to make the image"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch21-respiratory-care-review-of-thoracic-imaging.md",
+   "heading": "known as nuclear medicine"
+  },
+  "objective_id": "o-assess",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Classic asthma symptoms include",
+  "choices": [
+   "Rash and joint swelling",
+   "Swelling of the ankles and feet",
+   "Wheezing and chest tightness",
+   "Fever and a productive cough"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch25-respiratory-care-obstructive-lung-disease-chronic-obstructive-pulmonary-.md",
+   "heading": "The classical symptoms of asthma are episodic wheezing"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Hyperresponsiveness is FEV1 down",
+  "choices": [
+   "90 percent",
+   "2 percent",
+   "50 percent",
+   "20 percent or more"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch25-respiratory-care-obstructive-lung-disease-chronic-obstructive-pulmonary-.md",
+   "heading": "decrease in FEV1 by 20% or more below the baseline value after inhalation of methacholine"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Asthma therapy is preferably",
+  "choices": [
+   "Inhaled",
+   "Topical",
+   "Oral",
+   "Rectal"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch25-respiratory-care-obstructive-lung-disease-chronic-obstructive-pulmonary-.md",
+   "heading": "inhalation therapy is preferred to oral or other systemic therapy"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Adult symptomatic COPD patients should be tested for",
+  "choices": [
+   "Anemia",
+   "AAT deficiency",
+   "Diabetes",
+   "Thyroid disease"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch25-respiratory-care-obstructive-lung-disease-chronic-obstructive-pulmonary-.md",
+   "heading": "all adult, symptomatic patients with COPD should be tested for AAT deficiency"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "COPD patients are given",
+  "choices": [
+   "Diuretics",
+   "Antibiotics only",
+   "Bronchodilators",
+   "Steroids only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch25-respiratory-care-obstructive-lung-disease-chronic-obstructive-pulmonary-.md",
+   "heading": "bronchodilator therapy is recommended for patients with COPD"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Occupational asthma patients monitor",
+  "choices": [
+   "Pulse and temperature each day",
+   "Glucose and insulin each day",
+   "Weight and height each day",
+   "Peak flows at home and work"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch25-respiratory-care-obstructive-lung-disease-chronic-obstructive-pulmonary-.md",
+   "heading": "monitor peak flows in her home as well as at her job"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Asthma patients avoid",
+  "choices": [
+   "Outdoor antigens like ragweed",
+   "Water and fluids of any type",
+   "Exercise and activity of any kind",
+   "Sleep and rest of any length"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch25-respiratory-care-obstructive-lung-disease-chronic-obstructive-pulmonary-.md",
+   "heading": "avoid outdoor antigens, primarily ragweed"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Honeycomb cysts appear in",
+  "choices": [
+   "Croup",
+   "Fibrotic ILD",
+   "Pleurisy",
+   "Asthma"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch26-respiratory-care-interstitial-lung-disease.md",
+   "heading": "honeycomb cysts at the edges"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Sarcoidosis forms",
+  "choices": [
+   "Cysts",
+   "Tumors",
+   "Granulomas",
+   "Abscesses"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch26-respiratory-care-interstitial-lung-disease.md",
+   "heading": "inflammatory cells collect in microscopic nodules called granulomas"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Asbestos exposure can cause",
+  "choices": [
+   "Asthma and wheezing",
+   "Croup and a barking cough",
+   "Pneumonia and fever",
+   "Benign pleural effusions"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch26-respiratory-care-interstitial-lung-disease.md",
+   "heading": "Asbestos exposure also may result in benign asbestos pleural effusions"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Intrapleural pressure is set by the water level in",
+  "choices": [
+   "Compartment A",
+   "Compartment B",
+   "Compartment C",
+   "The suction port"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch27-respiratory-care-pleural-diseases.md",
+   "heading": "The water level in compartment A controls intrapleural pressure"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Nonemergency lung re-expansion is done",
+  "choices": [
+   "Instantly",
+   "Slowly",
+   "Not at all",
+   "Rapidly"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch27-respiratory-care-pleural-diseases.md",
+   "heading": "lung re-expansion in nonemergency situations should proceed slowly"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Local anesthetic for chest tubes goes at",
+  "choices": [
+   "The lung only, deep in the tissue",
+   "The heart, near the chest wall",
+   "Skin, rib periosteum and parietal pleura",
+   "The back, near the spine"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch27-respiratory-care-pleural-diseases.md",
+   "heading": "place lidocaine at the skin insertion site, along the periosteum"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "DVT stands for",
+  "choices": [
+   "Deep vein transfusion",
+   "Dry vein thrombosis",
+   "Direct vascular tension",
+   "Deep venous thrombosis"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch28-respiratory-care-pulmonary-vascular-disease.md",
+   "heading": "deep venous thrombosis (DVT)"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Warfarin is a",
+  "choices": [
+   "Vitamin K antagonist",
+   "Thrombolytic",
+   "Antibiotic",
+   "Factor Xa inhibitor"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch28-respiratory-care-pulmonary-vascular-disease.md",
+   "heading": "antagonists of vitamin K (warfarin) and factor Xa"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "A loud P2 suggests",
+  "choices": [
+   "Asthma attack in progress",
+   "Pulmonary hypertension",
+   "Pneumonia of the lower lobe",
+   "Emphysema from smoking"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch28-respiratory-care-pulmonary-vascular-disease.md",
+   "heading": "accentuated pulmonary component of the second heart sound"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q017",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "IPAH diagnosis requires excluding",
+  "choices": [
+   "Infection",
+   "Fever",
+   "Associated diseases",
+   "Asthma"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch28-respiratory-care-pulmonary-vascular-disease.md",
+   "heading": "underlying diseases associated with PAH must be excluded"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q018",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "NSIP is the common pattern in",
+  "choices": [
+   "Pleurisy from infection",
+   "Asthma in children",
+   "COPD from smoking",
+   "Connective tissue ILD"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch26-respiratory-care-interstitial-lung-disease.md",
+   "heading": "Pathologic NSIP is frequently found as an IIP"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u7-q019",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Some ILD patients have",
+  "choices": [
+   "Few or no symptoms",
+   "No x-ray changes",
+   "Severe symptoms always",
+   "No disease"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch26-respiratory-care-interstitial-lung-disease.md",
+   "heading": "Some patients with abnormal chest x-rays report few, if any, symptoms"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Pneumonia beyond the lungs suggests",
+  "choices": [
+   "A local infection",
+   "A systemic disease",
+   "Asthma",
+   "No disease"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch24-respiratory-care-pneumonia.md",
+   "heading": "The involvement of organs beyond the lungs suggests that pneumonia is a systemic disease"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Pneumonia on ultrasound shows",
+  "choices": [
+   "Clear lung fields with no change",
+   "A pneumothorax with a lung edge",
+   "Consolidation with air bronchogram",
+   "Pleural fluid only on both sides"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch24-respiratory-care-pneumonia.md",
+   "heading": "consolidation with an air bronchogram"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Antibiotic narrowing should be",
+  "choices": [
+   "Avoided in every patient",
+   "Doubled in dose and frequency",
+   "Delayed for as long as possible",
+   "Attempted as soon as possible"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch24-respiratory-care-pneumonia.md",
+   "heading": "Removal of antimicrobials (antibiotic narrowing) should be attempted"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "VAE definitions are for",
+  "choices": [
+   "Surveillance",
+   "Billing",
+   "Treatment",
+   "Teaching"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch24-respiratory-care-pneumonia.md",
+   "heading": "The VAE definitions are for surveillance purposes"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A common hypoxemic failure cause is",
+  "choices": [
+   "Pleurisy",
+   "Pulmonary edema",
+   "Asthma",
+   "Fracture"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch29-respiratory-care-acute-respiratory-distress-syndrome.md",
+   "heading": "abnormal leakage of fluid (pulmonary edema)"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "The exudative phase involves",
+  "choices": [
+   "Complete collapse of the lung",
+   "Recovery and clearing of the lungs",
+   "Alveolar damage and protein-rich fluid",
+   "Only fibrosis and scarring"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch29-respiratory-care-acute-respiratory-distress-syndrome.md",
+   "heading": "The exudative phase is characterized by diffuse damage to alveoli"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Pplat is measured",
+  "choices": [
+   "Before the breath starts at all",
+   "During inspiration while air flows in",
+   "During expiration while air flows out",
+   "After VT delivery with no flow"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch29-respiratory-care-acute-respiratory-distress-syndrome.md",
+   "heading": "Pplat is the pressure of the air-filled lungs after VT is delivered"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Accurate height is needed to find",
+  "choices": [
+   "Predicted body weight",
+   "Age of the patient in years",
+   "Body mass index of the patient",
+   "Sex and race of the patient"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch29-respiratory-care-acute-respiratory-distress-syndrome.md",
+   "heading": "an accurate estimate of the patient’s height has been obtained so an accurate PBW can be calculated"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "SaO2 in trauma should be checked by",
+  "choices": [
+   "Estimate",
+   "ABG",
+   "Skin color",
+   "Finger probe"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch30-respiratory-care-respiratory-management-of-trauma-obesity-near-drowning-.md",
+   "heading": "SaO2 in blood should be measured by ABG"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Initial AHF evaluation includes",
+  "choices": [
+   "Bronchoscopy",
+   "Sleep test",
+   "Echocardiography",
+   "Spirometry"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch31-respiratory-care-acute-heart-failure.md",
+   "heading": "echocardiography should be performed during the initial evaluation of AHF"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "About what share of cancer deaths is lung cancer?",
+  "choices": [
+   "90 percent",
+   "60 percent",
+   "2 percent",
+   "21 percent"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch32-respiratory-care-lung-cancer.md",
+   "heading": "approximately 21% of cancer deaths are caused by lung cancer"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Lung cancer therapy depends on",
+  "choices": [
+   "Stage, tolerance and histology",
+   "Sex of the patient only",
+   "Weight of the patient only",
+   "Age of the patient only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch32-respiratory-care-lung-cancer.md",
+   "heading": "depends on the cancer stage, the patient’s ability to tolerate treatment"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "In neuromuscular disease hypoxemia suggests",
+  "choices": [
+   "Anemia",
+   "Hypercapnia",
+   "Acidosis",
+   "Alkalosis"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch33-respiratory-care-neuromuscular-and-other-diseases-of-the-chest-wall.md",
+   "heading": "hypoxemia should raise the suspicion of hypercapnia"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Intubation in neuromuscular disease is best",
+  "choices": [
+   "After arrest",
+   "Never",
+   "Elective",
+   "Emergency only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch33-respiratory-care-neuromuscular-and-other-diseases-of-the-chest-wall.md",
+   "heading": "intubation should be performed electively"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Sleep apnea events can be",
+  "choices": [
+   "Fast or slow",
+   "Wet or dry",
+   "Acute or chronic only",
+   "Obstructive or central"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch34-respiratory-care-disorders-of-sleep.md",
+   "heading": "The events can be obstructive (caused by upper airway closure) or central"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "STOP-BANG screens for",
+  "choices": [
+   "Sleep apnea",
+   "Heart failure",
+   "COPD",
+   "Asthma"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch34-respiratory-care-disorders-of-sleep.md",
+   "heading": "perform a STOP-BANG questionnaire"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q017",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "BPD results from",
+  "choices": [
+   "A bacterial infection of the lungs",
+   "Long-term oxygen or ventilation lung injury",
+   "An allergic reaction to medicine",
+   "Aspiration of stomach contents"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch35-respiratory-care-neonatal-and-pediatric-respiratory-disorders.md",
+   "heading": "BPD is a complex disease characterized by lung injury/inflammation from long-term oxygen exposure"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q018",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Cystic fibrosis is mainly seen in",
+  "choices": [
+   "African descent",
+   "Asian descent",
+   "Northern European descent",
+   "No one group"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch35-respiratory-care-neonatal-and-pediatric-respiratory-disorders.md",
+   "heading": "CF is a disease mainly found among people of Northern European descent"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u8-q019",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Croup results from",
+  "choices": [
+   "An allergy to dust",
+   "Asthma with wheezing",
+   "A lung infection in the alveoli",
+   "Laryngeal and subglottic inflammation"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch35-respiratory-care-neonatal-and-pediatric-respiratory-disorders.md",
+   "heading": "These symptoms result from inflammation in the larynx and subglottic airway"
+  },
+  "objective_id": "o-disease",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Therapeutic gases are used to",
+  "choices": [
+   "Relieve symptoms and improve oxygenation",
+   "Clean the air in the room",
+   "Heat the patient who is cold",
+   "Cool the room for the patient"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch41-respiratory-care-storage-and-delivery-of-medical-gases.md",
+   "heading": "Therapeutic gases are used to relieve symptoms and improve the oxygenation"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Oxygen should never be withheld from",
+  "choices": [
+   "Healthy people",
+   "Hypoxemic patients",
+   "Staff",
+   "Visitors"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch42-respiratory-care-medical-gas-therapy.md",
+   "heading": "supplemental O2 never should be withheld from hypoxemic patients"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A variable performance device gives",
+  "choices": [
+   "100 percent",
+   "No O2",
+   "Variable FiO2",
+   "Fixed FiO2"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch42-respiratory-care-medical-gas-therapy.md",
+   "heading": "always provides a variable FiO2"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Matches in an HBO chamber are",
+  "choices": [
+   "Allowed",
+   "Optional",
+   "Required",
+   "Never allowed"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch42-respiratory-care-medical-gas-therapy.md",
+   "heading": "Other ignition sources such as matches or lighters should never be brought into HBO chambers"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Relative humidity is",
+  "choices": [
+   "Percent of vapor needed for saturation",
+   "The temperature of the gas",
+   "The pressure of the gas",
+   "Absolute weight of water vapor in gas"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch39-respiratory-care-humidity-and-bland-aerosol-therapy.md",
+   "heading": "RH is defined as a percentage of the amount of water vapor"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Heating reservoirs is not recommended because",
+  "choices": [
+   "The reservoir would break from heat",
+   "Condensate obstructs tubing",
+   "It is more expensive to use",
+   "The water would cool and be wasted"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch39-respiratory-care-humidity-and-bland-aerosol-therapy.md",
+   "heading": "cooling produces a condensate that obstructs small-bore delivery tubing"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Nebulizers are placed high so",
+  "choices": [
+   "They stay cleaner on the cart",
+   "They cool the gas passing through",
+   "Condensate drains downstream",
+   "They use less space on the unit"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch39-respiratory-care-humidity-and-bland-aerosol-therapy.md",
+   "heading": "nebulizers should be placed in a superior position"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Heated humidifier sensors disconnected should",
+  "choices": [
+   "Be ignored",
+   "Continue",
+   "Beep only",
+   "Cut heater power"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch39-respiratory-care-humidity-and-bland-aerosol-therapy.md",
+   "heading": "power to the heater should be interrupted to prevent overheating"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A new pMDI is primed by",
+  "choices": [
+   "Actuating it away from people",
+   "Washing it with soap and water",
+   "Shaking it only before the first use",
+   "Freezing it for an hour"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch40-respiratory-care-aerosol-drug-therapy.md",
+   "heading": "prime the pMDI by pointing it into the air"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Common aerosol dispersal agents are",
+  "choices": [
+   "Acids",
+   "Surfactants",
+   "Alcohols",
+   "Bases"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch40-respiratory-care-aerosol-drug-therapy.md",
+   "heading": "The most common dispersal agents are surfactants"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Restlessness and tachycardia may mean",
+  "choices": [
+   "Nothing important about the patient",
+   "Sleep after the treatment",
+   "Obstruction severity or overdose",
+   "Hunger before the next meal"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch40-respiratory-care-aerosol-drug-therapy.md",
+   "heading": "must not be confused with bronchodilator overdose"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Aerosol steroids provide",
+  "choices": [
+   "Immediate relief",
+   "Fast relief",
+   "Bronchodilation",
+   "No immediate relief"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch36-respiratory-care-airway-pharmacology.md",
+   "heading": "inhalation of an aerosolized steroid does not provide immediate relief"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Albuterol peaks in",
+  "choices": [
+   "30 to 60 minutes",
+   "1 minute",
+   "24 hours",
+   "6 hours"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch36-respiratory-care-airway-pharmacology.md",
+   "heading": "peak effect in 30 to 60 minutes"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Glaucoma patients use ipratropium with a",
+  "choices": [
+   "Tent",
+   "Mouthpiece",
+   "Hood",
+   "Mask"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch36-respiratory-care-airway-pharmacology.md",
+   "heading": "patients with certain forms of glaucoma use a mouthpiece and not a mask"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Omalizumab binds",
+  "choices": [
+   "IgG",
+   "Albuterol",
+   "IgE",
+   "Histamine"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch36-respiratory-care-airway-pharmacology.md",
+   "heading": "binds to immunoglobulin E (IgE)"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "HOSA nebulizer patients hold the breath",
+  "choices": [
+   "1 second after each of the breaths",
+   "1 minute after each of the breaths",
+   "Not at all after any breaths",
+   "10 seconds after 5-6 breaths"
+  ],
+  "correct_index": 3,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch01-01-respiratory-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Coached patient to breathe slowly through the mouth"
+  },
+  "objective_id": "o-thera",
+  "support": "guidelines"
+ },
+ {
+  "id": "rt-u9-q017",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Nebulizer treatment stops if HR rises over",
+  "choices": [
+   "30 BPM",
+   "100 BPM",
+   "5 BPM",
+   "1 BPM"
+  ],
+  "correct_index": 0,
+  "explanation": "The sheet states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch01-01-respiratory-therapy-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "HR increased greater"
+  },
+  "objective_id": "o-thera",
+  "support": "guidelines"
+ },
+ {
+  "id": "rt-u9-q018",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Pinched oxygen tubing",
+  "choices": [
+   "Stops leaks",
+   "Reduces flow",
+   "Increases flow",
+   "Does nothing"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch41-respiratory-care-storage-and-delivery-of-medical-gases.md",
+   "heading": "narrowing or pinching the O2 tubing connecting these devices will reduce gas flow"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q019",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Cylinder color codes are",
+  "choices": [
+   "Worldwide",
+   "Fixed",
+   "Only a guide",
+   "Law"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch41-respiratory-care-storage-and-delivery-of-medical-gases.md",
+   "heading": "color codes are not standardized internationally"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u9-q020",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Daily adult water gain from humidity is about",
+  "choices": [
+   "2 L",
+   "20 L",
+   "20 mL",
+   "200 mL"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch39-respiratory-care-humidity-and-bland-aerosol-therapy.md",
+   "heading": "approximately 200 mL/d for an average adult"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "RTs must first be proficient in",
+  "choices": [
+   "Airway clearance techniques",
+   "Surgery on the airway",
+   "Imaging of the chest",
+   "Billing and insurance coding"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch37-respiratory-care-airway-management.md",
+   "heading": "the RTmust be proficient in airway clearance techniques"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "After ETT placement,",
+  "choices": [
+   "Deflate cuff",
+   "Get a chest x-ray",
+   "Do nothing",
+   "Remove it"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch37-respiratory-care-airway-management.md",
+   "heading": "a chest x-ray should be taken to confirm its position"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Trach ties should be",
+  "choices": [
+   "Loose enough to fall off the neck",
+   "Made of rubber bands",
+   "Secure but not too tight",
+   "Absent from the tube entirely"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch37-respiratory-care-airway-management.md",
+   "heading": "TT ties should be secure enough to prevent tube movement"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "An extra trach tube should be",
+  "choices": [
+   "Larger than the tube in use",
+   "Absent from the room entirely",
+   "Made of metal only",
+   "The same size and one size smaller"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch37-respiratory-care-airway-management.md",
+   "heading": "An extra tracheostomy tube of the same size and another, one size smaller"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Laryngeal edema is treated with",
+  "choices": [
+   "Racemic epinephrine",
+   "Antibiotics",
+   "Oxygen only",
+   "Insulin"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch37-respiratory-care-airway-management.md",
+   "heading": "racemic epinephrine for nebulization should be available"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "No cuff leak suggests",
+  "choices": [
+   "Excess air",
+   "Edema",
+   "A broken cuff",
+   "Normal airway"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch37-respiratory-care-airway-management.md",
+   "heading": "when there is no leak, the RT should suggest an intervention such as systemic corticosteroids"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Compressions avoid the",
+  "choices": [
+   "Chest",
+   "Ribs",
+   "Xiphoid process",
+   "Sternum"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch38-respiratory-care-emergency-cardiovascular-life-support.md",
+   "heading": "The rescuer should position the thumbs below the victim’s intermammary line"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Ventilation volume in CPR is judged by",
+  "choices": [
+   "The timing of the breath",
+   "A gauge on the bag",
+   "The sound of the air",
+   "Visible chest rise"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch38-respiratory-care-emergency-cardiovascular-life-support.md",
+   "heading": "Visible chest rise should be used to gauge the VT needed"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Gastric inflation can cause",
+  "choices": [
+   "Regurgitation",
+   "Seizures",
+   "Asthma",
+   "Fever"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch38-respiratory-care-emergency-cardiovascular-life-support.md",
+   "heading": "severe gastric inflation prompts regurgitation"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Percussion is on the right anterior chest between",
+  "choices": [
+   "Ribs one and two",
+   "Ribs four and six",
+   "Ribs ten and twelve",
+   "Clavicles"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch44-respiratory-care-airway-clearance-therapy.md",
+   "heading": "Percussion should be performed on the right anterior chest wall"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Percussion lasts",
+  "choices": [
+   "1 hour",
+   "30 minutes",
+   "3 to 5 minutes",
+   "10 seconds"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch44-respiratory-care-airway-clearance-therapy.md",
+   "heading": "percuss back and forth in a circular pattern over the localized area for 3 to 5 minutes"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Incisional splinting uses",
+  "choices": [
+   "A brace on the back",
+   "Tape across the incision",
+   "A belt around the waist",
+   "A pillow against the abdomen"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch44-respiratory-care-airway-clearance-therapy.md",
+   "heading": "incisional splinting (squeezing a pillow against his abdomen)"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Recent upper abdominal surgery suggests",
+  "choices": [
+   "Atelectasis",
+   "Asthma",
+   "Fever",
+   "Pneumonia"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch43-respiratory-care-lung-expansion-therapy.md",
+   "heading": "Recent upper abdominal or thoracic surgery in any patient should suggest possible atelectasis"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Normal anatomic shunt is",
+  "choices": [
+   "20 percent",
+   "2 to 3 percent",
+   "0 percent",
+   "50 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch45-respiratory-care-respiratory-failure-and-the-need-for-ventilatory-suppor.md",
+   "heading": "Normal anatomic shunt is the 2% to 3% of blood supply shunted"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Transport ventilators run on",
+  "choices": [
+   "Wall power only from the outlet",
+   "Hand pumping by the therapist",
+   "Pneumatic power or batteries",
+   "Gravity feed from a tank"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch46-respiratory-care-mechanical-ventilators.md",
+   "heading": "you must use either a pneumatically powered ventilator or one that can run solely on batteries"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Initial inspiratory flow in VC is",
+  "choices": [
+   "6 L/min",
+   "1 L/min",
+   "600 L/min",
+   "60 L/min"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch49-respiratory-care-initiating-and-adjusting-invasive-ventilatory-support.md",
+   "heading": "Initial inspiratory flow should be set at 60 L/min"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q017",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Adult minute ventilation target is about",
+  "choices": [
+   "100 mL/kg PBW/min",
+   "10 mL",
+   "10 L/kg",
+   "1 L"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch49-respiratory-care-initiating-and-adjusting-invasive-ventilatory-support.md",
+   "heading": "approximately 100 mL/kg PBW per minute"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q018",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Triggers should be",
+  "choices": [
+   "Turned off completely",
+   "Sensitive without auto-triggering",
+   "As low as possible so patients never trigger",
+   "Set at random values"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch54-respiratory-care-neonatal-and-pediatric-respiratory-care.md",
+   "heading": "The trigger sensitivity should be set as sensitive as possible without auto-triggering"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u10-q019",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Goals that are too low give",
+  "choices": [
+   "Safety",
+   "Great motivation",
+   "Little incentive",
+   "Speed"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch43-respiratory-care-lung-expansion-therapy.md",
+   "heading": "Setting an initial goal that is too low"
+  },
+  "objective_id": "o-thera",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Health education is",
+  "choices": [
+   "Random advice given by anyone",
+   "Marketing for the program",
+   "Billing instructions for the clinic",
+   "Planned learning for informed health decisions"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch55-respiratory-care-health-promotion-through-patient-education.md",
+   "heading": "Health education is a process of planned learning"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Low health literacy leads to",
+  "choices": [
+   "Poor participation and outcomes",
+   "Better care and faster recovery",
+   "Faster discharge from hospital",
+   "No effect on care or outcomes"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch55-respiratory-care-health-promotion-through-patient-education.md",
+   "heading": "Low health literacy affects the patient’s ability to participate"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "MDI teaching includes",
+  "choices": [
+   "Telling only",
+   "Patient demonstration",
+   "Nothing",
+   "Writing only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch55-respiratory-care-health-promotion-through-patient-education.md",
+   "heading": "have the patient demonstrate the use of the MDI and spacer correctly"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The cognitive domain covers",
+  "choices": [
+   "Feelings and emotions",
+   "Skills and hands-on practice",
+   "Knowledge about the illness",
+   "Attitudes and values"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch55-respiratory-care-health-promotion-through-patient-education.md",
+   "heading": "The cognitive domain is important because it will address the knowledge"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Pediatric teaching includes",
+  "choices": [
+   "Insurer",
+   "Physician only",
+   "Nobody",
+   "Parents and the child"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch55-respiratory-care-health-promotion-through-patient-education.md",
+   "heading": "the parents must be encouraged to participate"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A caregiver may join education when",
+  "choices": [
+   "The patient cannot self-manage",
+   "Only when in clinics",
+   "The patient is fully independent",
+   "Never, since caregivers are not involved"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch55-respiratory-care-health-promotion-through-patient-education.md",
+   "heading": "a caregiver may need to be included in the education session"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "AECOPD commonly causes",
+  "choices": [
+   "Surgery",
+   "Emergency admissions",
+   "Discharge",
+   "Free time"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch56-respiratory-care-cardiopulmonary-rehabilitation.md",
+   "heading": "Acute exacerbations of COPD (AECOPD) are one of the most common causes"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Rehab objectives should be",
+  "choices": [
+   "Vague and open to interpretation",
+   "Secret from the patient",
+   "Realistic and measurable",
+   "Fixed for every patient"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch56-respiratory-care-cardiopulmonary-rehabilitation.md",
+   "heading": "These objectives should always be realistic and stated in measurable terms"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "An exercise test stops if",
+  "choices": [
+   "Time passes",
+   "It is Friday",
+   "The patient asks",
+   "Untoward signs appear"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch56-respiratory-care-cardiopulmonary-rehabilitation.md",
+   "heading": "The test should be stopped if the patient exhibits any untoward signs"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Exercising patients are monitored with",
+  "choices": [
+   "Pulse oximetry",
+   "Nothing",
+   "A ruler",
+   "A scale"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch56-respiratory-care-cardiopulmonary-rehabilitation.md",
+   "heading": "While exercising, such patients should be monitored with pulse oximetry"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Home oxygen teaching is best by",
+  "choices": [
+   "Anyone available on the unit",
+   "An RT with home care experience",
+   "A volunteer at the program",
+   "The patient without help"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch56-respiratory-care-cardiopulmonary-rehabilitation.md",
+   "heading": "Preferably an RT with home care experience should provide the education"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "The top rehab priority is",
+  "choices": [
+   "Cost",
+   "Space",
+   "Patient safety",
+   "Speed"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch56-respiratory-care-cardiopulmonary-rehabilitation.md",
+   "heading": "patient safety must be a high priority for the PR team"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Nicotine intervention runs from",
+  "choices": [
+   "A test of nicotine levels only",
+   "A sale of tobacco with a license",
+   "A ban on tobacco with fines",
+   "Risk identification to maintenance support"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch55-respiratory-care-health-promotion-through-patient-education.md",
+   "heading": "Nicotine intervention is a progressive, comprehensive program"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Rehab rooms should be",
+  "choices": [
+   "Spacious, lit and ventilated",
+   "Dark and small to save money",
+   "Windowless and cold to save energy",
+   "Small and hot to keep patients warm"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch56-respiratory-care-cardiopulmonary-rehabilitation.md",
+   "heading": "Rooms should be spacious and comfortable"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Motivation grows when patients",
+  "choices": [
+   "Are scolded",
+   "Feel accomplishment",
+   "Fail",
+   "Are ignored"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch55-respiratory-care-health-promotion-through-patient-education.md",
+   "heading": "motivation should increase, and the patient will have a feeling of accomplishment"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u11-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "With limited time, RTs should",
+  "choices": [
+   "Fast talking to save time",
+   "Nothing, skipping teaching entirely",
+   "Use understandable language on the problem",
+   "Technical jargon so staff sound expert"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch55-respiratory-care-health-promotion-through-patient-education.md",
+   "heading": "the RT must speak in a manner the patient can understand"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q001",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Premature discharge can cause",
+  "choices": [
+   "Recovery",
+   "Nothing",
+   "Savings",
+   "Readmission"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch57-respiratory-care-respiratory-care-in-alternative-settings.md",
+   "heading": "improper or premature discharging of patients to alternative care settings"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q002",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Verbal instructions should be",
+  "choices": [
+   "Reinforced in writing",
+   "Hidden from the family",
+   "Skipped to save time for the patient",
+   "Rushed through at the end of the visit"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch57-respiratory-care-respiratory-care-in-alternative-settings.md",
+   "heading": "verbal instructions should always be reinforced by simple written instructions"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q003",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "At home, who may change oxygen flow?",
+  "choices": [
+   "The caregiver, who is at home",
+   "Neither the patient nor the caregiver",
+   "A visitor who is present",
+   "The patient, who knows how he feels"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch57-respiratory-care-respiratory-care-in-alternative-settings.md",
+   "heading": "In no case should the patient or caregiver be allowed or instructed to alter flow settings"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q004",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "A second ventilator is considered for",
+  "choices": [
+   "Children only, regardless of need",
+   "Healthy patients with no needs",
+   "Patients who cannot breathe spontaneously",
+   "All patients who go home"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch57-respiratory-care-respiratory-care-in-alternative-settings.md",
+   "heading": "A second ventilator should be considered for patients who cannot maintain spontaneous ventilation"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q005",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A cough assist device uses",
+  "choices": [
+   "Heat to loosen the secretions",
+   "Cold to thin the secretions",
+   "Light to dry the secretions",
+   "Positive and negative pressure"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch57-respiratory-care-respiratory-care-in-alternative-settings.md",
+   "heading": "simulate a cough"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q006",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "With stairs, choose a room on the",
+  "choices": [
+   "First floor",
+   "Roof",
+   "Basement",
+   "Attic"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch57-respiratory-care-respiratory-care-in-alternative-settings.md",
+   "heading": "it would be best to identify a large first-story room"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q007",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "At end of life, RTs report",
+  "choices": [
+   "Nothing, since RTs do not report",
+   "Objective data like oxygenation and secretions",
+   "Rumors heard from the family",
+   "Opinions only, with no data"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch58-respiratory-care-ethics-and-the-end-of-life.md",
+   "heading": "the RT can report on oxygenation, tidal volume, secretion management"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q008",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Medicating a dying patient is",
+  "choices": [
+   "Always wrong",
+   "Forbidden",
+   "Not immoral by nature",
+   "Illegal"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch58-respiratory-care-ethics-and-the-end-of-life.md",
+   "heading": "the act of medicating a patient at the end of life is not immoral"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q009",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Pain management lies with",
+  "choices": [
+   "The health care agent",
+   "The family",
+   "The RT",
+   "The physician"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch58-respiratory-care-ethics-and-the-end-of-life.md",
+   "heading": "pain and symptom management is within the domain of the physician"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q010",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Treatment is judged by",
+  "choices": [
+   "Benefit versus burden",
+   "Name of the treatment",
+   "Cost of the treatment",
+   "Age of the patient"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch58-respiratory-care-ethics-and-the-end-of-life.md",
+   "heading": "the treatment is analyzed within the context of what is a benefit versus a burden"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q011",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "High-dose seizure drug is required only if",
+  "choices": [
+   "Patient asks",
+   "Lesser doses fail",
+   "Always",
+   "Never"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch58-respiratory-care-ethics-and-the-end-of-life.md",
+   "heading": "required only if a patient’s seizures are not responsive to lesser doses"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q012",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Hard cases involve a team including",
+  "choices": [
+   "Only the nurse, who makes all decisions",
+   "Lawyers who decide for the family",
+   "Neurologist, nurse, RT and social worker",
+   "Only the RT, who makes all decisions"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch58-respiratory-care-ethics-and-the-end-of-life.md",
+   "heading": "the neurologist, nurse, RT, and social worker should meet with the patient"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q013",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Poor care planning can",
+  "choices": [
+   "Add savings for the hospital",
+   "Do nothing at all to the plan",
+   "Improve the benefits of the setting",
+   "Erase benefits of alternative settings"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch57-respiratory-care-respiratory-care-in-alternative-settings.md",
+   "heading": "poor care planning and implementation can erase these benefits"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q014",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Home assessments are recorded on",
+  "choices": [
+   "The home assessment checklist",
+   "Nothing, since it is not recorded",
+   "A napkin kept in the kitchen",
+   "The wall of the patient's room"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch57-respiratory-care-respiratory-care-in-alternative-settings.md",
+   "heading": "This must all be thoroughly documented on the home assessment checklist"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q015",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "A patient may nod agreement because of",
+  "choices": [
+   "Hearing loss from the illness",
+   "A family member's influence",
+   "Age of the patient",
+   "Pain from the illness"
+  ],
+  "correct_index": 1,
+  "explanation": "The text describes this example.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch58-respiratory-care-ethics-and-the-end-of-life.md",
+   "heading": "she would nod in agreement to what he said about continuing treatment"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ },
+ {
+  "id": "rt-u12-q016",
+  "event_id": "respiratory-therapy",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The ethics chapter covers",
+  "choices": [
+   "Hiring and staffing",
+   "Marketing and sales",
+   "Withdrawing treatment and symptom management",
+   "Billing and insurance rules"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/respiratory-therapy/sources/markdown/ch58-respiratory-care-ethics-and-the-end-of-life.md",
+   "heading": "management of pain and other symptoms at the end of life"
+  },
+  "objective_id": "o-educ",
+  "support": "source"
+ }
+]
