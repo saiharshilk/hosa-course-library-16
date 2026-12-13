@@ -3427,7 +3427,7 @@
   "event_id": "respiratory-therapy",
   "unit_id": "u9",
   "level": 3,
-  "stem": "Daily adult water gain from humidity is about",
+  "stem": "Bland aerosol therapy is equated to a daily water gain of about",
   "choices": [
    "2 L",
    "20 L",
@@ -3574,7 +3574,7 @@
   "event_id": "respiratory-therapy",
   "unit_id": "u10",
   "level": 2,
-  "stem": "Compressions avoid the",
+  "stem": "In two-thumb neonatal compressions, avoid compressing the",
   "choices": [
    "Chest",
    "Ribs",
@@ -3582,7 +3582,7 @@
    "Sternum"
   ],
   "correct_index": 2,
-  "explanation": "The text states this.",
+  "explanation": "The text states this for neonates.",
   "source": {
    "file": "events/respiratory-therapy/sources/markdown/ch38-respiratory-care-emergency-cardiovascular-life-support.md",
    "heading": "The rescuer should position the thumbs below the victim’s intermammary line"
@@ -3637,7 +3637,7 @@
   "event_id": "respiratory-therapy",
   "unit_id": "u10",
   "level": 2,
-  "stem": "Percussion is on the right anterior chest between",
+  "stem": "In the right middle lobe drainage example, percussion is on the right anterior chest between",
   "choices": [
    "Ribs one and two",
    "Ribs four and six",

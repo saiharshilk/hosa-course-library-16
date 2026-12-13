@@ -43,8 +43,8 @@
   "id": "rf06",
   "category": "unsupported",
   "severity": "medium",
-  "status": "open",
-  "issue": "Some cards come from case-study sentences in the chapters; verify cards that cite rules of thumb or specific numbers against the chapter text.",
+  "status": "partly-resolved",
+  "issue": "Some cards come from case-study sentences in the chapters; verify cards that cite rules of thumb or specific numbers against the chapter text. UPDATE: full-text check found two cards that dropped context and they were corrected: the two-thumb compression landmark is for neonates, and percussion between ribs four and six is the text's right middle lobe drainage example; the 200 mL/day gain is tied to bland aerosol therapy.",
   "affects": "u8,u10"
  },
  {
@@ -62,5 +62,13 @@
   "status": "open",
   "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
   "affects": "all"
+ },
+ {
+  "id": "rf09",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "RESOLVED by full-text check: tachypnea above 20/min, lymphocyte differential 30-45%, pH 7.35-7.45, minute ventilation about 100 mL/kg PBW/min, initial flow 60 L/min with Ti about 0.8 s, normal anatomic shunt 2-3%, medical air compressor at least 100 L/min at 50 psig, one-third of lung fluid cleared in vaginal delivery, lung cancer 21% of cancer deaths, albuterol peak 30-60 minutes, percussion 3-5 minutes are all stated in the cited chapters.",
+  "affects": "u1-u12"
  }
 ]
