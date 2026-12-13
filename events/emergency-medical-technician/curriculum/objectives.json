@@ -1,0 +1,42 @@
+{
+ "event_id": "emergency-medical-technician",
+ "derived": false,
+ "authority": "HOSA Emergency Medical Technician Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-assess",
+   "title": "Patient Assessment",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-bls",
+   "title": "Basic Life Support",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-trauma",
+   "title": "Trauma",
+   "weight_percent": 16
+  },
+  {
+   "id": "o-med",
+   "title": "Medical Emergencies",
+   "weight_percent": 14
+  },
+  {
+   "id": "o-peds",
+   "title": "Pediatrics and Childbirth",
+   "weight_percent": 16
+  },
+  {
+   "id": "o-env",
+   "title": "Environmental Emergencies",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-spec",
+   "title": "Special Situations",
+   "weight_percent": 4
+  }
+ ]
+}
