@@ -2303,8 +2303,8 @@
   "event_id": "emergency-medical-technician",
   "unit_id": "u6",
   "level": 3,
-  "front": "Which partial-thickness burns are critical?",
-  "back": "10 percent TBSA or more in ages 10 to 50",
+  "front": "Which partial-thickness burns are critical in ages 10 to 50?",
+  "back": "Those covering 20 percent TBSA or more (10 percent TBSA or more if younger than 10 or older than 50)",
   "tags": [
    "o-trauma",
    "fact"
@@ -2313,7 +2313,7 @@
   "objective_id": "o-trauma",
   "source": {
    "file": "events/emergency-medical-technician/sources/markdown/ch27-emt-textbook-soft-tissue-injuries.md",
-   "heading": "Partial-thickness burns of 10% TBSA or greater"
+   "heading": "Partial-thickness burns of 20% TBSA or greater"
   },
   "support": "source"
  },

@@ -2335,7 +2335,7 @@
   "event_id": "emergency-medical-technician",
   "unit_id": "u6",
   "level": 3,
-  "stem": "Partial-thickness burns of 10 percent TBSA in ages 10-50 are",
+  "stem": "A partial-thickness burn of 20 percent TBSA in a 30-year-old is",
   "choices": [
    "Superficial",
    "Harmless",
@@ -2343,10 +2343,10 @@
    "Critical"
   ],
   "correct_index": 3,
-  "explanation": "The text states this.",
+  "explanation": "The text lists 20 percent or more in ages 10 to 50.",
   "source": {
    "file": "events/emergency-medical-technician/sources/markdown/ch27-emt-textbook-soft-tissue-injuries.md",
-   "heading": "Partial-thickness burns of 10% TBSA or greater"
+   "heading": "Partial-thickness burns of 20% TBSA or greater"
   },
   "objective_id": "o-trauma",
   "support": "source"

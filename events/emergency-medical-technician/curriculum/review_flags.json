@@ -62,5 +62,21 @@
   "status": "open",
   "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
   "affects": "all"
+ },
+ {
+  "id": "rf09",
+  "category": "unsupported",
+  "severity": "high",
+  "status": "resolved",
+  "issue": "RESOLVED: full-text check found one wrong card. The burn criteria in the textbook come from merged columns; the correct rule is partial-thickness burns of 20% TBSA or more (ages 10 to 50), or 10% TBSA or more if younger than 10 or older than 50. The card and question were corrected. Other facts checked and confirmed: SpO2 94%, capillary refill 2 seconds, child pulse above 60, pacemaker 1 inch, twins within 45 minutes, contractions 30-60 seconds, newborn respiratory rate 30-60, drowning second leading cause (ages 1-4), anaphylaxis two-thirds in 30 minutes, ECG within 10 minutes, nitroglycerin systolic at least 100, adult compressions 5 cm, infant 4 cm.",
+  "affects": "u6,u4,u5,u8,u10"
+ },
+ {
+  "id": "rf10",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Other two-column merged lists in the textbook (burn criteria, tables) may hide similar errors; any card built from a list or table should be rechecked against the book.",
+  "affects": "all"
  }
 ]
