@@ -1,0 +1,58 @@
+[
+ {
+  "id": "na01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Textbook is `copyrighted`. Cards copy glossary definitions almost verbatim. Confirm rights or paraphrase before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "na02",
+  "category": "weights",
+  "severity": "high",
+  "status": "open",
+  "issue": "No official test plan: equal topic weights assumed.",
+  "affects": "all"
+ },
+ {
+  "id": "na03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "No skills or procedures (handwashing, bed making, transfers, ostomy, vital-sign steps). Content is vocabulary-heavy; HOSA's written test may ask more about care situations.",
+  "affects": "all"
+ },
+ {
+  "id": "na04",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "Glossary text came from a PDF conversion. Some definitions contain broken words (e.g. 'func tion') or may be truncated; not all were checked. Review pass: fixed two split words, removed 16 definitions whose text was merged from another column (e.g. cite, ethics, pneumonia, thrombus). Remaining definitions were scanned for split words and broken sentences; the scan is heuristic.",
+  "affects": "all"
+ },
+ {
+  "id": "na05",
+  "category": "distractors",
+  "severity": "medium",
+  "status": "partly-resolved",
+  "issue": "Distractors are other glossary terms, so a few may be partly correct (for example related terms like artery vs capillaries). Reviewed: close pairs (e.g. restraint vs chemical restraint, bronchi vs bronchitis) remain distinguishable by their definitions.",
+  "affects": "all"
+ },
+ {
+  "id": "na06",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "open",
+  "issue": "About 15 hand-written facts were verified against chapter text; the rest were not independently checked.",
+  "affects": "all"
+ },
+ {
+  "id": "na07",
+  "category": "sources",
+  "severity": "low",
+  "status": "open",
+  "issue": "Text is a long-term-care textbook; HOSA also lists a second reference (Roe) not used here.",
+  "affects": "all"
+ }
+]

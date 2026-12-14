@@ -1,0 +1,80 @@
+C|1|fact|o-role|Define: acute care|24-hour skilled care given in hospitals and ambulatory surgical centers for shortterm, immediate illnesses or injuries.|N01|acute care
+C|1|fact|o-role|Define: adult day services|Care for people who need some assistance or supervision during certain hours, but who do not live in the facility where care is given.|N01|adult day services
+C|1|fact|o-role|Define: assisted living|Residences for people who do not need 24-hour skilled care, but who do require some help with daily care.|N01|assisted living
+C|1|fact|o-role|Define: assistive devices|Special equipment that helps a person who is ill or disabled perform activities of daily living.|N01|assistive devices
+C|1|fact|o-role|Define: care team|Group of people with different kinds of education and experience who provide resident care.|N01|care team
+C|1|fact|o-role|Define: chain of command|The order of authority within a facility.|N01|chain of command
+C|1|fact|o-role|Define: charge nurse|A nurse responsible for a team of healthcare workers.|N01|charge nurse
+C|1|fact|o-role|Define: courteous|Polite, kind, and considerate.|N01|courteous
+C|1|fact|o-role|Define: delegation|Transferring responsibility to a person for a specific task.|N01|delegation
+C|1|fact|o-role|Define: dementia|The serious loss of mental abilities, such as thinking, remembering, reasoning, and communicating.|N01|dementia
+C|1|fact|o-role|Define: diagnosis|The identification of disease or condition by its signs and symptoms and through test results.|N01|diagnosis
+C|1|fact|o-role|Define: empathetic|Being able to identify with and understand the feelings of others.|N01|empathetic
+C|1|fact|o-role|Define: first impression|A way of classifying or categorizing someone or something at the first meeting.|N01|first impression
+C|2|fact|o-role|Define: functional nursing|Method of nursing care that involves assigning specific tasks to each team member.|N01|functional nursing
+C|2|fact|o-role|Define: holistic care|Care that involves the whole person; this includes his or her physical, social, emotional, and spiritual needs.|N01|holistic care
+C|2|fact|o-role|Define: home health care|Health care that is provided in a person’s home.|N01|home health care
+C|2|fact|o-role|Define: hospice care|Holistic, compassionate care for people who have approximately six months or less to live; care is available until the person dies.|N01|hospice care
+C|2|fact|o-role|Define: intergenerational care|Caring for children and the elderly in the same setting.|N01|intergenerational care
+C|2|fact|o-role|Define: length of stay|The number of days a person stays in a healthcare facility.|N01|length of stay
+C|2|fact|o-role|Define: outpatient care|Care given to people who have had treatments, procedures, or surgeries and need short-term skilled care.|N01|outpatient care
+C|2|fact|o-role|Define: person-centered care|A type of care that places the emphasis on the person needing care and his or her individuality and capabilities.|N01|person-centered care
+C|2|fact|o-role|Define: battery|The intentional touching of a person without her consent.|N02|battery
+C|2|fact|o-role|Define: civil law|Private law; law between individuals.|N02|civil law
+C|2|fact|o-role|Define: criminal law|Public law; law related to committing a crime against the community.|N02|criminal law
+C|2|fact|o-role|Define: defamation|Any untrue statement (written or oral) that injures a person’s reputation and/or damages the person’s ability to make a living.|N02|defamation
+C|2|fact|o-role|Define: financial abuse|Improper or illegal use of a person’s money, possessions, property, or other assets.|N02|financial abuse
+C|3|fact|o-role|Define: invasion of privacy|The violation of the right to be left alone and the right to control personal information.|N02|invasion of privacy
+C|3|fact|o-role|Define: involuntary seclusion|The separation of a person from others against the person’s will.|N02|involuntary seclusion
+C|3|fact|o-role|Define: laws|Rules set by the government to help protect the public.|N02|laws
+C|3|fact|o-role|Define: libel|Defamation in written form.|N02|libel
+C|3|fact|o-role|Define: living will|A document that states the medical care a person wants, or does not want, in case she becomes unable to make those decisions.|N02|living will
+C|3|fact|o-role|Define: malpractice|Professional misconduct that results in damage or injury to a person.|N02|malpractice
+C|3|fact|o-role|Define: neglect|Failure to provide necessary care or services, resulting in physical, physical, mental, or emotional harm to a person.|N02|neglect
+C|3|fact|o-role|Define: negligence|Actions, or the failure to act or provide proper care for a person, resulting in unintended injury.|N02|negligence
+C|3|fact|o-role|Define: ombudsman|A legal advocate for residents in long-term care facilities.|N02|ombudsman
+C|3|fact|o-role|Define: psychological abuse|Emotional harm caused by threatening, frightening, isolating, intimidating, humiliating, or insulting a person.|N02|psychological abuse
+C|3|fact|o-role|Define: substance abuse|The repeated use of legal or illegal drugs, cigarettes, or alcohol in a way that causes harm to oneself or others.|N02|substance abuse
+C|3|fact|o-role|Define: verbal abuse|The use of language that threatens, embarrasses, or insults a person.|N02|verbal abuse
+C|3|fact|o-role|Define: workplace violence|Verbal, physical, or sexual abuse of staff by other staff members, residents, or visitors. 2. Define law, ethics, and etiquette There are many legal and ethical terms that relate to resident care.|N02|workplace violence
+Q|1|o-role|Which term means: 24-hour skilled care given in hospitals and ambulatory surgical centers for shortterm, immediate illnesses or injuries?|acute care|courteous|outpatient care|hospice care|The chapter glossary defines acute care.|N01|acute care
+Q|1|o-role|Which term means: care for people who need some assistance or supervision during certain hours, but who do not live in the facility where care is given?|adult day services|home health care|cite|diagnosis|The chapter glossary defines adult day services.|N01|adult day services
+Q|1|o-role|Which term means: residences for people who do not need 24-hour skilled care, but who do require some help with daily care?|assisted living|care team|functional nursing|diagnosis|The chapter glossary defines assisted living.|N01|assisted living
+Q|1|o-role|Which term means: special equipment that helps a person who is ill or disabled perform activities of daily living?|assistive devices|first impression|charge nurse|functional nursing|The chapter glossary defines assistive devices.|N01|assistive devices
+Q|1|o-role|Which term means: group of people with different kinds of education and experience who provide resident care?|care team|adult day services|dementia|holistic care|The chapter glossary defines care team.|N01|care team
+Q|1|o-role|Which term means: the order of authority within a facility?|chain of command|dementia|assistive devices|hospice care|The chapter glossary defines chain of command.|N01|chain of command
+Q|1|o-role|Which term means: a nurse responsible for a team of healthcare workers?|charge nurse|dementia|hospice care|chain of command|The chapter glossary defines charge nurse.|N01|charge nurse
+Q|1|o-role|Which term means: polite, kind, and considerate?|courteous|chain of command|first impression|cite|The chapter glossary defines courteous.|N01|courteous
+Q|1|o-role|Which term means: transferring responsibility to a person for a specific task?|delegation|empathetic|length of stay|home health care|The chapter glossary defines delegation.|N01|delegation
+Q|1|o-role|Which term means: the serious loss of mental abilities, such as thinking, remembering, reasoning, and communicating?|dementia|adult day services|assistive devices|cite|The chapter glossary defines dementia.|N01|dementia
+Q|1|o-role|Which term means: the identification of disease or condition by its signs and symptoms and through test results?|diagnosis|person-centered care|chain of command|functional nursing|The chapter glossary defines diagnosis.|N01|diagnosis
+Q|1|o-role|Which term means: being able to identify with and understand the feelings of others?|empathetic|functional nursing|assistive devices|adult day services|The chapter glossary defines empathetic.|N01|empathetic
+Q|1|o-role|Which term means: a way of classifying or categorizing someone or something at the first meeting?|first impression|acute care|holistic care|courteous|The chapter glossary defines first impression.|N01|first impression
+Q|2|o-role|Which term means: method of nursing care that involves assigning specific tasks to each team member?|functional nursing|empathetic|assisted living|delegation|The chapter glossary defines functional nursing.|N01|functional nursing
+Q|2|o-role|Which term means: care that involves the whole person; this includes his or her physical, social, emotional, and spiritual needs?|holistic care|charge nurse|person-centered care|assisted living|The chapter glossary defines holistic care.|N01|holistic care
+Q|2|o-role|Which term means: health care that is provided in a person’s home?|home health care|diagnosis|person-centered care|hospice care|The chapter glossary defines home health care.|N01|home health care
+Q|2|o-role|Which term means: holistic, compassionate care for people who have approximately six months or less to live; care is available until the person dies?|hospice care|courteous|dementia|home health care|The chapter glossary defines hospice care.|N01|hospice care
+Q|2|o-role|Which term means: caring for children and the elderly in the same setting?|intergenerational care|diagnosis|assisted living|acute care|The chapter glossary defines intergenerational care.|N01|intergenerational care
+Q|2|o-role|Which term means: the number of days a person stays in a healthcare facility?|length of stay|empathetic|dementia|holistic care|The chapter glossary defines length of stay.|N01|length of stay
+Q|2|o-role|Which term means: care given to people who have had treatments, procedures, or surgeries and need short-term skilled care?|outpatient care|assisted living|home health care|care team|The chapter glossary defines outpatient care.|N01|outpatient care
+Q|2|o-role|Which term means: a type of care that places the emphasis on the person needing care and his or her individuality and capabilities?|person-centered care|courteous|intergenerational care|care team|The chapter glossary defines person-centered care.|N01|person-centered care
+Q|2|o-role|Which term means: the intentional touching of a person without her consent?|battery|negligence|neglect|laws|The chapter glossary defines battery.|N02|battery
+Q|2|o-role|Which term means: private law; law between individuals?|civil law|neglect|battery|malpractice|The chapter glossary defines civil law.|N02|civil law
+Q|2|o-role|Which term means: public law; law related to committing a crime against the community?|criminal law|libel|neglect|malpractice|The chapter glossary defines criminal law.|N02|criminal law
+Q|2|o-role|Which term means: any untrue statement (written or oral) that injures a person’s reputation and/or damages the person’s ability to make a living?|defamation|invasion of privacy|financial abuse|living will|The chapter glossary defines defamation.|N02|defamation
+Q|2|o-role|Which term means: improper or illegal use of a person’s money, possessions, property, or other assets?|financial abuse|civil law|invasion of privacy|laws|The chapter glossary defines financial abuse.|N02|financial abuse
+Q|3|o-role|Which term means: the violation of the right to be left alone and the right to control personal information?|invasion of privacy|libel|living will|ethics|The chapter glossary defines invasion of privacy.|N02|invasion of privacy
+Q|3|o-role|Which term means: the separation of a person from others against the person’s will?|involuntary seclusion|laws|civil law|libel|The chapter glossary defines involuntary seclusion.|N02|involuntary seclusion
+Q|3|o-role|Which term means: rules set by the government to help protect the public?|laws|defamation|living will|substance abuse|The chapter glossary defines laws.|N02|laws
+Q|3|o-role|Which term means: defamation in written form?|libel|workplace violence|negligence|battery|The chapter glossary defines libel.|N02|libel
+Q|3|o-role|Which term means: a document that states the medical care a person wants, or does not want, in case she becomes unable to make those decisions?|living will|negligence|criminal law|neglect|The chapter glossary defines living will.|N02|living will
+Q|3|o-role|Which term means: professional misconduct that results in damage or injury to a person?|malpractice|defamation|mandated reporters|laws|The chapter glossary defines malpractice.|N02|malpractice
+Q|3|o-role|Which term means: failure to provide necessary care or services, resulting in physical, physical, mental, or emotional harm to a person?|neglect|laws|psychological abuse|financial abuse|The chapter glossary defines neglect.|N02|neglect
+Q|3|o-role|Which term means: actions, or the failure to act or provide proper care for a person, resulting in unintended injury?|negligence|neglect|defamation|ethics|The chapter glossary defines negligence.|N02|negligence
+Q|3|o-role|Which term means: a legal advocate for residents in long-term care facilities?|ombudsman|libel|financial abuse|neglect|The chapter glossary defines ombudsman.|N02|ombudsman
+Q|3|o-role|Which term means: emotional harm caused by threatening, frightening, isolating, intimidating, humiliating, or insulting a person?|psychological abuse|neglect|ombudsman|verbal abuse|The chapter glossary defines psychological abuse.|N02|psychological abuse
+Q|3|o-role|Which term means: the repeated use of legal or illegal drugs, cigarettes, or alcohol in a way that causes harm to oneself or others?|substance abuse|malpractice|civil law|libel|The chapter glossary defines substance abuse.|N02|substance abuse
+Q|3|o-role|Which term means: the use of language that threatens, embarrasses, or insults a person?|verbal abuse|ethics|workplace violence|laws|The chapter glossary defines verbal abuse.|N02|verbal abuse
+Q|3|o-role|Which term means: verbal, physical, or sexual abuse of staff by other staff members, residents, or visitors. 2. Define law, ethics, and etiquette There are many legal and ethical terms that relate to resident care?|workplace violence|financial abuse|laws|substance abuse|The chapter glossary defines workplace violence.|N02|workplace violence
+C|2|fact|o-role|What is the minimum yearly in-service education for nursing assistants?|12 hours|N02|a minimum of 12 hours per year
+Q|2|o-role|What is the minimum yearly in-service education for nursing assistants?|12 hours|6 hours|24 hours|40 hours|The text states this.|N02|a minimum of 12 hours per year
