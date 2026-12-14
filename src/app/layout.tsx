@@ -1,17 +1,23 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, IBM_Plex_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const bricolage = Bricolage_Grotesque({
+/* Self-hosted (SIL Open Font License) so the type never depends on reaching Google Fonts. */
+const bricolage = localFont({
   variable: "--font-bricolage",
-  subsets: ["latin"],
-  axes: ["opsz", "wdth"],
+  src: [{ path: "./fonts/bricolage-grotesque-wdth.woff2", weight: "200 800", style: "normal" }],
+  declarations: [{ prop: "font-stretch", value: "75% 100%" }],
+  display: "swap",
 });
 
-const plex = IBM_Plex_Sans({
+const plex = localFont({
   variable: "--font-plex",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  src: [
+    { path: "./fonts/ibm-plex-sans-400.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/ibm-plex-sans-500.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/ibm-plex-sans-600.woff2", weight: "600", style: "normal" },
+  ],
+  display: "swap",
 });
 
 export const metadata: Metadata = {

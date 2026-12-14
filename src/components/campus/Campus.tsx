@@ -59,7 +59,9 @@ function CameraRig() {
     }
     // slide the subject clear of the panel: sideways on wide screens, upward on phones
     const sx = phone ? 0 : THREE.MathUtils.lerp(s0.sx, s1.sx, t);
-    const sy = phone ? THREE.MathUtils.lerp(s0.my, s1.my, t) : THREE.MathUtils.lerp(s0.dy ?? 0, s1.dy ?? 0, t);
+    // on narrower desktop windows the hero type stacks taller, so lift the opening shot further
+    const narrow = THREE.MathUtils.clamp((1.6 - size.width / size.height) / 0.5, 0, 1) * THREE.MathUtils.clamp(1 - f, 0, 1) * 0.09;
+    const sy = phone ? THREE.MathUtils.lerp(s0.my, s1.my, t) : THREE.MathUtils.lerp(s0.dy ?? 0, s1.dy ?? 0, t) + narrow;
     cam.setViewOffset(size.width, size.height, -sx * size.width, sy * size.height, size.width, size.height);
   });
   return null;

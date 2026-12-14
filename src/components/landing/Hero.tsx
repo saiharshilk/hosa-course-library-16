@@ -14,10 +14,12 @@ export function Hero({ go, start }: { go: boolean; start: string }) {
   const show = go || reduce;
   return (
     <section aria-labelledby="hero-title" className="relative flex min-h-[100svh] flex-col justify-end px-5 pb-8 pt-28 md:px-[4vw] md:pb-[5vh]">
-      <div className="grid items-end gap-8 lg:grid-cols-[1fr_auto]">
+      {/* the field rises behind the type so the wordmark never sits on busy buildings */}
+      <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-[58%] bg-[linear-gradient(to_top,var(--field)_0%,var(--field)_38%,color-mix(in_oklab,var(--field)_70%,transparent)_70%,transparent_100%)] lg:h-[46%]" />
+      <div className="relative grid items-end gap-8 lg:grid-cols-[1fr_auto]">
         <h1 id="hero-title" className="relative select-none text-linen">
           <span className="sr-only">Rounds: practise for HOSA, station by station.</span>
-          <span aria-hidden className="relative block font-display text-[clamp(104px,23vw,360px)] font-[800] leading-[0.78] tracking-[-0.055em] [font-stretch:78%]">
+          <span aria-hidden className="relative block font-display text-[clamp(96px,18vw,360px)] lg:text-[clamp(104px,19.5vw,340px)] whitespace-nowrap font-[800] leading-[0.78] tracking-[-0.055em] [font-stretch:78%]">
             {WORD.map((ch, i) => (
               <span key={i} className="inline-block overflow-hidden pb-[0.04em] align-bottom">
                 <motion.span
