@@ -1,0 +1,100 @@
+[
+  {
+    "id": "flag-official-reference-gap",
+    "issue": "HOSA lists four official references. The source library has the event outline and a supplemental Open RN textbook. Confirm alignment with the official editions before using this curriculum to predict exam coverage.",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/hosa-event-guidelines.md",
+        "heading": "Official References"
+      },
+      {
+        "file": "events/medical-terminology/sources/markdown/hosa-event-guidelines.md",
+        "heading": "Written Test Plan"
+      }
+    ]
+  },
+  {
+    "id": "flag-cartilage-spelling",
+    "issue": "Chapter 1 prints chrondr. The skeletal chapter uses chondr/o and spells chondrosarcoma with chondr. The unit uses the skeletal chapter spelling.",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+        "heading": "1.4 Common Word Roots and Combining Vowels"
+      },
+      {
+        "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+        "heading": "13.2 Word Components Related to the Skeletal System"
+      }
+    ]
+  },
+  {
+    "id": "flag-lymphocyte-maturation",
+    "issue": "The lymphatic glossary groups B-cell and T-cell maturation under bone marrow. The chapter body and the thymus glossary entry place T-cell maturation in the thymus. The curriculum follows the latter wording.",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/ch11-lymphatic-and-immune-systems-terminology.md",
+        "heading": "11.4 Anatomy of the Lymphatic and Immune Systems"
+      },
+      {
+        "file": "events/medical-terminology/sources/markdown/ch11-lymphatic-and-immune-systems-terminology.md",
+        "heading": "11.9 Glossary"
+      }
+    ]
+  },
+  {
+    "id": "flag-hyperopia-presbyopia",
+    "issue": "The sensory chapter describes presbyopia as hyperopia in older adults and then explains age-related loss of lens flexibility. Review the distinction between these two terms before expanding the lesson. The curriculum ties presbyopia to lens aging.",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+        "heading": "15.5 Diseases and Disorders Related to the Sensory Systems"
+      },
+      {
+        "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+        "heading": "15.8 Glossary"
+      }
+    ]
+  },
+  {
+    "id": "flag-adh-origin",
+    "issue": "The endocrine glossary says the pituitary produces ADH. The chapter text says the posterior pituitary secretes it. The lesson covers ADH action on water reabsorption and leaves the synthesis site for review.",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+        "heading": "17.4 Anatomy of the Endocrine System"
+      },
+      {
+        "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+        "heading": "17.9 Glossary"
+      }
+    ]
+  },
+  {
+    "id": "flag-obstetric-parity",
+    "issue": "The obstetrics glossary defines para using live births. The chapter text includes stillbirths after 20 weeks in its multipara definition. Confirm the intended parity convention before adding parity-count exercises.",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/ch08-obstetrics-terminology.md",
+        "heading": "8.4 Fertilization, Pregnancy, Labor, Delivery, Newborn Care, and Postpartum Care"
+      },
+      {
+        "file": "events/medical-terminology/sources/markdown/ch08-obstetrics-terminology.md",
+        "heading": "8.8 Glossary"
+      }
+    ]
+  },
+  {
+    "id": "flag-tiebreaker-format",
+    "issue": "The official guideline describes two sets of five fill-in-the-blank tiebreakers. The 50-question multiple-choice mock tests cover the written test. Confirm the current tiebreaker format before adding a separate timed spelling exercise.",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/hosa-event-guidelines.md",
+        "heading": "Test Instructions"
+      },
+      {
+        "file": "events/medical-terminology/sources/markdown/hosa-event-guidelines.md",
+        "heading": "Final Scoring"
+      }
+    ]
+  }
+]

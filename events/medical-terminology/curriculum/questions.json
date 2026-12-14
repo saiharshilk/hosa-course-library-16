@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "question-word-parts-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.2 Components and Categories of Medical Terms"
+    },
+    "stem": "Which part of hepat/itis tells you the kind of condition involved?",
+    "choices": [
+      "hepat",
+      "hepat/o",
+      "-itis",
+      "/o/"
+    ],
+    "correct_index": 2,
+    "explanation": "-itis supplies the idea of inflammation. Hepat identifies the liver.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.2 Components and Categories of Medical Terms"
+    },
+    "stem": "Which label applies to hepat/o as a whole?",
+    "choices": [
+      "Combining vowel",
+      "Combining form",
+      "Suffix",
+      "Prefix"
+    ],
+    "correct_index": 1,
+    "explanation": "Hepat is the root and o is the linking vowel. Together they are a combining form.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.2 Components and Categories of Medical Terms"
+    },
+    "stem": "A disease name comes from the physician who described it. How is that name classified?",
+    "choices": [
+      "Eponym",
+      "Combining form",
+      "Suffix",
+      "Acronym"
+    ],
+    "correct_index": 0,
+    "explanation": "An eponym uses a person's name.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.2 Components and Categories of Medical Terms"
+    },
+    "stem": "When assembling a definition from oste/o/arthr/o/pathy, what idea should you state first?",
+    "choices": [
+      "Joint",
+      "Disease",
+      "Bone",
+      "Connection"
+    ],
+    "correct_index": 1,
+    "explanation": "-pathy means disease. The roots then specify bone and joint.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.3 Common Prefixes"
+    },
+    "stem": "Which prefix means between?",
+    "choices": [
+      "sub-",
+      "endo-",
+      "inter-",
+      "intra-"
+    ],
+    "correct_index": 2,
+    "explanation": "Inter- means between. Intra- and endo- indicate within.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.3 Common Prefixes"
+    },
+    "stem": "Which prefix describes the speed in the term for an unusually fast heart rate?",
+    "choices": [
+      "hypo-",
+      "brady-",
+      "tachy-",
+      "dys-"
+    ],
+    "correct_index": 2,
+    "explanation": "Tachy- indicates rapid rate.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.3 Common Prefixes"
+    },
+    "stem": "What does peri- tell you about the location described by pericardial?",
+    "choices": [
+      "Across",
+      "Below",
+      "Within",
+      "Around"
+    ],
+    "correct_index": 3,
+    "explanation": "Peri- indicates that the location is around the named structure.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.3 Common Prefixes"
+    },
+    "stem": "Which prefix signals too little or below a reference level?",
+    "choices": [
+      "neo-",
+      "poly-",
+      "hypo-",
+      "hyper-"
+    ],
+    "correct_index": 2,
+    "explanation": "Hypo- expresses deficiency or a location below.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.4 Common Word Roots and Combining Vowels"
+    },
+    "stem": "Which combining form identifies kidney tissue?",
+    "choices": [
+      "my/o",
+      "neur/o",
+      "hist/o",
+      "nephr/o"
+    ],
+    "correct_index": 3,
+    "explanation": "Nephr/o refers to the kidney. Neur/o refers to a nerve.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.4 Common Word Roots and Combining Vowels"
+    },
+    "stem": "What does cardi/o identify in cardiomegaly?",
+    "choices": [
+      "Chest wall",
+      "A blood vessel",
+      "Lung",
+      "Heart"
+    ],
+    "correct_index": 3,
+    "explanation": "Cardi/o identifies the heart.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.4 Common Word Roots and Combining Vowels"
+    },
+    "stem": "Which construction uses the rule for combining a root with a vowel-initial suffix?",
+    "choices": [
+      "hepat/i/o/ic",
+      "hepato/o/ic",
+      "hepat/o/ic",
+      "hepat/ic"
+    ],
+    "correct_index": 3,
+    "explanation": "The suffix -ic begins with a vowel, so the combining o is usually dropped.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.4 Common Word Roots and Combining Vowels"
+    },
+    "stem": "Which term construction keeps a combining vowel between two roots?",
+    "choices": [
+      "oste/arthr/itis",
+      "oste/o/arthr/itis",
+      "oste/arthr/i/itis",
+      "oste/arthr/o/itis"
+    ],
+    "correct_index": 1,
+    "explanation": "The combining o stays between oste and arthr.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.5 Common Suffixes"
+    },
+    "stem": "An operation creates an opening in a body structure. Which ending expresses that action?",
+    "choices": [
+      "-ectomy",
+      "-tomy",
+      "-stomy",
+      "-rrhaphy"
+    ],
+    "correct_index": 2,
+    "explanation": "-stomy means creating an opening. -tomy means incision and -ectomy means removal.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.5 Common Suffixes"
+    },
+    "stem": "Which suffix identifies the instrument used for visual examination?",
+    "choices": [
+      "-scopy",
+      "-meter",
+      "-graph",
+      "-scope"
+    ],
+    "correct_index": 3,
+    "explanation": "A -scope is the tool. -scopy names the examination process.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-word-parts-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-word-parts",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+      "heading": "1.5 Common Suffixes"
+    },
+    "stem": "What does -pnea tell you a term concerns?",
+    "choices": [
+      "Vision",
+      "Breathing",
+      "Pain",
+      "Growth"
+    ],
+    "correct_index": 1,
+    "explanation": "The suffix -pnea means breathing.",
+    "objective_id": "objective-word-parts"
+  },
+  {
+    "id": "question-body-overview-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.2 Levels of Organization"
+    },
+    "stem": "Which term describes how the heart pumps?",
+    "choices": [
+      "A body plane",
+      "Anatomy",
+      "Physiology",
+      "A cavity"
+    ],
+    "correct_index": 2,
+    "explanation": "Pumping is a function, so it belongs to physiology.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.2 Levels of Organization"
+    },
+    "stem": "Which level consists of several tissues working together in one distinct structure?",
+    "choices": [
+      "Organ system",
+      "Cell",
+      "Organism",
+      "Organ"
+    ],
+    "correct_index": 3,
+    "explanation": "An organ contains multiple tissue types.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.2 Levels of Organization"
+    },
+    "stem": "Which level comes immediately after the cellular level when moving to larger structures?",
+    "choices": [
+      "Tissue",
+      "Organ",
+      "Organ system",
+      "Organism"
+    ],
+    "correct_index": 0,
+    "explanation": "Cells are grouped into tissues before tissues are organized into organs.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.3 Body Cavities"
+    },
+    "stem": "Which cavity encloses the spinal cord?",
+    "choices": [
+      "Abdominopelvic cavity",
+      "Thoracic cavity",
+      "Spinal cavity",
+      "Cranial cavity"
+    ],
+    "correct_index": 2,
+    "explanation": "The vertebral column encloses the spinal cavity.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.3 Body Cavities"
+    },
+    "stem": "Which pair belongs to the ventral cavity?",
+    "choices": [
+      "Spinal and abdominopelvic",
+      "Cranial and thoracic",
+      "Cranial and spinal",
+      "Thoracic and abdominopelvic"
+    ],
+    "correct_index": 3,
+    "explanation": "The thoracic and abdominopelvic cavities form the two major ventral subdivisions.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.5 Tissue Membranes"
+    },
+    "stem": "Which serous layer touches the cavity wall?",
+    "choices": [
+      "Parietal",
+      "Mucous",
+      "Synovial",
+      "Visceral"
+    ],
+    "correct_index": 0,
+    "explanation": "Parietal identifies the wall-facing layer.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.5 Tissue Membranes"
+    },
+    "stem": "Which membrane type lines cavities in joints such as the knee?",
+    "choices": [
+      "Synovial",
+      "Visceral",
+      "Mucous",
+      "Serous"
+    ],
+    "correct_index": 0,
+    "explanation": "Synovial membrane lines joint cavities containing lubricating fluid.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.6 Anatomical View of the Body, Positions, Locations, and Directional Terms"
+    },
+    "stem": "What describes the shoulder relative to the wrist in the same arm?",
+    "choices": [
+      "Contralateral",
+      "Superficial",
+      "Distal",
+      "Proximal"
+    ],
+    "correct_index": 3,
+    "explanation": "The shoulder is closer to the limb's attachment to the trunk.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.6 Anatomical View of the Body, Positions, Locations, and Directional Terms"
+    },
+    "stem": "What describes the skin relative to an underlying bone?",
+    "choices": [
+      "Distal",
+      "Inferior",
+      "Superficial",
+      "Contralateral"
+    ],
+    "correct_index": 2,
+    "explanation": "The skin is nearer to the body surface.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.6 Anatomical View of the Body, Positions, Locations, and Directional Terms"
+    },
+    "stem": "The injury is on the left arm and left leg. What relationship do those sites have?",
+    "choices": [
+      "Contralateral",
+      "Ipsilateral",
+      "Posterior",
+      "Distal"
+    ],
+    "correct_index": 1,
+    "explanation": "Both sites are on the same side.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.6 Anatomical View of the Body, Positions, Locations, and Directional Terms"
+    },
+    "stem": "How is a patient lying flat on the back positioned?",
+    "choices": [
+      "Supine",
+      "Ipsilateral",
+      "Prone",
+      "Medial"
+    ],
+    "correct_index": 0,
+    "explanation": "Supine means lying on the back.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.6 Anatomical View of the Body, Positions, Locations, and Directional Terms"
+    },
+    "stem": "Which term describes a structure closer to the body's midline than another structure?",
+    "choices": [
+      "Medial",
+      "Lateral",
+      "Distal",
+      "Deep"
+    ],
+    "correct_index": 0,
+    "explanation": "Medial refers to the midline.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.7 Body Planes"
+    },
+    "stem": "Which plane divides the body into front and back portions?",
+    "choices": [
+      "Frontal",
+      "Transverse",
+      "Parasagittal",
+      "Midsagittal"
+    ],
+    "correct_index": 0,
+    "explanation": "A frontal or coronal cut separates anterior and posterior parts.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.7 Body Planes"
+    },
+    "stem": "Which plane yields equal left and right halves?",
+    "choices": [
+      "Frontal",
+      "Midsagittal",
+      "Transverse",
+      "Parasagittal"
+    ],
+    "correct_index": 1,
+    "explanation": "Midsagittal is the sagittal plane through the midline.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-body-overview-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-body-overview",
+    "level": 1,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+      "heading": "2.7 Body Planes"
+    },
+    "stem": "Which plane produces a horizontal cross section separating upper and lower structures?",
+    "choices": [
+      "Sagittal",
+      "Oblique",
+      "Transverse",
+      "Frontal"
+    ],
+    "correct_index": 2,
+    "explanation": "A transverse plane divides superior from inferior.",
+    "objective_id": "objective-body-overview"
+  },
+  {
+    "id": "question-skeletal-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.2 Word Components Related to the Skeletal System"
+    },
+    "stem": "Which combining form identifies cartilage?",
+    "choices": [
+      "cardi/o",
+      "oste/o",
+      "arthr/o",
+      "chondr/o"
+    ],
+    "correct_index": 3,
+    "explanation": "Chondr/o refers to cartilage.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.3 Examples of Skeletal Terms Easily Defined By Their Word Components"
+    },
+    "stem": "Which term means puncture of a joint to withdraw fluid?",
+    "choices": [
+      "Osteomyelitis",
+      "Arthrocentesis",
+      "Vertebroplasty",
+      "Synovectomy"
+    ],
+    "correct_index": 1,
+    "explanation": "Arthr/o means joint and -centesis indicates puncture to withdraw fluid.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.3 Examples of Skeletal Terms Easily Defined By Their Word Components"
+    },
+    "stem": "Which tissues are named by osteomyelitis?",
+    "choices": [
+      "Tendon and muscle",
+      "Joint lining and skin",
+      "Bone and bone marrow",
+      "Cartilage and ligament"
+    ],
+    "correct_index": 2,
+    "explanation": "Oste refers to bone and myel refers to bone marrow here.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.4 Anatomy of the Skeletal System"
+    },
+    "stem": "Which division includes the skull and vertebral column?",
+    "choices": [
+      "Pectoral girdle",
+      "Pelvic girdle",
+      "Appendicular skeleton",
+      "Axial skeleton"
+    ],
+    "correct_index": 3,
+    "explanation": "The skull and vertebral column are part of the body's axial framework.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.4 Anatomy of the Skeletal System"
+    },
+    "stem": "Which tissue connects a muscle to a bone?",
+    "choices": [
+      "Synovial membrane",
+      "Articular disk",
+      "Ligament",
+      "Tendon"
+    ],
+    "correct_index": 3,
+    "explanation": "A tendon attaches muscle to bone.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.4 Anatomy of the Skeletal System"
+    },
+    "stem": "The bone is out of its usual joint position. What is that finding called?",
+    "choices": [
+      "Osteomyelitis",
+      "Bursitis",
+      "Osteopenia",
+      "Dislocation"
+    ],
+    "correct_index": 3,
+    "explanation": "Dislocation describes loss of the bone's normal position at an articulation.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.4 Anatomy of the Skeletal System"
+    },
+    "stem": "Which joint category has a fluid-filled cavity and is freely movable?",
+    "choices": [
+      "Fibrous",
+      "Synovial",
+      "Cartilaginous",
+      "Suture"
+    ],
+    "correct_index": 1,
+    "explanation": "A synovial joint has a cavity containing synovial fluid.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.5 Physiology of the Skeletal System"
+    },
+    "stem": "Which cell breaks down bone during remodeling?",
+    "choices": [
+      "Chondrocyte",
+      "Osteoblast",
+      "Osteocyte",
+      "Osteoclast"
+    ],
+    "correct_index": 3,
+    "explanation": "Osteoclasts resorb bone.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.5 Physiology of the Skeletal System"
+    },
+    "stem": "Which term identifies a mature bone cell?",
+    "choices": [
+      "Osteoclast",
+      "Osteocyte",
+      "Synoviocyte",
+      "Osteoblast"
+    ],
+    "correct_index": 1,
+    "explanation": "Osteocytes are mature cells within bone.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.6 Diseases and Disorders of the Skeletal System"
+    },
+    "stem": "Which term describes a sideways spinal curve with rotation?",
+    "choices": [
+      "Kyphosis",
+      "Osteopenia",
+      "Lordosis",
+      "Scoliosis"
+    ],
+    "correct_index": 3,
+    "explanation": "Scoliosis is lateral spinal curvature with rotation.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.6 Diseases and Disorders of the Skeletal System"
+    },
+    "stem": "Which bone condition names a reduction in bone mass less severe than osteoporosis?",
+    "choices": [
+      "Osteopenia",
+      "Bursitis",
+      "Osteoarthritis",
+      "Osteomyelitis"
+    ],
+    "correct_index": 0,
+    "explanation": "Osteopenia describes lower bone mass without the greater deficit identified as osteoporosis.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.6 Diseases and Disorders of the Skeletal System"
+    },
+    "stem": "What does fx mean in skeletal notes?",
+    "choices": [
+      "Friction",
+      "Flexion",
+      "Fixation",
+      "Fracture"
+    ],
+    "correct_index": 3,
+    "explanation": "The chapter uses fx for a broken bone.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Skeletal System"
+    },
+    "stem": "Which test measures bone mineral density?",
+    "choices": [
+      "Arthroplasty",
+      "DEXA scan",
+      "Meniscectomy",
+      "Arthrocentesis"
+    ],
+    "correct_index": 1,
+    "explanation": "The DEXA scan estimates mineral content in bone.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Skeletal System"
+    },
+    "stem": "Which term denotes reconstruction or replacement of a joint?",
+    "choices": [
+      "Bursitis",
+      "Osteopenia",
+      "Arthroplasty",
+      "Arthrocentesis"
+    ],
+    "correct_index": 2,
+    "explanation": "An arthroplasty repairs or replaces joint structures surgically.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-skeletal-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-skeletal",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+      "heading": "13.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Skeletal System"
+    },
+    "stem": "What does TKA stand for?",
+    "choices": [
+      "Thoracic kyphosis assessment",
+      "Total knee aspiration",
+      "Total kidney assessment",
+      "Total knee arthroplasty"
+    ],
+    "correct_index": 3,
+    "explanation": "The abbreviation refers to replacement of the knee joint.",
+    "objective_id": "objective-skeletal"
+  },
+  {
+    "id": "question-muscular-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.2 Word Components Related To The Muscular System"
+    },
+    "stem": "Which combining form identifies muscle tissue?",
+    "choices": [
+      "hist/o",
+      "my/o",
+      "oste/o",
+      "neur/o"
+    ],
+    "correct_index": 1,
+    "explanation": "My/o specifies muscle.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.4 Anatomy of the Muscular System"
+    },
+    "stem": "Which muscle type is striated and under voluntary control?",
+    "choices": [
+      "Cardiac",
+      "Skeletal",
+      "Smooth",
+      "Visceral smooth"
+    ],
+    "correct_index": 1,
+    "explanation": "Skeletal muscle generally works under voluntary control.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.4 Anatomy of the Muscular System"
+    },
+    "stem": "Which muscle type forms the heart's muscle layer?",
+    "choices": [
+      "Smooth",
+      "Cardiac",
+      "Skeletal",
+      "Tendinous"
+    ],
+    "correct_index": 1,
+    "explanation": "Cardiac muscle is specific to the heart.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.4 Anatomy of the Muscular System"
+    },
+    "stem": "Which structure attaches the calf muscles to the heel?",
+    "choices": [
+      "Achilles tendon",
+      "Hamstring tendons",
+      "Patellar tendon",
+      "Rotator cuff"
+    ],
+    "correct_index": 0,
+    "explanation": "The Achilles tendon links calf muscles to the calcaneus.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.5 Physiology of the Muscular System"
+    },
+    "stem": "What movement decreases the angle at the elbow?",
+    "choices": [
+      "Circumduction",
+      "Flexion",
+      "Supination",
+      "Extension"
+    ],
+    "correct_index": 1,
+    "explanation": "Flexion bends the joint and decreases its angle.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.5 Physiology of the Muscular System"
+    },
+    "stem": "What movement raises the arm laterally away from the body?",
+    "choices": [
+      "Adduction",
+      "Pronation",
+      "Abduction",
+      "Plantar flexion"
+    ],
+    "correct_index": 2,
+    "explanation": "Abduction moves a limb away from the midline.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.5 Physiology of the Muscular System"
+    },
+    "stem": "Which term describes pulling the top of the foot toward the shin?",
+    "choices": [
+      "Plantar flexion",
+      "Pronation",
+      "Abduction",
+      "Dorsiflexion"
+    ],
+    "correct_index": 3,
+    "explanation": "Dorsiflexion brings the foot toward the lower leg.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.5 Physiology of the Muscular System"
+    },
+    "stem": "With the elbow bent, what movement turns the palm upward?",
+    "choices": [
+      "Circumduction",
+      "Supination",
+      "Adduction",
+      "Pronation"
+    ],
+    "correct_index": 1,
+    "explanation": "Supination turns the forearm into the palm-up position.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.5 Physiology of the Muscular System"
+    },
+    "stem": "When the fingers of an extended arm trace a wide circle, what movement describes the arm?",
+    "choices": [
+      "Circumduction",
+      "Pronation",
+      "Adduction",
+      "Flexion"
+    ],
+    "correct_index": 0,
+    "explanation": "The distal end of the arm traces a circle during circumduction.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.6 Diseases and Disorders of the Muscular System"
+    },
+    "stem": "Which term is the symptom name for muscle pain?",
+    "choices": [
+      "Myalgia",
+      "Atrophy",
+      "Dorsiflexion",
+      "Tendinitis"
+    ],
+    "correct_index": 0,
+    "explanation": "Myalgia names pain in a muscle.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.6 Diseases and Disorders of the Muscular System"
+    },
+    "stem": "Which term describes reduced muscle bulk after loss of function?",
+    "choices": [
+      "Adduction",
+      "Atrophy",
+      "Tendinitis",
+      "Supination"
+    ],
+    "correct_index": 1,
+    "explanation": "Atrophy refers to shrinkage of muscle.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.6 Diseases and Disorders of the Muscular System"
+    },
+    "stem": "Which condition involves breakdown of skeletal muscle with release of myoglobin?",
+    "choices": [
+      "Fibromyalgia",
+      "Tendinitis",
+      "Rhabdomyolysis",
+      "Rotator cuff injury"
+    ],
+    "correct_index": 2,
+    "explanation": "Rhabdomyolysis involves muscle breakdown, and released myoglobin can damage the kidneys.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.6 Diseases and Disorders of the Muscular System"
+    },
+    "stem": "Which term identifies tendon inflammation?",
+    "choices": [
+      "Fibromyalgia",
+      "Myasthenia gravis",
+      "Tendinitis",
+      "Muscle atrophy"
+    ],
+    "correct_index": 2,
+    "explanation": "Tendinitis indicates inflammation of a tendon.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.7 Medical Specialists, Diagnostic Testing, and Procedures Related to Muscular System"
+    },
+    "stem": "Which test assesses the electrical activity of muscle?",
+    "choices": [
+      "Arthrocentesis",
+      "Bone densitometry",
+      "Muscle biopsy",
+      "Electromyography"
+    ],
+    "correct_index": 3,
+    "explanation": "Electromyography records electrical activity in muscles.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-muscular-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-muscular",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+      "heading": "14.7 Medical Specialists, Diagnostic Testing, and Procedures Related to Muscular System"
+    },
+    "stem": "What does EMG stand for in the muscle-testing section?",
+    "choices": [
+      "Echocardiography",
+      "Electromyography",
+      "Electrocardiography",
+      "Electroencephalography"
+    ],
+    "correct_index": 1,
+    "explanation": "EMG is the abbreviation used for electromyography.",
+    "objective_id": "objective-muscular"
+  },
+  {
+    "id": "question-respiratory-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.2 Word Components Related to the Respiratory System"
+    },
+    "stem": "Which suffix tells you a term describes breathing?",
+    "choices": [
+      "-ptosis",
+      "-pnea",
+      "-emia",
+      "-phagia"
+    ],
+    "correct_index": 1,
+    "explanation": "-pnea refers to breathing.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.4 Anatomy of the Respiratory System"
+    },
+    "stem": "Which structure helps keep swallowed material out of the airway?",
+    "choices": [
+      "Pleura",
+      "Bronchiole",
+      "Epiglottis",
+      "Alveolus"
+    ],
+    "correct_index": 2,
+    "explanation": "The epiglottis helps close off the airway during swallowing.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.4 Anatomy of the Respiratory System"
+    },
+    "stem": "Which passage divides into the main bronchi?",
+    "choices": [
+      "Alveolus",
+      "Trachea",
+      "Pharynx",
+      "Esophagus"
+    ],
+    "correct_index": 1,
+    "explanation": "The trachea branches into the right and left main bronchi.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.4 Anatomy of the Respiratory System"
+    },
+    "stem": "Where does most respiratory gas exchange take place?",
+    "choices": [
+      "Pharynx",
+      "Larynx",
+      "Alveoli",
+      "Trachea"
+    ],
+    "correct_index": 2,
+    "explanation": "Alveoli provide the surface where gases pass between air and blood.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.4 Anatomy of the Respiratory System"
+    },
+    "stem": "Which term names fluid collecting in the space between pleural layers?",
+    "choices": [
+      "Hemoptysis",
+      "Pleural effusion",
+      "Dyspnea",
+      "Atelectasis"
+    ],
+    "correct_index": 1,
+    "explanation": "Pleural effusion specifies fluid within the pleural space.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.5 Physiology of the Respiratory System"
+    },
+    "stem": "What term means breathing has stopped?",
+    "choices": [
+      "Apnea",
+      "Bradypnea",
+      "Dyspnea",
+      "Tachypnea"
+    ],
+    "correct_index": 0,
+    "explanation": "Apnea is absence of breathing.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.5 Physiology of the Respiratory System"
+    },
+    "stem": "What term describes breathing faster than expected?",
+    "choices": [
+      "Hypoxia",
+      "Tachypnea",
+      "Apnea",
+      "Bradypnea"
+    ],
+    "correct_index": 1,
+    "explanation": "Tachy- indicates rapid and -pnea indicates breathing.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.5 Physiology of the Respiratory System"
+    },
+    "stem": "Which word specifically refers to a low blood oxygen level?",
+    "choices": [
+      "Hypoxemia",
+      "Tachypnea",
+      "Dyspnea",
+      "Hypoxia"
+    ],
+    "correct_index": 0,
+    "explanation": "Hypoxemia refers to oxygen in blood, whereas hypoxia refers to oxygen supplied to tissue.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.5 Physiology of the Respiratory System"
+    },
+    "stem": "Which term captures a patient's sensation of difficult breathing?",
+    "choices": [
+      "Dyspnea",
+      "Hypoxemia",
+      "Tachypnea",
+      "Apnea"
+    ],
+    "correct_index": 0,
+    "explanation": "Dyspnea describes difficulty or discomfort with breathing.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.6 Diseases and Disorders of the Respiratory System"
+    },
+    "stem": "Which word describes coughing blood from the respiratory tract?",
+    "choices": [
+      "Hypoxemia",
+      "Hemoptysis",
+      "Dyspnea",
+      "Pleural effusion"
+    ],
+    "correct_index": 1,
+    "explanation": "Hemoptysis means coughing up blood.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.6 Diseases and Disorders of the Respiratory System"
+    },
+    "stem": "What does COPD stand for?",
+    "choices": [
+      "Chronic oxygen perfusion deficit",
+      "Chronic obstructive pulmonary disease",
+      "Combined obstructive pleural disease",
+      "Cardiac obstructive pressure disorder"
+    ],
+    "correct_index": 1,
+    "explanation": "COPD expands to chronic obstructive pulmonary disease.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.6 Diseases and Disorders of the Respiratory System"
+    },
+    "stem": "A clot lodges in a pulmonary artery. Which term names this event?",
+    "choices": [
+      "Tachypnea",
+      "Pulmonary embolism",
+      "Asthma",
+      "Pleural effusion"
+    ],
+    "correct_index": 1,
+    "explanation": "Pulmonary embolism refers to a blockage in a pulmonary artery, commonly by a clot.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Respiratory System"
+    },
+    "stem": "Which test measures the volume and flow of air moved during breathing?",
+    "choices": [
+      "Spirometry",
+      "Thoracentesis",
+      "Pleural biopsy",
+      "Bronchoscopy"
+    ],
+    "correct_index": 0,
+    "explanation": "Spirometry uses a spirometer to measure air moved over time.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Respiratory System"
+    },
+    "stem": "Which procedure lets a clinician look inside the airways?",
+    "choices": [
+      "Spirometry",
+      "Thoracentesis",
+      "Bronchoscopy",
+      "Pulse oximetry"
+    ],
+    "correct_index": 2,
+    "explanation": "Bronchoscopy uses a viewing instrument within the airways.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-respiratory-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-respiratory",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+      "heading": "4.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Respiratory System"
+    },
+    "stem": "Which procedure removes fluid from the pleural space?",
+    "choices": [
+      "Thoracentesis",
+      "Bronchoscopy",
+      "Pulmonary function testing",
+      "Spirometry"
+    ],
+    "correct_index": 0,
+    "explanation": "Thoracentesis accesses the pleural space to withdraw fluid.",
+    "objective_id": "objective-respiratory"
+  },
+  {
+    "id": "question-digestive-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.2 Word Components Related to the Digestive System"
+    },
+    "stem": "Which combining form points to the liver?",
+    "choices": [
+      "gastr/o",
+      "col/o",
+      "enter/o",
+      "hepat/o"
+    ],
+    "correct_index": 3,
+    "explanation": "Hepat/o is the combining form for liver.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.4 Anatomy of the Digestive System"
+    },
+    "stem": "What is the first segment of the small intestine?",
+    "choices": [
+      "Ileum",
+      "Duodenum",
+      "Jejunum",
+      "Cecum"
+    ],
+    "correct_index": 1,
+    "explanation": "The duodenum receives contents from the stomach.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.4 Anatomy of the Digestive System"
+    },
+    "stem": "Which organ stores bile?",
+    "choices": [
+      "Liver",
+      "Gallbladder",
+      "Spleen",
+      "Pancreas"
+    ],
+    "correct_index": 1,
+    "explanation": "The liver makes bile and the gallbladder stores it.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.4 Anatomy of the Digestive System"
+    },
+    "stem": "Which muscular tube carries swallowed food to the stomach?",
+    "choices": [
+      "Duodenum",
+      "Esophagus",
+      "Trachea",
+      "Colon"
+    ],
+    "correct_index": 1,
+    "explanation": "The esophagus connects the pharynx to the stomach.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.4 Anatomy of the Digestive System"
+    },
+    "stem": "What is the name for difficulty swallowing?",
+    "choices": [
+      "Dysuria",
+      "Hemoptysis",
+      "Melena",
+      "Dysphagia"
+    ],
+    "correct_index": 3,
+    "explanation": "Dysphagia refers to trouble swallowing.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.5 Physiology of the Digestive System"
+    },
+    "stem": "What moves material forward by waves of smooth-muscle contraction?",
+    "choices": [
+      "Secretion",
+      "Peristalsis",
+      "Absorption",
+      "Mastication"
+    ],
+    "correct_index": 1,
+    "explanation": "Peristalsis is an organized wave of contraction and relaxation.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.5 Physiology of the Digestive System"
+    },
+    "stem": "Which word describes inflammation of both the stomach and intestines?",
+    "choices": [
+      "Gastroenteritis",
+      "Cholelithiasis",
+      "Cirrhosis",
+      "Hepatitis"
+    ],
+    "correct_index": 0,
+    "explanation": "Gastr/o is stomach, enter/o is intestine, and -itis is inflammation.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.5 Physiology of the Digestive System"
+    },
+    "stem": "Which term describes dark, tarry stool containing digested blood?",
+    "choices": [
+      "Bile",
+      "Chyme",
+      "Melena",
+      "Dysphagia"
+    ],
+    "correct_index": 2,
+    "explanation": "Melena describes dark stool associated with partly digested blood.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.6 Diseases and Disorders of the Digestive System"
+    },
+    "stem": "What does GERD stand for?",
+    "choices": [
+      "General enteric response disease",
+      "Gastric enzyme retention disorder",
+      "Gastroesophageal reflux disease",
+      "Gastrointestinal erosive rupture disorder"
+    ],
+    "correct_index": 2,
+    "explanation": "GERD is gastroesophageal reflux disease.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.6 Diseases and Disorders of the Digestive System"
+    },
+    "stem": "Which term describes inflammation of the liver?",
+    "choices": [
+      "Gastroenteritis",
+      "Hepatitis",
+      "Cholelithiasis",
+      "Dysphagia"
+    ],
+    "correct_index": 1,
+    "explanation": "Hepatitis names liver inflammation.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.6 Diseases and Disorders of the Digestive System"
+    },
+    "stem": "Which term describes permanent scarring of the liver?",
+    "choices": [
+      "Cholelithiasis",
+      "Peristalsis",
+      "Melena",
+      "Cirrhosis"
+    ],
+    "correct_index": 3,
+    "explanation": "Cirrhosis involves chronic damage and scarring of liver tissue.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.6 Diseases and Disorders of the Digestive System"
+    },
+    "stem": "Which term refers to gallstone formation?",
+    "choices": [
+      "Gastroenteritis",
+      "Hepatitis",
+      "Cholelithiasis",
+      "Cirrhosis"
+    ],
+    "correct_index": 2,
+    "explanation": "Cholelithiasis means formation or presence of gallstones.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Digestive System"
+    },
+    "stem": "Which test examines the inside of the colon and rectum?",
+    "choices": [
+      "Gastric biopsy",
+      "Upper GI endoscopy",
+      "Colonoscopy",
+      "Cholecystectomy"
+    ],
+    "correct_index": 2,
+    "explanation": "Colonoscopy uses a colonoscope to examine the large bowel.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Digestive System"
+    },
+    "stem": "Which procedure can inspect the esophagus, stomach, and duodenum?",
+    "choices": [
+      "Colectomy",
+      "Cholecystectomy",
+      "Colonoscopy",
+      "Upper GI endoscopy"
+    ],
+    "correct_index": 3,
+    "explanation": "Upper GI endoscopy examines the upper portion of the digestive tract.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-digestive-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-digestive",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+      "heading": "12.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Digestive System"
+    },
+    "stem": "Which procedure examines only the sigmoid colon?",
+    "choices": [
+      "Upper GI endoscopy",
+      "Colonoscopy",
+      "Sigmoidoscopy",
+      "Cholecystectomy"
+    ],
+    "correct_index": 2,
+    "explanation": "Sigmoidoscopy focuses on the sigmoid segment rather than examining the entire colon.",
+    "objective_id": "objective-digestive"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.4 Anatomy of the Cardiovascular System"
+    },
+    "stem": "Which chamber sends blood into the aorta?",
+    "choices": [
+      "Right ventricle",
+      "Left atrium",
+      "Left ventricle",
+      "Right atrium"
+    ],
+    "correct_index": 2,
+    "explanation": "The aorta receives blood ejected from the left ventricle.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.6 Diseases and Disorders of the Cardiovascular System"
+    },
+    "stem": "Which valve separates the right atrium and ventricle?",
+    "choices": [
+      "Aortic",
+      "Pulmonary",
+      "Tricuspid",
+      "Mitral"
+    ],
+    "correct_index": 2,
+    "explanation": "The tricuspid valve is the right atrioventricular valve.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.4 Anatomy of the Cardiovascular System"
+    },
+    "stem": "What distinguishes an artery from a vein?",
+    "choices": [
+      "It carries blood away from the heart.",
+      "It always carries blood toward the heart.",
+      "It always carries oxygenated blood.",
+      "It is where blood exchanges gases with tissue."
+    ],
+    "correct_index": 0,
+    "explanation": "The vessel category is defined by direction of flow relative to the heart.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.5 Physiology of the Cardiovascular System"
+    },
+    "stem": "Which term describes the phase in which ventricles relax and fill?",
+    "choices": [
+      "Ejection",
+      "Depolarization",
+      "Diastole",
+      "Systole"
+    ],
+    "correct_index": 2,
+    "explanation": "During diastole the chambers relax and fill with blood.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.5 Physiology of the Cardiovascular System"
+    },
+    "stem": "Which term describes the passage of blood through vessels to supply tissue?",
+    "choices": [
+      "Diastole",
+      "Perfusion",
+      "Heart rate",
+      "Systole"
+    ],
+    "correct_index": 1,
+    "explanation": "Perfusion refers to blood flowing through vessels to a region of tissue.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.6 Diseases and Disorders of the Cardiovascular System"
+    },
+    "stem": "Which term describes plaque-related narrowing and hardening of arteries?",
+    "choices": [
+      "Angina",
+      "Atherosclerosis",
+      "Atrial fibrillation",
+      "Myocardial infarction"
+    ],
+    "correct_index": 1,
+    "explanation": "Atherosclerosis refers to arterial plaque and associated narrowing and hardening.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.6 Diseases and Disorders of the Cardiovascular System"
+    },
+    "stem": "Which term describes death of heart muscle due to inadequate blood supply?",
+    "choices": [
+      "Atherosclerosis",
+      "Atrial fibrillation",
+      "Angina",
+      "Myocardial infarction"
+    ],
+    "correct_index": 3,
+    "explanation": "Infarction denotes tissue death following interrupted blood flow.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.6 Diseases and Disorders of the Cardiovascular System"
+    },
+    "stem": "Which term names an irregular rhythm arising in the receiving chambers?",
+    "choices": [
+      "Myocardial infarction",
+      "Ventricular tachycardia",
+      "Atherosclerosis",
+      "Atrial fibrillation"
+    ],
+    "correct_index": 3,
+    "explanation": "The atria are the receiving chambers affected in atrial fibrillation.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Cardiovascular System"
+    },
+    "stem": "Which test records the heart's electrical activity?",
+    "choices": [
+      "Cardiac catheterization",
+      "Coronary angiogram",
+      "Electrocardiogram",
+      "Echocardiogram"
+    ],
+    "correct_index": 2,
+    "explanation": "An electrocardiogram records electrical signals associated with the heartbeat.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+      "heading": "9.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Cardiovascular System"
+    },
+    "stem": "Which test uses ultrasound to show heart structures and motion?",
+    "choices": [
+      "Echocardiogram",
+      "Electrocardiogram",
+      "Coronary angiogram",
+      "Holter monitor"
+    ],
+    "correct_index": 0,
+    "explanation": "Echocardiography uses ultrasound to visualize the heart.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch10-blood-terminology.md",
+      "heading": "10.4 Anatomy of the Hematology System"
+    },
+    "stem": "Which formed element contains the oxygen-carrying protein hemoglobin?",
+    "choices": [
+      "Lymphocyte",
+      "Erythrocyte",
+      "Thrombocyte",
+      "Leukocyte"
+    ],
+    "correct_index": 1,
+    "explanation": "Hemoglobin in red cells transports oxygen.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch10-blood-terminology.md",
+      "heading": "10.6 Diseases and Disorders of the Blood"
+    },
+    "stem": "Which term denotes a low platelet count?",
+    "choices": [
+      "Anemia",
+      "Atherosclerosis",
+      "Atrial fibrillation",
+      "Thrombocytopenia"
+    ],
+    "correct_index": 3,
+    "explanation": "Thrombocytopenia means there are too few platelets.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch11-lymphatic-and-immune-systems-terminology.md",
+      "heading": "11.4 Anatomy of the Lymphatic and Immune Systems"
+    },
+    "stem": "Which organ filters lymph as it passes through lymphatic vessels?",
+    "choices": [
+      "Thymus",
+      "Aorta",
+      "Spleen",
+      "Lymph node"
+    ],
+    "correct_index": 3,
+    "explanation": "Lymph nodes filter lymph, whereas the spleen filters blood.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch11-lymphatic-and-immune-systems-terminology.md",
+      "heading": "11.4 Anatomy of the Lymphatic and Immune Systems"
+    },
+    "stem": "Which term names swelling due to impaired lymph drainage?",
+    "choices": [
+      "Angina",
+      "Lymphedema",
+      "Thrombocytopenia",
+      "Anemia"
+    ],
+    "correct_index": 1,
+    "explanation": "Lymphedema is fluid accumulation in tissues associated with lymphatic dysfunction.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-cardiovascular-lymphatic-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-cardiovascular-lymphatic",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch11-lymphatic-and-immune-systems-terminology.md",
+      "heading": "11.3 Examples of Lymphatic and Immune Systems Terms Easily Defined By Their Word Parts"
+    },
+    "stem": "Which term means an abnormal condition of lymph nodes?",
+    "choices": [
+      "Lymphadenopathy",
+      "Thrombocytopenia",
+      "Arrhythmia",
+      "Atherosclerosis"
+    ],
+    "correct_index": 0,
+    "explanation": "Lymphaden/o refers to lymph nodes and -pathy means disease or a disorder.",
+    "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+    "id": "question-nervous-senses-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+      "heading": "16.4 Anatomy of the Nervous System"
+    },
+    "stem": "Which structures make up the central nervous system?",
+    "choices": [
+      "Brain and cranial nerves",
+      "Brain and meninges",
+      "Spinal cord and spinal nerves",
+      "Brain and spinal cord"
+    ],
+    "correct_index": 3,
+    "explanation": "The CNS consists of the brain and spinal cord.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+      "heading": "16.4 Anatomy of the Nervous System"
+    },
+    "stem": "What name is given to the junction where a neuron communicates with another cell?",
+    "choices": [
+      "Synapse",
+      "Spinal nerve",
+      "Cerebellum",
+      "Meninges"
+    ],
+    "correct_index": 0,
+    "explanation": "A synapse is the communication junction.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+      "heading": "16.4 Anatomy of the Nervous System"
+    },
+    "stem": "What name describes the three protective membranes around the brain and spinal cord?",
+    "choices": [
+      "Meninges",
+      "Ventricles",
+      "Ganglia",
+      "Neurotransmitters"
+    ],
+    "correct_index": 0,
+    "explanation": "The meninges wrap and protect both central nervous system structures.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+      "heading": "16.5 Physiology of the Nervous System"
+    },
+    "stem": "Which condition chiefly affects understanding of spoken or written language?",
+    "choices": [
+      "Myopia",
+      "Expressive aphasia",
+      "Receptive aphasia",
+      "Tinnitus"
+    ],
+    "correct_index": 2,
+    "explanation": "Receptive aphasia affects comprehension.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+      "heading": "16.5 Physiology of the Nervous System"
+    },
+    "stem": "Which condition chiefly affects producing the words a person wants to communicate?",
+    "choices": [
+      "Vertigo",
+      "Hyperopia",
+      "Expressive aphasia",
+      "Receptive aphasia"
+    ],
+    "correct_index": 2,
+    "explanation": "Expressive aphasia makes language output difficult.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+      "heading": "16.6 Diseases and Disorders of the Nervous System"
+    },
+    "stem": "What does CVA stand for in the nervous system chapter?",
+    "choices": [
+      "Cervical vertebral alignment",
+      "Central visual acuity",
+      "Cerebral ventricular assessment",
+      "Cerebrovascular accident"
+    ],
+    "correct_index": 3,
+    "explanation": "Cerebrovascular accident is another name for a stroke.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+      "heading": "16.6 Diseases and Disorders of the Nervous System"
+    },
+    "stem": "Which abbreviation describes a brief episode of stroke-like symptoms without lasting brain injury in the source description?",
+    "choices": [
+      "CNS",
+      "EEG",
+      "TIA",
+      "CVA"
+    ],
+    "correct_index": 2,
+    "explanation": "TIA stands for transient ischemic attack.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+      "heading": "16.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Nervous System"
+    },
+    "stem": "Which test records the electrical activity of the brain?",
+    "choices": [
+      "Electromyography",
+      "Audiometry",
+      "Electroencephalogram",
+      "Electrocardiogram"
+    ],
+    "correct_index": 2,
+    "explanation": "An EEG records brain electrical activity.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+      "heading": "16.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Nervous System"
+    },
+    "stem": "Which procedure can obtain a sample of cerebrospinal fluid?",
+    "choices": [
+      "Otoscopy",
+      "Lumbar puncture",
+      "Coronary angiography",
+      "Electroencephalography"
+    ],
+    "correct_index": 1,
+    "explanation": "Lumbar puncture allows collection of cerebrospinal fluid.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+      "heading": "15.4 Anatomy and Physiology of the Sensory Systems"
+    },
+    "stem": "Which eye structure contains the cells that respond to light?",
+    "choices": [
+      "Retina",
+      "Lens",
+      "Cornea",
+      "Iris"
+    ],
+    "correct_index": 0,
+    "explanation": "The retina contains the light-sensitive cells.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+      "heading": "15.4 Anatomy and Physiology of the Sensory Systems"
+    },
+    "stem": "Which coiled inner-ear structure is associated with hearing?",
+    "choices": [
+      "External auditory canal",
+      "Cochlea",
+      "Semicircular canals",
+      "Tympanic membrane"
+    ],
+    "correct_index": 1,
+    "explanation": "The cochlea contains the structures that respond to sound vibrations.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+      "heading": "15.5 Diseases and Disorders Related to the Sensory Systems"
+    },
+    "stem": "Which term describes clouding of the lens?",
+    "choices": [
+      "Myopia",
+      "Cataract",
+      "Hyperopia",
+      "Tinnitus"
+    ],
+    "correct_index": 1,
+    "explanation": "A cataract is lens cloudiness.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+      "heading": "15.5 Diseases and Disorders Related to the Sensory Systems"
+    },
+    "stem": "Which condition is also called nearsightedness?",
+    "choices": [
+      "Presbyopia",
+      "Hyperopia",
+      "Cataract",
+      "Myopia"
+    ],
+    "correct_index": 3,
+    "explanation": "Myopia makes distant objects appear blurry.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+      "heading": "15.5 Diseases and Disorders Related to the Sensory Systems"
+    },
+    "stem": "Which term describes perceived ringing in the absence of an external sound?",
+    "choices": [
+      "Presbyopia",
+      "Tinnitus",
+      "Vertigo",
+      "Myopia"
+    ],
+    "correct_index": 1,
+    "explanation": "Tinnitus is the perception of sound without an external source.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-nervous-senses-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-nervous-senses",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+      "heading": "15.5 Diseases and Disorders Related to the Sensory Systems"
+    },
+    "stem": "Which term identifies inflammation or infection of the middle ear?",
+    "choices": [
+      "Vertigo",
+      "Otitis media",
+      "Tinnitus",
+      "Cataract"
+    ],
+    "correct_index": 1,
+    "explanation": "Otitis media involves the middle ear.",
+    "objective_id": "objective-nervous-senses"
+  },
+  {
+    "id": "question-endocrine-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.4 Anatomy of the Endocrine System"
+    },
+    "stem": "Which hormone promotes uptake of glucose into cells?",
+    "choices": [
+      "Cortisol",
+      "Glucagon",
+      "Insulin",
+      "Thyroid-stimulating hormone"
+    ],
+    "correct_index": 2,
+    "explanation": "Insulin helps move glucose into cells.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.4 Anatomy of the Endocrine System"
+    },
+    "stem": "Which hormone signals the liver to raise blood glucose?",
+    "choices": [
+      "ADH",
+      "Insulin",
+      "Glucagon",
+      "TSH"
+    ],
+    "correct_index": 2,
+    "explanation": "Glucagon stimulates the release of stored glucose from the liver.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.4 Anatomy of the Endocrine System"
+    },
+    "stem": "Which gland releases thyroid-stimulating hormone?",
+    "choices": [
+      "Pituitary",
+      "Adrenal",
+      "Thyroid",
+      "Parathyroid"
+    ],
+    "correct_index": 0,
+    "explanation": "The pituitary releases TSH, which acts on the thyroid.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.4 Anatomy of the Endocrine System"
+    },
+    "stem": "Which part of the adrenal gland produces cortisol?",
+    "choices": [
+      "Adrenal cortex",
+      "Posterior pituitary",
+      "Adrenal medulla",
+      "Anterior pituitary"
+    ],
+    "correct_index": 0,
+    "explanation": "The adrenal cortex produces cortisol.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.4 Anatomy of the Endocrine System"
+    },
+    "stem": "Which hormone promotes water reabsorption by the kidneys?",
+    "choices": [
+      "Glucagon",
+      "Cortisol",
+      "Antidiuretic hormone",
+      "Thyroid-stimulating hormone"
+    ],
+    "correct_index": 2,
+    "explanation": "ADH helps the kidneys conserve water.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.4 Anatomy of the Endocrine System"
+    },
+    "stem": "What distinguishes an endocrine secretion?",
+    "choices": [
+      "It always enters a skin surface duct.",
+      "It always enters the intestinal lumen.",
+      "It must be a digestive enzyme.",
+      "It enters the bloodstream."
+    ],
+    "correct_index": 3,
+    "explanation": "Endocrine glands release hormones into blood.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.6 Diseases and Disorders of the Endocrine System"
+    },
+    "stem": "What is the term for insufficient thyroid hormone production?",
+    "choices": [
+      "Goiter",
+      "Hypothyroidism",
+      "Graves disease",
+      "Hyperthyroidism"
+    ],
+    "correct_index": 1,
+    "explanation": "Hypo- indicates low or deficient thyroid function.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.6 Diseases and Disorders of the Endocrine System"
+    },
+    "stem": "What does goiter describe on its own?",
+    "choices": [
+      "Pituitary enlargement",
+      "Thyroid enlargement",
+      "Adrenal hormone excess",
+      "Thyroid hormone deficiency"
+    ],
+    "correct_index": 1,
+    "explanation": "Goiter refers to gland size and can occur with different patterns of thyroid function.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.6 Diseases and Disorders of the Endocrine System"
+    },
+    "stem": "Which form of diabetes is primarily associated with insulin resistance?",
+    "choices": [
+      "Type 2 diabetes",
+      "Cushing syndrome",
+      "Type 1 diabetes",
+      "Diabetes insipidus"
+    ],
+    "correct_index": 0,
+    "explanation": "Insulin resistance is a defining feature of type 2 diabetes.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.6 Diseases and Disorders of the Endocrine System"
+    },
+    "stem": "What condition involves prolonged exposure to too much cortisol?",
+    "choices": [
+      "Cushing syndrome",
+      "Goiter",
+      "Hypothyroidism",
+      "Diabetes insipidus"
+    ],
+    "correct_index": 0,
+    "explanation": "Cushing syndrome is the clinical state associated with prolonged cortisol excess.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.6 Diseases and Disorders of the Endocrine System"
+    },
+    "stem": "Which test reflects glucose levels over the preceding two to three months?",
+    "choices": [
+      "Thyroid-stimulating hormone test",
+      "Hemoglobin A1C",
+      "Urinalysis",
+      "A single fasting glucose measurement"
+    ],
+    "correct_index": 1,
+    "explanation": "Hemoglobin A1C reflects average blood glucose over a period of months.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.6 Diseases and Disorders of the Endocrine System"
+    },
+    "stem": "Which type of diabetes involves autoimmune destruction of insulin-producing cells?",
+    "choices": [
+      "Type 1 diabetes",
+      "Diabetes insipidus",
+      "Type 2 diabetes",
+      "Cushing syndrome"
+    ],
+    "correct_index": 0,
+    "explanation": "Type 1 diabetes reflects autoimmune loss of pancreatic beta cells.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.6 Diseases and Disorders of the Endocrine System"
+    },
+    "stem": "Which condition involves passing large amounts of dilute urine because of impaired water regulation?",
+    "choices": [
+      "Goiter",
+      "Hypothyroidism",
+      "Graves disease",
+      "Diabetes insipidus"
+    ],
+    "correct_index": 3,
+    "explanation": "Diabetes insipidus affects the ability to concentrate urine.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Endocrine System"
+    },
+    "stem": "What procedure removes the pituitary gland?",
+    "choices": [
+      "Parathyroidectomy",
+      "Adrenalectomy",
+      "Hypophysectomy",
+      "Thyroidectomy"
+    ],
+    "correct_index": 2,
+    "explanation": "Hypophys refers to the pituitary and -ectomy means removal.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-endocrine-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-endocrine",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+      "heading": "17.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Endocrine System"
+    },
+    "stem": "Which procedure name describes removal of an adrenal gland?",
+    "choices": [
+      "Adrenalectomy",
+      "Pancreatectomy",
+      "Hypophysectomy",
+      "Thyroidectomy"
+    ],
+    "correct_index": 0,
+    "explanation": "Adrenalectomy combines the organ name with the removal suffix.",
+    "objective_id": "objective-endocrine"
+  },
+  {
+    "id": "question-reproductive-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch06-male-reproductive-system-terminology.md",
+      "heading": "6.4 Anatomy of the Male Reproductive System"
+    },
+    "stem": "Which coiled structure attached to the testis stores and helps mature sperm?",
+    "choices": [
+      "Urethra",
+      "Seminal vesicle",
+      "Prostate",
+      "Epididymis"
+    ],
+    "correct_index": 3,
+    "explanation": "The epididymis is the coiled tube alongside the testis.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch06-male-reproductive-system-terminology.md",
+      "heading": "6.4 Anatomy of the Male Reproductive System"
+    },
+    "stem": "Which duct moves sperm onward from the epididymis?",
+    "choices": [
+      "Ureter",
+      "Vas deferens",
+      "Urethra",
+      "Fallopian tube"
+    ],
+    "correct_index": 1,
+    "explanation": "The vas deferens carries sperm from the epididymis.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch06-male-reproductive-system-terminology.md",
+      "heading": "6.6 Diseases and Disorders of the Male Reproductive System"
+    },
+    "stem": "Which condition is a noncancerous enlargement of the prostate?",
+    "choices": [
+      "Benign prostatic hyperplasia",
+      "Prostate cancer",
+      "Prostatitis",
+      "Orchiectomy"
+    ],
+    "correct_index": 0,
+    "explanation": "The word benign identifies BPH as noncancerous.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch06-male-reproductive-system-terminology.md",
+      "heading": "6.6 Diseases and Disorders of the Male Reproductive System"
+    },
+    "stem": "Which procedure removes a testis?",
+    "choices": [
+      "Prostatitis",
+      "Cystoscopy",
+      "Orchiectomy",
+      "Vasectomy"
+    ],
+    "correct_index": 2,
+    "explanation": "Orchi identifies a testis and -ectomy means surgical removal.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+      "heading": "7.4 Anatomy of the Female Reproductive System"
+    },
+    "stem": "What term names the inner lining of the uterus?",
+    "choices": [
+      "Endometrium",
+      "Ovary",
+      "Cervix",
+      "Myometrium"
+    ],
+    "correct_index": 0,
+    "explanation": "The endometrium lines the uterine cavity.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+      "heading": "7.4 Anatomy of the Female Reproductive System"
+    },
+    "stem": "Which name identifies the lowermost part of the uterus opening into the vagina?",
+    "choices": [
+      "Fundus",
+      "Endometrium",
+      "Cervix",
+      "Uterine tube"
+    ],
+    "correct_index": 2,
+    "explanation": "The cervix is the lower portion of the uterus.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+      "heading": "7.5 Physiology of the Female Reproductive System"
+    },
+    "stem": "Which term names the first menstrual period?",
+    "choices": [
+      "Menarche",
+      "Amenorrhea",
+      "Ovulation",
+      "Dysmenorrhea"
+    ],
+    "correct_index": 0,
+    "explanation": "Menarche is the onset of menstruation.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+      "heading": "7.5 Physiology of the Female Reproductive System"
+    },
+    "stem": "Which term means absence of menstrual flow?",
+    "choices": [
+      "Amenorrhea",
+      "Ovulation",
+      "Menarche",
+      "Dysmenorrhea"
+    ],
+    "correct_index": 0,
+    "explanation": "A- marks absence and the remainder refers to menstrual flow.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+      "heading": "7.5 Physiology of the Female Reproductive System"
+    },
+    "stem": "Which word describes pain with menstruation?",
+    "choices": [
+      "Menarche",
+      "Dysmenorrhea",
+      "Endometriosis",
+      "Amenorrhea"
+    ],
+    "correct_index": 1,
+    "explanation": "Dysmenorrhea is the symptom term for painful periods.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+      "heading": "7.6 Diseases and Disorders of the Female Reproductive System"
+    },
+    "stem": "What term describes pregnancy implanted in a uterine tube?",
+    "choices": [
+      "Dysmenorrhea",
+      "Menopause",
+      "Ectopic pregnancy",
+      "Endometriosis"
+    ],
+    "correct_index": 2,
+    "explanation": "A tubal implantation is an ectopic pregnancy.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+      "heading": "7.6 Diseases and Disorders of the Female Reproductive System"
+    },
+    "stem": "Which term refers to uterine-lining-like tissue found outside the uterus?",
+    "choices": [
+      "Amenorrhea",
+      "Menarche",
+      "Endometriosis",
+      "Ectopic pregnancy"
+    ],
+    "correct_index": 2,
+    "explanation": "Endometriosis involves tissue resembling endometrium in an abnormal location.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+      "heading": "7.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Female Reproductive System"
+    },
+    "stem": "Which surgery removes an ovary?",
+    "choices": [
+      "Hysterectomy",
+      "Oophorectomy",
+      "Salpingectomy",
+      "Orchiectomy"
+    ],
+    "correct_index": 1,
+    "explanation": "Oophor refers to the ovary.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+      "heading": "7.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Female Reproductive System"
+    },
+    "stem": "Which surgery removes a uterine tube?",
+    "choices": [
+      "Cystoscopy",
+      "Hysterectomy",
+      "Oophorectomy",
+      "Salpingectomy"
+    ],
+    "correct_index": 3,
+    "explanation": "Salping refers to the uterine tube.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch08-obstetrics-terminology.md",
+      "heading": "8.4 Fertilization, Pregnancy, Labor, Delivery, Newborn Care, and Postpartum Care"
+    },
+    "stem": "Which term indicates a person has never been pregnant?",
+    "choices": [
+      "Nulligravida",
+      "Multigravida",
+      "Primigravida",
+      "Primipara"
+    ],
+    "correct_index": 0,
+    "explanation": "Nulli- means none and gravida refers to pregnancies.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-reproductive-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-reproductive",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch08-obstetrics-terminology.md",
+      "heading": "8.5 Complications of Pregnancy and Delivery"
+    },
+    "stem": "Which condition is named for severe vomiting associated with pregnancy?",
+    "choices": [
+      "Preeclampsia",
+      "Hyperemesis gravidarum",
+      "Dysmenorrhea",
+      "Endometriosis"
+    ],
+    "correct_index": 1,
+    "explanation": "Hyperemesis means excessive vomiting and gravidarum identifies pregnancy.",
+    "objective_id": "objective-reproductive"
+  },
+  {
+    "id": "question-integumentary-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.2 Word Components Related to the Integumentary System"
+    },
+    "stem": "Which combining form means skin?",
+    "choices": [
+      "my/o",
+      "dermat/o",
+      "melan/o",
+      "trich/o"
+    ],
+    "correct_index": 1,
+    "explanation": "Dermat/o identifies skin.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.4 Anatomy and Physiology of the Integumentary System"
+    },
+    "stem": "Which layer is the outermost skin barrier?",
+    "choices": [
+      "Subcutaneous fat",
+      "Epidermis",
+      "Hypodermis",
+      "Dermis"
+    ],
+    "correct_index": 1,
+    "explanation": "The epidermis forms the external layer of the skin.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.4 Anatomy and Physiology of the Integumentary System"
+    },
+    "stem": "Which cell produces melanin?",
+    "choices": [
+      "Melanocyte",
+      "Erythrocyte",
+      "Thrombocyte",
+      "Fibroblast"
+    ],
+    "correct_index": 0,
+    "explanation": "Melanocytes synthesize melanin.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.4 Anatomy and Physiology of the Integumentary System"
+    },
+    "stem": "Which gland produces an oily secretion that lubricates hair?",
+    "choices": [
+      "Thyroid gland",
+      "Sweat gland",
+      "Lacrimal gland",
+      "Sebaceous gland"
+    ],
+    "correct_index": 3,
+    "explanation": "Sebaceous glands release sebum.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.4 Anatomy and Physiology of the Integumentary System"
+    },
+    "stem": "What is another name for the hypodermis in this chapter?",
+    "choices": [
+      "Stratum corneum",
+      "Papillary dermis",
+      "Epidermis",
+      "Subcutaneous tissue"
+    ],
+    "correct_index": 3,
+    "explanation": "The hypodermis is the connective and fatty layer beneath the skin.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.4 Anatomy and Physiology of the Integumentary System"
+    },
+    "stem": "Which skin structure forms the pocket from which a hair grows?",
+    "choices": [
+      "Subcutaneous fat",
+      "Nail plate",
+      "Hair follicle",
+      "Sweat duct"
+    ],
+    "correct_index": 2,
+    "explanation": "A hair follicle encloses the hair root.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
+    },
+    "stem": "Which term describes redness of the skin?",
+    "choices": [
+      "Edema",
+      "Pruritus",
+      "Erythema",
+      "Vesicle"
+    ],
+    "correct_index": 2,
+    "explanation": "Erythema is the descriptive term for redness.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
+    },
+    "stem": "Which word describes itching?",
+    "choices": [
+      "Pruritus",
+      "Melanoma",
+      "Erythema",
+      "Edema"
+    ],
+    "correct_index": 0,
+    "explanation": "Pruritus means itching.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
+    },
+    "stem": "Which word names a small fluid-filled blister?",
+    "choices": [
+      "Vesicle",
+      "Pruritus",
+      "Edema",
+      "Erythema"
+    ],
+    "correct_index": 0,
+    "explanation": "A vesicle is a small pocket of fluid in or near the outer skin.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
+    },
+    "stem": "Which malignancy originates in melanocytes?",
+    "choices": [
+      "Basal cell carcinoma",
+      "Melanoma",
+      "Eczema",
+      "Psoriasis"
+    ],
+    "correct_index": 1,
+    "explanation": "Melanoma originates in pigment-producing cells.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
+    },
+    "stem": "Which burn depth includes the epidermis and part of the dermis?",
+    "choices": [
+      "Superficial epidermal",
+      "Full-thickness",
+      "Partial-thickness",
+      "Subcutaneous-only"
+    ],
+    "correct_index": 2,
+    "explanation": "Partial-thickness burns extend into part of the dermis.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
+    },
+    "stem": "Which term describes swelling from excess tissue fluid?",
+    "choices": [
+      "Edema",
+      "Vesicle",
+      "Pruritus",
+      "Erythema"
+    ],
+    "correct_index": 0,
+    "explanation": "Edema is swelling produced by accumulated fluid.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.6 Medical Specialists and Procedures Related to the Integumentary System"
+    },
+    "stem": "Which procedure removes tissue so it can be examined?",
+    "choices": [
+      "Cryotherapy",
+      "Debridement",
+      "Skin grafting",
+      "Biopsy"
+    ],
+    "correct_index": 3,
+    "explanation": "A biopsy obtains material for examination.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.6 Medical Specialists and Procedures Related to the Integumentary System"
+    },
+    "stem": "Which term describes removal of damaged tissue from a wound?",
+    "choices": [
+      "Debridement",
+      "Skin grafting",
+      "Biopsy",
+      "Melanoma"
+    ],
+    "correct_index": 0,
+    "explanation": "Debridement removes damaged tissue or foreign material from a wound.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-integumentary-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-integumentary",
+    "level": 2,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+      "heading": "3.6 Medical Specialists and Procedures Related to the Integumentary System"
+    },
+    "stem": "Which specialist primarily treats skin, hair, and nail disorders?",
+    "choices": [
+      "Nephrologist",
+      "Neurologist",
+      "Dermatologist",
+      "Pulmonologist"
+    ],
+    "correct_index": 2,
+    "explanation": "A dermatologist specializes in skin and its related structures.",
+    "objective_id": "objective-integumentary"
+  },
+  {
+    "id": "question-urinary-001",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.2 Word Components Related to the Urinary System"
+    },
+    "stem": "Which combining form identifies the renal pelvis?",
+    "choices": [
+      "ren/o",
+      "pyel/o",
+      "urethr/o",
+      "cyst/o"
+    ],
+    "correct_index": 1,
+    "explanation": "Pyel/o specifically refers to the renal pelvis.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-002",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.4 Anatomy of the Urinary System"
+    },
+    "stem": "Which tube carries urine from a kidney to the bladder?",
+    "choices": [
+      "Nephron",
+      "Glomerulus",
+      "Urethra",
+      "Ureter"
+    ],
+    "correct_index": 3,
+    "explanation": "A ureter connects a kidney to the bladder.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-003",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.4 Anatomy of the Urinary System"
+    },
+    "stem": "Which channel carries urine from the bladder to the exterior?",
+    "choices": [
+      "Urethra",
+      "Ureter",
+      "Collecting duct",
+      "Renal pelvis"
+    ],
+    "correct_index": 0,
+    "explanation": "The urethra is the outlet from the bladder.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-004",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.4 Anatomy of the Urinary System"
+    },
+    "stem": "Which term describes the capillary cluster at the nephron's filtering end?",
+    "choices": [
+      "Urinary bladder",
+      "Glomerulus",
+      "Renal pelvis",
+      "Ureter"
+    ],
+    "correct_index": 1,
+    "explanation": "The glomerulus is a cluster of capillaries used in filtration.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-005",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.5 Physiology of the Urinary System"
+    },
+    "stem": "Which word means painful or difficult urination?",
+    "choices": [
+      "Polyuria",
+      "Dysuria",
+      "Anuria",
+      "Hematuria"
+    ],
+    "correct_index": 1,
+    "explanation": "Dysuria describes discomfort or difficulty with urination.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-006",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.5 Physiology of the Urinary System"
+    },
+    "stem": "Which term means blood in urine?",
+    "choices": [
+      "Hematuria",
+      "Anuria",
+      "Dysuria",
+      "Oliguria"
+    ],
+    "correct_index": 0,
+    "explanation": "Hemat refers to blood and -uria refers to urine.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-007",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.5 Physiology of the Urinary System"
+    },
+    "stem": "Which term indicates very low urine volume without describing its contents?",
+    "choices": [
+      "Dysuria",
+      "Hematuria",
+      "Oliguria",
+      "Cystitis"
+    ],
+    "correct_index": 2,
+    "explanation": "Oliguria describes abnormally small urine output.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-008",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.5 Physiology of the Urinary System"
+    },
+    "stem": "Which term indicates absent or almost absent urine output?",
+    "choices": [
+      "Polyuria",
+      "Hematuria",
+      "Dysuria",
+      "Anuria"
+    ],
+    "correct_index": 3,
+    "explanation": "Anuria indicates essentially no urine output.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-009",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.6 Diseases and Disorders of the Urinary System"
+    },
+    "stem": "Which condition is inflammation of the bladder?",
+    "choices": [
+      "Nephrolithiasis",
+      "Ureteroscopy",
+      "Pyelonephritis",
+      "Cystitis"
+    ],
+    "correct_index": 3,
+    "explanation": "Cyst/o identifies the bladder here, and -itis means inflammation.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-010",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.6 Diseases and Disorders of the Urinary System"
+    },
+    "stem": "Which condition names inflammation of the kidney and renal pelvis?",
+    "choices": [
+      "Cystitis",
+      "Nephrolithiasis",
+      "Dysuria",
+      "Pyelonephritis"
+    ],
+    "correct_index": 3,
+    "explanation": "Pyel/o refers to the renal pelvis and nephr/o to the kidney.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-011",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.6 Diseases and Disorders of the Urinary System"
+    },
+    "stem": "Which term describes a procedure that breaks up urinary stones?",
+    "choices": [
+      "Lithotripsy",
+      "Hemodialysis",
+      "Cystoscopy",
+      "Urinalysis"
+    ],
+    "correct_index": 0,
+    "explanation": "Lith refers to a stone and -tripsy means crushing.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-012",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Urinary System"
+    },
+    "stem": "Which procedure uses a scope to examine the interior of the bladder?",
+    "choices": [
+      "Urinalysis",
+      "Cystoscopy",
+      "Ureteroscopy",
+      "Hemodialysis"
+    ],
+    "correct_index": 1,
+    "explanation": "Cystoscopy visualizes the bladder through the urethra.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-013",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Urinary System"
+    },
+    "stem": "What procedure examines a urine sample in the laboratory?",
+    "choices": [
+      "Cystoscopy",
+      "Lithotripsy",
+      "Urinalysis",
+      "Hemodialysis"
+    ],
+    "correct_index": 2,
+    "explanation": "Urinalysis is the analysis of urine.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-014",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Urinary System"
+    },
+    "stem": "Which procedure uses a machine to filter wastes and excess water from blood?",
+    "choices": [
+      "Hemodialysis",
+      "Cystoscopy",
+      "Lithotripsy",
+      "Urinalysis"
+    ],
+    "correct_index": 0,
+    "explanation": "Hemodialysis removes substances from blood using an external system.",
+    "objective_id": "objective-urinary"
+  },
+  {
+    "id": "question-urinary-015",
+    "event_id": "medical-terminology",
+    "unit_id": "unit-urinary",
+    "level": 3,
+    "source": {
+      "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+      "heading": "5.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Urinary System"
+    },
+    "stem": "Which procedure uses the lining of the abdomen to filter wastes and fluid?",
+    "choices": [
+      "Cystoscopy",
+      "Ureteroscopy",
+      "Peritoneal dialysis",
+      "Hemodialysis"
+    ],
+    "correct_index": 2,
+    "explanation": "The peritoneal lining serves as the filtering membrane in peritoneal dialysis.",
+    "objective_id": "objective-urinary"
+  }
+]
