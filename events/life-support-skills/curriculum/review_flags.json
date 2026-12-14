@@ -1,0 +1,58 @@
+[
+ {
+  "id": "ls01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Textbooks are `copyrighted` or `unknown`; glossary text is near-verbatim. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "ls02",
+  "category": "weights",
+  "severity": "high",
+  "status": "open",
+  "issue": "The official event description, skills list and weights are unavailable. Topics and equal weights are assumed, not HOSA's.",
+  "affects": "all"
+ },
+ {
+  "id": "ls03",
+  "category": "accuracy",
+  "severity": "high",
+  "status": "open",
+  "issue": "The BLS text is a 2020 Canadian OCR edition and the Red Cross text is a different edition. Numbers (depth, ratio, rate) agree on adults, but choking care differs (5 back blows + 5 abdominal thrusts vs abdominal thrusts only). Check against the current AHA/Red Cross guidance and HOSA's sheets before use in competition.",
+  "affects": "all"
+ },
+ {
+  "id": "ls04",
+  "category": "distractors",
+  "severity": "medium",
+  "status": "open",
+  "issue": "For about 120 questions the wrong answers were taken from other answers in the same topic to balance answer length. Many are easy to eliminate.",
+  "affects": "all"
+ },
+ {
+  "id": "ls05",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "No skill checklists, scoring sheets or practice scenarios; Red Cross injuries and environmental emergencies (ch07) not covered.",
+  "affects": "all"
+ },
+ {
+  "id": "ls06",
+  "category": "accuracy",
+  "severity": "low",
+  "status": "open",
+  "issue": "OCR errors may remain in the BLS text; facts were taken from passages that read cleanly but not every number was cross-checked against both books.",
+  "affects": "all"
+ },
+ {
+  "id": "ls07",
+  "category": "accuracy",
+  "severity": "low",
+  "status": "open",
+  "issue": "The F.A.S.T. letter A (Arm) was dropped by OCR in the source, so only F, S and T are tested.",
+  "affects": "all"
+ }
+]

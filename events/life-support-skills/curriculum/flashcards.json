@@ -1,0 +1,4524 @@
+[
+ {
+  "id": "ls-u1-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What are the three emergency action steps?",
+  "back": "CHECK, CALL, CARE",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "If you remember these three emergency action steps"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "When should consent be obtained?",
+  "back": "After forming an initial impression but before touching the person",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "You should obtain consent after you have formed an initial impression but before you touch the person"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "If a person gives consent but then withdraws it, you should",
+  "back": "Stop giving care and call EMS if you have not already",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "If the person gives consent initially but then withdraws it, stop giving care"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What should you do about going onto ice to rescue someone who fell through?",
+  "back": "Never go out onto the ice",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "Never go out onto the ice"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is the rescue reminder for water emergencies?",
+  "back": "Reach or throw, don't go",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "Reach or throw, don’t go!"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "When should you not enter a scene?",
+  "back": "When there is evidence of criminal activity or a hostile or suicidal person",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "Do not enter the scene if there is evidence of criminal activity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "When should you enter water to rescue someone?",
+  "back": "Only if specifically trained to perform in-water rescues",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "Do not enter water in an attempt to rescue a person who is in trouble unless you are specifically trained"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "How should disposable gloves fit?",
+  "back": "Properly, and free of rips or tears",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "Disposable gloves should fit properly and be free of rips or tears"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "How long should a bleach solution stand on a cleaned surface?",
+  "back": "At least 10 minutes",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "Let the bleach solution stand on the surface for at least 10 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "If gloves are not available, what should you do after giving care?",
+  "back": "Wash your hands as soon as possible",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "If gloves are not available, you should wash your hands as soon as possible after giving care"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What do you do for a person who is unresponsive and not breathing?",
+  "back": "Start CPR and use an AED immediately",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "For a person who is unresponsive and not breathing, start CPR and use an AED immediately"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Before rushing to help an injured or ill person, what must you do first?",
+  "back": "Check the scene for safety",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "it is very important that you first check the scene for safety before rushing to help"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "When should you call 9-1-1 or tell someone to?",
+  "back": "Always, if you think the situation is an emergency",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "Always call 9-1-1 or tell someone to do so if you think the situation is an emergency"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "If you have language difficulty with the person, what should you tell the dispatcher?",
+  "back": "The language you believe the person speaks",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "tell the dispatcher which language you believe the person speaks"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "How may signs of a medical emergency appear in older people?",
+  "back": "Very general and nonspecific",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "in older people, the signs and symptoms of a medical emergency may be very general and nonspecific"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "How soon should compressions start after recognizing cardiac arrest (BLS)?",
+  "back": "Within 10 seconds",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch26-part-1-general-course-concepts.md",
+   "heading": "Start compressions within 10 seconds after recognizing cardiac arrest"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "How long should interruptions in compressions be limited to (BLS)?",
+  "back": "Less than 10 seconds",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch26-part-1-general-course-concepts.md",
+   "heading": "limit interruptions to less than 10 seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c018",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "Over how long should each breath be delivered (BLS)?",
+  "back": "1 second",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch26-part-1-general-course-concepts.md",
+   "heading": "Deliver each breath over 1 second"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u1-c019",
+  "event_id": "life-support-skills",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "Where should you place a person who is on a soft bed before CPR?",
+  "back": "On the floor",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "quickly and carefully move them to the floor before you begin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What does the Chain of Survival show?",
+  "back": "Actions needed to give a cardiac arrest victim the best chance of survival",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "The Chain of Survival shows the actions that must take place"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What do successful outcomes depend on?",
+  "back": "Early high-quality CPR and rapid defibrillation",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "Successful outcomes depend on early high-quality CPR and rapid defibrillation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What should untrained bystanders at least provide?",
+  "back": "Chest compressions (Hands-Only CPR)",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "Bystanders who are not trained in CPR should at least provide chest compressions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Who can help increase bystander CPR rates by giving instructions?",
+  "back": "Emergency telecommunicators",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "Emergency telecommunicators (i.e., call takers, dispatchers) who give CPR instructions help increase rates"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "In children, cardiac arrest is often secondary to",
+  "back": "Respiratory failure or shock",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "In children, however, cardiac arrest is often secondary to respiratory failure or shock"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What does preparedness include?",
+  "back": "Public awareness programs and training",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "Preparedness includes public awareness programs and training"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Abdominal thrusts",
+  "back": "A procedure used to force a foreign object from a choking victim's airway; sometimes called the Heimlich manoeuvre.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Abdominal thrusts"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Adult and adolescent",
+  "back": "Anyone with visible signs of puberty (chest or underarm hair in males; any breast development in females) and older.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Adult and adolescent"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Agonal gasps",
+  "back": "An abnormal, reflexive breathing pattern that may be present in the first minutes after sudden cardiac arrest. The victim with agonal gasps appears to be drawing in air very quickly. Gasps happen at a slow rate. They may sound like a snort, snore, or groan. Agonal gasps are not normal breathing and do not provide adequate oxygenation and ventilation.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Agonal gasps"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Arrhythmia",
+  "back": "An irregular rhythm or abnormal heartbeat; occurs when the electrical impulses that cause the heart to beat happen too quickly, too slowly, or erratically.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Arrhythmia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Automated external defibrillator (AED)",
+  "back": "A lightweight, portable, computerized device that can identify an abnormal heart rhythm that may need a shock. If the AED identifies a shockable rhythm, it then can deliver an electrical shock through pads placed on the cardiac arrest victim's chest. The shock can reset an abnormal heart rhythm.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Automated external defibrillator (AED)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Bag-mask device",
+  "back": "A hand-held device consisting of an inflatable bag attached to a face mask; used to provide effective ventilation to a victim with ineffective or absent breathing. A bag-mask device may be used with or without supplemental oxygen.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Bag-mask device"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Cardiac arrest",
+  "back": "The abrupt loss of heart function in a person who may or may not have been diagnosed with heart disease. It can come on suddenly or in the wake of other symptoms. Cardiac arrest is often fatal if appropriate steps aren't taken immediately.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Cardiac arrest"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Cardiopulmonary resuscitation (CPR)",
+  "back": "A lifesaving emergency procedure for a victim who has signs of cardiac arrest (i.e., unresponsive, no normal breathing, and no pulse). The 2 key components of CPR are chest compressions and breaths.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Cardiopulmonary resuscitation (CPR)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Chest compression fraction (CCF)",
+  "back": "The proportion of time that rescuers perform chest compressions during CPR. A CCF of at least 60% increases the likelihood of return of spontaneous circulation and survival to hospital discharge. With good teamwork, rescuers often can achieve 80% or greater.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Chest compression fraction (CCF)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Chest recoil",
+  "back": "When the chest reexpands and comes back up to its normal position after a chest compression.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Chest recoil"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Child",
+  "back": "1 year of age to puberty (signs of puberty are chest or underarm hair in males; any breast development in females).",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Child"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c018",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Defibrillation",
+  "back": "Interrupting or stopping an abnormal heart rhythm by using controlled electrical shocks.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Defibrillation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c019",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Gastric inflation (gastric distention)",
+  "back": "When the stomach fills with air during CPR; itis more likely to occur when the victim's airway isn’t positioned properly, and air from ventilation goes into the stomach instead of the lungs. Another cause is when rescuers give breaths too quickly or too forcefully. Gastric inflation often interferes with properly ventilating the lungs. It also can cause vomiting.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Gastric inflation (gastric distention)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c020",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Heart attack",
+  "back": "When a blockage or spasm occurs in a blood vessel and severely restricts or cuts off the flow of blood and oxygen to the heart muscle. During a heart attack, the heart typically continues to pump blood. But the longer the person with a heart attack goes without treatment to restore blood flow, the greater the possible damage to the heart muscle.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Heart attack"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c021",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Jaw thrust",
+  "back": "A manoeuvre used to open a victim's airway before providing rescue breaths during CPR; used when the victim may have a spinal injury or when a head tilt-chin lift doesn’t work.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Jaw thrust"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c022",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Lateral uterine displacement",
+  "back": "The process of using 1 or 2 hands to manually move the visibly pregnant abdomen of a woman to the left side by either pushing or pulling. This action will move the baby off of the large blood vessels that run from the lower body to the heart and help to improve blood flow provided by CPR.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Lateral uterine displacement"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c023",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Naloxone",
+  "back": "An antidote that partially or completely reverses the effects of an opioid overdose, including respiratory depression. This medication may be given via several routes. The most common routes for emergency use in patients with known or suspected opioid overdose are intramuscularly or intranasally.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Naloxone"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c024",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Define: Out-of-hospital cardiac arrest",
+  "back": "A cardiac arrest that occurs outside of a hospital.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Out-of-hospital cardiac arrest"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c025",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Opioids",
+  "back": "A class of drugs that produces narcotic effects of pain relief; includes prescription drugs ((hydromorphone, morphine, oxycodone, methadone, fentany))) and illegal drugs (heroin). Incorrect use or overuse can cause respiratory depression and lead to cardiac arrest.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Opioids"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c026",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Personal protective equipment (PPE)",
+  "back": "Equipment such as protective clothing, helmets, and goggles designed to protect the wearer's body from injury or infection. Some hazards addressed by PPE are airborne particulate matter, physical hazards, chemicals, and biohazards. Common PPE for healthcare providers includes gloves, eye covering, masks, and gowns.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Personal protective equipment (PPE)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c027",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Pocket mask",
+  "back": "A handheld device consisting of a face mask with a 1-way valve; the rescuer places it over a victim's nose and mouth as a barrier device when giving rescue breaths during CPR.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Pocket mask"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c028",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Public access defibrillation (PAD)",
+  "back": "Having AEDs available in public places where large numbers of people gather, ‘such as airports, office buildings, and schools, or where there are people at high risk for heart attacks. Programs may also include CPR and AED training for potential rescuers and coordination with local EMS.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Public access defibrillation (PAD)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c029",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Pulseless ventricular tachycardia (pVT)",
+  "back": "A life-threatening shockable cardiac rhythm that results in ineffective ventricular contractions. The rapid quivering of the ventricular walls prevents them from pumping so that pulses are not detectable (i.e., the “pulseless” in pVT). Body tissues and organs, especially the heart and brain, no longer receive oxygen.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Pulseless ventricular tachycardia (pVT)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c030",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Respiratory arrest",
+  "back": "A life-threatening emergency that occurs when normal breathing stops or when breathing is not effective. If untreated, it will lead to cardiac arrest, or it can occur at the same time as cardiac arrest.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Respiratory arrest"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c031",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Return of spontaneous circulation (ROSC)",
+  "back": "When a victim of cardiac arrest resumes a sustained heartbeat that produces palpable pulses. Signs of ROSC include breathing, coughing, or movement and a palpable pulse or measurable blood pressure.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Return of spontaneous circulation (ROSC)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c032",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Shock",
+  "back": "A life-threatening condition that occurs when the circulatory system can’t maintain adequate blood flow; the delivery of oxygen and nutrients to vital tissues and organs is sharply reduced.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Shock"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c033",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Ventricular fibrillation",
+  "back": "A life-threatening shockable cardiac rhythm that results when the heart's electrical activity becomes chaotic. The heart muscles quiver in a fast, unsynchronized way so that the heart does not pump blood.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Ventricular fibrillation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c034",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: Hands-Only CPR",
+  "back": "Providing chest compressions without rescue breathing during CPR.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "Hands-Only CPR"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u2-c035",
+  "event_id": "life-support-skills",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "Define: In-hospital cardiac arrest",
+  "back": "A cardiac arrest that occurs inside a hospital.",
+  "tags": [
+   "o-gen",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gen",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "In-hospital cardiac arrest"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What are signs of cardiac arrest?",
+  "back": "Unresponsive and not breathing or only gasping",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "the person is not responsive and not breathing, or only gasping"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What compression rate is used for adult CPR?",
+  "back": "100 to 120 per minute",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "at a rate of 100 to 120 per minute"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What compression depth is used for an adult?",
+  "back": "At least 2 inches (5 cm)",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "a depth of at least 2 inches"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Compressing an adult more than what depth may decrease effectiveness and cause injury?",
+  "back": "6 cm (2.4 inches)",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Compressing the chest more than 6 cm (2.4 inches) in adults may decrease effectiveness"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What is the single-rescuer compression-to-breath ratio for adults?",
+  "back": "30 compressions to 2 breaths",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "30 compressions to 2 breaths"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What must happen after each compression?",
+  "back": "The chest returns to its normal position",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "After each compression, you must let the chest return to its normal position"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What should you use to compress the chest?",
+  "back": "The weight of your upper body",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "Use the weight of your upper body to compress the chest"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How long should each breath last?",
+  "back": "About 1 second",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "each breath should last about 1 second"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How long should it take to stop compressions to give breaths?",
+  "back": "Less than 10 seconds",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "minimize interruptions to chest compressions to as short as possible, but less than 10 seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How often should two trained responders switch compressions?",
+  "back": "Every 2 minutes or when tiring",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "switch responsibility for compressions every 2 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "When drowning is the suspected cause, how many initial breaths come first?",
+  "back": "2",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "When drowning is the suspected cause of cardiac arrest, the responder should deliver 2 initial breaths"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How long should a pulse check take?",
+  "back": "At least 5 but no more than 10 seconds",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Feel for a pulse for at least 5 but no more than 10 seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Is gasping normal breathing?",
+  "back": "No, it is a sign of cardiac arrest",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Gasping is not normal breathing and is a sign of cardiac arrest"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "If an adult has a pulse but is not breathing normally, how often is a rescue breath given?",
+  "back": "1 breath every 6 seconds (10 per minute)",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Provide rescue breathing at a rate of 1 breath every 6 seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "How often should you check the pulse during rescue breathing in an adult?",
+  "back": "About every 2 minutes",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Check for a pulse about every 2 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "What is a chest compression fraction of at least what percent linked with better outcomes?",
+  "back": "60 percent",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "A CCF of at least 60% increases the likelihood of ROSC"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "What should be done for a pregnant woman in cardiac arrest?",
+  "back": "Do not delay chest compressions",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Do not delay providing chest compressions for a pregnant woman in cardiac arrest"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c018",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "When should the victim be moved during CPR?",
+  "back": "Only if in a dangerous environment or CPR cannot be done effectively",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Do not move the victim while CPR is in progress unless the victim is in a dangerous environment"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u3-c019",
+  "event_id": "life-support-skills",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "What is the 1-way valve on a pocket mask for?",
+  "back": "To let the rescuer's breath in and divert exhaled air away from the rescuer",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "The 1-way valve allows the rescuer’s breath to enter the victim's mouth and nose"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What does an AED do?",
+  "back": "Delivers a shock that can stop an abnormal rhythm",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "The AED can then deliver a shock that can stop the abnormal rhythm"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "How many shocks are given when the AED detects a shockable rhythm?",
+  "back": "1",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "If the AED detects a shockable rhythm, give 1 shock"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What should you do immediately after a shock?",
+  "back": "Resume CPR starting with compressions",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "immediately after any shock delivered, rescuers start CPR"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "How often does the AED prompt a rhythm check?",
+  "back": "About every 2 minutes",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "until prompted by the AED to allow a rhythm check, about every 2 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Within how many seconds of the AED arriving should the first two steps be done?",
+  "back": "30 seconds",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "within 30 seconds after the AED arrives at the victim's side"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Before pressing the Shock button, what must the AED operator do?",
+  "back": "Clear the victim so no one is touching",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "The AED operator clears the victim before delivering a shock"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What happens if child pads are used on an adult?",
+  "back": "The shock dose is too low and likely unsuccessful",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "Child pads deliver a shock dose that is too low for an adult"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "If only child pads are available for an adult, what is better?",
+  "back": "High-quality CPR rather than shocking with child pads",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "It is better to provide high-quality CPR than to attempt to shock an adult victim with child pads"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "Where should pads go when there is an implanted device?",
+  "back": "Just below the device, with the pads not touching",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "You may be able to place the AED pad just below the implanted device"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "Should AED pads go on top of a medication patch?",
+  "back": "No, remove the patch and wipe the area if it will not delay the shock",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "Do not place AED pads directly on top of a medication patch"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "Should an AED be used for a pregnant woman in cardiac arrest?",
+  "back": "Yes, as for any victim",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "use an AED for a pregnant woman in cardiac arrest as you would for any cardiac arrest victim"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "Can pads be placed over clothing?",
+  "back": "No, remove clothing covering the chest",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "pads must not be placed over clothing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "Does jewelry have to be removed before using an AED?",
+  "back": "Not unless it contacts the AED pads",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "You do not need to remove a person's jewelry as long as it does not come into contact with the AED pads"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What does ROSC stand for?",
+  "back": "Return of spontaneous circulation",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "called return of spontaneous circulation, or ROSC"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What are signs of ROSC?",
+  "back": "Breathing, coughing, movement and a pulse or measurable blood pressure",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "Signs of ROSC include breathing, coughing, or movement and a palpable pulse"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What error message appears if pads are poorly attached?",
+  "back": "Check electrodes",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "display a “check electrodes” or “check electrode pads” message"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What should be inspected regularly on an AED?",
+  "back": "The status indicator and battery",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "Inspect AED regularly to ensure status indicator shows"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u4-c018",
+  "event_id": "life-support-skills",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "Why is a short time between the last compression and the shock important?",
+  "back": "It gives better chances of ROSC",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "the shorter the time between the last compression and shock delivery, the better the chances of ROSC"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What must every team member understand?",
+  "back": "What to do and how to communicate as part of a multirescuer team",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "not just what to do in a resuscitation attempt but how to communicate"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "When should roles be defined?",
+  "back": "As soon as possible",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "clearly define roles as soon as possible"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "How should tasks be delegated?",
+  "back": "According to each member's skill level",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "delegate tasks according to each team member's skill level"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What does the CPR Coach do when the victim is pulseless?",
+  "back": "Identifies themselves and prompts the Compressor to begin compressions",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "the CPR Coach will identify themselves and prompt the Compressor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What should team members know about themselves?",
+  "back": "Their limitations",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "All team members should know their limitations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "When should a team member ask for help?",
+  "back": "Early, before the situation gets worse",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "ask for assistance and advice early, before a situation starts to get worse"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Who may speak up to stop a mistake?",
+  "back": "Anyone on the team regardless of role",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "Anyone on the team should speak up to stop someone else from making a mistake"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What should the Team Leader do with observations?",
+  "back": "Frequently ask for observations and feedback",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "Team Leaders should frequently ask for observations and feedback"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "In closed-loop communication, the receiver",
+  "back": "Repeats the message back and the sender confirms",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "the receiver repeating it back, and the sender then confirming it was heard correctly"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "How should the Team Leader give an instruction?",
+  "back": "Call the member by name and make eye contact",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "Call each team member by name and make eye contact when giving an instruction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "Should the Team Leader assign extra tasks before a member confirms the first?",
+  "back": "No, wait until sure the member understood",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "not assign additional tasks until you are sure"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "How often does the compressor rotate in a team (BLS)?",
+  "back": "About every 2 minutes",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "switch roles with another provider about every 2 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What chest compression fraction can good teams often reach?",
+  "back": "80 percent or greater",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "rescuers can often achieve 80% or greater"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "Why is communication practiced in teams?",
+  "back": "To perform effectively as part of a multirescuer team",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "how to communicate and perform effectively as part of a multirescuer team"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What is debriefing after a resuscitation?",
+  "back": "A team discussion of how it went and what could improve",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "debriefing is an opportunity for the team to discuss how the resuscitation went"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "How should a Team Leader speak during a resuscitation?",
+  "back": "In a friendly, controlled voice, avoiding shouting",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "speak in a friendly, controlled voice and avoid shouting or aggression"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What should a team member do when finished with a task?",
+  "back": "Tell the Team Leader",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "Tell the Team Leader when you have finished a task"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c018",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "How does a member confirm they understand an assigned task?",
+  "back": "By verbally acknowledging it",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "Confirm that you understand each task the Team Leader assigns to you by verbally acknowledging that task"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u5-c019",
+  "event_id": "life-support-skills",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "Which tasks may advanced providers do that BLS providers may not?",
+  "back": "Administering medications and performing intubation",
+  "tags": [
+   "o-adult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-adult",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "Some of these tasks are administering medications and performing intubation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What are common causes of cardiac arrest in children?",
+  "back": "Breathing emergencies, shock, congenital heart disorders and trauma",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "The most common causes of cardiac arrest in children include breathing emergencies, shock"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "How does the compression rate for a child or infant compare with an adult?",
+  "back": "It is the same, 100 to 120 per minute",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "The compression rate of 100 to 120 per minute is the same for a child as for an adult"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is the compression depth for a child?",
+  "back": "At least 2 inches (about 5 cm, one third of the chest)",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "Compress at least 2 inches"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is the compression depth for an infant?",
+  "back": "About 1 1/2 inches (about 4 cm, one third of the chest)",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "approximately 4.cm, or 1% inches"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is the single-rescuer compression-to-breath ratio for children and infants?",
+  "back": "30:2",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "The compression-to-ventilation ratio for single rescuers is the same in adults, children, and infants: 30:2"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What ratio is used by 2 rescuers for an infant or child (BLS)?",
+  "back": "15:2",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "when 2 rescuers are attempting to resuscitate an infant or child, they should use a compression-to-ventilation ratio of 15:2"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "How often is a rescue breath given to a child or infant who has a pulse?",
+  "back": "1 breath every 2 to 3 seconds (20 to 30 per minute)",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "Provide rescue breathing, with 1 breath every 2 to 3 seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "How long should a pulse check on a child take?",
+  "back": "At least 5 but no more than 10 seconds",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "Press your fingers down and attempt to feel the pulse for at least 5 but no more than 10 seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Which pulse is checked on a child?",
+  "back": "Carotid, as for an adult",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "Check the carotid pulse for a child by using the same technique as for an adult"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Which check does the Red Cross chapter use to see if a child is responsive?",
+  "back": "Shout-tap-shout",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "check the child for responsiveness (shout-tap-shout)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "If an infant is in cardiac arrest and you are alone and the collapse was not witnessed, when do you activate the system (BLS)?",
+  "back": "After about 2 minutes of CPR",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "After about 2 minutes, if you are still alone, activate the emergency response system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "If the collapse was witnessed in a child (BLS), what do you do first?",
+  "back": "Activate the emergency response system and get the AED",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "If yes, activate the emergency response system (if not already done), and get the AED"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "How much air does a child's breath need?",
+  "back": "Less, because lungs are smaller; just enough to begin chest rise",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "As children’s lungs are smaller, it will take less air to begin chest rise"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "What should you avoid when opening an infant's airway?",
+  "back": "Tilting the head back too far",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "Do not tilt their head back too far; overextending their airway can block it"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "What if the first breath does not make the chest rise?",
+  "back": "Retilt the head, ensure a proper seal and give the second breath",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "the 1st breath does not cause the chest to rise, retilt the head"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "What if the infant cannot be compressed deeply enough with fingers?",
+  "back": "Use the heel of one hand",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "If you cannot compress the necessary depth on an infant with your fingers, you can.use the heel of one hand"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "Which universal compression rate applies to all cardiac arrest victims?",
+  "back": "100 to 120 per minute",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "The universal rate for compressions in all cardiac arrest victims is 100 to 120/min"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u6-c018",
+  "event_id": "life-support-skills",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "How do chest compression and recoil times compare?",
+  "back": "They should be about equal",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "Chest compression and chest recoil times should be about equal"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "When are pediatric AED pads used?",
+  "back": "For a child younger than 8 years or under 55 pounds (25 kg)",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "Do not use pediatric AED pads on an adult or on a child older than 8 years"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Can pediatric pads be used on a child older than 8 years or over 55 pounds?",
+  "back": "No",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "Do not use pediatric AED pads on an adult or on a child older than 8 years of age"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What does a pediatric dose attenuator do?",
+  "back": "Reduces the shock dose the AED delivers",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "A pediatric dose attenuator reduces the shock dose an AED delivers"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "If the AED cannot deliver a pediatric dose, what should you use?",
+  "back": "The adult dose",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "If the AED you are using cannot deliver a pediatric dose, use the adult dose"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Is an adult shock dose better than no shock for a child?",
+  "back": "Yes, a higher dose is better than no shock",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "Adult pads deliver a higher shock dose, but a higher shock dose is better than no shock"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Can the AED pads touch or overlap?",
+  "back": "No, they must not touch or overlap",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "Do not allow the pads to touch or overlap"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Where do pads go?",
+  "back": "Directly on bare skin, not over clothing",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "Place the pads directly on the skin, and do not place on or over clothing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "How may adult pads be placed on a small child to avoid touching?",
+  "back": "Anterior and posterior (front and back)",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "you may need to place them anterior and posterior"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What do some AEDs use to configure for a child?",
+  "back": "A key or switch",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "Other AEDs have a key or switch that configures the AED for use on a child"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What do you say before shocking a child?",
+  "back": "\"CLEAR!\" in a loud, commanding voice",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "Say, “CLEAR! in a loud, commanding voice"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "Who touches the child during the shock?",
+  "back": "No one, including you",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "Make sure no one, including you, is touching the child"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "How is pad placement determined?",
+  "back": "Follow the AED instructions and pad illustrations",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "follow the AED manufacturer's instructions and the illustrations on the AED pads"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What do most AED models support?",
+  "back": "Both pediatric and adult resuscitation",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "Most AED models are designed for both pediatric and adult resuscitation attempts"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "Which child compression technique does the Red Cross describe for a small child?",
+  "back": "One hand about 2 inches deep",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "When using one hand, be sure you're able to compress the chest about 2 inches"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What typically delivers the reduced shock through child pads?",
+  "back": "An attenuator",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "Typically, an attenuator delivers the reduced shock via child pads"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What do pediatric-capable AEDs deliver when pediatric pads are used?",
+  "back": "A reduced shock dose",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "These AEDs deliver a reduced shock dose when pediatric pads are used"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u7-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "Can pediatric pads be used on an infant?",
+  "back": "Yes, pediatric pads or settings change the energy for children up to 8 years and infants",
+  "tags": [
+   "o-child",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-child",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "change the amount of energy delivered to children up to 8 years of age and infants"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Why do young children choke on food?",
+  "back": "They do not chew thoroughly and swallow whole",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "young children do not have the skills needed to chew these foods thoroughly"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What should you do before giving care to a choking person?",
+  "back": "Check the scene, form an initial impression and obtain consent",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "first check the scene, form an initial impression as you are approaching the person and obtain consent"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "In the Red Cross chapter, adult and child choking care is",
+  "back": "Sets of 5 back blows and 5 abdominal thrusts",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "sets of 5 back blows and 5 abdominal thrusts"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "In the BLS text, which is used for a responsive adult or child?",
+  "back": "Abdominal thrusts",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "Use abdominal thrusts to relieve choking in a responsive adult or child"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Should abdominal thrusts be used on an infant?",
+  "back": "No",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "Do not use abdominal thrusts to relieve choking in an infant"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is used for a responsive choking infant (BLS)?",
+  "back": "Back slaps and chest thrusts",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "Use back slaps and chest thrusts for choking relief in an infant"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "At what rate are infant chest thrusts delivered?",
+  "back": "About 1 per second",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "Deliver chest thrusts at a rate of about 1 per second"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Where are infant chest thrusts delivered?",
+  "back": "Over the lower half of the breastbone",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "over the lower half of the breastbone"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which thrusts are used for a pregnant victim or one you cannot reach around?",
+  "back": "Chest thrusts",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "perform chest thrusts instead of abdominal thrusts"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "If a choking adult becomes unresponsive, what do you do?",
+  "back": "Lower to a firm flat surface and begin CPR with compressions",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "carefully lower the person to a firm, flat surface and immediately begin CPR, starting with chest compressions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "When should you do a finger sweep?",
+  "back": "Only when an object is seen; never a blind sweep",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "never do a finger sweep if you don’t see an object"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Why is a blind finger sweep avoided?",
+  "back": "It may push the object deeper",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "Do not perform a blind finger sweep because it may push the foreign body back"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What do you check each time you open the airway during choking CPR?",
+  "back": "Look for the object",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "Each time you open the airway, look for the object in the back of the throat"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Is a pulse check done before CPR in an unresponsive choking victim?",
+  "back": "No, begin CPR without a pulse check",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "Note that you do not check for a pulse before beginning CPR"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "If alone with an unresponsive choking adult, when do you activate the system?",
+  "back": "After about 2 minutes of CPR",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "After about 2 minutes of CPR, activate the emergency response system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Should a choking victim be evaluated afterward?",
+  "back": "Yes, by a healthcare provider even if they seem fine",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "they should still be evaluated by a healthcare provider"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Why is evaluation needed after abdominal thrusts?",
+  "back": "Potential complications",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "A healthcare professional should evaluate the victim for potential complications from abdominal thrusts"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c018",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "If mild obstruction continues or becomes severe, what do you do?",
+  "back": "Activate the emergency response system",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "If mild airway obstruction continues or progresses to signs of severe airway obstruction, activate the emergency response system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c019",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What should you do if a choking person tries to leave?",
+  "back": "Do not let them leave your presence or be alone",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "Do not allow the person to leave your presence"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c020",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "How should each of the 5 back blows be given to an infant (Red Cross)?",
+  "back": "Separately from the others",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "Each of the 5 back blows should be separate from the others"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c021",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "If an infant becomes unresponsive while choking, what is started?",
+  "back": "CPR starting with compressions",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "If the infant victim becomes unresponsive, stop giving back slaps and start CPR"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c022",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "If breaths do not go in during choking CPR, what is repeated?",
+  "back": "Compressions, then look in the mouth, then try breaths",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "continue with cycles of compressions followed by looking in the mouth and then trying to give breaths"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c023",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "When a person is alone and must leave to activate the system, how much CPR first?",
+  "back": "About 2 minutes",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "provide about 2 minutes of CPR before leaving"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c024",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What should a person who is choking and unable to speak, cry or cough receive?",
+  "back": "A call to 9-1-1 and care",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "If the person is unable to speak, cry or cough: Call 9-1-1"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c025",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "When do you stop the 5 and 5 sets in the Red Cross chapter?",
+  "back": "When the person can cough or speak or becomes unresponsive",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "until the person can cough or speak or the person becomes unresponsive"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u8-c026",
+  "event_id": "life-support-skills",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What technique is used for chest compressions of an unresponsive choking infant in the Red Cross chapter?",
+  "back": "Encircling thumbs",
+  "tags": [
+   "o-choke",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-choke",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch04-choking.md",
+   "heading": "starting with compressions using the encircling thumbs technique"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What does rescue breathing for an infant or child give?",
+  "back": "1 breath every 2 to 3 seconds",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "1 breath every 2 to 3 seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How is respiratory arrest recognized?",
+  "back": "Unresponsive, not breathing or only gasping, with a pulse",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "Rescuers can identify respiratory arrest if all of the following signs are present"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How often is the pulse checked during rescue breathing in an infant or child?",
+  "back": "About every 2 minutes",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "Check for a pulse about every 2 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How is a breath given without a barrier to an infant?",
+  "back": "Into the infant's nose and mouth",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "Blow into the infant's nose and mouth"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "If the chest does not rise during a breath, what is done?",
+  "back": "Repeat the head tilt-chin lift and try again",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "repeat the head tilt-chin lift to reopen the airway, and then try again"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How much force is used for a breath?",
+  "back": "Just enough to make the chest rise",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "just enough to make the chest rise with each breath"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What are opioids mainly used for?",
+  "back": "Pain relief",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "Opioids are medications used primarily for pain relief"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "Which are examples of opioids?",
+  "back": "Morphine, oxycodone, fentanyl and heroin",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "hydromorphone, morphine, oxycodone, methadone, fentanyl, and heroin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What is naloxone?",
+  "back": "An antidote that reverses the effects of an opioid overdose",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch38-glossary.md",
+   "heading": "An antidote that partially or completely reverses the effects of an opioid overdose"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What takes priority over giving naloxone?",
+  "back": "High-quality CPR",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "CPR should take priority over giving naloxone"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What do you give until naloxone arrives for a victim with a pulse?",
+  "back": "1 rescue breath every 6 seconds",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "Provide 1 rescue breath every 6 seconds until naloxone arrives"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What do you look for on the skin when opioid use is suspected?",
+  "back": "Signs of injection or a medication patch",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "Look for signs of injection on the skin, a medication patch"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What do you do if the opioid victim has no pulse?",
+  "back": "Start CPR",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "If the victim does not have a definite pulse"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "Where is an opioid victim not already in healthcare taken?",
+  "back": "To a hospital by EMS",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "they should be transported by EMS to a hospital"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "How often should an adult with a pulse who is not breathing normally get breaths (BLS)?",
+  "back": "1 breath every 6 seconds",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "1 breath every 6 seconds, or 10 breaths per minute"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u9-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What do you do first if you suspect opioid poisoning?",
+  "back": "Check to see if the person responds and call for help",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "If you suspect opioid poisoning: Check to see if the person responds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "In F.A.S.T., what does the F check for?",
+  "back": "Face drooping",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Signs of a Stroke F Face is it drooping"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "In F.A.S.T., what does the S check for?",
+  "back": "Speech that is slurred or jumbled",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Speechis it slurred or jumbled"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "In F.A.S.T., what does the T mean?",
+  "back": "Time to call 9-1-1 right away",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Time to call 9-1-1 right away"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What is the most common heart attack symptom?",
+  "back": "Chest pain or discomfort",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Chest pain or discomfort is the most common symptom of a heart attack in both men and women"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Who may have less typical heart attack signs?",
+  "back": "Women, the elderly and people with diabetes",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Women, the elderly, and people with diabetes are more likely to have less typical signs"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What are less typical heart attack signs?",
+  "back": "Shortness of breath, weakness, unusual fatigue, cold sweat, dizziness",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "shortness of breath, weakness, unusual fatigue, cold sweat, and dizziness"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "Should family drive a suspected heart attack victim to the hospital?",
+  "back": "No, call the emergency number",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Family members should not drive the suspected heart attack victim to the hospital"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What is the goal time from contact to treatment for heart attack?",
+  "back": "Less than 90 minutes",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "The goal time from initial contact to treatment interventions is less than 90 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What does \"Time is muscle\" mean?",
+  "back": "Every minute counts in heart attack care",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "“Time is muscle!” Every minute counts"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What should you do if a heart attack victim becomes unresponsive and not breathing?",
+  "back": "Start CPR",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "If the victim becomes unresponsive and is not breathing or is only gasping, start CPR"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What do brain cells do without blood and oxygen?",
+  "back": "Begin to die within minutes",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Brain cells begin to die within minutes without blood and oxygen"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What time must providers know in a stroke?",
+  "back": "Onset time or last known well time",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Providers must know the stroke onset time or last known well time"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "May a person with stroke signs drive themselves to hospital?",
+  "back": "No",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "A person with signs of a stroke should not attempt to drive themselves to the hospital"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What happens when EMS calls ahead for a stroke?",
+  "back": "The receiving hospital is alerted",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "EMS will call ahead to the receiving hospital"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What do many heart attacks start with?",
+  "back": "Mild pain or discomfort",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "many heart attacks start slowly with mild pain or discomfort"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What delays EMS access in heart attacks?",
+  "back": "Victims and bystanders fail to recognize the signs",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "both the victim and bystanders fail to recognize the signs of a heart attack"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "How quickly does death occur in cardiac arrest without treatment?",
+  "back": "Within minutes",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Death occurs within minutes if the victim does not receive immediate lifesaving treatment"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u10-c018",
+  "event_id": "life-support-skills",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "Where should a stroke patient be triaged?",
+  "back": "To the closest stroke centre or hospital with emergency stroke care",
+  "tags": [
+   "o-vent",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vent",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "triaged to the closest available stroke centre"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What steps are used for sudden illness?",
+  "back": "CHECK, CALL, CARE",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "CHECK—CALL—CARE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What if you are unsure how severe the illness is?",
+  "back": "Call for help early rather than wait",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "it is better to call for help early than to wait for the illness to progress"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What position suits a responsive, awake person?",
+  "back": "A position of comfort",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "assume a position of comfort"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "When may you give medications?",
+  "back": "Only if allowed by state law and you are trained and authorized",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "unless it is allowable by state laws and regulations and you are trained and authorized"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "When do most people who die of a heart attack die?",
+  "back": "Within 2 hours of first signs",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "most people who die of a heart attack die within 2 hours"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What must you not delay while offering aspirin?",
+  "back": "Calling 9-1-1",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "you should never delay calling 9-1-1 or getting equipment to find or offer aspirin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "If someone has trouble breathing, what should you do?",
+  "back": "Do not wait; call for help",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "do not wait to see if the person's condition improves"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What does a spacer help with?",
+  "back": "Coordinating the inhaler to get the full dose",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "A spacer (or chamber) should be used to make it easier"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "How long does a small-volume nebulizer take?",
+  "back": "5 to 15 minutes",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "delivered over 5 to 15 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is anaphylaxis?",
+  "back": "A life-threatening allergic reaction",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Anaphylaxis is a life-threatening allergic reaction"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is done at the auto-injector site after use?",
+  "back": "Massage for several seconds",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "massage the injection site for several seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What can severe low or high blood sugar cause?",
+  "back": "Confusion, seizures or unresponsiveness",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Severe hypoglycemia or hyperglycemia can result in confusion, seizures, or unresponsiveness"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "When unsure about a diabetic emergency, what is safest?",
+  "back": "Call 9-1-1 and give care",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "the safest approach is always to call 9-1-1 and get equipment and then to give care"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "How long may a person be drowsy after a seizure?",
+  "back": "As long as 20 minutes",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "The person may be drowsy and disoriented for as long as 20 minutes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "Where is a person placed after a seizure if unresponsive but breathing?",
+  "back": "Recovery position",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "place the person in the recovery position"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What can cause shock?",
+  "back": "Life-threatening bleeding, infection, dehydration, heart problems and anaphylaxis",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Common causes of shock include life-threatening bleeding, infections, dehydration"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u11-c017",
+  "event_id": "life-support-skills",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "How many TIA patients have a stroke within 3 months?",
+  "back": "More than 10 percent",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch05-sudden-illness.md",
+   "heading": "more than 10 percent of people who have a TIA will have a stroke within 3 months"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c001",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What shows life-threatening bleeding?",
+  "back": "Blood flowing continuously or spurting",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "Blood that is flowing continuously or spurting is a sign of life-threatening bleeding"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c002",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What should you do when bleeding is life-threatening?",
+  "back": "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "Call 9-1-1 and get a bleeding control kit, first aid kit and an AED"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c003",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Should dressings be sterile?",
+  "back": "Yes, to minimize infection",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "To minimize the chance of infection, dressings should be sterile"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c004",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Should you stack multiple dressings?",
+  "back": "No, it weakens direct pressure",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "Do not stack multiple dressing as this weakens direct pressure"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c005",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Should you remove the original dressing?",
+  "back": "No, leave it directly on the wound",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "do not remove the original dressing that is placed directly on the wound"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c006",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What do you check after the bleeding stops?",
+  "back": "Circulation beyond the injury (temperature, color, feeling)",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "check for circulation beyond the injury"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c007",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Where do you check circulation?",
+  "back": "On the side of the injury farthest from the heart",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "Check the skin on the side of the injury farthest away from the heart"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c008",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "If bleeding recurs, what do you do?",
+  "back": "Remove the bandage, leave the single dressing and apply direct pressure",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "do not apply an additional dressing or bandage"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c009",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What do you give care for after bleeding is controlled?",
+  "back": "Shock, if necessary",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "it is important to give care for shock, if necessary, until help arrives"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c010",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Where is a tourniquet placed?",
+  "back": "Between the wound and the heart",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "The tourniquet should be placed between the wound and the heart"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c011",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "When may a second tourniquet be used?",
+  "back": "If bleeding has not stopped after tightening the first",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "you can apply a second tourniquet if you've tightened the tourniquet as much as you can"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c012",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "Where does the second tourniquet go?",
+  "back": "2 to 3 inches above the first, closer to the heart",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "Apply the second tourniquet 2 to 3 inches above the first"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c013",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What is the goal when packing a wound?",
+  "back": "Pack as close to the source of bleeding as possible",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "the goal is to pack as closely to the source of the bleeding as possible"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c014",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What if you lack gloves and bleeding is life-threatening?",
+  "back": "Begin giving care immediately",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "if the bleeding is life-threatening and you don’t have gloves, begin giving care immediately"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c015",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What if there is no tape for a dressing?",
+  "back": "Use bandage splitting",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "you can use an alternate “bandage splitting” technique"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ls-u12-c016",
+  "event_id": "life-support-skills",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What should you do after a traumatic amputation?",
+  "back": "Call 9-1-1 or tell someone to",
+  "tags": [
+   "o-fa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-fa",
+  "source": {
+   "file": "events/life-support-skills/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "When a person has experienced a traumatic amputation, call 9-1-1"
+  },
+  "support": "source"
+ }
+]
