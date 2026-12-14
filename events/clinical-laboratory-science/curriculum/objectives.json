@@ -1,0 +1,52 @@
+{
+ "event_id": "clinical-laboratory-science",
+ "derived": false,
+ "authority": "HOSA Clinical Laboratory Science Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-prof",
+   "title": "Clinical Lab Professions",
+   "weight_percent": 8
+  },
+  {
+   "id": "o-safe",
+   "title": "Biological Safety",
+   "weight_percent": 12
+  },
+  {
+   "id": "o-math",
+   "title": "Laboratory Math",
+   "weight_percent": 6
+  },
+  {
+   "id": "o-heme",
+   "title": "Hematology & Hemostasis",
+   "weight_percent": 14
+  },
+  {
+   "id": "o-immu",
+   "title": "Immunology",
+   "weight_percent": 16
+  },
+  {
+   "id": "o-ua",
+   "title": "Urinalysis",
+   "weight_percent": 8
+  },
+  {
+   "id": "o-chem",
+   "title": "Clinical Chemistry",
+   "weight_percent": 14
+  },
+  {
+   "id": "o-micro",
+   "title": "Clinical Microbiology",
+   "weight_percent": 14
+  },
+  {
+   "id": "o-para",
+   "title": "Parasitology",
+   "weight_percent": 8
+  }
+ ]
+}

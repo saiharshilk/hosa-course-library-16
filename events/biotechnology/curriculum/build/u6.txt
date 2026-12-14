@@ -1,0 +1,55 @@
+# Unit 6: PCR. Objective o-pcr
+C|1|term|o-pcr|What does PCR stand for?|Polymerase chain reaction|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|1|term|o-pcr|What is the purpose of PCR?|To make many copies (amplify) of a specific region of DNA|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|1|term|o-pcr|What is a primer?|A short piece of DNA complementary to one end of the target sequence that starts DNA synthesis|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|1|fact|o-pcr|How many primers does a basic PCR use?|Two, one for each end of the target region (forward and reverse)|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|1|term|o-pcr|What is Taq polymerase?|A heat-stable DNA polymerase from the bacterium Thermus aquaticus|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|2|fact|o-pcr|Why is Taq polymerase used in PCR?|It survives the high temperatures used to separate DNA strands|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|2|fact|o-pcr|Where was Thermus aquaticus found?|Hot springs in Yellowstone National Park|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|1|term|o-pcr|What are dNTPs?|Deoxynucleotide triphosphates, the A, T, G and C building blocks used to build new DNA|c14|DNA Sequencing Techniques
+C|1|fact|o-pcr|What is the template in PCR?|The DNA sample that contains the target sequence to be copied|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|1|fact|o-pcr|Name the core reagents in a PCR tube.|Template DNA, two primers, Taq polymerase, dNTPs, and buffer|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|2|fact|o-pcr|What ion in the buffer is needed by the polymerase?|Magnesium (Mg2+)|K|PCR reagents
+C|1|term|o-pcr|What instrument runs PCR temperature cycles?|A thermal cycler (thermocycler)|K|PCR equipment
+C|1|fact|o-pcr|What are the three steps of each PCR cycle?|Denaturation, annealing, extension|K|PCR cycle
+C|2|fact|o-pcr|What happens in denaturation?|Heat (about 94-95 °C) separates the double-stranded DNA into single strands|K|PCR cycle
+C|2|fact|o-pcr|What happens in annealing?|Primers bind to their complementary sequences at a lower temperature (about 50-65 °C)|K|PCR cycle
+C|2|fact|o-pcr|What happens in extension?|Taq polymerase adds nucleotides to the primers (about 72 °C)|K|PCR cycle
+C|2|fact|o-pcr|What bonds are broken during denaturation?|Hydrogen bonds between base pairs|c14|14.2 DNA Structure and Sequencing
+C|2|fact|o-pcr|In which direction does the polymerase extend a primer?|5' to 3'|c14|14.3 Basics of DNA Replication
+C|2|calc|o-pcr|Ideally, how many DNA copies exist after n cycles starting from one template?|2 to the power n (2^n)|K|PCR yield
+C|2|calc|o-pcr|About how many copies after 10 cycles from one template?|About 1,000 (2^10 = 1,024)|K|PCR yield
+C|3|calc|o-pcr|About how many copies after 30 cycles from one template?|About 1 billion (2^30 is about 1.07 x 10^9)|K|PCR yield
+C|2|fact|o-pcr|How are PCR products usually checked?|By gel electrophoresis to see a band of the expected size|c17|Gel Electrophoresis
+C|2|term|o-pcr|What is RT-PCR?|Reverse transcriptase PCR, which first makes cDNA from an RNA template and then amplifies it|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|2|term|o-pcr|What enzyme makes cDNA from RNA?|Reverse transcriptase|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|1|fact|o-pcr|Name two common uses of PCR.|Detecting genetic disease and determining paternity (also forensic identification and sequencing prep)|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+C|2|term|o-pcr|What is a negative control in PCR?|A reaction with no template DNA that should give no product|K|PCR controls
+C|2|fact|o-pcr|What does a band in the negative control suggest?|Contamination of reagents with DNA|K|PCR controls
+C|2|fact|o-pcr|What happens if the annealing temperature is too high?|Primers fail to bind well, so little or no product forms|K|PCR troubleshooting
+C|3|fact|o-pcr|What happens if the annealing temperature is too low?|Primers bind to wrong sites, giving extra non-specific bands|K|PCR troubleshooting
+C|3|term|o-pcr|What is real-time (quantitative) PCR?|PCR in which fluorescence is measured each cycle to estimate the starting amount of template|K|Types of PCR
+C|3|fact|o-pcr|Who developed PCR in the 1980s?|Kary Mullis (Nobel Prize in Chemistry, 1993)|K|PCR history
+Q|1|o-pcr|What is the main purpose of PCR?|Amplify a specific DNA region|Separate proteins by size|Stain bacterial walls|Weigh DNA|PCR makes millions of copies of a targeted DNA sequence.|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+Q|1|o-pcr|Where does Taq polymerase come from?|Thermus aquaticus|Escherichia coli|Homo sapiens|Saccharomyces cerevisiae|Taq stands for Thermus aquaticus, a heat-loving bacterium.|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+Q|2|o-pcr|Why is Taq polymerase used instead of an ordinary polymerase?|It remains active at high temperatures|It works only in the cold|It cuts DNA|It makes RNA|Cycles repeatedly heat the reaction near boiling. Ordinary enzymes would denature.|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+Q|1|o-pcr|What do primers bind to in PCR?|Complementary sequences flanking the target region|Random proteins|Ribosomes|The thermal cycler|Primers are designed to match the ends of the target DNA.|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+Q|2|o-pcr|Which is the correct order of the steps in a PCR cycle?|Denaturation, annealing, extension|Annealing, denaturation, extension|Extension, annealing, denaturation|Denaturation, extension, annealing|Strands are separated, primers bind, then the polymerase extends them.|K|PCR cycle
+Q|2|o-pcr|What occurs during the denaturation step?|Double-stranded DNA separates into single strands|Primers anneal|Taq adds nucleotides|Proteins are digested|High heat breaks the hydrogen bonds holding the strands together.|K|PCR cycle
+Q|2|o-pcr|Which temperature is typical for the extension step?|72 °C|4 °C|37 °C|120 °C|About 72 °C is the working temperature for Taq. 95 °C is for denaturation.|K|PCR cycle
+Q|2|o-pcr|Which step requires the lowest temperature?|Annealing|Denaturation|Extension|Sequencing|Primers bind at about 50-65 °C, below the other steps.|K|PCR cycle
+Q|2|o-pcr|Which is NOT a component of a basic PCR mixture?|Restriction enzyme|Template DNA|Primers|dNTPs|A basic PCR needs template, primers, a polymerase, dNTPs and buffer. Restriction enzymes are not needed.|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+Q|2|o-pcr|How many copies of a target exist after 5 cycles, ideally starting with one template?|32|10|25|64|Each cycle doubles the copies, so 2^5 = 32.|K|PCR yield
+Q|3|o-pcr|A PCR starts with 100 copies of template. Ideally, how many copies after 3 cycles?|800|300|600|1,000|Three doublings multiply by 8, so 100 x 8 = 800.|K|PCR yield
+Q|2|o-pcr|What enzyme direction is correct for extension?|Adds nucleotides to the 3' end of the primer|Adds nucleotides to the 5' end|Removes the primer|Joins fragments|DNA polymerase builds in the 5' to 3' direction from the primer's 3' end.|c14|14.3 Basics of DNA Replication
+Q|2|o-pcr|Which technique makes DNA from an RNA template before amplification?|RT-PCR|Sanger sequencing|Gel electrophoresis|Gram staining|Reverse transcriptase converts RNA to cDNA, which is then amplified.|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+Q|2|o-pcr|Which enzyme is needed for the first step of RT-PCR?|Reverse transcriptase|Ligase|Helicase|Amylase|Reverse transcriptase makes cDNA from mRNA.|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+Q|1|o-pcr|Which is an application of PCR?|Determining paternity|Measuring blood pressure|Weighing samples|Gram staining|PCR is used for paternity tests, disease detection and forensic work.|c17|Nucleic Acid Fragment Amplification by Polymerase Chain Reaction
+Q|2|o-pcr|How are PCR products usually visualized?|Gel electrophoresis|Autoclaving|Centrifuging only|Plate counting|Running the product on a gel reveals bands of different sizes.|c17|Gel Electrophoresis
+Q|2|o-pcr|A no-template control shows a band. What is the most likely explanation?|Contamination with DNA|The enzyme is working well|Primers were too short|Annealing worked|A clean control should have no template and no product. A band means stray DNA got in.|K|PCR controls
+Q|3|o-pcr|A PCR gives no product. The annealing temperature was set far above the primers' melting temperature. Why?|Primers could not bind to the template|Taq polymerase was killed|dNTPs were used up|Template was denatured|Too high a temperature prevents stable primer binding, so extension cannot start.|K|PCR troubleshooting
+Q|3|o-pcr|A gel shows many extra bands. Which change most likely helps?|Raise the annealing temperature|Lower the annealing temperature|Remove the primers|Add more template|Raising the annealing temperature makes primer binding more specific.|K|PCR troubleshooting
+Q|2|o-pcr|Which instrument automates PCR heating and cooling?|Thermal cycler|Balance|Autoclave|Spectrophotometer|A thermal cycler quickly changes between denaturing, annealing and extension temperatures.|K|PCR equipment
+Q|2|o-pcr|What are dNTPs used for in PCR?|They are the building blocks for new DNA strands|They cut the DNA|They carry the label|They bind primers|Taq polymerase links dNTPs onto the growing strand.|c14|DNA Sequencing Techniques
+Q|3|o-pcr|What is measured in quantitative (real-time) PCR?|Fluorescence after each cycle|Mass of DNA|Volume of buffer|pH|Fluorescence increases as product is made and indicates the starting amount.|K|Types of PCR
+Q|2|o-pcr|Which bonds are broken to separate DNA strands during PCR denaturation?|Hydrogen bonds between bases|Peptide bonds|Phosphodiester bonds in the backbone|Ionic bonds in water|Heat disrupts base-pair hydrogen bonds but leaves the covalent backbone intact.|c14|14.2 DNA Structure and Sequencing

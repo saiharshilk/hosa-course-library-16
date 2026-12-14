@@ -1,0 +1,82 @@
+[
+ {
+  "id": "rf01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The France text (ch14-ch41) is `copyrighted` in the manifest; the Beam text (ch01-ch13) and the guidelines are `unknown`. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "rf02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Beam's region chapters (ch03-ch12) were only sampled; taping steps for most regions beyond the ankle are not covered. Only the HOSA ankle (inversion) taping sheet is covered step by step.",
+  "affects": "u12"
+ },
+ {
+  "id": "rf03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Skill I anatomical landmark identification: the guidelines list only blank rows, and no landmark names are in the cards. Review Prentice's landmark list manually. CONFIRMED: no landmark lists (e.g. ASIS) appear in the kinesiology, shoulder or knee chapters.",
+  "affects": "u6"
+ },
+ {
+  "id": "rf04",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The Prentice reference named by HOSA is not clearly present among the repo files; France's text covers the same material.",
+  "affects": "all"
+ },
+ {
+  "id": "rf05",
+  "category": "conflict",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The France text is older: its CPR advice reflects the 2005 AHA guidelines (phone 911 first; 30:2 etc.), and it quotes older statistics. Current guidance differs.",
+  "affects": "u10"
+ },
+ {
+  "id": "rf06",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Content came from key-sentence digests, not full chapter reads. Many questions test single facts; about half had distractors rewritten to remove an answer-length cue.",
+  "affects": "all"
+ },
+ {
+  "id": "rf07",
+  "category": "validation",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source check only confirms the cited phrase occurs somewhere in the file, not that the claim is true. Some chapters (15, 16, 38) have scrambled text and a few headings are partial phrases.",
+  "affects": "all"
+ },
+ {
+  "id": "rf08",
+  "category": "unsupported",
+  "severity": "low",
+  "status": "open",
+  "issue": "Range-of-motion cards use the HOSA table values; the textbook values may differ slightly.",
+  "affects": "u6"
+ },
+ {
+  "id": "rf09",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
+  "affects": "all"
+ },
+ {
+  "id": "rf10",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "RESOLVED by full-text check: PPE history finds about 75 percent of problems, carbohydrates 45-50 percent of calories, high-fat above 30 percent, hot packs 10-20 minutes, growth-plate fractures about 10 percent of children's fractures, 45 percent of basketball injuries are ankle sprains, 70 percent of female ACL injuries are noncontact, ACL test within five minutes, 35 percent mortality after severe head injury, a 50 percent water increase, 17-20 ounces before exercise, six taping tables and 18-24 inches between them, and the Prentice reference are all stated in the cited files. Note: the hydrocollator card refers to hot packs; cold packs have no 10-20 minute rule in the text.",
+  "affects": "u2,u3,u4,u5,u7,u8,u9,u11"
+ }
+]

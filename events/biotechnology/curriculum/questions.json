@@ -1,0 +1,3761 @@
+[
+ {
+  "id": "bt-u1-q001",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which micropipet should a competitor choose to deliver 500 µl?",
+  "choices": [
+   "The 100-1,000 µl micropipet",
+   "The 20-200 µl micropipet",
+   "A transfer pipet",
+   "The 2-20 µl micropipet"
+  ],
+  "correct_index": 0,
+  "explanation": "The 100-1,000 µl range is the only one of the three that covers 500 µl. The p200 tops out at 200 µl.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: Using Micropipets, Transfer Pipets, and a Balance"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q002",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which task would be done with the 20 µl micropipet?",
+  "choices": [
+   "500 µl of water",
+   "10 µl of enzyme mix",
+   "250 µl of broth",
+   "100 µl of buffer"
+  ],
+  "correct_index": 1,
+  "explanation": "Ten microliters is within the p20 range. The others are above 20 µl and need larger pipets.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill II: Restriction Digestion Reaction"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q003",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is the correct order for cleanup after a HOSA skill?",
+  "choices": [
+   "Remove PPE, dispose of waste, wash hands, disinfect work area",
+   "Disinfect work area, wash hands, dispose of waste, remove PPE",
+   "Dispose of waste, disinfect work area, remove PPE, wash hands",
+   "Wash hands, remove PPE, disinfect work area, dispose of waste"
+  ],
+  "correct_index": 2,
+  "explanation": "The rating sheets require waste disposal, then surface disinfection, then PPE removal, then hand hygiene. Gloves come off after the surface is cleaned, and hands are washed last.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: Using Micropipets, Transfer Pipets, and a Balance"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q004",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which item of clothing is optional in the HOSA skill round?",
+  "choices": [
+   "Safety glasses",
+   "Disposable gloves",
+   "Closed-toe shoes",
+   "Lab coat"
+  ],
+  "correct_index": 3,
+  "explanation": "The guidelines list a lab coat as optional. Shoes, eye protection and gloves are required.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Competitors Must Provide"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q005",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Why is a new pipet tip used for each different sample?",
+  "choices": [
+   "To avoid cross-contamination",
+   "To make the pipet more accurate",
+   "To cool the sample",
+   "To keep the plunger from sticking"
+  ],
+  "correct_index": 0,
+  "explanation": "A used tip carries traces of the earlier liquid. Reusing it would mix samples and ruin results.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill II: Restriction Digestion Reaction"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q006",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How many µl are in 0.25 ml?",
+  "choices": [
+   "0.25 µl",
+   "250 µl",
+   "25 µl",
+   "2,500 µl"
+  ],
+  "correct_index": 1,
+  "explanation": "One ml equals 1,000 µl, so 0.25 ml equals 250 µl.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Metric units"
+  },
+  "objective_id": "o-lab",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u1-q007",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "How many grams of NaCl are needed to make 500 ml of a 0.9% (w/v) solution?",
+  "choices": [
+   "0.9 g",
+   "9.0 g",
+   "4.5 g",
+   "45 g"
+  ],
+  "correct_index": 2,
+  "explanation": "A w/v percent is grams per 100 ml. Five 100 ml portions at 0.9 g each give 4.5 g.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Preparing solutions"
+  },
+  "objective_id": "o-lab",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u1-q008",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A 10x buffer stock is used to make 100 ml of 1x buffer. How much stock is needed?",
+  "choices": [
+   "50 ml",
+   "1 ml",
+   "90 ml",
+   "10 ml"
+  ],
+  "correct_index": 3,
+  "explanation": "C1V1 = C2V2 gives 10 x V1 = 1 x 100, so V1 = 10 ml. The other 90 ml is water.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Preparing solutions"
+  },
+  "objective_id": "o-lab",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u1-q009",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "How many grams of a compound with molecular weight 58.44 g/mol are needed to make 2 L of a 0.5 M solution?",
+  "choices": [
+   "58.44 g",
+   "116.88 g",
+   "29.22 g",
+   "0.25 g"
+  ],
+  "correct_index": 0,
+  "explanation": "Moles needed = 0.5 mol/L x 2 L = 1 mol. One mole weighs 58.44 g.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Preparing solutions"
+  },
+  "objective_id": "o-lab",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u1-q010",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "To make 100 µl of a 1:50 dilution of a sample in PBS, what volumes are used?",
+  "choices": [
+   "1 µl sample plus 50 µl PBS",
+   "2 µl sample plus 98 µl PBS",
+   "50 µl sample plus 50 µl PBS",
+   "10 µl sample plus 90 µl PBS"
+  ],
+  "correct_index": 1,
+  "explanation": "A 1:50 dilution means one part sample in 50 total parts. Two parts out of 100 gives 2 µl sample and 98 µl diluent.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill V: Bradford Protein Quantitation Assay"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q011",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A competitor weighs an empty tube at 1.02 g and the same tube with liquid at 1.52 g. What is the mass of the liquid?",
+  "choices": [
+   "2.54 g",
+   "0.51 g",
+   "0.50 g",
+   "1.52 g"
+  ],
+  "correct_index": 2,
+  "explanation": "Subtract the empty mass from the filled mass: 1.52 - 1.02 = 0.50 g.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: Using Micropipets, Transfer Pipets, and a Balance"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q012",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A p200 micropipet was used to move 200 µl of water. About what mass should the water have?",
+  "choices": [
+   "0.020 g",
+   "200 g",
+   "2.0 g",
+   "0.20 g"
+  ],
+  "correct_index": 3,
+  "explanation": "Water is about 1 g per ml, so 200 µl (0.2 ml) is about 0.20 g.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: Using Micropipets, Transfer Pipets, and a Balance"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q013",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What must a competitor do to the balance before weighing each tube?",
+  "choices": [
+   "Clear (tare) it",
+   "Heat the pan",
+   "Press the tube down",
+   "Add a weight"
+  ],
+  "correct_index": 0,
+  "explanation": "The rating sheet states the balance must be cleared before each weighing so only the tube's mass is read.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: Using Micropipets, Transfer Pipets, and a Balance"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q014",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which type of gloves must HOSA competitors bring?",
+  "choices": [
+   "Reusable rubber work gloves",
+   "Disposable non-latex gloves",
+   "Cotton gloves",
+   "Insulated gloves"
+  ],
+  "correct_index": 1,
+  "explanation": "The guidelines list two pairs of disposable non-latex gloves. Latex allergies are one reason non-latex is chosen.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Competitors Must Provide"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q015",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which action best prevents loss of sample and air bubbles during pipetting?",
+  "choices": [
+   "Pressing only a little past the first stop to expel",
+   "Pressing fast to the second stop before drawing liquid",
+   "Pressing slowly and smoothly with the tip held in the liquid",
+   "Tilting the pipet sideways while filling"
+  ],
+  "correct_index": 2,
+  "explanation": "Smooth, steady aspiration with the tip under the surface gives accurate volumes. Rapid or incorrect plunger use creates bubbles and errors.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Micropipet technique"
+  },
+  "objective_id": "o-lab",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u1-q016",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "After setting a p20 to 10 µl, a competitor must choose a pipet tip. What is correct?",
+  "choices": [
+   "A tip meant for the p1000",
+   "Any tip left from a prior sample",
+   "No tip is needed for water",
+   "A clean tip of the type that fits the p20"
+  ],
+  "correct_index": 3,
+  "explanation": "A clean, correctly sized tip prevents contamination and ensures accurate volume. The p1000 tip does not suit the p20.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill II: Restriction Digestion Reaction"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q017",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does the abbreviation PPE stand for?",
+  "choices": [
+   "Personal protective equipment",
+   "Pipetting procedure essentials",
+   "Polymer processing equipment",
+   "Protein purification equipment"
+  ],
+  "correct_index": 0,
+  "explanation": "PPE is the gear, such as gloves and goggles, that protects a worker from hazards.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: Using Micropipets, Transfer Pipets, and a Balance"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q018",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A sample must be diluted 1:10 to a total volume of 1 ml. How much diluent is added?",
+  "choices": [
+   "100 µl",
+   "900 µl",
+   "990 µl",
+   "10 µl"
+  ],
+  "correct_index": 1,
+  "explanation": "A 1:10 dilution uses 1 part sample and 9 parts diluent. In 1,000 µl, that is 100 µl sample and 900 µl diluent.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Preparing solutions"
+  },
+  "objective_id": "o-lab",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u1-q019",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A stock is 50 mg/ml. What volume is needed to make 200 µl of a 10 mg/ml solution?",
+  "choices": [
+   "100 µl",
+   "10 µl",
+   "40 µl",
+   "20 µl"
+  ],
+  "correct_index": 2,
+  "explanation": "C1V1 = C2V2: 50 x V1 = 10 x 200 so V1 = 40 µl.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Preparing solutions"
+  },
+  "objective_id": "o-lab",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u1-q020",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A tube of liquid shows droplets on its sides after mixing. What is the best fix?",
+  "choices": [
+   "Open the tube and shake the liquid down",
+   "Add extra liquid to the tube to cover it",
+   "Discard the sample and start over again",
+   "Pulse-spin or tap the tube to collect the liquid"
+  ],
+  "correct_index": 3,
+  "explanation": "A pulse spin or table tap brings all liquid to the bottom so the full volume reacts together.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill II: Restriction Digestion Reaction"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q021",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A used pipet tip touched E. coli. Where should it go?",
+  "choices": [
+   "Biohazard waste receptacle",
+   "Back in the tip box",
+   "The sink",
+   "Regular trash under the bench"
+  ],
+  "correct_index": 0,
+  "explanation": "Materials that touched bacteria must go in biohazard waste per the transformation rating sheet.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u1-q022",
+  "event_id": "biotechnology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which is the correct unit and format for the liquid mass in Skill I?",
+  "choices": [
+   "0.5",
+   "0.50 g",
+   "0.50 ml",
+   "500"
+  ],
+  "correct_index": 1,
+  "explanation": "Mass is reported in grams with the correct number of significant figures, such as 0.50 g.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill I: Using Micropipets, Transfer Pipets, and a Balance"
+  },
+  "objective_id": "o-lab",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u2-q001",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which three components make up one nucleotide?",
+  "choices": [
+   "Monosaccharide, disaccharide, polysaccharide",
+   "Amino group, carboxyl group, R group",
+   "Nitrogenous base, pentose sugar, phosphate group",
+   "Fatty acid, glycerol, phosphate group"
+  ],
+  "correct_index": 2,
+  "explanation": "A nucleotide is built from a nitrogenous base, a five-carbon sugar and a phosphate. The other sets describe amino acids, lipids and carbohydrates.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "3.5 Nucleic Acids"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q002",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which pair of bases are purines?",
+  "choices": [
+   "Cytosine and thymine",
+   "Thymine and uracil",
+   "Cytosine and guanine",
+   "Adenine and guanine"
+  ],
+  "correct_index": 3,
+  "explanation": "Purines have two rings and include only adenine and guanine. The others are single-ring pyrimidines or mixed pairs.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "3.5 Nucleic Acids"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q003",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which base is found in RNA but not in DNA?",
+  "choices": [
+   "Uracil",
+   "Thymine",
+   "Cytosine",
+   "Guanine"
+  ],
+  "correct_index": 0,
+  "explanation": "RNA uses uracil in place of thymine.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "3.5 Nucleic Acids"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q004",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What type of bond holds the two strands of DNA together between base pairs?",
+  "choices": [
+   "Phosphodiester bond",
+   "Hydrogen bond",
+   "Ionic bond",
+   "Peptide bond"
+  ],
+  "correct_index": 1,
+  "explanation": "Hydrogen bonds join complementary bases across the strands. Phosphodiester bonds run along each strand's backbone and peptide bonds are in proteins.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "14.2 DNA Structure and Sequencing"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q005",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A DNA sample has 20% adenine. What percent of the bases are guanine?",
+  "choices": [
+   "20%",
+   "60%",
+   "30%",
+   "40%"
+  ],
+  "correct_index": 2,
+  "explanation": "A pairs with T so thymine is also 20%. The remaining 60% is split equally between G and C, so G is 30%.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "14.2 DNA Structure and Sequencing"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q006",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which base pair is held by three hydrogen bonds?",
+  "choices": [
+   "Adenine and thymine",
+   "Adenine and guanine",
+   "Thymine and cytosine",
+   "Guanine and cytosine"
+  ],
+  "correct_index": 3,
+  "explanation": "G-C pairs have three hydrogen bonds and A-T pairs have two.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "14.2 DNA Structure and Sequencing"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q007",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What does it mean that the strands of DNA are antiparallel?",
+  "choices": [
+   "They run in opposite 5' to 3' directions",
+   "They carry identical sequences",
+   "They are twisted left-handed",
+   "They are the same length"
+  ],
+  "correct_index": 0,
+  "explanation": "One strand's 3' end lies beside the other strand's 5' end.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "14.2 DNA Structure and Sequencing"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q008",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the monomer of a protein?",
+  "choices": [
+   "Monosaccharide",
+   "Amino acid",
+   "Fatty acid",
+   "Nucleotide"
+  ],
+  "correct_index": 1,
+  "explanation": "Proteins are chains of amino acids. Nucleotides build nucleic acids.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "3.4 Proteins"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q009",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What part of an amino acid differs between the 20 common types?",
+  "choices": [
+   "The amino group",
+   "The alpha carbon",
+   "The R group (side chain)",
+   "The carboxyl group"
+  ],
+  "correct_index": 2,
+  "explanation": "All amino acids share the same backbone groups. Only the R group varies.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "Amino Acids"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q010",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which level of protein structure is the sequence of amino acids?",
+  "choices": [
+   "Secondary",
+   "Tertiary",
+   "Quaternary",
+   "Primary"
+  ],
+  "correct_index": 3,
+  "explanation": "The primary structure is the linear order of amino acids in the chain.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "Primary Structure"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q011",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Alpha helices and beta pleated sheets are examples of which level?",
+  "choices": [
+   "Secondary structure",
+   "Quaternary structure",
+   "Primary structure",
+   "Tertiary structure"
+  ],
+  "correct_index": 0,
+  "explanation": "These local folds define secondary structure.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "Secondary Structure"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q012",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A protein made of four separate polypeptide subunits shows which level of structure?",
+  "choices": [
+   "Primary",
+   "Quaternary",
+   "Tertiary",
+   "Secondary"
+  ],
+  "correct_index": 1,
+  "explanation": "Quaternary structure refers to multiple subunits assembled together. A single chain's 3D fold is tertiary.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "Quaternary Structure"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q013",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A protein loses its shape after being heated, but its amino acid order is unchanged. What happened?",
+  "choices": [
+   "Its primary structure was changed",
+   "It was transcribed",
+   "It was denatured",
+   "It was digested"
+  ],
+  "correct_index": 2,
+  "explanation": "Heat disrupts higher-order folding while the sequence stays the same, which is denaturation.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "Denaturation and Protein Folding"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q014",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which reaction forms a peptide bond?",
+  "choices": [
+   "Fermentation of sugars",
+   "Transcription of mRNA",
+   "Hydrolysis of a polymer",
+   "Dehydration synthesis"
+  ],
+  "correct_index": 3,
+  "explanation": "A peptide bond forms when water is removed between two amino acids. Hydrolysis breaks it.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "3.4 Proteins"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u2-q015",
+  "event_id": "biotechnology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What is the job of chaperone proteins?",
+  "choices": [
+   "Help other proteins fold correctly",
+   "Carry amino acids to ribosomes",
+   "Cut DNA at specific sites",
+   "Join DNA fragments"
+  ],
+  "correct_index": 0,
+  "explanation": "Chaperones prevent aggregation and assist folding. Restriction enzymes cut DNA, tRNA carries amino acids and ligase joins DNA.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "Denaturation and Protein Folding"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q001",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Toward which electrode do DNA fragments move during gel electrophoresis?",
+  "choices": [
+   "Both electrodes equally",
+   "Positive electrode",
+   "Neither electrode",
+   "Negative electrode"
+  ],
+  "correct_index": 1,
+  "explanation": "DNA is negatively charged, so it migrates toward the positive pole.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q002",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "After a gel run, which fragments are nearest the bottom (far from the wells)?",
+  "choices": [
+   "The largest fragments",
+   "The single-stranded fragments",
+   "The smallest fragments",
+   "The newest fragments"
+  ],
+  "correct_index": 2,
+  "explanation": "Small fragments move through the pores faster and farther.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q003",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Why are the wells placed near the black electrode?",
+  "choices": [
+   "The red electrode erases the DNA bands",
+   "The black electrode heats the gel to melt it",
+   "DNA is positively charged and moves away",
+   "DNA moves from the negative toward the positive end"
+  ],
+  "correct_index": 3,
+  "explanation": "Wells go near the cathode so negatively charged DNA runs across the gel toward the anode.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III: DNA Gel Electrophoresis"
+  },
+  "objective_id": "o-dna",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u3-q004",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What is the purpose of the DNA size standard?",
+  "choices": [
+   "To compare band sizes of unknown fragments",
+   "To cut the DNA into smaller pieces",
+   "To increase the voltage across the gel",
+   "To add color so the gel is visible"
+  ],
+  "correct_index": 0,
+  "explanation": "A standard has fragments of known sizes, which allows estimates of other bands.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q005",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which enzyme recognizes a specific DNA sequence and cuts there?",
+  "choices": [
+   "Taq polymerase",
+   "Restriction endonuclease",
+   "DNA ligase",
+   "Reverse transcriptase"
+  ],
+  "correct_index": 1,
+  "explanation": "Restriction endonucleases are sequence-specific cutters. Ligase joins DNA and Taq copies it.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.1 Biotechnology"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q006",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which enzyme joins DNA fragments with phosphodiester bonds?",
+  "choices": [
+   "Restriction endonuclease",
+   "Protease",
+   "DNA ligase",
+   "Helicase"
+  ],
+  "correct_index": 2,
+  "explanation": "Ligase seals the sugar-phosphate backbone of two pieces of DNA.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.1 Biotechnology"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q007",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What are sticky ends?",
+  "choices": [
+   "Blunt ends with no overhang at all",
+   "Ends sealed together by hydrogen peroxide",
+   "Ends carrying an extra phosphate group",
+   "Single-stranded overhangs from staggered cuts"
+  ],
+  "correct_index": 3,
+  "explanation": "Staggered cuts leave short complementary overhangs that can pair with other fragments cut by the same enzyme.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.1 Biotechnology"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q008",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A restriction digest in the HOSA skill is incubated how?",
+  "choices": [
+   "37 °C for 45 minutes",
+   "4 °C for 45 seconds",
+   "72 °C for 3 minutes",
+   "95 °C for 45 minutes"
+  ],
+  "correct_index": 0,
+  "explanation": "Skill II allows 37 °C for 45 minutes or room temperature overnight.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill II: Restriction Digestion Reaction"
+  },
+  "objective_id": "o-dna",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u3-q009",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "In Skill III, how much sample is loaded per well after SLB is added?",
+  "choices": [
+   "1,000 µl",
+   "20 µl",
+   "5 µl",
+   "2 µl"
+  ],
+  "correct_index": 1,
+  "explanation": "The rating sheet specifies 20 µl of each sample and 10 µl of standard.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III: DNA Gel Electrophoresis"
+  },
+  "objective_id": "o-dna",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u3-q010",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A scientist wants a unique pattern of bands to identify an individual by cutting DNA with restriction enzymes. What is this called?",
+  "choices": [
+   "ELISA",
+   "PCR primer design",
+   "RFLP analysis",
+   "Gram staining"
+  ],
+  "correct_index": 2,
+  "explanation": "RFLPs create a DNA fingerprint after electrophoresis.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Genetic Maps"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q011",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which discipline studies the full complement of DNA in a cell?",
+  "choices": [
+   "Microbiomics",
+   "Metabolomics",
+   "Proteomics",
+   "Genomics"
+  ],
+  "correct_index": 3,
+  "explanation": "Genomics examines the whole genome, as in the HOSA sample question.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.5 Genomics and Proteomics"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q012",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "In which direction does DNA polymerase add new nucleotides?",
+  "choices": [
+   "5' to 3'",
+   "Randomly",
+   "Both directions at once",
+   "3' to 5'"
+  ],
+  "correct_index": 0,
+  "explanation": "DNA polymerase extends a growing strand only at its 3' end.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "14.3 Basics of DNA Replication"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q013",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "A DNA polymerase cannot start a new strand on its own. What does it need?",
+  "choices": [
+   "A DNA ligase enzyme to start",
+   "A primer with a free 3'-OH",
+   "A ribosome to hold the template",
+   "A restriction site in the DNA"
+  ],
+  "correct_index": 1,
+  "explanation": "DNA polymerase adds nucleotides to an existing 3'-OH end supplied by a primer.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "14.3 Basics of DNA Replication"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q014",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "In Skill IV, what is plotted for the standard on semilog paper?",
+  "choices": [
+   "Temperature versus time in the run",
+   "Mass of the gel versus its volume",
+   "Distance traveled versus fragment size",
+   "Run time versus voltage applied"
+  ],
+  "correct_index": 2,
+  "explanation": "The standard curve links distance migrated to fragment size so unknowns can be estimated.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill IV: DNA Gel Interpretation"
+  },
+  "objective_id": "o-dna",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u3-q015",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A band of unknown size migrated 30 mm. What should the competitor do?",
+  "choices": [
+   "Guess the size from the voltage that was used",
+   "Use the size of the well nearest the band",
+   "Divide the 30 mm by the 100 V used",
+   "Find 30 mm on the best-fit line and read the size"
+  ],
+  "correct_index": 3,
+  "explanation": "The line of best fit through the standards converts distance to size.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill IV: DNA Gel Interpretation"
+  },
+  "objective_id": "o-dna",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u3-q016",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Which method sequences DNA using primer, polymerase, dNTPs, and chain-ending nucleotides?",
+  "choices": [
+   "Sanger method",
+   "Bradford assay",
+   "Western blot",
+   "Gram stain"
+  ],
+  "correct_index": 0,
+  "explanation": "The chain termination (dideoxy) method is the Sanger technique.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "DNA Sequencing Techniques"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q017",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Two gel lanes show bands at different positions. Fragment X is closer to the well than fragment Y. Which statement is correct?",
+  "choices": [
+   "X and Y are the same size",
+   "X is larger than Y",
+   "X is negatively charged and Y is not",
+   "X is smaller than Y"
+  ],
+  "correct_index": 1,
+  "explanation": "Larger fragments move more slowly, so they stay nearer the wells.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "bt-u3-q018",
+  "event_id": "biotechnology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A gel is set up with the wells near the positive (red) electrode instead of the negative (black) electrode. What is the likely result?",
+  "choices": [
+   "The DNA is cut into smaller fragments",
+   "DNA still runs correctly across the gel",
+   "DNA moves out of the wells away from the gel",
+   "The gel melts and the samples mix"
+  ],
+  "correct_index": 2,
+  "explanation": "DNA is negatively charged and moves toward the positive pole. With the wells at the positive end, samples would move backwards out of the gel instead of through it.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill III: DNA Gel Electrophoresis"
+  },
+  "objective_id": "o-dna",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u4-q001",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which feature defines a prokaryote?",
+  "choices": [
+   "Chloroplasts",
+   "Presence of a nucleus",
+   "Mitochondria",
+   "No membrane-bound nucleus"
+  ],
+  "correct_index": 3,
+  "explanation": "Prokaryotes lack a nucleus and other membrane-bound organelles.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch22-chapter-22-prokaryotes-bacteria-and-archaea.md",
+   "heading": "22.2 Structure of Prokaryotes: Bacteria and Archaea"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "bt-u4-q002",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which molecule forms the bacterial cell wall?",
+  "choices": [
+   "Peptidoglycan",
+   "Keratin protein",
+   "Chitin plates",
+   "Cellulose fibers"
+  ],
+  "correct_index": 0,
+  "explanation": "Bacterial walls are made of peptidoglycan. Cellulose and chitin are in plants and fungi.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch22-chapter-22-prokaryotes-bacteria-and-archaea.md",
+   "heading": "22.2 Structure of Prokaryotes: Bacteria and Archaea"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "bt-u4-q003",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "How do bacteria typically reproduce?",
+  "choices": [
+   "Budding by spores",
+   "Binary fission",
+   "Meiosis",
+   "Mitosis"
+  ],
+  "correct_index": 1,
+  "explanation": "Bacteria divide by binary fission, an asexual process.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch10-chapter-10-cell-reproduction.md",
+   "heading": "Binary Fission"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "bt-u4-q004",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What does a colony on an agar plate usually come from?",
+  "choices": [
+   "A spilled drop of agar",
+   "A virus particle",
+   "A single bacterial cell that multiplied",
+   "A group of different species"
+  ],
+  "correct_index": 2,
+  "explanation": "Each colony arises from one cell (or one CFU) dividing repeatedly.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VII: Calculation of Transformation Efficiency"
+  },
+  "objective_id": "o-micro",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u4-q005",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Why are plates stacked with the agar side up and lids down during incubation?",
+  "choices": [
+   "To save space inside the incubator shelf",
+   "To keep the bacteria cold and slow",
+   "To stop outside air from getting in",
+   "To keep condensation from dripping onto the agar"
+  ],
+  "correct_index": 3,
+  "explanation": "Inverted plates keep condensation from dripping onto the colonies. The HOSA sheet requires agar side up with lids down; the reason is general knowledge.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Culture plates"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u4-q006",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Where should plates be labeled?",
+  "choices": [
+   "On the bottom of the plate",
+   "On the side of the incubator",
+   "On the lid",
+   "On the agar surface"
+  ],
+  "correct_index": 0,
+  "explanation": "Lids can be swapped, so labels go on the bottom.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-micro",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u4-q007",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What temperature is used to incubate E. coli transformation plates?",
+  "choices": [
+   "95 °C",
+   "37 °C",
+   "72 °C",
+   "4 °C"
+  ],
+  "correct_index": 1,
+  "explanation": "E. coli grows best at about 37 °C. The sheet gives 16-24 hours.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-micro",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u4-q008",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What does aseptic technique prevent?",
+  "choices": [
+   "Growth of agar",
+   "Loss of color",
+   "Contamination of cultures",
+   "Evaporation of water"
+  ],
+  "correct_index": 2,
+  "explanation": "Aseptic technique keeps unwanted microbes out of cultures.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Aseptic technique"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u4-q009",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which equipment sterilizes growth media using steam under pressure?",
+  "choices": [
+   "Balance",
+   "Gel box",
+   "Microcentrifuge",
+   "Autoclave"
+  ],
+  "correct_index": 3,
+  "explanation": "An autoclave kills microbes with pressurized steam. The others do not sterilize.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Aseptic technique"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u4-q010",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which tool is used to spread bacteria across an agar plate in the HOSA skill?",
+  "choices": [
+   "Sterile plastic inoculation loop",
+   "A metric ruler with mm marks",
+   "A disposable transfer pipet",
+   "A clean plastic cuvette"
+  ],
+  "correct_index": 0,
+  "explanation": "A fresh sterile loop spreads cells evenly, and a new loop is used per plate.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-micro",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u4-q011",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Why is a new loop used for each plate?",
+  "choices": [
+   "To help count more colonies later",
+   "To prevent cross-contamination between samples",
+   "To make the agar surface softer",
+   "To keep the loop cold on the plate"
+  ],
+  "correct_index": 1,
+  "explanation": "Reusing a loop would carry cells from one plate to another and give false results.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-micro",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u4-q012",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A culture medium contains an antibiotic so only resistant cells grow. This is a:",
+  "choices": [
+   "Nutrient-free medium",
+   "Gram stain",
+   "Selective medium",
+   "Sterile medium"
+  ],
+  "correct_index": 2,
+  "explanation": "A medium that favors some organisms and blocks others is selective.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Culture media"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u4-q013",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which growth phase shows the fastest, steady doubling?",
+  "choices": [
+   "Death phase",
+   "Lag phase",
+   "Stationary phase",
+   "Log phase"
+  ],
+  "correct_index": 3,
+  "explanation": "During log (exponential) growth cells divide at their maximum rate.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Bacterial growth"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u4-q014",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A -pGLO control plate with no antibiotic shows a lawn of bacteria. What does it prove?",
+  "choices": [
+   "The cells are alive and able to grow",
+   "The GFP gene was expressed in them",
+   "The antibiotic in the plate works",
+   "The plasmid was taken up by cells"
+  ],
+  "correct_index": 0,
+  "explanation": "Plain LB without antibiotic supports any viable cells, so a lawn shows the starting cells are healthy.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-micro",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u4-q015",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which statement describes Gram-positive bacteria?",
+  "choices": [
+   "They completely lack any cell wall",
+   "They have a thick peptidoglycan wall",
+   "They have a true membrane-bound nucleus",
+   "They are eukaryotic cells like yeast"
+  ],
+  "correct_index": 1,
+  "explanation": "Gram-positive cells keep the stain because of thick peptidoglycan layers.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch22-chapter-22-prokaryotes-bacteria-and-archaea.md",
+   "heading": "22.2 Structure of Prokaryotes: Bacteria and Archaea"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "bt-u4-q016",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Mammalian cells in culture are usually kept at:",
+  "choices": [
+   "-20 °C in a freezer box",
+   "72 °C in ordinary room air",
+   "37 °C with about 5% CO2",
+   "4 °C in a dark refrigerator"
+  ],
+  "correct_index": 2,
+  "explanation": "Mammalian cell incubators mimic body temperature and use CO2 to maintain the medium's pH.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Cell culture"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u4-q017",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Why is a biosafety cabinet used with cell cultures?",
+  "choices": [
+   "To add antibiotics to the culture",
+   "To count the cells in the culture",
+   "To heat the culture to body heat",
+   "To protect the culture from contamination"
+  ],
+  "correct_index": 3,
+  "explanation": "The cabinet's filtered airflow lowers the chance that microbes enter the culture.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Cell culture"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u4-q018",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "What does passaging cells accomplish?",
+  "choices": [
+   "It gives cells fresh medium and space to grow",
+   "It kills the cells to stop the culture",
+   "It freezes the cells for long storage",
+   "It stains the cells so they can be seen"
+  ],
+  "correct_index": 0,
+  "explanation": "Passaging transfers a portion of cells into fresh medium to prevent overcrowding.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Cell culture"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u4-q019",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which biosafety level is typical for harmless lab strains of E. coli?",
+  "choices": [
+   "BSL-3",
+   "BSL-1",
+   "BSL-4",
+   "There is no level"
+  ],
+  "correct_index": 1,
+  "explanation": "BSL-1 covers agents not known to cause disease in healthy adults. BSL-4 is for the most dangerous agents.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Biosafety"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u4-q020",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A bacterium survives a normal dose of antibiotic. This is called:",
+  "choices": [
+   "Sterilization of the medium",
+   "Transcription of a gene",
+   "Antibiotic resistance",
+   "Denaturation of a protein"
+  ],
+  "correct_index": 2,
+  "explanation": "Resistance means the antibiotic no longer stops that bacterium's growth.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch22-chapter-22-prokaryotes-bacteria-and-archaea.md",
+   "heading": "Antibiotics: Are We Facing a Crisis?"
+  },
+  "objective_id": "o-micro",
+  "support": "source"
+ },
+ {
+  "id": "bt-u4-q021",
+  "event_id": "biotechnology",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "A plate meant to hold a pure culture shows colonies of several different colors and shapes. What does this suggest?",
+  "choices": [
+   "The culture grew exactly as expected",
+   "The agar was prepared with too much water",
+   "The plate was incubated for too short a time",
+   "The plate is contaminated with other microbes"
+  ],
+  "correct_index": 3,
+  "explanation": "A pure culture should give colonies that look alike. A mixture of colony types points to contamination by other microbes.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Aseptic technique"
+  },
+  "objective_id": "o-micro",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u5-q001",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is a plasmid?",
+  "choices": [
+   "A small circular DNA molecule in bacteria",
+   "A protein that cuts DNA at a site",
+   "A ribosome found in bacterial cells",
+   "A type of solid agar growth medium"
+  ],
+  "correct_index": 0,
+  "explanation": "Plasmids are small circular DNAs that replicate independently of the chromosome.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.1 Biotechnology"
+  },
+  "objective_id": "o-transform",
+  "support": "source"
+ },
+ {
+  "id": "bt-u5-q002",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which was the first bacterium used commercially to make genetically engineered human insulin?",
+  "choices": [
+   "Epstein-Barr",
+   "E. coli",
+   "Staphylococci",
+   "Saccharomyces"
+  ],
+  "correct_index": 1,
+  "explanation": "The HOSA sample question names E. coli. Saccharomyces is a yeast.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Sample Test Questions"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q003",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What is the purpose of the -pGLO tube?",
+  "choices": [
+   "Make the bacterial cells glow green",
+   "Provide extra plasmid DNA to the cells",
+   "Serve as a negative control with no plasmid",
+   "Test the effect of heat shock only"
+  ],
+  "correct_index": 2,
+  "explanation": "It receives bacteria but no plasmid to show what growth looks like without transformation.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q004",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What heat shock is used in the HOSA skill?",
+  "choices": [
+   "37 °C for 5 minutes",
+   "95 °C for 10 seconds",
+   "4 °C for 50 minutes",
+   "42 °C for 50 seconds"
+  ],
+  "correct_index": 3,
+  "explanation": "The rating sheet specifies exactly 50 seconds at 42 °C, followed by ice.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q005",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "After heat shock, what is added to each tube?",
+  "choices": [
+   "250 µl of LB broth",
+   "250 µl of CaCl2",
+   "Agar",
+   "10 µl of pGLO"
+  ],
+  "correct_index": 0,
+  "explanation": "LB broth gives cells nutrients to recover and begin expressing the new gene.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q006",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which plate shows growth only if the cells took up the plasmid and have ampicillin resistance?",
+  "choices": [
+   "Starter plate",
+   "LB/amp +pGLO",
+   "LB/amp -pGLO",
+   "LB -pGLO"
+  ],
+  "correct_index": 1,
+  "explanation": "Cells without the plasmid cannot grow with ampicillin, so growth on LB/amp +pGLO marks transformed cells.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q007",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which plate should have no growth if the experiment worked?",
+  "choices": [
+   "LB -pGLO",
+   "LB/amp +pGLO",
+   "LB/amp -pGLO",
+   "LB/amp/ara +pGLO"
+  ],
+  "correct_index": 2,
+  "explanation": "Nontransformed cells lack the resistance gene and are killed by ampicillin.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "pGLO plasmid"
+  },
+  "objective_id": "o-transform",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u5-q008",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What causes colonies on the LB/amp/ara +pGLO plate to glow green?",
+  "choices": [
+   "CaCl2 makes the colonies emit light",
+   "Heat shock creates the GFP protein",
+   "Ampicillin builds the GFP protein",
+   "Arabinose turns on the GFP gene"
+  ],
+  "correct_index": 3,
+  "explanation": "The ara sugar switches on GFP expression from the plasmid.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "pGLO plasmid"
+  },
+  "objective_id": "o-transform",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u5-q009",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which solution makes cells competent for DNA uptake in the HOSA skill?",
+  "choices": [
+   "0.05 M CaCl2 transformation solution",
+   "1x TAE electrophoresis buffer",
+   "1x PBS phosphate saline buffer",
+   "Bradford reagent for protein tests"
+  ],
+  "correct_index": 0,
+  "explanation": "The transformation solution contains calcium chloride and is kept cold with the cells and DNA.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VI: Bacterial Transformation"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q010",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which is the formula for transformation efficiency?",
+  "choices": [
+   "µg DNA divided by volume plated",
+   "Colonies divided by µg DNA on the plate",
+   "Colonies multiplied by volume",
+   "µg DNA divided by colonies"
+  ],
+  "correct_index": 1,
+  "explanation": "Efficiency is expressed as colonies per µg of DNA.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VII: Calculation of Transformation Efficiency"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q011",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which units are correct for transformation efficiency?",
+  "choices": [
+   "ml/µg",
+   "g/L",
+   "CFU/µg",
+   "µg/CFU"
+  ],
+  "correct_index": 2,
+  "explanation": "Colony-forming units per microgram of DNA.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VII: Calculation of Transformation Efficiency"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q012",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A tube holds 500 µl total and 0.5 µg of plasmid. If 100 µl is plated, how much DNA is on the plate?",
+  "choices": [
+   "0.25 µg",
+   "5 µg",
+   "0.5 µg",
+   "0.1 µg"
+  ],
+  "correct_index": 3,
+  "explanation": "The plated fraction is 100/500 = 0.2, and 0.2 x 0.5 µg = 0.1 µg.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Transformation efficiency"
+  },
+  "objective_id": "o-transform",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u5-q013",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "If 300 colonies grow after 0.1 µg DNA was spread, what is the transformation efficiency?",
+  "choices": [
+   "3,000 CFU/µg",
+   "0.0003 CFU/µg",
+   "30 CFU/µg",
+   "300 CFU/µg"
+  ],
+  "correct_index": 0,
+  "explanation": "300 colonies divided by 0.1 µg is 3,000 CFU/µg.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VII: Calculation of Transformation Efficiency"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q014",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A plate has too many colonies to count. What does the guideline allow?",
+  "choices": [
+   "Guessing the number from the plate lid",
+   "Counting one quadrant and estimating",
+   "Restarting the incubation from the start",
+   "Discarding the plate and plating again"
+  ],
+  "correct_index": 1,
+  "explanation": "If there are more than about 50 colonies, an estimate from a quadrant is acceptable.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VII: Calculation of Transformation Efficiency"
+  },
+  "objective_id": "o-transform",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u5-q015",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What enzyme joins foreign DNA into a cut plasmid?",
+  "choices": [
+   "Taq polymerase",
+   "Amylase",
+   "DNA ligase",
+   "Protease"
+  ],
+  "correct_index": 2,
+  "explanation": "Ligase seals the backbone between the plasmid and the inserted fragment.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.1 Biotechnology"
+  },
+  "objective_id": "o-transform",
+  "support": "source"
+ },
+ {
+  "id": "bt-u5-q016",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What does the multiple cloning site allow?",
+  "choices": [
+   "Binding of ribosomes to start translation",
+   "Entry of antibiotics into the bacterial cell",
+   "Growth of the colonies on solid agar",
+   "Insertion of foreign DNA at several restriction sites"
+  ],
+  "correct_index": 3,
+  "explanation": "The MCS contains sites cut by common restriction enzymes.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.1 Biotechnology"
+  },
+  "objective_id": "o-transform",
+  "support": "source"
+ },
+ {
+  "id": "bt-u5-q017",
+  "event_id": "biotechnology",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A student forgets to add plasmid DNA to the +pGLO tube. What result is most likely on LB/amp?",
+  "choices": [
+   "No colonies",
+   "A lawn",
+   "Colonies of any color",
+   "Many green colonies"
+  ],
+  "correct_index": 0,
+  "explanation": "Without plasmid, no cells are resistant to ampicillin.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "pGLO plasmid"
+  },
+  "objective_id": "o-transform",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q001",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is the main purpose of PCR?",
+  "choices": [
+   "Weigh DNA",
+   "Amplify a specific DNA region",
+   "Separate proteins by size",
+   "Stain bacterial walls"
+  ],
+  "correct_index": 1,
+  "explanation": "PCR makes millions of copies of a targeted DNA sequence.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Nucleic Acid Fragment Amplification by Polymerase Chain Reaction"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q002",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Where does Taq polymerase come from?",
+  "choices": [
+   "Escherichia coli",
+   "Homo sapiens",
+   "Thermus aquaticus",
+   "Saccharomyces cerevisiae"
+  ],
+  "correct_index": 2,
+  "explanation": "Taq stands for Thermus aquaticus, a heat-loving bacterium.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Nucleic Acid Fragment Amplification by Polymerase Chain Reaction"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q003",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Why is Taq polymerase used instead of an ordinary polymerase?",
+  "choices": [
+   "It makes RNA from a DNA template",
+   "It works only at cold temperatures",
+   "It cuts DNA at specific sequences",
+   "It stays active at high temperatures"
+  ],
+  "correct_index": 3,
+  "explanation": "Cycles repeatedly heat the reaction near boiling. Ordinary enzymes would denature.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Nucleic Acid Fragment Amplification by Polymerase Chain Reaction"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q004",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What do primers bind to in PCR?",
+  "choices": [
+   "Complementary sequences flanking the target region",
+   "The metal block of the thermal cycler",
+   "Random proteins found in the buffer",
+   "Ribosomes added to the mixture"
+  ],
+  "correct_index": 0,
+  "explanation": "Primers are designed to match the ends of the target DNA.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Nucleic Acid Fragment Amplification by Polymerase Chain Reaction"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q005",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which is the correct order of the steps in a PCR cycle?",
+  "choices": [
+   "Extension, annealing, denaturation",
+   "Denaturation, annealing, extension",
+   "Annealing, denaturation, extension",
+   "Denaturation, extension, annealing"
+  ],
+  "correct_index": 1,
+  "explanation": "Strands are separated, primers bind, then the polymerase extends them.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR cycle"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q006",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What occurs during the denaturation step?",
+  "choices": [
+   "Primers bind to the template strands",
+   "Proteins in the tube are digested",
+   "Double-stranded DNA separates into single strands",
+   "Taq adds nucleotides to the primers"
+  ],
+  "correct_index": 2,
+  "explanation": "High heat breaks the hydrogen bonds holding the strands together.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR cycle"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q007",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which temperature is typical for the extension step?",
+  "choices": [
+   "4 °C",
+   "37 °C",
+   "120 °C",
+   "72 °C"
+  ],
+  "correct_index": 3,
+  "explanation": "About 72 °C is the working temperature for Taq. 95 °C is for denaturation.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR cycle"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q008",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which step requires the lowest temperature?",
+  "choices": [
+   "Annealing",
+   "Sequencing",
+   "Denaturation",
+   "Extension"
+  ],
+  "correct_index": 0,
+  "explanation": "Primers bind at about 50-65 °C, below the other steps.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR cycle"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q009",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which is NOT a component of a basic PCR mixture?",
+  "choices": [
+   "Two primers flanking the target",
+   "Restriction enzyme",
+   "Template DNA containing the target",
+   "A mix of the four dNTPs"
+  ],
+  "correct_index": 1,
+  "explanation": "A basic PCR needs template, primers, a polymerase, dNTPs and buffer. Restriction enzymes are not needed.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Nucleic Acid Fragment Amplification by Polymerase Chain Reaction"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q010",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "How many copies of a target exist after 5 cycles, ideally starting with one template?",
+  "choices": [
+   "64",
+   "10",
+   "32",
+   "25"
+  ],
+  "correct_index": 2,
+  "explanation": "Each cycle doubles the copies, so 2^5 = 32.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR yield"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q011",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A PCR starts with 100 copies of template. Ideally, how many copies after 3 cycles?",
+  "choices": [
+   "1,000",
+   "300",
+   "600",
+   "800"
+  ],
+  "correct_index": 3,
+  "explanation": "Three doublings multiply by 8, so 100 x 8 = 800.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR yield"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q012",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What enzyme direction is correct for extension?",
+  "choices": [
+   "Adds nucleotides to the 3' end of the primer",
+   "Adds nucleotides to the 5' end of the primer",
+   "Joins fragments with phosphodiester bonds",
+   "Removes the primer from the template"
+  ],
+  "correct_index": 0,
+  "explanation": "DNA polymerase builds in the 5' to 3' direction from the primer's 3' end.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "14.3 Basics of DNA Replication"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q013",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which technique makes DNA from an RNA template before amplification?",
+  "choices": [
+   "Gel electrophoresis",
+   "RT-PCR",
+   "Gram staining",
+   "Sanger sequencing"
+  ],
+  "correct_index": 1,
+  "explanation": "Reverse transcriptase converts RNA to cDNA, which is then amplified.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Nucleic Acid Fragment Amplification by Polymerase Chain Reaction"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q014",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which enzyme is needed for the first step of RT-PCR?",
+  "choices": [
+   "Helicase at the fork",
+   "DNA ligase",
+   "Reverse transcriptase",
+   "Amylase from saliva"
+  ],
+  "correct_index": 2,
+  "explanation": "Reverse transcriptase makes cDNA from mRNA.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Nucleic Acid Fragment Amplification by Polymerase Chain Reaction"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q015",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which is an application of PCR?",
+  "choices": [
+   "Gram staining",
+   "Measuring blood pressure",
+   "Weighing samples",
+   "Determining paternity"
+  ],
+  "correct_index": 3,
+  "explanation": "PCR is used for paternity tests, disease detection and forensic work.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Nucleic Acid Fragment Amplification by Polymerase Chain Reaction"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q016",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "How are PCR products usually visualized?",
+  "choices": [
+   "Gel electrophoresis",
+   "Centrifuging only",
+   "Autoclaving",
+   "Plate counting"
+  ],
+  "correct_index": 0,
+  "explanation": "Running the product on a gel reveals bands of different sizes.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Gel Electrophoresis"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q017",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A no-template control shows a band. What is the most likely explanation?",
+  "choices": [
+   "Primers were too short",
+   "Contamination with DNA",
+   "The enzyme is working well",
+   "Annealing worked"
+  ],
+  "correct_index": 1,
+  "explanation": "A clean control should have no template and no product. A band means stray DNA got in.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR controls"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q018",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A PCR gives no product. The annealing temperature was set far above the primers' melting temperature. Why?",
+  "choices": [
+   "The dNTPs were completely used up",
+   "The template was fully denatured",
+   "Primers could not bind to the template",
+   "The Taq polymerase was heat-killed"
+  ],
+  "correct_index": 2,
+  "explanation": "Too high a temperature prevents stable primer binding, so extension cannot start.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR troubleshooting"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q019",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A gel shows many extra bands. Which change most likely helps?",
+  "choices": [
+   "Lower the annealing temperature",
+   "Add more template",
+   "Remove the primers",
+   "Raise the annealing temperature"
+  ],
+  "correct_index": 3,
+  "explanation": "Raising the annealing temperature makes primer binding more specific.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR troubleshooting"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q020",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which instrument automates PCR heating and cooling?",
+  "choices": [
+   "Thermal cycler",
+   "Balance",
+   "Autoclave",
+   "Spectrophotometer"
+  ],
+  "correct_index": 0,
+  "explanation": "A thermal cycler quickly changes between denaturing, annealing and extension temperatures.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "PCR equipment"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q021",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What are dNTPs used for in PCR?",
+  "choices": [
+   "They cut the DNA at specific sites",
+   "They are the building blocks for new DNA strands",
+   "They bind to the ends of the template",
+   "They carry the fluorescent label"
+  ],
+  "correct_index": 1,
+  "explanation": "Taq polymerase links dNTPs onto the growing strand.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "DNA Sequencing Techniques"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u6-q022",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What is measured in quantitative (real-time) PCR?",
+  "choices": [
+   "The volume of the buffer",
+   "The mass of the DNA",
+   "Fluorescence after each cycle",
+   "The pH of the buffer"
+  ],
+  "correct_index": 2,
+  "explanation": "Fluorescence increases as product is made and indicates the starting amount.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Types of PCR"
+  },
+  "objective_id": "o-pcr",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u6-q023",
+  "event_id": "biotechnology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which bonds are broken to separate DNA strands during PCR denaturation?",
+  "choices": [
+   "Peptide bonds",
+   "Phosphodiester bonds in the backbone",
+   "Ionic bonds in water",
+   "Hydrogen bonds between bases"
+  ],
+  "correct_index": 3,
+  "explanation": "Heat disrupts base-pair hydrogen bonds but leaves the covalent backbone intact.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch14-chapter-14-dna-structure-and-function.md",
+   "heading": "14.2 DNA Structure and Sequencing"
+  },
+  "objective_id": "o-pcr",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q001",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which process makes mRNA from DNA?",
+  "choices": [
+   "Transcription",
+   "Translation",
+   "Denaturation",
+   "Replication"
+  ],
+  "correct_index": 0,
+  "explanation": "Transcription copies a gene into mRNA.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch15-chapter-15-genes-and-proteins.md",
+   "heading": "15.1 The Genetic Code"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q002",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Where does translation occur?",
+  "choices": [
+   "Nucleolus only",
+   "Ribosome",
+   "Golgi membrane",
+   "Cell wall"
+  ],
+  "correct_index": 1,
+  "explanation": "Ribosomes read mRNA codons and assemble amino acids.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch15-chapter-15-genes-and-proteins.md",
+   "heading": "15.5 Ribosomes and Protein Synthesis"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q003",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "How many bases make up one codon?",
+  "choices": [
+   "Two",
+   "Four",
+   "Three",
+   "One"
+  ],
+  "correct_index": 2,
+  "explanation": "A codon is a triplet of bases specifying one amino acid.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch15-chapter-15-genes-and-proteins.md",
+   "heading": "15.1 The Genetic Code"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q004",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which molecule brings amino acids to the ribosome?",
+  "choices": [
+   "mRNA",
+   "Ligase",
+   "DNA polymerase",
+   "tRNA"
+  ],
+  "correct_index": 3,
+  "explanation": "tRNA carries amino acids matched by anticodon to mRNA codons.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch15-chapter-15-genes-and-proteins.md",
+   "heading": "15.5 Ribosomes and Protein Synthesis"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q005",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which codon starts translation?",
+  "choices": [
+   "AUG",
+   "GGG",
+   "UGA",
+   "UAA"
+  ],
+  "correct_index": 0,
+  "explanation": "AUG signals the start and codes for methionine. UAA and UGA are stop codons.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch15-chapter-15-genes-and-proteins.md",
+   "heading": "15.5 Ribosomes and Protein Synthesis"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q006",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which protein type speeds up chemical reactions?",
+  "choices": [
+   "Structural protein",
+   "Enzyme",
+   "Antibody",
+   "Hormone"
+  ],
+  "correct_index": 1,
+  "explanation": "Enzymes act as biological catalysts.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "Types and Functions of Proteins"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q007",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What is the active site of an enzyme?",
+  "choices": [
+   "The cell membrane",
+   "The DNA coding region",
+   "Where the substrate binds",
+   "The cell wall"
+  ],
+  "correct_index": 2,
+  "explanation": "The active site fits the substrate and carries out the reaction.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "Protein Structure"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q008",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which technique determines total protein concentration with a color change?",
+  "choices": [
+   "Gel electrophoresis of DNA",
+   "Gram stain",
+   "PCR",
+   "Bradford assay"
+  ],
+  "correct_index": 3,
+  "explanation": "Bradford reagent changes color in proportion to protein.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill V: Bradford Protein Quantitation Assay"
+  },
+  "objective_id": "o-protein",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u7-q009",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "In the Bradford assay, what does the blank contain?",
+  "choices": [
+   "1x PBS and Bradford reagent",
+   "A protein standard and reagent",
+   "Sample A and Bradford reagent",
+   "Sample B and Bradford reagent"
+  ],
+  "correct_index": 0,
+  "explanation": "The blank has no protein, so it shows the reagent's baseline color.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill V: Bradford Protein Quantitation Assay"
+  },
+  "objective_id": "o-protein",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u7-q010",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "How much Bradford reagent is added to each cuvette in the HOSA scenario?",
+  "choices": [
+   "98 µl",
+   "1.0 ml",
+   "20 µl",
+   "2 µl"
+  ],
+  "correct_index": 1,
+  "explanation": "The scenario uses 20 µl sample or standard plus 1.0 ml reagent.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-09-videos-skills-6.md",
+   "heading": "Protocol details"
+  },
+  "objective_id": "o-protein",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u7-q011",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A 1:50 dilution of sample is made in the HOSA Bradford scenario. How much sample goes into 100 µl?",
+  "choices": [
+   "50 µl",
+   "20 µl",
+   "2 µl",
+   "98 µl"
+  ],
+  "correct_index": 2,
+  "explanation": "One part in fifty of 100 µl is 2 µl, with 98 µl of PBS.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-09-videos-skills-6.md",
+   "heading": "Protocol details"
+  },
+  "objective_id": "o-protein",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u7-q012",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "A 1:50 dilution of a sample looks like the 0.500 mg/ml standard. What was the original concentration?",
+  "choices": [
+   "0.01 mg/ml",
+   "50 mg/ml",
+   "0.5 mg/ml",
+   "25 mg/ml"
+  ],
+  "correct_index": 3,
+  "explanation": "The diluted sample is 0.5 mg/ml, so the original is 0.5 x 50 = 25 mg/ml.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-09-videos-skills-6.md",
+   "heading": "Protocol details"
+  },
+  "objective_id": "o-protein",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u7-q013",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "How are Bradford results evaluated in the HOSA skill?",
+  "choices": [
+   "Visual comparison with standards",
+   "Using a spectrophotometer",
+   "Counting colonies",
+   "Weighing the cuvettes"
+  ],
+  "correct_index": 0,
+  "explanation": "The scenario states that no spectrophotometric quantitation is performed.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-09-videos-skills-6.md",
+   "heading": "Protocol details"
+  },
+  "objective_id": "o-protein",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u7-q014",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "How long do the cuvettes incubate at room temperature?",
+  "choices": [
+   "50 seconds",
+   "5 minutes",
+   "45 minutes",
+   "16 hours"
+  ],
+  "correct_index": 1,
+  "explanation": "The protocol lists a 5-minute room temperature incubation.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-09-videos-skills-6.md",
+   "heading": "Protocol details"
+  },
+  "objective_id": "o-protein",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u7-q015",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which technique uses antibodies to detect a specific protein after gel separation?",
+  "choices": [
+   "Bradford assay",
+   "Southern blot",
+   "Western blot",
+   "PCR"
+  ],
+  "correct_index": 2,
+  "explanation": "A Western blot transfers proteins to a membrane and probes with antibodies.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Protein analysis"
+  },
+  "objective_id": "o-protein",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u7-q016",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What does SDS-PAGE separate by?",
+  "choices": [
+   "Color of the protein",
+   "Source organism",
+   "Charge of the sugar",
+   "Size of the protein"
+  ],
+  "correct_index": 3,
+  "explanation": "SDS gives proteins a uniform negative charge so they separate mainly by mass.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Protein analysis"
+  },
+  "objective_id": "o-protein",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u7-q017",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What is proteomics?",
+  "choices": [
+   "The study of all proteins in a cell or organism",
+   "The study of all metabolites in a cell",
+   "The study of the microbes in a habitat",
+   "The study of all the DNA in a genome"
+  ],
+  "correct_index": 0,
+  "explanation": "Proteomics is protein-level analysis, in contrast to genomics.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.5 Genomics and Proteomics"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q018",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which bonds between cysteine residues stabilize tertiary structure?",
+  "choices": [
+   "Phosphodiester bonds",
+   "Disulfide bonds",
+   "Glycosidic bonds",
+   "Peptide bonds"
+  ],
+  "correct_index": 1,
+  "explanation": "Cysteine side chains can form covalent S-S links.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch03-chapter-3-biological-macromolecules.md",
+   "heading": "Tertiary Structure"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q019",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which is an example of a protein with quaternary structure?",
+  "choices": [
+   "Glucose",
+   "A fatty acid",
+   "Hemoglobin",
+   "A single polypeptide of insulin's A chain"
+  ],
+  "correct_index": 2,
+  "explanation": "Hemoglobin has four subunits.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Protein structure examples"
+  },
+  "objective_id": "o-protein",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u7-q020",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which technique is described as the basic method of protein analysis, analogous to DNA sequencing?",
+  "choices": [
+   "Polymerase chain reaction",
+   "Gel electrophoresis of DNA",
+   "Gram staining",
+   "Mass spectrometry"
+  ],
+  "correct_index": 3,
+  "explanation": "Mass spectrometry identifies proteins and their characteristics. PCR and DNA gels work on nucleic acids.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q021",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which technique determines a protein's 3D structure at atomic resolution from a crystal?",
+  "choices": [
+   "X-ray crystallography",
+   "Two-hybrid screening",
+   "Bradford assay",
+   "Mass spectrometry"
+  ],
+  "correct_index": 0,
+  "explanation": "Crystals diffract X-rays, revealing atom positions. Two-hybrid screening tests interactions, not structure.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u7-q022",
+  "event_id": "biotechnology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Transcription turns on only if the prey protein catches the bait protein. Which method is this?",
+  "choices": [
+   "X-ray crystallography",
+   "Two-hybrid screening",
+   "Western blot",
+   "Sanger sequencing"
+  ],
+  "correct_index": 1,
+  "explanation": "The two-hybrid screen reconstitutes a transcription factor only when two proteins interact.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Basic Techniques in Protein Analysis"
+  },
+  "objective_id": "o-protein",
+  "support": "source"
+ },
+ {
+  "id": "bt-u8-q001",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is the shape of an antibody molecule?",
+  "choices": [
+   "X",
+   "O",
+   "Y",
+   "S"
+  ],
+  "correct_index": 2,
+  "explanation": "Antibodies are Y-shaped, with antigen-binding sites at the tips.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
+   "heading": "Antibody Structure"
+  },
+  "objective_id": "o-immuno",
+  "support": "source"
+ },
+ {
+  "id": "bt-u8-q002",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which cells secrete antibodies?",
+  "choices": [
+   "Red blood cells",
+   "Platelets",
+   "Neurons",
+   "Plasma cells"
+  ],
+  "correct_index": 3,
+  "explanation": "Activated B lymphocytes differentiate into antibody-secreting plasma cells.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
+   "heading": "B Lymphocytes"
+  },
+  "objective_id": "o-immuno",
+  "support": "source"
+ },
+ {
+  "id": "bt-u8-q003",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which part of an antibody determines its binding specificity?",
+  "choices": [
+   "Variable region",
+   "The cell membrane",
+   "The J chain",
+   "Constant region of the heavy chain"
+  ],
+  "correct_index": 0,
+  "explanation": "The variable domain forms the antigen-binding site. The constant region determines the class and function.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
+   "heading": "Antibody Classes"
+  },
+  "objective_id": "o-immuno",
+  "support": "source"
+ },
+ {
+  "id": "bt-u8-q004",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which class of antibody makes up about 80% of antibodies in serum?",
+  "choices": [
+   "IgE",
+   "IgG",
+   "IgD",
+   "IgM"
+  ],
+  "correct_index": 1,
+  "explanation": "IgG is the most abundant class.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
+   "heading": "Antibody Classes"
+  },
+  "objective_id": "o-immuno",
+  "support": "source"
+ },
+ {
+  "id": "bt-u8-q005",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which antibody class is secreted first and forms a pentamer?",
+  "choices": [
+   "IgE",
+   "IgA",
+   "IgM",
+   "IgG"
+  ],
+  "correct_index": 2,
+  "explanation": "IgM pentamers are released early in the response.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
+   "heading": "Antibody Classes"
+  },
+  "objective_id": "o-immuno",
+  "support": "source"
+ },
+ {
+  "id": "bt-u8-q006",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What does ELISA stand for?",
+  "choices": [
+   "Electrophoretic lysis immune sequencing assay",
+   "Enzymatic ligase immunosorbent analysis",
+   "Enzyme-linked immunoglobulin sequence array",
+   "Enzyme-linked immunosorbent assay"
+  ],
+  "correct_index": 3,
+  "explanation": "ELISA is an enzyme-linked immunosorbent assay.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "ELISA principles"
+  },
+  "objective_id": "o-immuno",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u8-q007",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "In the HOSA ELISA, which reagent produces the color?",
+  "choices": [
+   "Enzyme substrate after enzyme-linked antibody binds",
+   "A fresh pipet tip used for transfers",
+   "Purified antigen added by itself to wells",
+   "Wash buffer applied between the steps"
+  ],
+  "correct_index": 0,
+  "explanation": "The enzyme on the secondary antibody converts substrate into a colored product.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VIII: Qualitative ELISA"
+  },
+  "objective_id": "o-immuno",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u8-q008",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A well in the HOSA ELISA turns blue. What does that mean?",
+  "choices": [
+   "Antigen is missing from the well",
+   "Antibody was present and bound",
+   "The wash step failed completely",
+   "The strip was left empty"
+  ],
+  "correct_index": 1,
+  "explanation": "Blue color results from the enzyme reaction, so antibody bound the antigen and the enzyme-linked antibody bound it.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VIII: Qualitative ELISA"
+  },
+  "objective_id": "o-immuno",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u8-q009",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "In the HOSA ELISA, the negative control wells should be:",
+  "choices": [
+   "Pale blue",
+   "Dark purple",
+   "Colorless",
+   "Light green"
+  ],
+  "correct_index": 2,
+  "explanation": "Negative controls contain no target antibody, so no color forms.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VIII: Qualitative ELISA"
+  },
+  "objective_id": "o-immuno",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u8-q010",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Why are washes done between ELISA steps?",
+  "choices": [
+   "To label each of the wells",
+   "To add substrate to the wells",
+   "To warm the wells for reactions",
+   "To remove unbound proteins"
+  ],
+  "correct_index": 3,
+  "explanation": "Without washing, unbound reagents would create false color.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VIII: Qualitative ELISA"
+  },
+  "objective_id": "o-immuno",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u8-q011",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "How many wells are used in the HOSA ELISA?",
+  "choices": [
+   "9",
+   "96",
+   "3",
+   "12"
+  ],
+  "correct_index": 0,
+  "explanation": "Three positive, three negative and three sample wells are labeled on a 12-well strip.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VIII: Qualitative ELISA"
+  },
+  "objective_id": "o-immuno",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u8-q012",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "In the HOSA ELISA, which step comes first?",
+  "choices": [
+   "Reading the color",
+   "Adding purified antigen to the wells",
+   "Adding substrate",
+   "Adding enzyme-linked antibody"
+  ],
+  "correct_index": 1,
+  "explanation": "The wells are first coated with antigen, then primary antibody, then secondary antibody, then substrate.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VIII: Qualitative ELISA"
+  },
+  "objective_id": "o-immuno",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u8-q013",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "The sample wells and positive wells turn blue and the negative wells stay clear. What is the correct interpretation?",
+  "choices": [
+   "The sample is negative",
+   "The sample is contaminated",
+   "The sample is positive",
+   "The test is invalid"
+  ],
+  "correct_index": 2,
+  "explanation": "If the controls behave properly and the sample is blue, the sample contains the antibody.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch01-01-biotechnology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Skill VIII: Qualitative ELISA"
+  },
+  "objective_id": "o-immuno",
+  "support": "guidelines"
+ },
+ {
+  "id": "bt-u8-q014",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "All wells including the negative control turn blue. What is most likely?",
+  "choices": [
+   "A perfect result for the test",
+   "An enzyme that is no longer active",
+   "A weak positive signal from the sample",
+   "A false positive from poor washing or contamination"
+  ],
+  "correct_index": 3,
+  "explanation": "A blue negative control means the test is not specific, often from poor washing.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "ELISA principles"
+  },
+  "objective_id": "o-immuno",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u8-q015",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which test uses radioactive-tagged antigen in competitive binding?",
+  "choices": [
+   "Radioimmunoassay",
+   "Enzyme-linked assay",
+   "Gram staining",
+   "Polymerase chain reaction"
+  ],
+  "correct_index": 0,
+  "explanation": "RIA measures displacement of tagged antigen by antigen in a sample.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch42-chapter-42-the-immune-system.md",
+   "heading": "Antibodies in Detection and Measurement"
+  },
+  "objective_id": "o-immuno",
+  "support": "source"
+ },
+ {
+  "id": "bt-u8-q016",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What is a vaccine's purpose?",
+  "choices": [
+   "To cure an infection already active",
+   "To prepare immune memory without causing disease",
+   "To kill all bacteria",
+   "To make antibiotics"
+  ],
+  "correct_index": 1,
+  "explanation": "Vaccines train the immune system to respond quickly on later exposure.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch21-chapter-21-viruses.md",
+   "heading": "Vaccines for Prevention"
+  },
+  "objective_id": "o-immuno",
+  "support": "source"
+ },
+ {
+  "id": "bt-u8-q017",
+  "event_id": "biotechnology",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Which describes monoclonal antibodies?",
+  "choices": [
+   "Mixed antibodies from many cell lines",
+   "Enzymes that cut antigens",
+   "Identical antibodies that bind one specific antigen",
+   "Antibiotics from bacteria"
+  ],
+  "correct_index": 2,
+  "explanation": "They are produced from one clone of cells, so all have the same specificity.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Immunology tools"
+  },
+  "objective_id": "o-immuno",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q001",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which is an example of traditional biotechnology?",
+  "choices": [
+   "Running a gel",
+   "Writing computer code",
+   "Using a thermal cycler",
+   "Making yogurt with bacteria"
+  ],
+  "correct_index": 3,
+  "explanation": "Yogurt, bread, cheese, beer and wine rely on microbes.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch22-chapter-22-prokaryotes-bacteria-and-archaea.md",
+   "heading": "Early Biotechnology: Cheese, Bread, Wine, Beer, and Yogurt"
+  },
+  "objective_id": "o-careers",
+  "support": "source"
+ },
+ {
+  "id": "bt-u9-q002",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is bioremediation?",
+  "choices": [
+   "Using microbes to clean up pollution",
+   "Making human insulin in bacteria",
+   "Counting colonies on an agar plate",
+   "Sequencing the genome of a cell"
+  ],
+  "correct_index": 0,
+  "explanation": "Bioremediation uses organisms to break down contaminants.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch22-chapter-22-prokaryotes-bacteria-and-archaea.md",
+   "heading": "Using Prokaryotes to Clean up Our Planet: Bioremediation"
+  },
+  "objective_id": "o-careers",
+  "support": "source"
+ },
+ {
+  "id": "bt-u9-q003",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which biotechnology sector involves medical products?",
+  "choices": [
+   "White",
+   "Red",
+   "Gray",
+   "Green"
+  ],
+  "correct_index": 1,
+  "explanation": "Red biotechnology focuses on health and medicine.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Biotechnology sectors"
+  },
+  "objective_id": "o-careers",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q004",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A worker who tests final products to verify they meet specifications is performing:",
+  "choices": [
+   "Sequencing",
+   "Marketing",
+   "Quality control",
+   "Bioremediation"
+  ],
+  "correct_index": 2,
+  "explanation": "QC testing checks that products meet standards.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Biotechnology careers"
+  },
+  "objective_id": "o-careers",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q005",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which career uses computers to analyze DNA sequence data?",
+  "choices": [
+   "Pharmacy technician",
+   "Lab animal caretaker",
+   "Phlebotomist",
+   "Bioinformatician"
+  ],
+  "correct_index": 3,
+  "explanation": "Bioinformaticians process and analyze large biological data sets.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Biotechnology careers"
+  },
+  "objective_id": "o-careers",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q006",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Why is a lab notebook important?",
+  "choices": [
+   "It records data so work can be verified",
+   "It sterilizes tools used on the bench",
+   "It replaces the need for wearing PPE",
+   "It speeds up the incubation of cultures"
+  ],
+  "correct_index": 0,
+  "explanation": "Accurate records show what was done and support repeatability.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Industry practices"
+  },
+  "objective_id": "o-careers",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q007",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What is an SOP?",
+  "choices": [
+   "A type of circular plasmid",
+   "A written step-by-step procedure",
+   "A kind of micropipet tip",
+   "A protein concentration standard"
+  ],
+  "correct_index": 1,
+  "explanation": "SOPs keep procedures consistent across workers.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Industry practices"
+  },
+  "objective_id": "o-careers",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q008",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "How is human insulin produced for patients?",
+  "choices": [
+   "By PCR",
+   "By grinding human pancreas tissue",
+   "By engineered bacteria or yeast",
+   "By autoclaving"
+  ],
+  "correct_index": 2,
+  "explanation": "Genes for human insulin are inserted into microbes.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.1 Biotechnology"
+  },
+  "objective_id": "o-health",
+  "support": "source"
+ },
+ {
+  "id": "bt-u9-q009",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which describes gene therapy?",
+  "choices": [
+   "Sequencing a patient's proteins only",
+   "Counting colonies on agar plates",
+   "Taking a long course of antibiotics",
+   "Adding or correcting genes in a patient's cells"
+  ],
+  "correct_index": 3,
+  "explanation": "Gene therapy aims to treat genetic disease at the DNA level.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Genetic Diagnosis and Gene Therapy"
+  },
+  "objective_id": "o-health",
+  "support": "source"
+ },
+ {
+  "id": "bt-u9-q010",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Using a person's genetic profile to choose the best drug is called:",
+  "choices": [
+   "Pharmacogenomics",
+   "Sterilization",
+   "Fermentation",
+   "Bioremediation"
+  ],
+  "correct_index": 0,
+  "explanation": "Pharmacogenomics tailors medicine to a person's genome.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "Pharmacogenomics and Toxicogenomics"
+  },
+  "objective_id": "o-health",
+  "support": "source"
+ },
+ {
+  "id": "bt-u9-q011",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "How do vaccines protect against disease?",
+  "choices": [
+   "They are antibiotics",
+   "They build immune memory before exposure",
+   "They kill all viruses in the body",
+   "They replace antibodies"
+  ],
+  "correct_index": 1,
+  "explanation": "Vaccination primes B and T cells for a fast response.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch21-chapter-21-viruses.md",
+   "heading": "Vaccines for Prevention"
+  },
+  "objective_id": "o-health",
+  "support": "source"
+ },
+ {
+  "id": "bt-u9-q012",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which tools are used to diagnose infections in biotechnology labs?",
+  "choices": [
+   "Balance and scissors",
+   "Autoclave and ruler",
+   "PCR and ELISA",
+   "Gloves and goggles"
+  ],
+  "correct_index": 2,
+  "explanation": "Both detect pathogens or antibodies.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Biotechnology in health"
+  },
+  "objective_id": "o-health",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q013",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What is CRISPR used for?",
+  "choices": [
+   "Weighing cells",
+   "Staining proteins",
+   "Growing agar",
+   "Precise editing of DNA"
+  ],
+  "correct_index": 3,
+  "explanation": "CRISPR is a genome-editing system.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Biotechnology in health"
+  },
+  "objective_id": "o-health",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q014",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A biologic drug is best described as a medicine made:",
+  "choices": [
+   "From living cells",
+   "By autoclave",
+   "From metals",
+   "From petroleum only"
+  ],
+  "correct_index": 0,
+  "explanation": "Biologics include antibodies and vaccines made using living systems.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Biotechnology in health"
+  },
+  "objective_id": "o-health",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q015",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Which condition is treated with recombinant human insulin?",
+  "choices": [
+   "Tuberculosis",
+   "Diabetes",
+   "Anemia",
+   "Asthma"
+  ],
+  "correct_index": 1,
+  "explanation": "Insulin replaces what diabetics cannot make or use properly.",
+  "source": {
+   "file": "events/biotechnology/sources/markdown/ch17-chapter-17-biotechnology-and-genomics.md",
+   "heading": "17.1 Biotechnology"
+  },
+  "objective_id": "o-health",
+  "support": "source"
+ },
+ {
+  "id": "bt-u9-q016",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which U.S. agency regulates drugs and medical devices?",
+  "choices": [
+   "OSHA",
+   "USDA",
+   "FDA",
+   "EPA"
+  ],
+  "correct_index": 2,
+  "explanation": "The FDA reviews drugs, biologics and devices for safety and effectiveness.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Regulation"
+  },
+  "objective_id": "o-regulation",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q017",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which agency regulates pesticides?",
+  "choices": [
+   "FDA",
+   "CDC",
+   "NIH",
+   "EPA"
+  ],
+  "correct_index": 3,
+  "explanation": "The EPA registers and regulates pesticides.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Regulation"
+  },
+  "objective_id": "o-regulation",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q018",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which agency oversees plant and animal health issues for agriculture?",
+  "choices": [
+   "USDA",
+   "CMS",
+   "OSHA",
+   "FDA"
+  ],
+  "correct_index": 0,
+  "explanation": "USDA, including APHIS, oversees ag health and many engineered crops.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Regulation"
+  },
+  "objective_id": "o-regulation",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q019",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which clinical trial phase mainly tests safety and dosage?",
+  "choices": [
+   "Phase II",
+   "Phase I",
+   "Phase III",
+   "Phase IV"
+  ],
+  "correct_index": 1,
+  "explanation": "Phase I uses a small group to determine safety and dose.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Regulation"
+  },
+  "objective_id": "o-regulation",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q020",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which phase tests effectiveness in a large group?",
+  "choices": [
+   "Phase I",
+   "Phase 0",
+   "Phase III",
+   "Preclinical"
+  ],
+  "correct_index": 2,
+  "explanation": "Phase III confirms benefit and monitors side effects at scale.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Regulation"
+  },
+  "objective_id": "o-regulation",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q021",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What does informed consent require?",
+  "choices": [
+   "A signature collected after the study",
+   "Wearing a lab coat during the study",
+   "Payment for taking part in research",
+   "Participants understand risks and agree voluntarily"
+  ],
+  "correct_index": 3,
+  "explanation": "Consent must be informed and voluntary.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Regulation"
+  },
+  "objective_id": "o-regulation",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q022",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What does GMP stand for?",
+  "choices": [
+   "Good manufacturing practice",
+   "Genetic modification permit",
+   "General microbe protocol",
+   "Gel mixing procedure"
+  ],
+  "correct_index": 0,
+  "explanation": "GMP ensures consistent, safe production.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Regulation"
+  },
+  "objective_id": "o-regulation",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q023",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Which group reviews studies involving human participants?",
+  "choices": [
+   "Institutional biosafety committee",
+   "Institutional review board",
+   "Quality control lab",
+   "Safety data sheet"
+  ],
+  "correct_index": 1,
+  "explanation": "An IRB protects the rights and welfare of participants.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Regulation"
+  },
+  "objective_id": "o-regulation",
+  "support": "general-knowledge"
+ },
+ {
+  "id": "bt-u9-q024",
+  "event_id": "biotechnology",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Which group reviews work with recombinant DNA and biohazards at an institution?",
+  "choices": [
+   "Quality assurance team on the floor",
+   "Institutional review board for people",
+   "Institutional biosafety committee",
+   "Marketing department of the company"
+  ],
+  "correct_index": 2,
+  "explanation": "IBCs evaluate the biosafety of recombinant DNA research. IRBs, in contrast, review research involving human participants.",
+  "source": {
+   "file": "general-knowledge",
+   "heading": "Regulation"
+  },
+  "objective_id": "o-regulation",
+  "support": "general-knowledge"
+ }
+]

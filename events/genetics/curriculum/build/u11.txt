@@ -1,0 +1,47 @@
+# Unit 11: population genetics and selection. Objective o-pop
+C|1|term|o-pop|What is a gene pool?|The total collection of genes (alleles) in a population|GB|Allelic Frequencies
+C|1|term|o-pop|What is allele frequency?|The relative proportion of an allele in the gene pool|GB|Allelic Frequencies
+C|1|calc|o-pop|What is the Hardy-Weinberg allele equation?|p + q = 1|GB|Allelic Frequencies
+C|1|calc|o-pop|What is the Hardy-Weinberg genotype equation?|p^2 + 2pq + q^2 = 1|GB|Allelic Frequencies
+C|1|fact|o-pop|What does p^2 represent?|Frequency of the homozygous dominant genotype|GB|Allelic Frequencies
+C|1|fact|o-pop|What does 2pq represent?|Frequency of heterozygotes|GB|Allelic Frequencies
+C|1|fact|o-pop|What does q^2 represent?|Frequency of the homozygous recessive genotype|GB|Allelic Frequencies
+C|2|calc|o-pop|How do you start a Hardy-Weinberg problem when only phenotypes are known?|Find q^2 from the recessive phenotype, take its square root for q, then p = 1 - q|GB|Population Genetics and Evolution
+C|2|calc|o-pop|If 25% of flowers are white (pp), what is q?|0.5|GB|Allelic Frequencies
+C|2|calc|o-pop|In 6000 people, 1320 are Rh-negative. What is q^2?|0.22 (so q is about 0.47 and p about 0.53)|GB|Results of Testing for Human Rh Blood Type
+C|2|fact|o-pop|State the five Hardy-Weinberg conditions.|Very large population, random mating, no mutation, no gene flow, no selection|GB|Principle and Natural Selection
+C|2|fact|o-pop|What does a population in Hardy-Weinberg equilibrium show?|Allele and genotype frequencies stay constant (no evolution)|GB|Population Genetics and Evolution
+C|2|term|o-pop|What is genetic drift?|Chance change in allele frequencies due to finite population size|GB|Genetic Drift
+C|2|term|o-pop|What is the bottleneck effect?|A sharp drop in population size changes allele frequencies by chance|GB|Genetic Drift
+C|2|term|o-pop|What is the founder effect?|An isolated small subpopulation has allele frequencies that differ from the source population|GB|Genetic Drift
+C|2|term|o-pop|What is gene flow?|Allele frequencies change as individuals immigrate or emigrate|GB|Gene Flow
+C|2|term|o-pop|What is natural selection?|Differential reproductive success of phenotypes because of their interaction with the environment|GB|Evolution
+C|1|term|o-pop|What is artificial selection?|Human choice of organisms with desired traits for breeding|GB|Investigating Artificial Selection Using Plant Populations
+C|2|term|o-pop|What is directional selection?|An extreme phenotype is favored (peppered moth darkening)|GB|Investigating Artificial Selection Using Plant Populations
+C|2|term|o-pop|What is stabilizing selection?|Intermediate phenotypes are favored (human birth weight)|GB|Investigating Artificial Selection Using Plant Populations
+C|2|term|o-pop|What is disruptive selection?|Extreme phenotypes are favored over intermediates (African swallowtail mimicry)|GB|Investigating Artificial Selection Using Plant Populations
+C|2|fact|o-pop|What is the sickle cell mutation?|A point mutation (A to T) that changes glutamic acid to valine in beta hemoglobin|GB|Sickle-Cell Mutation
+C|2|fact|o-pop|What are the sickle cell genotypes AA, AS and SS?|AA normal, AS carrier, SS sickle cell disease|GB|Sickle-Cell Mutation
+C|3|fact|o-pop|Why is the sickle allele common in malaria regions?|Carriers (AS) are partly protected from malaria|GB|Sickle-Cell Mutation
+C|2|fact|o-pop|What is lactase persistence?|A dominant trait letting adults keep producing lactase to digest milk|GB|Making Lactose-Free Milk
+C|3|fact|o-pop|Why did lactase persistence spread?|Dairying began about 9,000 years ago, giving a selective advantage to those who could digest fresh milk|GB|Making Lactose-Free Milk
+C|2|fact|o-pop|What proportion of humans are lactose intolerant as adults?|About three-fourths|GB|Making Lactose-Free Milk
+C|2|term|o-pop|What is mating selection (nonrandom mating)?|Some genotypes are preferred as mates, changing allele frequencies|GB|Mating Selection
+C|2|fact|o-pop|How does antibiotic use drive evolution?|It selects for resistant bacteria, which survive and multiply|GB|The Evolution of Antibiotic Resistance
+Q|1|o-pop|In the Hardy-Weinberg equation, p + q equals:|1|0|2|0.5|The two allele frequencies add up to 100%.|GB|Allelic Frequencies
+Q|1|o-pop|Which term represents heterozygotes in p^2 + 2pq + q^2 = 1?|2pq|p^2|q^2|p + q|2pq is the heterozygote frequency.|GB|Allelic Frequencies
+Q|2|o-pop|In a population, 16% show a recessive trait. What is q?|0.4|0.16|0.04|0.84|q^2 = 0.16 so q = 0.4.|GB|Population Genetics and Evolution
+Q|2|o-pop|If q = 0.4, what is p?|0.6|0.4|0.16|0.8|p = 1 - q.|GB|Allelic Frequencies
+Q|2|o-pop|If q = 0.5, what is the frequency of heterozygotes (2pq)?|0.50|0.25|0.75|1.00|2 x 0.5 x 0.5 = 0.5.|GB|Allelic Frequencies
+Q|2|o-pop|Which is NOT required for Hardy-Weinberg equilibrium?|Natural selection|Random mating|Large population|No mutation|Equilibrium requires no selection.|GB|Principle and Natural Selection
+Q|2|o-pop|A hurricane kills most of a population, leaving survivors with different allele frequencies. This is:|Bottleneck effect|Founder effect|Gene flow|Mutation pressure|A sharp drop in population size is a bottleneck.|GB|Genetic Drift
+Q|2|o-pop|A few birds colonize an island, and their allele frequencies differ from the mainland. This is:|Founder effect|Bottleneck effect|Directional selection|Gene flow|A small isolated group founding a new population shows the founder effect.|GB|Genetic Drift
+Q|2|o-pop|Immigration of individuals into a population changes allele frequencies by:|Gene flow|Mutation|Drift|Mating selection|Movement of genes between populations is gene flow.|GB|Gene Flow
+Q|2|o-pop|Peppered moths turning dark in sooty forests is an example of:|Directional selection|Stabilizing selection|Disruptive selection|Genetic drift|One extreme phenotype was favored.|GB|Investigating Artificial Selection Using Plant Populations
+Q|2|o-pop|Human birth weight is kept near the middle by:|Stabilizing selection|Directional selection|Disruptive selection|Gene flow|Extreme weights have higher mortality.|GB|Investigating Artificial Selection Using Plant Populations
+Q|2|o-pop|African swallowtail mimic forms with no intermediates illustrate:|Disruptive selection|Stabilizing selection|Directional selection|Drift|Intermediate forms are selected against.|GB|Investigating Artificial Selection Using Plant Populations
+Q|2|o-pop|Humans breeding the fastest greyhounds is:|Artificial selection|Natural selection|Genetic drift|Gene flow|Selection guided by people is artificial.|GB|Investigating Artificial Selection Using Plant Populations
+Q|2|o-pop|The sickle-cell mutation changes glutamic acid to:|Valine|Lysine|Serine|Glycine|The change from Glu to Val alters hemoglobin.|GB|Sickle-Cell Mutation
+Q|3|o-pop|Why is the sickle allele common where malaria is common?|Carriers are partly protected from malaria|Malaria causes the mutation|SS people are resistant|AA people are sicker|Heterozygous AS individuals have a survival advantage.|GB|Sickle-Cell Mutation
+Q|3|o-pop|Lactase persistence became common after:|Dairying began about 9,000 years ago|Antibiotics were discovered|Agriculture ended|The ice age ended|Milk drinkers with the mutation had an advantage.|GB|Making Lactose-Free Milk
+Q|3|o-pop|Of 6000 people, 1320 are Rh-negative (dd). What is p, the D allele frequency?|0.53|0.47|0.22|0.78|q = square root of 0.22 = 0.47, so p = 0.53.|GB|Results of Testing for Human Rh Blood Type

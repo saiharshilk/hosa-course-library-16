@@ -1,0 +1,38 @@
+C|1|fact|o-care|Define: admit|The entrance of a person to a healthcare facility, beginning care.|N09|admit
+C|1|fact|o-care|Define: baseline|Initial value that can be compared to future measurements.|N09|baseline
+C|1|fact|o-care|Define: bedridden|Confined to bed. Medieval Medicine The old ward of St.|N09|bedridden
+C|1|fact|o-care|Define: dorsal recumbent|Position in which a person is flat on her back with knees flexed and slightly separated and her feet flat on the bed.|N09|dorsal recumbent
+C|1|fact|o-care|Define: knee-chest|Position in which a person is lying on his abdomen with knees pulled up toward the abdomen and with legs separated; arms are pulled up and flexed and the head is turned to one side.|N09|knee-chest
+C|1|fact|o-care|Define: lithotomy|Position in which a person is on her back with her hips at the edge of the exam table; legs are flexed and feet are in padded stirrups.|N09|lithotomy
+C|1|fact|o-care|Define: metric|System of weights and measures based upon the meter and the kilogram.|N09|metric
+C|1|fact|o-care|Define: pound|A unit of weight equal to 16 ounces.|N09|pound
+C|1|fact|o-care|Define: return|The readmittance of a resident to the care facility.|N09|return
+C|1|fact|o-care|Define: biorhythms|Natural rhythms or cycles related to bodily functions.|N10|biorhythms
+C|2|fact|o-care|Define: circadian rhythm|The 24-hour day-night cycle.|N10|circadian rhythm
+C|2|fact|o-care|Define: closed bed|A bed completely made with the bedspread and blankets in place.|N10|closed bed
+C|2|fact|o-care|Define: depressant|A substance that causes calmness and drowsiness.|N10|depressant
+C|2|fact|o-care|Define: disposable|Only to be used once and then discarded.|N10|disposable
+C|2|fact|o-care|Define: incontinence|The inability to control the bladder or bowels, which leads to an involuntary loss of urine or feces.|N10|incontinence
+C|2|fact|o-care|Define: insomnia|The inability to fall asleep or remain asleep.|N10|insomnia
+C|2|fact|o-care|Define: occupied bed|A bed made while a person is in the bed.|N10|occupied bed
+C|2|fact|o-care|Define: sleep|Natural period of rest for the mind and body during which energy is restored.|N10|sleep
+C|2|fact|o-care|Define: stimulant|A drug that increases or quickens ac tions of the body.|N10|stimulant
+Q|1|o-care|Which term means: the entrance of a person to a healthcare facility, beginning care?|admit|lithotomy|knee-chest|dorsal recumbent|The chapter glossary defines admit.|N09|admit
+Q|1|o-care|Which term means: initial value that can be compared to future measurements?|baseline|knee-chest|lithotomy|metric|The chapter glossary defines baseline.|N09|baseline
+Q|1|o-care|Which term means: confined to bed. Medieval Medicine The old ward of St?|bedridden|admit|baseline|lithotomy|The chapter glossary defines bedridden.|N09|bedridden
+Q|1|o-care|Which term means: position in which a person is flat on her back with knees flexed and slightly separated and her feet flat on the bed?|dorsal recumbent|lithotomy|knee-chest|metric|The chapter glossary defines dorsal recumbent.|N09|dorsal recumbent
+Q|1|o-care|Which term means: position in which a person is lying on his abdomen with knees pulled up toward the abdomen and with legs separated; arms are pulled up and flexed and the head is turned to one side?|knee-chest|bedridden|lithotomy|admit|The chapter glossary defines knee-chest.|N09|knee-chest
+Q|1|o-care|Which term means: position in which a person is on her back with her hips at the edge of the exam table; legs are flexed and feet are in padded stirrups?|lithotomy|admit|return|baseline|The chapter glossary defines lithotomy.|N09|lithotomy
+Q|1|o-care|Which term means: system of weights and measures based upon the meter and the kilogram?|metric|dorsal recumbent|return|knee-chest|The chapter glossary defines metric.|N09|metric
+Q|1|o-care|Which term means: a unit of weight equal to 16 ounces?|pound|admit|baseline|return|The chapter glossary defines pound.|N09|pound
+Q|1|o-care|Which term means: the readmittance of a resident to the care facility?|return|bedridden|metric|knee-chest|The chapter glossary defines return.|N09|return
+Q|1|o-care|Which term means: natural rhythms or cycles related to bodily functions?|biorhythms|disposable|stimulant|sleep|The chapter glossary defines biorhythms.|N10|biorhythms
+Q|2|o-care|Which term means: the 24-hour day-night cycle?|circadian rhythm|occupied bed|disposable|surgical bed|The chapter glossary defines circadian rhythm.|N10|circadian rhythm
+Q|2|o-care|Which term means: a bed completely made with the bedspread and blankets in place?|closed bed|biorhythms|insomnia|incontinence|The chapter glossary defines closed bed.|N10|closed bed
+Q|2|o-care|Which term means: a substance that causes calmness and drowsiness?|depressant|insomnia|incontinence|circadian rhythm|The chapter glossary defines depressant.|N10|depressant
+Q|2|o-care|Which term means: only to be used once and then discarded?|disposable|depressant|sleep|biorhythms|The chapter glossary defines disposable.|N10|disposable
+Q|2|o-care|Which term means: the inability to control the bladder or bowels, which leads to an involuntary loss of urine or feces?|incontinence|depressant|closed bed|stimulant|The chapter glossary defines incontinence.|N10|incontinence
+Q|2|o-care|Which term means: the inability to fall asleep or remain asleep?|insomnia|circadian rhythm|closed bed|stimulant|The chapter glossary defines insomnia.|N10|insomnia
+Q|2|o-care|Which term means: a bed made while a person is in the bed?|occupied bed|insomnia|closed bed|incontinence|The chapter glossary defines occupied bed.|N10|occupied bed
+Q|2|o-care|Which term means: natural period of rest for the mind and body during which energy is restored?|sleep|depressant|stimulant|circadian rhythm|The chapter glossary defines sleep.|N10|sleep
+Q|2|o-care|Which term means: a drug that increases or quickens ac tions of the body?|stimulant|closed bed|surgical bed|incontinence|The chapter glossary defines stimulant.|N10|stimulant

@@ -1,0 +1,64 @@
+C|1|fact|o-care|Define: apnea|The absence of breathing.|N13|apnea
+C|1|fact|o-care|Define: bradycardia|Slow heart rate, under 60 beats per minute.|N13|bradycardia
+C|1|fact|o-care|Define: diastolic|The second measurement of blood pressure; phase when the heart relaxes or rests.|N13|diastolic
+C|1|fact|o-care|Define: expiration|The process of exhaling air out of the lungs.|N13|expiration
+C|1|fact|o-care|Define: orthostatic hypotension|A sudden drop in blood pressure that occurs when a person stands or sits up; also called postural hypotension.|N13|orthostatic hypotension
+C|1|fact|o-care|Define: radial pulse|The pulse located on the inside of the wrist, where the radial artery runs just beneath the skin.|N13|radial pulse
+C|1|fact|o-care|Define: respiration|The process of inhaling air into the lungs (inspiration) and exhaling air out of the lungs (expiration).|N13|respiration
+C|1|fact|o-care|Define: sphygmomanometer|A device that measures blood pressure.|N13|sphygmomanometer
+C|1|fact|o-care|Define: stethoscope|An instrument used to hear sounds in the human body, such as the heartbeat or pulse, breathing sounds, or bowel sounds.|N13|stethoscope
+C|2|fact|o-care|Define: systolic|First measurement of blood pressure; phase when the heart is at work, contracting and pushing blood out of the left ventricle.|N13|systolic
+C|2|fact|o-care|Define: tachypnea|Rapid respirations, over 20 breaths per minute.|N13|tachypnea
+C|2|fact|o-care|Define: thermometer|A device used for measuring the degree of heat or cold.|N13|thermometer
+C|2|fact|o-care|Define: diet cards|Cards that list residents’ names and information about special diets, allergies, likes and dislikes, and any other dietary instructions.|N14|diet cards
+C|2|fact|o-care|Define: diuretics|Substances that increase urine formation and cause the body to excrete sodium, potassium, and water through the kidneys.|N14|diuretics
+C|2|fact|o-care|Define: fasting|A period of time during which food is given up voluntarily.|N14|fasting
+C|2|fact|o-care|Define: fluid balance|Maintaining equal input and output.|N14|fluid balance
+C|2|fact|o-care|Define: fluid overload|A condition in which the body cannot eliminate the fluid consumed.|N14|fluid overload
+C|3|fact|o-care|Define: graduate|Container for measuring fluid volume.|N14|graduate
+C|3|fact|o-care|Define: input|The fluid a person consumes; also called intake.|N14|input
+C|3|fact|o-care|Define: intake|The fluid a person consumes; also called input.|N14|intake
+C|3|fact|o-care|Define: lactose intolerance|Inability of the body to digest lactose, a type of sugar found in milk and other dairy products.|N14|lactose intolerance
+C|3|fact|o-care|Define: nutrient|A necessary substance that provides energy, promotes growth and health, and helps regulate metabolism.|N14|nutrient
+C|3|fact|o-care|Define: nutrition|The process by which the body uses food to maintain health.|N14|nutrition
+C|3|fact|o-care|Define: output|Fluid that is eliminated each day through urine, feces, vomitus, and perspiration; also includes suctioned material and wound drainage.|N14|output
+C|3|fact|o-care|Define: vegans|People who do not eat any animals or animal products, including milk, cheese, other dairy items, or eggs; vegans may also choose not to use or wear any animal products.|N14|vegans
+Q|1|o-care|Which term means: the absence of breathing?|apnea|stethoscope|sphygmomanometer|tachypnea|The chapter glossary defines apnea.|N13|apnea
+Q|1|o-care|Which term means: slow heart rate, under 60 beats per minute?|bradycardia|expiration|sphygmomanometer|stethoscope|The chapter glossary defines bradycardia.|N13|bradycardia
+Q|1|o-care|Which term means: the second measurement of blood pressure; phase when the heart relaxes or rests?|diastolic|sphygmomanometer|radial pulse|tachypnea|The chapter glossary defines diastolic.|N13|diastolic
+Q|1|o-care|Which term means: the process of exhaling air out of the lungs?|expiration|radial pulse|tachypnea|stethoscope|The chapter glossary defines expiration.|N13|expiration
+Q|1|o-care|Which term means: a sudden drop in blood pressure that occurs when a person stands or sits up; also called postural hypotension?|orthostatic hypotension|sphygmomanometer|apnea|bradycardia|The chapter glossary defines orthostatic hypotension.|N13|orthostatic hypotension
+Q|1|o-care|Which term means: the pulse located on the inside of the wrist, where the radial artery runs just beneath the skin?|radial pulse|apnea|sphygmomanometer|tachypnea|The chapter glossary defines radial pulse.|N13|radial pulse
+Q|1|o-care|Which term means: the process of inhaling air into the lungs (inspiration) and exhaling air out of the lungs (expiration)?|respiration|tachypnea|apnea|diastolic|The chapter glossary defines respiration.|N13|respiration
+Q|1|o-care|Which term means: a device that measures blood pressure?|sphygmomanometer|stethoscope|thermometer|expiration|The chapter glossary defines sphygmomanometer.|N13|sphygmomanometer
+Q|1|o-care|Which term means: an instrument used to hear sounds in the human body, such as the heartbeat or pulse, breathing sounds, or bowel sounds?|stethoscope|radial pulse|apnea|systolic|The chapter glossary defines stethoscope.|N13|stethoscope
+Q|2|o-care|Which term means: first measurement of blood pressure; phase when the heart is at work, contracting and pushing blood out of the left ventricle?|systolic|tachypnea|thermometer|orthostatic hypotension|The chapter glossary defines systolic.|N13|systolic
+Q|2|o-care|Which term means: rapid respirations, over 20 breaths per minute?|tachypnea|sphygmomanometer|thermometer|stethoscope|The chapter glossary defines tachypnea.|N13|tachypnea
+Q|2|o-care|Which term means: a device used for measuring the degree of heat or cold?|thermometer|tachypnea|radial pulse|apnea|The chapter glossary defines thermometer.|N13|thermometer
+Q|2|o-care|Which term means: cards that list residents’ names and information about special diets, allergies, likes and dislikes, and any other dietary instructions?|diet cards|lactose intolerance|input|diuretics|The chapter glossary defines diet cards.|N14|diet cards
+Q|2|o-care|Which term means: substances that increase urine formation and cause the body to excrete sodium, potassium, and water through the kidneys?|diuretics|intake|fluid balance|output|The chapter glossary defines diuretics.|N14|diuretics
+Q|2|o-care|Which term means: a period of time during which food is given up voluntarily?|fasting|output|diet cards|vegans|The chapter glossary defines fasting.|N14|fasting
+Q|2|o-care|Which term means: maintaining equal input and output?|fluid balance|nutrition|graduate|diuretics|The chapter glossary defines fluid balance.|N14|fluid balance
+Q|2|o-care|Which term means: a condition in which the body cannot eliminate the fluid consumed?|fluid overload|input|output|diuretics|The chapter glossary defines fluid overload.|N14|fluid overload
+Q|3|o-care|Which term means: container for measuring fluid volume?|graduate|fasting|diet cards|fluid balance|The chapter glossary defines graduate.|N14|graduate
+Q|3|o-care|Which term means: the fluid a person consumes; also called intake?|input|graduate|vegans|fluid balance|The chapter glossary defines input.|N14|input
+Q|3|o-care|Which term means: the fluid a person consumes; also called input?|intake|input|graduate|diet cards|The chapter glossary defines intake.|N14|intake
+Q|3|o-care|Which term means: inability of the body to digest lactose, a type of sugar found in milk and other dairy products?|lactose intolerance|intake|graduate|diet cards|The chapter glossary defines lactose intolerance.|N14|lactose intolerance
+Q|3|o-care|Which term means: a necessary substance that provides energy, promotes growth and health, and helps regulate metabolism?|nutrient|diet cards|lactose intolerance|diuretics|The chapter glossary defines nutrient.|N14|nutrient
+Q|3|o-care|Which term means: the process by which the body uses food to maintain health?|nutrition|output|intake|fluid balance|The chapter glossary defines nutrition.|N14|nutrition
+Q|3|o-care|Which term means: fluid that is eliminated each day through urine, feces, vomitus, and perspiration; also includes suctioned material and wound drainage?|output|diuretics|graduate|fasting|The chapter glossary defines output.|N14|output
+Q|3|o-care|Which term means: people who do not eat any animals or animal products, including milk, cheese, other dairy items, or eggs; vegans may also choose not to use or wear any animal products?|vegans|nutrition|intake|diet cards|The chapter glossary defines vegans.|N14|vegans
+C|2|fact|o-care|A normal adult pulse rate is|60 to 100 beats per minute|N13|the normal pulse rate is 60 to 100 beats per minute
+Q|2|o-care|A normal adult pulse rate is|60 to 100 beats per minute|40 to 60 beats per minute|100 to 140 beats per minute|120 to 160 beats per minute|The text states this.|N13|the normal pulse rate is 60 to 100 beats per minute
+C|2|fact|o-care|Tachycardia is a pulse|Over 100 beats per minute|N13|over 100 beats per minute, a person has tachycardia
+Q|2|o-care|Tachycardia is a pulse|Over 100 beats per minute|Under 60 beats per minute|Exactly 72 beats per minute|Over 20 beats per minute|The text states this.|N13|over 100 beats per minute, a person has tachycardia
+C|2|fact|o-care|Bradycardia is a pulse|Under 60 beats per minute|N13|under 60 beats per minute, a person has bradycardia
+Q|2|o-care|Bradycardia is a pulse|Under 60 beats per minute|Over 100 beats per minute|Over 20 beats per minute|Exactly 80 beats per minute|The text states this.|N13|under 60 beats per minute, a person has bradycardia
+C|2|fact|o-care|A normal adult respiration rate is|12 to 20 breaths per minute|N13|ranges from 12 to 20 breaths per minute
+Q|2|o-care|A normal adult respiration rate is|12 to 20 breaths per minute|4 to 8 breaths per minute|30 to 40 breaths per minute|60 to 100 breaths per minute|The text states this.|N13|ranges from 12 to 20 breaths per minute
+C|2|fact|o-care|Hypotension is a blood pressure below|90/60|N13|low blood pressure, below 90/60
+Q|2|o-care|Hypotension is a blood pressure below|90/60|120/80|140/90|60/30|The text states this.|N13|low blood pressure, below 90/60
+C|2|fact|o-care|The normal oral temperature range in the chart is|97.6 to 99.6 degrees F|N13|97.6°
+Q|2|o-care|The normal oral temperature range in the chart is|97.6 to 99.6 degrees F|94.0 to 95.0 degrees F|100.5 to 102.5 degrees F|85.0 to 90.0 degrees F|The text states this.|N13|97.6°
+C|2|fact|o-care|One ounce equals how many milliliters?|30|N14|One ounce equals 30 milliliters
+Q|2|o-care|One ounce equals how many milliliters?|30|10|60|100|The text states this.|N14|One ounce equals 30 milliliters

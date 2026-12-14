@@ -1,0 +1,90 @@
+[
+ {
+  "id": "rf01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "All source textbooks have license `unknown`; confirm before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "rf02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "partly-resolved",
+  "issue": "Content came from key-sentence digests, not full chapter reads. Many instruments in the official Skill I list (e.g. Carmalt, Babcock, Allis, Doyen, Mayo and Metzenbaum scissors, specific retractors) are not covered by cards. UPDATE: added 29 cards/20 questions for the Skill I list (Halstead, Crile, Kelly, Rochester-Pean, Carmalt, Mixter, Mayo and Metzenbaum scissors, knife handles/blades, Adson variants, Bonney, Ferris-Smith, Allis, Babcock, Kocher, Doyen, Richardson-Eastman, Deaver, Harrington). Not covered: Debakey, Plain Tissue forceps detail, Schnidt (garbled entry), photos.",
+  "affects": "u7,u8"
+ },
+ {
+  "id": "rf03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "partly-resolved",
+  "issue": "Anatomy sources are scrambled two-column text in several chapters, so anatomy has thin coverage (heart, vessels, spine, shoulder, eye, ear, uterus, kidney). Unit 11-12 wording should be checked against the chapters; topics such as digestive, endocrine and skin anatomy are largely missing. UPDATE: added 17 anatomy cards/17 questions (coronary return, vena cavae, ACL, fibula, patella, marrow, tympanic membrane, hyoid, CSF, Schlemm canal and others). Digestive, endocrine and skin anatomy remain thin because the chapters lack clean text.",
+  "affects": "u11,u12"
+ },
+ {
+  "id": "rf04",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Many questions are recall of single facts with distractors written to be plausible but not drawn from the text; some distractors in fixes.json may be arguably correct in edge cases. Review before use in competition.",
+  "affects": "all"
+ },
+ {
+  "id": "rf05",
+  "category": "validation",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source check only confirms the cited phrase occurs somewhere in the file, not that the claim is true or that the phrase is a real heading.",
+  "affects": "all"
+ },
+ {
+  "id": "rf06",
+  "category": "conflict",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The official reference is the AST textbook (chapters 1,4,7,10,11,16); the repo has an alternative textbook whose chapter numbers differ. Facts such as air exchange rates, pressures and blade uses may differ from the AST edition.",
+  "affects": "all"
+ },
+ {
+  "id": "rf07",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Some cards include short clarifying words not in the cited sentence (e.g. 'Foley' balloon, 'Mayo' stand uses). Verify against the cited chapter.",
+  "affects": "u8"
+ },
+ {
+  "id": "rf08",
+  "category": "process",
+  "severity": "low",
+  "status": "open",
+  "issue": "No schema/ or validate.py exists in the repo; a local validator was used.",
+  "affects": "all"
+ },
+ {
+  "id": "rf09",
+  "category": "coverage",
+  "severity": "low",
+  "status": "open",
+  "issue": "Skills (scrub, gowning, gloving, passing) are covered only by facts from the guidelines and digests; skill videos were not used.",
+  "affects": "u6"
+ },
+ {
+  "id": "rf10",
+  "category": "unsupported",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "RESOLVED by full-text check of the chapters: suction outlets (2), 15 and 20-25 air exchanges, 100 compressions/min, newborn 3:1 and 15:2, vessel loop colors, tourniquet one-half rule, high-level disinfection 20-30 min, Bowie-Dick (vacuum test, never on gravity sterilizers), 24 h steam BI, dantrolene maintenance 1 mg/kg (initial dose is 2.5 mg/kg), three definitions of death, left lung two lobes and never recap needles are all stated in the cited chapters.",
+  "affects": "u2,u3,u5,u9,u10,u11"
+ },
+ {
+  "id": "rf11",
+  "category": "conflict",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The emergency chapter reflects older resuscitation guidance (compressions 'at least 100 per minute', 3:1 for newborns). Current AHA guidance differs (100-120 per minute; newborn 3:1 is still used only in specific cases). Confirm the HOSA test follows the textbook before relying on u9 CPR cards.",
+  "affects": "u9"
+ }
+]

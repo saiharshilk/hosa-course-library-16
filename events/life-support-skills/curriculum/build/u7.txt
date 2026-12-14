@@ -1,0 +1,34 @@
+C|1|fact|o-child|When are pediatric AED pads used?|For a child younger than 8 years or under 55 pounds (25 kg)|R03|Do not use pediatric AED pads on an adult or on a child older than 8 years
+Q|1|o-child|When are pediatric AED pads used?|For a child younger than 8 years or under 55 pounds (25 kg)|For any adult|For anyone over 8|Only in hospitals|The source states this.|R03|Do not use pediatric AED pads on an adult or on a child older than 8 years
+C|1|fact|o-child|Can pediatric pads be used on a child older than 8 years or over 55 pounds?|No|R03|Do not use pediatric AED pads on an adult or on a child older than 8 years of age
+Q|1|o-child|Can pediatric pads be used on a child older than 8 years or over 55 pounds?|No|Yes|Only in cold weather|Only for infants|The source states this.|R03|Do not use pediatric AED pads on an adult or on a child older than 8 years of age
+C|1|fact|o-child|What does a pediatric dose attenuator do?|Reduces the shock dose the AED delivers|B32|A pediatric dose attenuator reduces the shock dose an AED delivers
+Q|1|o-child|What does a pediatric dose attenuator do?|Reduces the shock dose the AED delivers|Increases the dose|Records the rhythm|Cleans the skin|The source states this.|B32|A pediatric dose attenuator reduces the shock dose an AED delivers
+C|1|fact|o-child|If the AED cannot deliver a pediatric dose, what should you use?|The adult dose|B32|If the AED you are using cannot deliver a pediatric dose, use the adult dose
+Q|1|o-child|If the AED cannot deliver a pediatric dose, what should you use?|The adult dose|No shock|A second AED|Only CPR|The source states this.|B32|If the AED you are using cannot deliver a pediatric dose, use the adult dose
+C|1|fact|o-child|Is an adult shock dose better than no shock for a child?|Yes, a higher dose is better than no shock|B32|Adult pads deliver a higher shock dose, but a higher shock dose is better than no shock
+Q|1|o-child|Is an adult shock dose better than no shock for a child?|Yes|No|Only for infants|Never|The source states this: A higher dose is better than no shock.|B32|Adult pads deliver a higher shock dose, but a higher shock dose is better than no shock
+C|1|fact|o-child|Can the AED pads touch or overlap?|No, they must not touch or overlap|B32|Do not allow the pads to touch or overlap
+Q|1|o-child|Can the AED pads touch or overlap?|No|Yes, overlap slightly|Only on infants|Always|The source states this: They must not touch or overlap.|B32|Do not allow the pads to touch or overlap
+C|2|fact|o-child|Where do pads go?|Directly on bare skin, not over clothing|B32|Place the pads directly on the skin, and do not place on or over clothing
+Q|2|o-child|Where do pads go?|Directly on bare skin, not over clothing|Over clothing|On the head|On the arms|The source states this.|B32|Place the pads directly on the skin, and do not place on or over clothing
+C|2|fact|o-child|How may adult pads be placed on a small child to avoid touching?|Anterior and posterior (front and back)|B32|you may need to place them anterior and posterior
+Q|2|o-child|How may adult pads be placed on a small child to avoid touching?|Anterior and posterior (front and back)|Both on the back|Both on the legs|Both on the head|The source states this.|B32|you may need to place them anterior and posterior
+C|2|fact|o-child|What do some AEDs use to configure for a child?|A key or switch|R03|Other AEDs have a key or switch that configures the AED for use on a child
+Q|2|o-child|What do some AEDs use to configure for a child?|A key or switch|A voice code|A password|A magnet|The source states this.|R03|Other AEDs have a key or switch that configures the AED for use on a child
+C|2|fact|o-child|What do you say before shocking a child?|"CLEAR!" in a loud, commanding voice|R03|Say, “CLEAR! in a loud, commanding voice
+Q|2|o-child|What do you say before shocking a child?|"CLEAR!" in a loud, commanding voice|Nothing|Whisper|Please stand back later|The source states this.|R03|Say, “CLEAR! in a loud, commanding voice
+C|2|fact|o-child|Who touches the child during the shock?|No one, including you|R03|Make sure no one, including you, is touching the child
+Q|2|o-child|Who touches the child during the shock?|No one, including you|The parent|One rescuer|The coach|The source states this.|R03|Make sure no one, including you, is touching the child
+C|2|fact|o-child|How is pad placement determined?|Follow the AED instructions and pad illustrations|B32|follow the AED manufacturer's instructions and the illustrations on the AED pads
+Q|2|o-child|How is pad placement determined?|Follow the AED instructions and pad illustrations|Guess|Always use the back|Use the arms|The source states this.|B32|follow the AED manufacturer's instructions and the illustrations on the AED pads
+C|3|fact|o-child|What do most AED models support?|Both pediatric and adult resuscitation|B32|Most AED models are designed for both pediatric and adult resuscitation attempts
+Q|3|o-child|What do most AED models support?|Both pediatric and adult resuscitation|Adults only|Children only|Hospitals only|The source states this.|B32|Most AED models are designed for both pediatric and adult resuscitation attempts
+C|3|fact|o-child|Which child compression technique does the Red Cross describe for a small child?|One hand about 2 inches deep|R03|When using one hand, be sure you're able to compress the chest about 2 inches
+Q|3|o-child|Which child compression technique does the Red Cross describe for a small child?|One hand about 2 inches deep|Foot|Two elbows|None|The source states this.|R03|When using one hand, be sure you're able to compress the chest about 2 inches
+C|3|fact|o-child|What typically delivers the reduced shock through child pads?|An attenuator|B32|Typically, an attenuator delivers the reduced shock via child pads
+Q|3|o-child|What typically delivers the reduced shock through child pads?|An attenuator|A battery|A cable|A bag|The source states this.|B32|Typically, an attenuator delivers the reduced shock via child pads
+C|3|fact|o-child|What do pediatric-capable AEDs deliver when pediatric pads are used?|A reduced shock dose|B32|These AEDs deliver a reduced shock dose when pediatric pads are used
+Q|3|o-child|What do pediatric-capable AEDs deliver when pediatric pads are used?|A reduced shock dose|A higher dose|No shock|A double shock|The source states this.|B32|These AEDs deliver a reduced shock dose when pediatric pads are used
+C|3|fact|o-child|Can pediatric pads be used on an infant?|Yes, pediatric pads or settings change the energy for children up to 8 years and infants|R03|change the amount of energy delivered to children up to 8 years of age and infants
+Q|3|o-child|Can pediatric pads be used on an infant?|Yes|No|Only adult pads|Only after 1 year|The source states this: Pediatric pads or settings change the energy for children up to 8 years and infants.|R03|change the amount of energy delivered to children up to 8 years of age and infants

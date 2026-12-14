@@ -1,0 +1,42 @@
+{
+ "event_id": "genetics",
+ "derived": false,
+ "authority": "HOSA Biotechnology Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-repro",
+   "title": "Reproduction, Mitosis and Meiosis",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-classical",
+   "title": "Classical Genetics",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-chrom",
+   "title": "Chromosomal Inheritance",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-exp",
+   "title": "Experimental Design and Model Organisms",
+   "weight_percent": 15
+  },
+  {
+   "id": "o-mol",
+   "title": "Molecular Genetics",
+   "weight_percent": 15
+  },
+  {
+   "id": "o-pop",
+   "title": "Population Genetics",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-apps",
+   "title": "Modern Applications and Careers in Genetics",
+   "weight_percent": 10
+  }
+ ]
+}

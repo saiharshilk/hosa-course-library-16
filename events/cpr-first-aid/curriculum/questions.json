@@ -1,0 +1,3887 @@
+[
+ {
+  "id": "cf-u1-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The two key components of CPR are:",
+  "choices": [
+   "Chest compressions and breaths",
+   "Airway and sedation",
+   "AED and oxygen",
+   "Pulse checks and drugs"
+  ],
+  "correct_index": 0,
+  "explanation": "CPR combines compressions and breaths.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch26-part-1-general-course-concepts.md",
+   "heading": "chest compressions and breaths"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The universal compression rate is:",
+  "choices": [
+   "30 per minute",
+   "100 to 120 per minute",
+   "60 to 80 per minute",
+   "140 to 160 per minute"
+  ],
+  "correct_index": 1,
+  "explanation": "The rate is the same for all ages.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "universal rate for compressions"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Cardiac arrest differs from a heart attack because it:",
+  "choices": [
+   "Is only a blocked blood vessel",
+   "Is always painless",
+   "Is usually an electrical rhythm problem",
+   "Only affects older adults"
+  ],
+  "correct_index": 2,
+  "explanation": "A heart attack is a circulation block.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "Cardiac arrest is usually a rhythm problem"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Gasping in an unresponsive person is:",
+  "choices": [
+   "Normal breathing",
+   "A sign of recovery",
+   "A sign of choking",
+   "A sign of cardiac arrest"
+  ],
+  "correct_index": 3,
+  "explanation": "Agonal gasps are not breathing.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Gasping is not normal breathing"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Most out-of-hospital cardiac arrests occur:",
+  "choices": [
+   "Outside the hospital",
+   "In the hospital",
+   "In ambulances",
+   "In schools only"
+  ],
+  "correct_index": 0,
+  "explanation": "About four of five occur outside.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "Four out of every five cardiac arrests"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Untrained bystanders should at least give:",
+  "choices": [
+   "Rescue breaths only",
+   "Chest compressions",
+   "Medication",
+   "Nothing"
+  ],
+  "correct_index": 1,
+  "explanation": "Hands-Only CPR is recommended.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "Hands-Only CPR"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Compressions should be interrupted for:",
+  "choices": [
+   "30 seconds",
+   "1 minute",
+   "Less than 10 seconds",
+   "As long as needed"
+  ],
+  "correct_index": 2,
+  "explanation": "Short pauses improve outcomes.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch26-part-1-general-course-concepts.md",
+   "heading": "less than 10 seconds"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Each rescue breath should last:",
+  "choices": [
+   "30 seconds",
+   "10 seconds",
+   "5 seconds",
+   "About 1 second"
+  ],
+  "correct_index": 3,
+  "explanation": "A slow, gentle breath makes the chest rise.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch26-part-1-general-course-concepts.md",
+   "heading": "over 1 second"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Telecommunicator-assisted CPR means:",
+  "choices": [
+   "Dispatchers guide CPR by phone",
+   "CPR given by phone apps only",
+   "CPR by video",
+   "CPR by robots"
+  ],
+  "correct_index": 0,
+  "explanation": "T-CPR helps bystanders.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "telecommunicator-assisted CPR"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Cardiac arrest in children is most often caused by:",
+  "choices": [
+   "Heartburn",
+   "Respiratory failure or shock",
+   "Fever",
+   "A sudden heart rhythm only"
+  ],
+  "correct_index": 1,
+  "explanation": "Children often arrest from breathing problems.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "Key Differences in Adult and Pediatric Chains of Survival"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which actions are most closely related to good outcomes?",
+  "choices": [
+   "Waiting patiently for EMS to arrive",
+   "Giving fluids by mouth early on",
+   "High-quality CPR and early defibrillation",
+   "Taking vital signs very quickly"
+  ],
+  "correct_index": 2,
+  "explanation": "These are the keys.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "early high-quality CPR and rapid defibrillation"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "An infant is younger than:",
+  "choices": [
+   "2 years",
+   "1 month",
+   "6 months",
+   "1 year"
+  ],
+  "correct_index": 3,
+  "explanation": "Infants are under 1 year.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "infants are younger than 1 year"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Adult BLS skills apply to victims who are:",
+  "choices": [
+   "After puberty onset and older",
+   "Over 65 years of age only",
+   "Over 21 years of age only",
+   "Over 12 months of age"
+  ],
+  "correct_index": 0,
+  "explanation": "Adolescents are treated as adults.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Use adult BLS skills"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Post-cardiac arrest care includes:",
+  "choices": [
+   "Stopping all care straight away",
+   "Ventilation and blood pressure management",
+   "Only watching and waiting for change",
+   "Immediate discharge from the hospital"
+  ],
+  "correct_index": 1,
+  "explanation": "Critical care supports recovery.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "Post-cardiac arrest care"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u1-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Advanced interventions include:",
+  "choices": [
+   "Calling 9-1-1 for help quickly",
+   "Tapping the shoulders to check",
+   "Medications and an advanced airway",
+   "Hands-Only CPR by a bystander"
+  ],
+  "correct_index": 2,
+  "explanation": "These are done by advanced providers.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch27-part-2-the-chain-of-survival.md",
+   "heading": "advanced interventions"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The adult compression-to-breath ratio is:",
+  "choices": [
+   "10 to 2",
+   "5 to 1",
+   "15 to 2",
+   "30 to 2"
+  ],
+  "correct_index": 3,
+  "explanation": "Adults get 30 compressions then 2 breaths.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "30:2"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Adult compression depth is at least:",
+  "choices": [
+   "2 inches (5 cm)",
+   "3 inches",
+   "1 inch",
+   "1.5 inches"
+  ],
+  "correct_index": 0,
+  "explanation": "At least 5 cm and not over 6 cm.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "at least 5 cm"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The first action at an emergency scene is to:",
+  "choices": [
+   "Call family",
+   "Check scene safety",
+   "Move the victim",
+   "Start compressions"
+  ],
+  "correct_index": 1,
+  "explanation": "Safety comes first.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "scene is safe"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The victim should lie on a:",
+  "choices": [
+   "Soft bed",
+   "Pillow",
+   "Firm, flat surface",
+   "Sofa"
+  ],
+  "correct_index": 2,
+  "explanation": "A firm surface allows effective compressions.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "firm, flat surface"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Pulse and breathing checks should take no more than:",
+  "choices": [
+   "30 seconds",
+   "2 minutes",
+   "1 minute",
+   "10 seconds"
+  ],
+  "correct_index": 3,
+  "explanation": "Limit assessment to 10 seconds.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "within 10 seconds"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Incomplete chest recoil causes:",
+  "choices": [
+   "Less filling of the heart",
+   "More blood flow",
+   "Stronger breaths",
+   "Faster compressions"
+  ],
+  "correct_index": 0,
+  "explanation": "The heart needs to refill.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Chest Recoil"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Compressions deeper than 2.4 inches in adults may:",
+  "choices": [
+   "Increase the chance of survival",
+   "Cause injury and reduce effectiveness",
+   "Be required for children",
+   "Help the chest recoil"
+  ],
+  "correct_index": 1,
+  "explanation": "Too deep is harmful.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "more than 6 cm"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Compressors should rotate about every:",
+  "choices": [
+   "10 minutes",
+   "30 seconds",
+   "2 minutes",
+   "20 minutes"
+  ],
+  "correct_index": 2,
+  "explanation": "Rotation prevents fatigue.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "every 2 minutes"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "To open the airway with no suspected neck injury use:",
+  "choices": [
+   "Finger sweep",
+   "Rolling",
+   "Jaw thrust only",
+   "Head tilt-chin lift"
+  ],
+  "correct_index": 3,
+  "explanation": "This is the standard method.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "head tilt-chin lift"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "If you are unwilling to give breaths, you can give:",
+  "choices": [
+   "Compression-only CPR",
+   "Nothing",
+   "Abdominal thrusts",
+   "Back blows"
+  ],
+  "correct_index": 0,
+  "explanation": "Compressions alone are better than nothing.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "compression-only CPR"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "A suspected drowning cardiac arrest starts with:",
+  "choices": [
+   "Abdominal thrusts",
+   "2 initial breaths",
+   "An AED",
+   "Finger sweeps"
+  ],
+  "correct_index": 1,
+  "explanation": "Drowning is a breathing problem.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "2 initial breaths"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "In a pregnant woman in arrest, CPR should be:",
+  "choices": [
+   "Delayed until EMS",
+   "Only breaths",
+   "Given without delay as usual",
+   "Avoided"
+  ],
+  "correct_index": 2,
+  "explanation": "Both lives are at risk without CPR.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "pregnant woman"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The CCF measures:",
+  "choices": [
+   "How deep the compressions are",
+   "How large the breaths are",
+   "The victim's pulse rate",
+   "Time spent doing compressions"
+  ],
+  "correct_index": 3,
+  "explanation": "Higher is better.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "chest compression fraction"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The preferred barrier device for breaths is:",
+  "choices": [
+   "A pocket mask",
+   "Nothing",
+   "A towel",
+   "A cloth"
+  ],
+  "correct_index": 0,
+  "explanation": "Pocket masks are preferred.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Barrier Devices"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "The correct hand position for adult compressions is:",
+  "choices": [
+   "The left side of the chest only",
+   "Center of the chest, lower half of the breastbone",
+   "Upper abdomen just below the ribs",
+   "The base of the neck and throat"
+  ],
+  "correct_index": 1,
+  "explanation": "Compress the center of the chest.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "center of the person"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u2-q016",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "If the victim is facedown you should:",
+  "choices": [
+   "Leave them",
+   "Lift them",
+   "Carefully roll them over",
+   "Start compressions on the back"
+  ],
+  "correct_index": 2,
+  "explanation": "CPR requires faceup position.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "roll the person over"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Before delivering a shock you must:",
+  "choices": [
+   "Give two more rescue breaths first",
+   "Remove the AED pads from the chest",
+   "Call a friend for more help",
+   "Make sure no one is touching the person"
+  ],
+  "correct_index": 3,
+  "explanation": "\"Clear!\" protects rescuers.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "CLEAR"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "After a shock, you should:",
+  "choices": [
+   "Resume CPR starting with compressions",
+   "Remove pads",
+   "Wait for EMS",
+   "Check pulse for 30 seconds"
+  ],
+  "correct_index": 0,
+  "explanation": "Resume compressions right away.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "immediately start CPR"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Defibrillation is:",
+  "choices": [
+   "A single chest compression delivered",
+   "Stopping an abnormal rhythm with a shock",
+   "A rescue breath given to a victim",
+   "Giving a heart medication to the victim"
+  ],
+  "correct_index": 1,
+  "explanation": "It is a controlled shock.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "Defibrillation is the medical term"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "An AED rechecks the rhythm about every:",
+  "choices": [
+   "1 minute",
+   "10 minutes",
+   "2 minutes",
+   "30 seconds"
+  ],
+  "correct_index": 2,
+  "explanation": "It prompts after each 2-minute cycle.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "every 2 minutes"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "AED pads should be placed on:",
+  "choices": [
+   "Medication patches",
+   "Wet skin",
+   "Clothing",
+   "Bare, dry skin"
+  ],
+  "correct_index": 3,
+  "explanation": "Pads need skin contact.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "upper right side of the chest"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "If the chest is wet you should:",
+  "choices": [
+   "Dry it with a towel",
+   "Pour water",
+   "Skip pads",
+   "Use an alcohol wipe"
+  ],
+  "correct_index": 0,
+  "explanation": "Alcohol is flammable.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "alcohol is flammable"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "It is safe to use an AED in:",
+  "choices": [
+   "Only indoors",
+   "Rain and snow",
+   "Only dry weather",
+   "Standing water"
+  ],
+  "correct_index": 1,
+  "explanation": "Move the person from water first.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "inclement weather"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A pregnant woman in arrest:",
+  "choices": [
+   "Is left alone until EMS",
+   "Must never be shocked",
+   "Should be shocked if the AED advises",
+   "Needs a special kind of AED"
+  ],
+  "correct_index": 2,
+  "explanation": "Use the AED as normal.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch02-adult-cpr-and-aed.md",
+   "heading": "pregnant"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Child pads on an adult will:",
+  "choices": [
+   "Burn the skin",
+   "Deliver a perfect dose",
+   "Be blocked",
+   "Deliver too low a dose"
+  ],
+  "correct_index": 3,
+  "explanation": "The dose is too low.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "too low for an adult"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "If only adult pads are available for a child under 8:",
+  "choices": [
+   "Use them",
+   "Do not use the AED",
+   "Use alcohol",
+   "Wait"
+  ],
+  "correct_index": 0,
+  "explanation": "A shock is better than none.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch32-part-7-automated-external-defibrillator-for-infants-and-children-younger-than-8-years.md",
+   "heading": "Adult pads deliver a higher shock dose"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Infant pad placement is:",
+  "choices": [
+   "Both on the back",
+   "Front and back",
+   "Both on the chest",
+   "Both on the abdomen"
+  ],
+  "correct_index": 1,
+  "explanation": "Front/back avoids touching pads.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "front/back"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Pads on an implanted device should be:",
+  "choices": [
+   "Cut to fit around it",
+   "Placed directly on top of it",
+   "Placed away from the lump",
+   "Not used at all"
+  ],
+  "correct_index": 2,
+  "explanation": "Avoid placing pads over implants.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "medication patches"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Signs of ROSC include:",
+  "choices": [
+   "A cold arm",
+   "Silence",
+   "Pupils fixed",
+   "Breathing and a pulse"
+  ],
+  "correct_index": 3,
+  "explanation": "ROSC means circulation returns.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "return of spontaneous circulation"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Pulseless VT and VF are:",
+  "choices": [
+   "Shockable rhythms",
+   "Nonshockable rhythms",
+   "Normal rhythms",
+   "Slow rhythms"
+  ],
+  "correct_index": 0,
+  "explanation": "An AED can treat them.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "pulseless"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "AED steps within 30 seconds include:",
+  "choices": [
+   "Give breaths only",
+   "Open it, power on, apply pads",
+   "Take a pulse for 1 minute",
+   "Count compressions"
+  ],
+  "correct_index": 1,
+  "explanation": "Speed matters.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch29-part-4-automated-external-defibrillator-for-adults-and-children-8-years-of-age-and-ol.md",
+   "heading": "within 30 seconds"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u3-q016",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "For a nonshockable rhythm, the AED prompts you to:",
+  "choices": [
+   "Stop CPR",
+   "Shock anyway",
+   "Resume CPR",
+   "Remove pads"
+  ],
+  "correct_index": 2,
+  "explanation": "Continue CPR until prompted.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "nonshockable rhythm"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The compression rate for infants is:",
+  "choices": [
+   "30 per minute",
+   "60 to 80 per minute",
+   "140 to 160 per minute",
+   "100 to 120 per minute"
+  ],
+  "correct_index": 3,
+  "explanation": "The rate is universal.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "100 to 120 per minute"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Infant compression depth is about:",
+  "choices": [
+   "1.5 inches (4 cm)",
+   "3 inches",
+   "0.5 inch",
+   "1 inch"
+  ],
+  "correct_index": 0,
+  "explanation": "At least one third of chest depth.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "4 cm"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The preferred infant technique for two rescuers is:",
+  "choices": [
+   "One hand with all fingers",
+   "Two thumb-encircling hands",
+   "Two closed fists",
+   "An elbow on the chest"
+  ],
+  "correct_index": 1,
+  "explanation": "It gives better compressions.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "2 thumb-encircling hands"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "The one-rescuer ratio for children is:",
+  "choices": [
+   "10:2",
+   "5:1",
+   "30:2",
+   "15:2"
+  ],
+  "correct_index": 2,
+  "explanation": "One rescuer uses 30:2.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "30 compressions and 2 breaths"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The two-rescuer ratio for infants is:",
+  "choices": [
+   "5:1",
+   "30:2",
+   "10:1",
+   "15:2"
+  ],
+  "correct_index": 3,
+  "explanation": "Two rescuers use 15:2.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "15:2"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "To check responsiveness in an infant you:",
+  "choices": [
+   "Tap the foot",
+   "Shake hard",
+   "Shout only",
+   "Pinch"
+  ],
+  "correct_index": 0,
+  "explanation": "Tap the bottom of the foot.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "bottom of the foot"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Cardiac arrest in children is often due to:",
+  "choices": [
+   "Diabetes",
+   "Breathing problems",
+   "Hypertension",
+   "Old age"
+  ],
+  "correct_index": 1,
+  "explanation": "Respiratory failure is common.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "respiratory complications"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Child compression depth is about:",
+  "choices": [
+   "0.5 inch",
+   "3 inches",
+   "2 inches (5 cm)",
+   "1 inch"
+  ],
+  "correct_index": 2,
+  "explanation": "One third the chest depth.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "5 cm, or 2 inches"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "A lone rescuer starting CPR on a child should call for help:",
+  "choices": [
+   "Never",
+   "After 10 minutes",
+   "Before touching the child",
+   "After about 2 minutes of CPR"
+  ],
+  "correct_index": 3,
+  "explanation": "If unwitnessed, give 2 minutes first.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "after about 2 minutes"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Rescue breaths with a pulse in a child are given:",
+  "choices": [
+   "Every 2 to 3 seconds",
+   "Every 30 seconds",
+   "Every 10 seconds",
+   "Every minute"
+  ],
+  "correct_index": 0,
+  "explanation": "About 20 to 30 per minute.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "1 breath every 2 to 3 seconds"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "An infant's head should be positioned:",
+  "choices": [
+   "Tilted forward",
+   "Neutral",
+   "Tilted far back",
+   "Turned"
+  ],
+  "correct_index": 1,
+  "explanation": "Neutral keeps the airway open.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "neutral position"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Pediatric heart rate below ___ with poor perfusion needs CPR:",
+  "choices": [
+   "100 per minute",
+   "80 per minute",
+   "60 per minute",
+   "40 per minute"
+  ],
+  "correct_index": 2,
+  "explanation": "The text gives 60/min.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "less than 60"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "A \"child\" for BLS is age:",
+  "choices": [
+   "13 to 18",
+   "Under 6 months",
+   "Birth to 1 month",
+   "1 year to puberty"
+  ],
+  "correct_index": 3,
+  "explanation": "Puberty marks adolescence.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "adolescent"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Barrier masks for children should be:",
+  "choices": [
+   "Appropriately sized",
+   "Cloth",
+   "One-size adult masks only",
+   "Not used"
+  ],
+  "correct_index": 0,
+  "explanation": "Size matters.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch03-pediatric-cpr-and-aed.md",
+   "heading": "appropriately sized equipment"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u4-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "CPR for a child continues until:",
+  "choices": [
+   "Ten minutes of CPR have passed",
+   "AED arrives, ALS takes over, or the child responds",
+   "The family arrives at the scene",
+   "The rescuer begins to feel tired"
+  ],
+  "correct_index": 1,
+  "explanation": "Those are the stop points.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch31-part-6-bls-for-infants-and-children.md",
+   "heading": "advanced life support providers take over"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Rescue breathing is for a person who:",
+  "choices": [
+   "Has no pulse and is unresponsive",
+   "Is choking on food",
+   "Has a pulse but is not breathing",
+   "Is awake and breathing normally"
+  ],
+  "correct_index": 2,
+  "explanation": "Rescue breathing needs a pulse.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "rescue breathing"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Child rescue breaths are given every:",
+  "choices": [
+   "10 seconds",
+   "1 minute",
+   "30 seconds",
+   "2 to 3 seconds"
+  ],
+  "correct_index": 3,
+  "explanation": "About 20 to 30 per minute.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "1 breath every 2 to 3 seconds"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "The preferred infant breathing technique is:",
+  "choices": [
+   "Mouth-to-mouth-and-nose",
+   "Nose pinch",
+   "Mouth-to-nose",
+   "Mouth-to-mouth only"
+  ],
+  "correct_index": 0,
+  "explanation": "It seals both airways.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "mouth-to-mouth-and-nose"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Gastric inflation can be reduced by giving breaths:",
+  "choices": [
+   "With large volume",
+   "Slowly over 1 second",
+   "Fast and hard",
+   "Repeatedly"
+  ],
+  "correct_index": 1,
+  "explanation": "Gentle breaths protect the stomach.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "Deliver each breath over 1 second"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "An example of an advanced airway is:",
+  "choices": [
+   "Face shield",
+   "Jaw thrust",
+   "Endotracheal tube",
+   "Pocket mask"
+  ],
+  "correct_index": 2,
+  "explanation": "An ET tube is placed by advanced providers.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "laryngeal mask airway"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Bag-mask ventilation is more effective with:",
+  "choices": [
+   "One rescuer",
+   "No mask",
+   "Three tubes",
+   "Two rescuers"
+  ],
+  "correct_index": 3,
+  "explanation": "Two people seal and squeeze.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "Bag-mask ventilation during CPR is more effective"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Pressing too hard on a bag-mask can:",
+  "choices": [
+   "Push the jaw down and block the airway",
+   "Break the valve on the bag",
+   "Help the mask seal even better",
+   "Raise the pressure in the airway safely"
+  ],
+  "correct_index": 0,
+  "explanation": "It blocks the airway.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "jaw down"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "If the chest does not rise with a breath:",
+  "choices": [
+   "Give more force",
+   "Retilt the head and reseal",
+   "Stop CPR",
+   "Wait"
+  ],
+  "correct_index": 1,
+  "explanation": "Reposition the airway.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "repeat the head tilt-chin lift"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "The CPR Coach:",
+  "choices": [
+   "Runs the AED alone",
+   "Gives drugs to the victim",
+   "Gives feedback on depth, rate and recoil",
+   "Only records times on the sheet"
+  ],
+  "correct_index": 2,
+  "explanation": "The coach improves CPR quality.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "CPR Coach"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Closed-loop communication means the receiver:",
+  "choices": [
+   "Ignores it completely",
+   "Writes it down only",
+   "Whispers the message softly",
+   "Repeats the message back"
+  ],
+  "correct_index": 3,
+  "explanation": "It confirms understanding.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "closed-loop"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "If a team member is about to make a mistake:",
+  "choices": [
+   "Anyone should speak up",
+   "Leave",
+   "Only the leader may speak",
+   "Stay silent"
+  ],
+  "correct_index": 0,
+  "explanation": "Anyone may intervene.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "speak up"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "After resuscitation, a team review is called:",
+  "choices": [
+   "Triage",
+   "Debriefing",
+   "Closure",
+   "Disposition"
+  ],
+  "correct_index": 1,
+  "explanation": "It supports learning.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "debriefing"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "BLS providers should know their limitations, such as:",
+  "choices": [
+   "They can intubate patients",
+   "They can prescribe medicines",
+   "Intubation and drugs are advanced tasks",
+   "They may refuse any task"
+  ],
+  "correct_index": 2,
+  "explanation": "ALS performs advanced interventions.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch30-part-5-team-dynamics.md",
+   "heading": "Know Your Limitations"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "With spinal injury suspected, open the airway using:",
+  "choices": [
+   "Finger sweep",
+   "Neck bend",
+   "Head tilt-chin lift",
+   "Jaw thrust"
+  ],
+  "correct_index": 3,
+  "explanation": "Jaw thrust limits neck motion.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch28-part-3-bls-for-adults.md",
+   "heading": "jaw thrust"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u5-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Rescue breaths in an adult with a pulse are about:",
+  "choices": [
+   "1 every 6 seconds",
+   "1 every 30 seconds",
+   "1 every 2 seconds",
+   "1 every 10 minutes"
+  ],
+  "correct_index": 0,
+  "explanation": "The standard is about 10 per minute.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch33-part-8-alternate-ventilation-techniques.md",
+   "heading": "every 6 seconds"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A person who cannot speak, cry or cough is:",
+  "choices": [
+   "Fainting",
+   "Choking severely",
+   "Mildly choking",
+   "Recovering"
+  ],
+  "correct_index": 1,
+  "explanation": "The airway is blocked.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "unable to speak, cry or cough"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "For a mild choking victim who is coughing, you should:",
+  "choices": [
+   "Give back blows",
+   "Leave",
+   "Encourage coughing",
+   "Start CPR"
+  ],
+  "correct_index": 2,
+  "explanation": "The cough clears the object.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "encourage them to keep coughing"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Abdominal thrusts are delivered:",
+  "choices": [
+   "Over the rib cage",
+   "At the neck",
+   "On the sternum",
+   "Just above the navel"
+  ],
+  "correct_index": 3,
+  "explanation": "Inward and upward.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "just above the navel"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "The universal choking sign is:",
+  "choices": [
+   "Hands clutching the throat",
+   "Waving the arms",
+   "Pointing at the mouth",
+   "Coughing forcefully"
+  ],
+  "correct_index": 0,
+  "explanation": "It signals the need for help.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "universal choking sign"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "If a choking adult becomes unresponsive you should:",
+  "choices": [
+   "Keep thrusting",
+   "Lower them and begin CPR",
+   "Leave",
+   "Give water"
+  ],
+  "correct_index": 1,
+  "explanation": "Start compressions.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "carefully lower the person"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Before giving breaths in choking CPR you should:",
+  "choices": [
+   "Give a blind finger sweep",
+   "Check temperature",
+   "Look in the mouth for the object",
+   "Tilt the head far back"
+  ],
+  "correct_index": 2,
+  "explanation": "Look and remove only if seen.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "look for the object"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A blind finger sweep:",
+  "choices": [
+   "Is preferred",
+   "Is required",
+   "Is routine",
+   "Should not be done"
+  ],
+  "correct_index": 3,
+  "explanation": "It may push the object deeper.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "blind finger sweep"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "For a choking infant you give:",
+  "choices": [
+   "5 back blows then 5 chest thrusts",
+   "Giving water to the infant to drink",
+   "Blind finger sweeps of the mouth",
+   "Abdominal thrusts for infants"
+  ],
+  "correct_index": 0,
+  "explanation": "Infants get back blows and chest thrusts.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "5 quick chest thrusts"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "An infant should be held with the head:",
+  "choices": [
+   "Level with the feet",
+   "Lower than the chest",
+   "Higher than the chest",
+   "Upright"
+  ],
+  "correct_index": 1,
+  "explanation": "Gravity helps clear the airway.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "head lower than their chest"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Chest thrusts are used for:",
+  "choices": [
+   "Infants only",
+   "Unresponsive adults only",
+   "Pregnant or large people",
+   "Children only"
+  ],
+  "correct_index": 2,
+  "explanation": "Abdominal thrusts may be unsafe.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "chest thrusts"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "After an infant choking episode:",
+  "choices": [
+   "They should rest only at home",
+   "Feed them a meal immediately",
+   "Nothing more is needed at all",
+   "A healthcare provider should check them"
+  ],
+  "correct_index": 3,
+  "explanation": "Internal injury is possible.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "evaluated by a healthcare provider"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Red Cross choking care for an adult is:",
+  "choices": [
+   "5 back blows and 5 abdominal thrusts",
+   "10 abdominal thrusts only",
+   "Back blows only",
+   "Chest compressions only"
+  ],
+  "correct_index": 0,
+  "explanation": "The Red Cross uses the 5-and-5 method.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "5 back blows"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "AHA choking relief for adults uses:",
+  "choices": [
+   "Finger sweeps",
+   "Abdominal thrusts",
+   "Water",
+   "Back blows"
+  ],
+  "correct_index": 1,
+  "explanation": "AHA emphasizes abdominal thrusts.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "Use abdominal thrusts to relieve choking"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "If the chest rises with a breath during choking CPR:",
+  "choices": [
+   "Give abdominal thrusts",
+   "Stop CPR",
+   "The airway is no longer blocked",
+   "Remove pads"
+  ],
+  "correct_index": 2,
+  "explanation": "Resume the normal sequence.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch04-choking.md",
+   "heading": "chest begins to rise"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u6-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "A lone rescuer should call 9-1-1 for a choking child after:",
+  "choices": [
+   "Immediately before CPR",
+   "Never",
+   "10 minutes",
+   "About 2 minutes of CPR"
+  ],
+  "correct_index": 3,
+  "explanation": "Give CPR first if alone.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch36-part-11-choking-relief-for-adults-children-and-infants.md",
+   "heading": "about 2 minutes"
+  },
+  "objective_id": "o-bls",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The three steps in an emergency are:",
+  "choices": [
+   "Check, Call, Care",
+   "Stop, Drop, Roll",
+   "Look, Listen, Leave",
+   "Plan, Act, Review"
+  ],
+  "correct_index": 0,
+  "explanation": "These guide action.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "three simple steps"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The first action is to:",
+  "choices": [
+   "Give water",
+   "Check the scene for safety",
+   "Move the person",
+   "Call family"
+  ],
+  "correct_index": 1,
+  "explanation": "Safety comes first.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "Check the scene"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Implied consent applies when:",
+  "choices": [
+   "The person clearly refuses care",
+   "A child is smiling and calm",
+   "A person is unresponsive with a life threat",
+   "You are not sure what to do"
+  ],
+  "correct_index": 2,
+  "explanation": "Law assumes consent.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "implied consent"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "If a conscious adult refuses care you should:",
+  "choices": [
+   "Leave the scene without calling",
+   "Restrain them",
+   "Give care anyway",
+   "Not give care"
+  ],
+  "correct_index": 3,
+  "explanation": "Do not touch them.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "refused"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "To check an infant's responsiveness tap the:",
+  "choices": [
+   "Bottom of the foot",
+   "Belly",
+   "Chest",
+   "Forehead"
+  ],
+  "correct_index": 0,
+  "explanation": "Tapping the foot avoids harm.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "bottom of the foot"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Agonal breaths are:",
+  "choices": [
+   "Coughing",
+   "Not normal breathing",
+   "Normal breathing",
+   "Snoring"
+  ],
+  "correct_index": 1,
+  "explanation": "They may occur in arrest.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "Agonal breaths"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "SAM stands for:",
+  "choices": [
+   "Stop, Alert, Move, Rest",
+   "Safety, Alarm, Monitor, Treat",
+   "Signs and symptoms, Allergies, Medications",
+   "Sick, Alone, Missing, Hurt"
+  ],
+  "correct_index": 2,
+  "explanation": "It guides questions.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "SAM"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Blood in the eyes should be irrigated for:",
+  "choices": [
+   "1 minute",
+   "1 hour",
+   "5 minutes",
+   "15 to 20 minutes"
+  ],
+  "correct_index": 3,
+  "explanation": "Rinse thoroughly.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "15 to 20 minutes"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "A good water rescue for non-lifeguards is:",
+  "choices": [
+   "Reach or throw, don't go",
+   "Wait for help to arrive",
+   "Swim out to the person",
+   "Dive in to help"
+  ],
+  "correct_index": 0,
+  "explanation": "Staying out of the water is safest.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "reaching or throwing assist"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Droplet transmission is most likely within about:",
+  "choices": [
+   "1 inch",
+   "6 feet",
+   "100 feet",
+   "1 mile"
+  ],
+  "correct_index": 1,
+  "explanation": "Droplets spread short distances.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "droplet transmission"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which items count as PPE?",
+  "choices": [
+   "Cotton bandages and gauze",
+   "Soap and running water",
+   "Gloves and breathing barriers",
+   "Adhesive tape and scissors"
+  ],
+  "correct_index": 2,
+  "explanation": "PPE reduces exposure.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "latex-free disposable gloves"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "On a speakerphone call the dispatcher can:",
+  "choices": [
+   "Give medicine to the person",
+   "Hang up when you ask",
+   "Drive to your location",
+   "Give CPR and first aid instructions"
+  ],
+  "correct_index": 3,
+  "explanation": "Dispatchers are trained to coach.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "speaker mode"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which are bloodborne diseases of concern?",
+  "choices": [
+   "HIV and hepatitis B and C",
+   "Colds and flu",
+   "Asthma and allergies",
+   "Diabetes and epilepsy"
+  ],
+  "correct_index": 0,
+  "explanation": "They spread through blood.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "hepatitis B"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "A blood spill is cleaned by:",
+  "choices": [
+   "Wiping it with a dry towel",
+   "Absorbing, disinfecting and using biohazard disposal",
+   "Ignoring it and leaving it",
+   "Washing it down a household drain"
+  ],
+  "correct_index": 1,
+  "explanation": "Follow safe cleanup.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "biohazard container"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u7-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Consent for a child's care should be obtained from the:",
+  "choices": [
+   "Neighbor",
+   "Teacher",
+   "Parent or guardian",
+   "Stranger"
+  ],
+  "correct_index": 2,
+  "explanation": "Parent or guardian consents.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch01-first-aid-cpr-aed-foundations.md",
+   "heading": "parent's or guardian's consent"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "A heart attack is:",
+  "choices": [
+   "The heart stopping suddenly",
+   "A lung infection",
+   "A seizure from the brain",
+   "Blocked blood flow to the heart muscle"
+  ],
+  "correct_index": 3,
+  "explanation": "Blood flow to part of the heart is blocked.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "heart attack occurs when blood flow"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Chest pain not relieved by rest suggests:",
+  "choices": [
+   "A heart attack",
+   "Indigestion only",
+   "A cold",
+   "A strain"
+  ],
+  "correct_index": 0,
+  "explanation": "Heart attack pain persists.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Chest pain"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "FAST stands for:",
+  "choices": [
+   "Fall, Alert, Stop, Treat",
+   "Face, Arm, Speech, Time",
+   "Fainting, Asthma, Seizure, Tremor",
+   "Fever, Ache, Sleep, Tired"
+  ],
+  "correct_index": 1,
+  "explanation": "FAST checks for stroke.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "FAST"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "A suspected stroke needs:",
+  "choices": [
+   "Driving to the hospital",
+   "Rest at home",
+   "A 9-1-1 call and note of onset time",
+   "A glass of water to drink"
+  ],
+  "correct_index": 2,
+  "explanation": "EMS prepares the hospital.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "last known well"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "You may offer aspirin for a heart attack but must never:",
+  "choices": [
+   "Call 9-1-1",
+   "Help them rest",
+   "Stay with them",
+   "Delay calling 9-1-1"
+  ],
+  "correct_index": 3,
+  "explanation": "Aspirin does not replace EMS.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "never delay calling 9-1-1"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Women may have heart attack signs that are:",
+  "choices": [
+   "Milder or more general",
+   "Only chest pain",
+   "Always the same as men",
+   "Never present"
+  ],
+  "correct_index": 0,
+  "explanation": "Women may show fatigue, nausea, back pain.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "in women"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Quick-relief asthma medication is:",
+  "choices": [
+   "Taken daily to prevent",
+   "Used during an attack",
+   "Used only for sleep",
+   "Given by injection only"
+  ],
+  "correct_index": 1,
+  "explanation": "It opens the airway quickly.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Quick-relief"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Children are more prone to respiratory distress because their airways are:",
+  "choices": [
+   "Larger than adult airways",
+   "More rigid",
+   "Smaller and narrower",
+   "Thicker walled"
+  ],
+  "correct_index": 2,
+  "explanation": "Smaller airways narrow quickly.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "smaller, narrower and less rigid"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "The first action for anaphylaxis is:",
+  "choices": [
+   "An antihistamine tablet",
+   "An ice pack on the skin",
+   "Waiting to see what happens",
+   "Epinephrine auto-injector"
+  ],
+  "correct_index": 3,
+  "explanation": "Epinephrine acts fastest.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "first and most important action"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "An EpiPen is held in place:",
+  "choices": [
+   "3 seconds",
+   "30 seconds",
+   "10 minutes",
+   "1 minute"
+  ],
+  "correct_index": 0,
+  "explanation": "EpiPens need about 3 seconds.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "3 seconds"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Epinephrine can be injected:",
+  "choices": [
+   "Into the neck",
+   "Through clothing into the thigh",
+   "Only into the arm",
+   "Into the stomach area"
+  ],
+  "correct_index": 1,
+  "explanation": "Thigh injection works through clothes.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "through clothes"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Common anaphylaxis triggers include:",
+  "choices": [
+   "Sunshine, wind and cold air",
+   "Plain clean drinking water",
+   "Foods, insect stings, medicines, latex",
+   "Exercise and nothing else"
+  ],
+  "correct_index": 2,
+  "explanation": "These are classic allergens.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch35-part-10-other-life-threatening-emergencies.md",
+   "heading": "common allergens"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Which can cause shock?",
+  "choices": [
+   "A mild cold with a cough",
+   "A small bruise on the leg",
+   "A hangnail on a finger",
+   "Severe bleeding, infection, anaphylaxis"
+  ],
+  "correct_index": 3,
+  "explanation": "Shock follows serious illness or injury.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "shock"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Croup is most often:",
+  "choices": [
+   "Mild but can progress",
+   "Only in adults",
+   "Always fatal",
+   "Only caused by food"
+  ],
+  "correct_index": 0,
+  "explanation": "Watch for distress.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Croup"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Bronchiolitis is most common in:",
+  "choices": [
+   "Older adults",
+   "Infants",
+   "Teens",
+   "Athletes"
+  ],
+  "correct_index": 1,
+  "explanation": "It affects the lower airway.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Bronchiolitis"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u8-q016",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "A person with trouble breathing should be allowed:",
+  "choices": [
+   "To hold their breath",
+   "To run",
+   "A position of comfort",
+   "To lie flat"
+  ],
+  "correct_index": 2,
+  "explanation": "Upright is typical.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "position of comfort"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A responsive person with low blood sugar should be given:",
+  "choices": [
+   "A dose of insulin",
+   "Nothing by mouth at all",
+   "A sip of alcohol to wake them",
+   "Sugar (glucose tablets, gel or juice)"
+  ],
+  "correct_index": 3,
+  "explanation": "15-20 grams of sugar helps.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "15 to 20 grams"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "During a seizure you should:",
+  "choices": [
+   "Keep the person safe and not hold them down",
+   "Pour cold water on their face",
+   "Put an object in their mouth",
+   "Hold their arms and legs still"
+  ],
+  "correct_index": 0,
+  "explanation": "Let it run its course.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "do not try to hold the person down"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "After a seizure stops, place the person:",
+  "choices": [
+   "Sitting upright",
+   "In the recovery position",
+   "Standing",
+   "Face down"
+  ],
+  "correct_index": 1,
+  "explanation": "Keep the airway clear.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "recovery position"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "If a diabetic person does not improve within ___ you should call 9-1-1:",
+  "choices": [
+   "1 hour",
+   "2 days",
+   "10 minutes",
+   "2 hours"
+  ],
+  "correct_index": 2,
+  "explanation": "Call if no improvement in 10 minutes.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "within 10 minutes"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Do not give sugar by mouth if the person:",
+  "choices": [
+   "Is sitting",
+   "Has a cold",
+   "Is thirsty",
+   "Cannot swallow safely"
+  ],
+  "correct_index": 3,
+  "explanation": "Choking risk.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "not able to safely swallow"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Fainting usually lasts about:",
+  "choices": [
+   "A minute",
+   "10 seconds",
+   "An hour",
+   "A day"
+  ],
+  "correct_index": 0,
+  "explanation": "A faint recovers in about a minute.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Fainting"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Children with viral fevers should never get:",
+  "choices": [
+   "Rest",
+   "Aspirin",
+   "Fluids",
+   "Water"
+  ],
+  "correct_index": 1,
+  "explanation": "Aspirin risks Reye syndrome.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Never give aspirin to a child"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A fever is a temperature above:",
+  "choices": [
+   "98.6 F",
+   "99 F",
+   "100.4 F (38 C)",
+   "102 F"
+  ],
+  "correct_index": 2,
+  "explanation": "The text gives 100.4.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "100.4"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Infants dehydrate quickly because they:",
+  "choices": [
+   "Only ever have a fever",
+   "Sleep for too many hours",
+   "Drink far too much fluid",
+   "Lose fluid fast and cannot get fluids themselves"
+  ],
+  "correct_index": 3,
+  "explanation": "Vulnerable to loss.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "dehydration"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Naloxone temporarily reverses:",
+  "choices": [
+   "Opioid respiratory depression",
+   "Diabetes",
+   "Seizures",
+   "Allergic reactions"
+  ],
+  "correct_index": 0,
+  "explanation": "It is the opioid antidote.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "naloxone can temporarily reverse"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Naloxone can be given:",
+  "choices": [
+   "Through the eye",
+   "Intranasally or by injection",
+   "Only through a tube",
+   "By mouth only"
+  ],
+  "correct_index": 1,
+  "explanation": "Nasal and injectable kits exist.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "intranasal"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "The national poison number is:",
+  "choices": [
+   "4-1-1",
+   "1-800-000-0000",
+   "1-800-222-1222",
+   "9-1-1"
+  ],
+  "correct_index": 2,
+  "explanation": "Poison Help line.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "1-800-222-1222"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Alcohol poisoning signs include:",
+  "choices": [
+   "A skin rash on the arms",
+   "Sneezing and coughing fits",
+   "Increased hunger and thirst",
+   "Slow breathing, vomiting and low body temperature"
+  ],
+  "correct_index": 3,
+  "explanation": "It depresses the nervous system.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "alcohol poisoning"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Who is at high risk for unintentional poisoning?",
+  "choices": [
+   "Young children and confused older adults",
+   "Teenagers only",
+   "Household pets and livestock",
+   "Nurses working on the job"
+  ],
+  "correct_index": 0,
+  "explanation": "Exploring or impaired people.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "unintentional poison exposure"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Glucagon helps by:",
+  "choices": [
+   "Lowering the blood sugar level",
+   "Releasing glucose from the liver",
+   "Making the blood clot faster",
+   "Opening the airways to the lungs"
+  ],
+  "correct_index": 1,
+  "explanation": "It raises blood glucose.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch05-sudden-illness.md",
+   "heading": "Glucagon"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u9-q016",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Opioid overdose care includes:",
+  "choices": [
+   "Leaving the person alone to rest",
+   "Giving a drink of fluids by mouth",
+   "Supporting breathing and giving naloxone",
+   "Inducing vomiting right away"
+  ],
+  "correct_index": 2,
+  "explanation": "Airway and antidote first.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch34-part-9-opioid-associated-life-threatening-emergencies.md",
+   "heading": "opioid"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Blood that spurts or flows continuously is:",
+  "choices": [
+   "Normal bleeding",
+   "Clotting in progress",
+   "Minor bleeding",
+   "Life-threatening bleeding"
+  ],
+  "correct_index": 3,
+  "explanation": "Immediate action is essential.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "flowing continuously or spurting"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "A scrape of the outer skin is a(n):",
+  "choices": [
+   "Abrasion",
+   "Puncture",
+   "Laceration",
+   "Avulsion"
+  ],
+  "correct_index": 0,
+  "explanation": "Abrasions are scrapes.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "abrasion"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "A cut from a sharp object is a(n):",
+  "choices": [
+   "Avulsion",
+   "Laceration",
+   "Abrasion",
+   "Contusion"
+  ],
+  "correct_index": 1,
+  "explanation": "Lacerations are cuts.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "laceration"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "The first step for severe bleeding is:",
+  "choices": [
+   "Ice",
+   "Elevating only",
+   "Direct pressure",
+   "Washing"
+  ],
+  "correct_index": 2,
+  "explanation": "Apply firm direct pressure.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "direct pressure"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A tourniquet is placed:",
+  "choices": [
+   "Directly on the wound",
+   "Over a joint",
+   "Below the wound",
+   "2 to 3 inches above the wound"
+  ],
+  "correct_index": 3,
+  "explanation": "Above the bleeding site.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "2 to 3 inches"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "If one tourniquet fails, you should:",
+  "choices": [
+   "Apply a second above the first",
+   "Loosen the first one",
+   "Wait and watch",
+   "Remove the first one"
+  ],
+  "correct_index": 0,
+  "explanation": "A second can be used.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "second tourniquet"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A hemostatic dressing is used for:",
+  "choices": [
+   "Burns",
+   "Neck or torso bleeding",
+   "Minor scrapes",
+   "Sprains"
+  ],
+  "correct_index": 1,
+  "explanation": "Where tourniquets can't go.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "hemostatic"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "An object embedded in a wound should be:",
+  "choices": [
+   "Removed",
+   "Cut",
+   "Left in place",
+   "Pulled out"
+  ],
+  "correct_index": 2,
+  "explanation": "Remove it only in hospital.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "embedded object"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A minor wound is cleaned with:",
+  "choices": [
+   "Alcohol",
+   "Hydrogen peroxide",
+   "Bleach",
+   "Soap and running water"
+  ],
+  "correct_index": 3,
+  "explanation": "Rinse for about 5 minutes.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "5 minutes"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Tetanus boosters are needed:",
+  "choices": [
+   "At least every 10 years",
+   "Every 50 years",
+   "Every month",
+   "Never"
+  ],
+  "correct_index": 0,
+  "explanation": "Boosters maintain immunity.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "Tetanus"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "A cold pack on a bruise is applied for:",
+  "choices": [
+   "Two hours",
+   "No more than 20 minutes",
+   "Only 10 seconds",
+   "All day long"
+  ],
+  "correct_index": 1,
+  "explanation": "Then wait 20 minutes.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "20 minutes"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Signs of infection include:",
+  "choices": [
+   "Numbness",
+   "Itching only",
+   "Red streaks and pus",
+   "Hiccups"
+  ],
+  "correct_index": 2,
+  "explanation": "Infection spreads from the wound.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "Red streaks"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A dressing differs from a bandage because it:",
+  "choices": [
+   "Holds the pad in place",
+   "Is an elastic wrap for a sprain",
+   "Is a rigid splint for a bone",
+   "Absorbs blood and sits on the wound"
+  ],
+  "correct_index": 3,
+  "explanation": "Bandages secure dressings.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "dressing is a pad"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Internal bleeding may show as:",
+  "choices": [
+   "A tender, swollen, rigid area",
+   "A dry scab over the wound",
+   "A skin rash on the belly",
+   "General sweating and chills"
+  ],
+  "correct_index": 0,
+  "explanation": "Blood collects inside.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "internal bleeding"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u10-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "If you must use an improvised tourniquet you should:",
+  "choices": [
+   "Never use any kind of tourniquet",
+   "Use it only if trained and pressure fails",
+   "Use it as the very first step",
+   "Use a piece of string tied tightly"
+  ],
+  "correct_index": 1,
+  "explanation": "It is a last resort.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch06-wounds-and-bleeding.md",
+   "heading": "improvised tourniquet"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The first step for a burn is to:",
+  "choices": [
+   "Remove stuck clothing",
+   "Apply butter",
+   "Stop the burning",
+   "Break blisters"
+  ],
+  "correct_index": 2,
+  "explanation": "Stop the source and cool.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "stop the burning"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "A burn should be cooled with:",
+  "choices": [
+   "Oil",
+   "Butter",
+   "Ice only",
+   "Clean running water"
+  ],
+  "correct_index": 3,
+  "explanation": "Cool running water lowers damage.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "clean, cool running water"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Never do this to a burn:",
+  "choices": [
+   "Break the blisters",
+   "Call 9-1-1 if unsure",
+   "Cool it",
+   "Cover loosely"
+  ],
+  "correct_index": 0,
+  "explanation": "Blisters protect the skin.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "do not remove pieces of clothing"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Dry chemical burns are first:",
+  "choices": [
+   "Soaked in a bath",
+   "Brushed off, then flushed",
+   "Wrapped and left",
+   "Rubbed into the skin"
+  ],
+  "correct_index": 1,
+  "explanation": "Brush off the powder with gloves.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "15 minutes"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Flushing a chemical burn lasts at least:",
+  "choices": [
+   "5 seconds",
+   "1 minute",
+   "15 minutes",
+   "2 minutes"
+  ],
+  "correct_index": 2,
+  "explanation": "Flush until EMS arrives or 15 minutes.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "15 minutes"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A suspected spinal injury requires:",
+  "choices": [
+   "Walking",
+   "Sitting them up",
+   "Moving them",
+   "Keeping the person still"
+  ],
+  "correct_index": 3,
+  "explanation": "Spinal injuries can be fatal.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "head, neck or spinal injury"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A helmet should be removed only to:",
+  "choices": [
+   "Give CPR",
+   "Check hair",
+   "Cool the head",
+   "Wash"
+  ],
+  "correct_index": 0,
+  "explanation": "It stabilizes the neck.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "helmet"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A sprain injures a:",
+  "choices": [
+   "Bone",
+   "Ligament",
+   "Tendon",
+   "Muscle"
+  ],
+  "correct_index": 1,
+  "explanation": "Sprain is a ligament injury.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "sprain"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A strain injures a:",
+  "choices": [
+   "Bone",
+   "Nerve",
+   "Muscle or tendon",
+   "Ligament"
+  ],
+  "correct_index": 2,
+  "explanation": "Strain involves muscle or tendon.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "strain"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "When unsure if a bone is broken you should:",
+  "choices": [
+   "Ignore it",
+   "Massage it firmly",
+   "Walk on it to test",
+   "Treat it as a fracture"
+  ],
+  "correct_index": 3,
+  "explanation": "Assume fracture.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "potential fractures"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Splint a body part in the position:",
+  "choices": [
+   "It was found",
+   "Rotated",
+   "Straightened forcibly",
+   "Bent more"
+  ],
+  "correct_index": 0,
+  "explanation": "Do not force it.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "position in which you found it"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "A nosebleed is managed by sitting:",
+  "choices": [
+   "Standing on one leg",
+   "Leaning slightly forward",
+   "Lying flat",
+   "Leaning back"
+  ],
+  "correct_index": 1,
+  "explanation": "Forward prevents swallowing blood.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "leaning slightly forward"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A knocked-out tooth should be kept in:",
+  "choices": [
+   "Alcohol",
+   "Water",
+   "Milk or saliva",
+   "Dry cloth"
+  ],
+  "correct_index": 2,
+  "explanation": "Milk preserves the root.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "cow's milk or saliva"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A sling is made from a:",
+  "choices": [
+   "Ice pack",
+   "Splint only",
+   "Dressing",
+   "Triangular bandage"
+  ],
+  "correct_index": 3,
+  "explanation": "A triangular bandage supports the arm.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "triangular bandage"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u11-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "A person with an electrical burn:",
+  "choices": [
+   "Needs medical evaluation",
+   "Needs only a bandage",
+   "Is fine",
+   "Needs ice"
+  ],
+  "correct_index": 0,
+  "explanation": "Injuries may be extensive.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "Electrical Burns"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q001",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Heat cramps are treated with:",
+  "choices": [
+   "Salt tablets by mouth",
+   "Rest and an electrolyte drink",
+   "A long hot bath",
+   "Vigorous exercise to sweat it out"
+  ],
+  "correct_index": 1,
+  "explanation": "Salt tablets are not effective.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "electrolytes and carbohydrates"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q002",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Heat stroke is:",
+  "choices": [
+   "A mild skin rash",
+   "Only a mild illness",
+   "A life-threatening emergency",
+   "A simple muscle cramp"
+  ],
+  "correct_index": 2,
+  "explanation": "The cooling system fails.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "Heat stroke"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q003",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The preferred heat stroke cooling is:",
+  "choices": [
+   "A fan blowing on the face alone",
+   "Resting quietly in the shade",
+   "A warm bath to relax",
+   "Immersion in cold water up to the neck"
+  ],
+  "correct_index": 3,
+  "explanation": "Fast cooling saves lives.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "immerse the person up to their neck"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q004",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Call 9-1-1 for heat exhaustion if the person:",
+  "choices": [
+   "Vomits or cannot take fluids",
+   "Sweats a little",
+   "Feels somewhat tired",
+   "Has a mild headache"
+  ],
+  "correct_index": 0,
+  "explanation": "Worsening signs need EMS.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "unable to take fluids"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q005",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A hypothermic person alert and able to swallow can have:",
+  "choices": [
+   "Hot black coffee",
+   "Warm non-caffeinated liquid",
+   "A glass of alcohol",
+   "A cold drink with ice"
+  ],
+  "correct_index": 1,
+  "explanation": "Warm broth helps.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "warm, non-caffeinated"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q006",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Frostbitten skin is often:",
+  "choices": [
+   "Red and itchy",
+   "Blistered only",
+   "Numb and waxy",
+   "Hot"
+  ],
+  "correct_index": 2,
+  "explanation": "Frostbite looks waxy and white.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "Frostbite"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q007",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Frostbite blisters should:",
+  "choices": [
+   "Be rubbed",
+   "Be burned",
+   "Be drained",
+   "Not be broken"
+  ],
+  "correct_index": 3,
+  "explanation": "Leave them intact.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "do not break them"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q008",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "The best base layer fabrics wick:",
+  "choices": [
+   "Sweat from skin",
+   "Wind",
+   "Snow",
+   "Rain"
+  ],
+  "correct_index": 0,
+  "explanation": "Cotton retains sweat.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "wicking"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q009",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A venomous snakebite shows:",
+  "choices": [
+   "Fever as the only sign",
+   "Two puncture wounds with swelling",
+   "A skin rash that itches",
+   "Bruising across the leg"
+  ],
+  "correct_index": 1,
+  "explanation": "The text lists a pair of punctures.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "pair of puncture wounds"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q010",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A tick is removed by pulling:",
+  "choices": [
+   "With oil or petroleum jelly",
+   "With a twisting motion",
+   "Straight out in one piece",
+   "With a burning match"
+  ],
+  "correct_index": 2,
+  "explanation": "Remove it quickly in one piece.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "remove the tick in one piece"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q011",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Stingray stings are soaked in:",
+  "choices": [
+   "Ice for 20 minutes",
+   "Rubbing alcohol",
+   "Cold water for an hour",
+   "Hot water for at least 20 minutes"
+  ],
+  "correct_index": 3,
+  "explanation": "Heat breaks down venom.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "20 minutes"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q012",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "If lightning threatens and no shelter is near:",
+  "choices": [
+   "Stay low with little ground contact",
+   "Stand under a tall tree",
+   "Run across open ground",
+   "Lie flat on the open ground"
+  ],
+  "correct_index": 0,
+  "explanation": "Reduce ground contact.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "lightning"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q013",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Wet clothing increases risk of:",
+  "choices": [
+   "Sunburn",
+   "Hypothermia",
+   "Burns",
+   "Heat stroke"
+  ],
+  "correct_index": 1,
+  "explanation": "Wet clothes chill the body.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "perspiration"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q014",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Poison Help center staff can:",
+  "choices": [
+   "Treat the person in person",
+   "Prescribe medication",
+   "Give instructions for exposure",
+   "Dispense medicine"
+  ],
+  "correct_index": 2,
+  "explanation": "Call for advice.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "poison control"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q015",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Basic water safety includes:",
+  "choices": [
+   "Swimming alone",
+   "Ignoring weather",
+   "Diving in shallow water",
+   "Life jackets and supervision"
+  ],
+  "correct_index": 3,
+  "explanation": "Prevention saves lives.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "Knowing how to swim"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ },
+ {
+  "id": "cf-u12-q016",
+  "event_id": "cpr-first-aid",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Heat illness can occur when:",
+  "choices": [
+   "Heavy clothing and hard work combine with heat",
+   "Only at extreme temperatures",
+   "Only during the summer months",
+   "Never in indoor settings"
+  ],
+  "correct_index": 0,
+  "explanation": "Risk exists at moderate temperatures.",
+  "source": {
+   "file": "events/cpr-first-aid/sources/markdown/ch07-injuries-and-environmental-emergencies.md",
+   "heading": "heavy protective clothing"
+  },
+  "objective_id": "o-fa",
+  "support": "source"
+ }
+]

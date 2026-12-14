@@ -1,0 +1,40 @@
+C|1|fact|o-care|Define: axilla|Underarm or armpit area.|N12|axilla
+C|1|fact|o-care|Define: bridge|A type of dental appliance that replaces missing or pulled teeth.|N12|bridge
+C|1|fact|o-care|Define: dandruff|Excessive shedding of dead skin cells from the scalp.|N12|dandruff
+C|1|fact|o-care|Define: gingivitis|An inflammation of the gums.|N12|gingivitis
+C|2|fact|o-care|Define: grooming|Practices to care for oneself, such as caring for fingernails and hair.|N12|grooming
+C|2|fact|o-care|Define: hygiene|Practices to keep the body clean.|N12|hygiene
+C|2|fact|o-care|Define: partial bath|Bath that includes washing the face, underarms, hands, and perineal area.|N12|partial bath
+C|3|fact|o-care|Define: pediculosis|An infestation of lice.|N12|pediculosis
+C|3|fact|o-care|Define: plaque|A substance that accumulates on the teeth from food and bacteria.|N12|plaque
+C|3|fact|o-care|Define: tartar|Hard deposits on the teeth that are filled with bacteria; may cause gum disease and loose teeth if not removed. and healthy as well.|N12|tartar
+Q|1|o-care|Which term means: underarm or armpit area?|axilla|hygiene|partial bath|tartar|The chapter glossary defines axilla.|N12|axilla
+Q|1|o-care|Which term means: a type of dental appliance that replaces missing or pulled teeth?|bridge|grooming|hygiene|plaque|The chapter glossary defines bridge.|N12|bridge
+Q|1|o-care|Which term means: excessive shedding of dead skin cells from the scalp?|dandruff|hygiene|bridge|axilla|The chapter glossary defines dandruff.|N12|dandruff
+Q|1|o-care|Which term means: an inflammation of the gums?|gingivitis|partial bath|dandruff|tartar|The chapter glossary defines gingivitis.|N12|gingivitis
+Q|2|o-care|Which term means: practices to care for oneself, such as caring for fingernails and hair?|grooming|axilla|partial bath|pediculosis|The chapter glossary defines grooming.|N12|grooming
+Q|2|o-care|Which term means: practices to keep the body clean?|hygiene|bridge|partial bath|plaque|The chapter glossary defines hygiene.|N12|hygiene
+Q|2|o-care|Which term means: bath that includes washing the face, underarms, hands, and perineal area?|partial bath|bridge|axilla|plaque|The chapter glossary defines partial bath.|N12|partial bath
+Q|3|o-care|Which term means: an infestation of lice?|pediculosis|partial bath|tartar|gingivitis|The chapter glossary defines pediculosis.|N12|pediculosis
+Q|3|o-care|Which term means: a substance that accumulates on the teeth from food and bacteria?|plaque|tartar|hygiene|gingivitis|The chapter glossary defines plaque.|N12|plaque
+Q|3|o-care|Which term means: hard deposits on the teeth that are filled with bacteria; may cause gum disease and loose teeth if not removed. and healthy as well?|tartar|hygiene|partial bath|pediculosis|The chapter glossary defines tartar.|N12|tartar
+C|3|fact|o-care|Define: mechanical lift|Special equipment used to lift and move or lift and weigh a person; also called hydraulic lift.|N11|mechanical lift
+C|3|fact|o-care|Define: positioning|The act of helping people into positions that promote comfort and health.|N11|positioning
+C|3|fact|o-care|Define: posture|The way a person holds and positions his body.|N11|posture
+C|3|fact|o-care|Define: lateral|Body position in which a person is lying on either side.|N11|lateral
+C|3|fact|o-care|Define: prone|Body position in which a person is lying on his stomach, or front side of the body.|N11|prone
+C|3|fact|o-care|Define: shearing|Rubbing or friction resulting from the skin moving one way and the bone underneath it remaining fixed or moving in the opposite direction.|N11|shearing
+C|3|fact|o-care|Define: supine|Body position in which a person is lying flat on his back.|N11|supine
+Q|3|o-care|Which term means: special equipment used to lift and move or lift and weigh a person; also called hydraulic lift?|mechanical lift|positioning|supine|prone|The chapter glossary defines mechanical lift.|N11|mechanical lift
+Q|3|o-care|Which term means: the act of helping people into positions that promote comfort and health?|positioning|prone|supine|shearing|The chapter glossary defines positioning.|N11|positioning
+Q|3|o-care|Which term means: the way a person holds and positions his body?|posture|mechanical lift|positioning|supine|The chapter glossary defines posture.|N11|posture
+Q|3|o-care|Which term means: body position in which a person is lying on either side?|lateral|transfer belt|posture|prone|The chapter glossary defines lateral.|N11|lateral
+Q|3|o-care|Which term means: body position in which a person is lying on his stomach, or front side of the body?|prone|posture|positioning|ambulation|The chapter glossary defines prone.|N11|prone
+Q|3|o-care|Which term means: rubbing or friction resulting from the skin moving one way and the bone underneath it remaining fixed or moving in the opposite direction?|shearing|supine|ambulation|mechanical lift|The chapter glossary defines shearing.|N11|shearing
+Q|3|o-care|Which term means: body position in which a person is lying flat on his back?|supine|prone|mechanical lift|lateral|The chapter glossary defines supine.|N11|supine
+C|2|fact|o-care|In Fowler's position the head and shoulders are raised|45 to 60 degrees|N11|head and shoulders are elevated 45 to 60 degrees
+Q|2|o-care|In Fowler's position the head and shoulders are raised|45 to 60 degrees|10 to 20 degrees|90 to 120 degrees|Below the heart|The text states this.|N11|head and shoulders are elevated 45 to 60 degrees
+C|2|fact|o-care|Bedbound residents should be repositioned at least every|Two hours|N11|repositioned at least every two hours
+Q|2|o-care|Bedbound residents should be repositioned at least every|Two hours|Four hours|Eight hours|Twelve hours|The text states this.|N11|repositioned at least every two hours
+C|2|fact|o-care|Residents in wheelchairs or chairs should be repositioned at least every|Hour|N11|Residents in wheelchairs or chairs should be repositioned at least every hour
+Q|2|o-care|Residents in wheelchairs or chairs should be repositioned at least every|Hour|Two hours|Four hours|Shift|The text states this.|N11|Residents in wheelchairs or chairs should be repositioned at least every hour

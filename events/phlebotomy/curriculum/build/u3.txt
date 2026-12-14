@@ -1,0 +1,34 @@
+# Unit 3: clerical skills, identification, labeling. Objective o-clerical
+C|1|fact|o-clerical|What must you check before drawing blood?|The requisition (examine all requisitions carefully before collecting)|B07|examining all requisitions
+C|1|fact|o-clerical|How many patient identifiers are required?|At least two (not including room number)|B07|at least two patient identifiers
+C|1|fact|o-clerical|Name acceptable patient identifiers.|Name, birth date and medical record number|B07|name, birth date
+C|1|fact|o-clerical|What organization recommends two identifiers?|The Joint Commission (National Patient Safety Goals)|B07|The Joint Commission
+C|1|fact|o-clerical|How should you ask an inpatient to identify themselves?|Ask them to state their name; never ask "Are you Mr. X?"|B07|Never ask
+C|2|fact|o-clerical|Why not ask "Are you Mr. Smith?"|A sedated or sleeping patient may answer yes to any question|B07|heavy sleeper
+C|2|fact|o-clerical|Where must the ID band information match?|The requisition, the ID band and the specimen labels|B07|requisition form, the ID band
+C|2|fact|o-clerical|What if a patient has no ID band?|Wait until the patient is banded unless a supervisor says otherwise|B07|identification band
+C|2|fact|o-clerical|What if the name differs between EMR and wristband?|Find out which spelling is correct before collecting|B07|spelling
+C|2|fact|o-clerical|What should you do if there is a discrepancy?|Ask the patient's nurse for help|B07|discrepancy
+C|1|fact|o-clerical|What happens to unlabeled specimens?|They are rejected and must be recollected|B07|Unlabeled specimens
+C|2|fact|o-clerical|When should tubes be labeled?|After collection, with the patient present (not before)|B07|prelabeling
+C|2|fact|o-clerical|Where does label information go on the tube?|The left end of the label is placed near the cap end|B07|cap end
+C|2|term|o-clerical|What is an EHR?|Electronic health record: secure, real-time patient information shared across providers|B07|electronic health record
+C|2|term|o-clerical|What are pre-examination variables?|Factors before testing such as patient ID and specimen labeling|B07|pre-examination variables
+C|2|fact|o-clerical|What should outpatient ID come before?|Registration and test ordering|B07|Outpatients must be correctly identified
+C|2|fact|o-clerical|Which tests need special handling?|The phlebotomist must know and follow facility policy for them|B07|special handling
+C|2|fact|o-clerical|What does the LIS do?|Laboratory information system for logging and tracking specimens|B01|laboratory information systems
+Q|1|o-clerical|How many patient identifiers are required before a draw?|At least two|One|Three always|None|Two identifiers are required.|B07|at least two patient identifiers
+Q|1|o-clerical|Which is an acceptable identifier?|Birth date|Room number|Bed color|Doctor's name|Room number is not allowed.|B07|name, birth date
+Q|2|o-clerical|Which is the best way to identify an inpatient?|Ask the patient to state their name|Ask "Are you Mr. X?"|Read the door sign|Ask a visitor|Open-ended prompts avoid false yes answers.|B07|Never ask
+Q|2|o-clerical|An unlabeled specimen reaches the lab. It is:|Rejected and recollected|Tested anyway|Labeled by the lab|Frozen|Policy requires rejection.|B07|Unlabeled specimens
+Q|2|o-clerical|When should tubes be labeled?|After collection with the patient present|Before entering the room|After a break|At the lab|Prelabeling risks mix-ups.|B07|prelabeling
+Q|2|o-clerical|The patient has no ID band. You should:|Wait until banded unless told otherwise|Draw anyway|Use room number|Skip the draw|A supervisor may direct otherwise.|B07|identification band
+Q|2|o-clerical|The wristband and EMR spell a name differently. You should:|Find which spelling is correct|Choose one|Ignore it|Draw first|The correct spelling must match everywhere.|B07|spelling
+Q|2|o-clerical|If information on the band and requisition disagrees, you should:|Ask the nurse for help|Guess|Draw anyway|Cancel the test|Seek clarification.|B07|discrepancy
+Q|2|o-clerical|Patient ID and specimen labeling are examples of:|Pre-examination variables|Examination variables|Post-examination variables|Quality control|They occur before testing.|B07|pre-examination variables
+Q|2|o-clerical|An EHR is:|An electronic health record|A type of tube|A cleaning agent|A lab test|It stores patient data.|B07|electronic health record
+Q|2|o-clerical|Outpatients must be identified:|Before registration|After testing|After billing|Not at all|ID comes first.|B07|Outpatients must be correctly identified
+Q|3|o-clerical|Why does the label match the ID band and requisition?|To avoid a wrong-patient result|To look neat|To save ink|For billing only|Mislabels cause dangerous errors.|B07|requisition form, the ID band
+Q|3|o-clerical|Label placement on a tube: information on the left end is near the:|Cap end|Bottom|Middle|Rim|The left end sits near the cap.|B07|cap end
+Q|3|o-clerical|Specimens for tests with special handling must be:|Handled per facility policy|Treated like all others|Discarded|Frozen|Special handling is required.|B07|special handling
+Q|2|o-clerical|A good record is important because it:|May be the only account of an event|Replaces labeling|Is optional|Is for the patient only|Documentation protects care and the facility.|B16|Good record keeping

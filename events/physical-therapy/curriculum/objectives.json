@@ -1,0 +1,42 @@
+{
+ "event_id": "physical-therapy",
+ "derived": false,
+ "authority": "HOSA Biotechnology Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-prof",
+   "title": "Profession of PT",
+   "weight_percent": 14
+  },
+  {
+   "id": "o-legal",
+   "title": "Legal and Ethical Considerations",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-msk",
+   "title": "PT for Musculoskeletal Conditions",
+   "weight_percent": 16
+  },
+  {
+   "id": "o-neuro",
+   "title": "PT for Neuromuscular Conditions",
+   "weight_percent": 16
+  },
+  {
+   "id": "o-cardio",
+   "title": "PT for Cardiopulmonary Conditions",
+   "weight_percent": 14
+  },
+  {
+   "id": "o-integ",
+   "title": "PT for Integumentary Conditions",
+   "weight_percent": 14
+  },
+  {
+   "id": "o-peds",
+   "title": "PT for Pediatrics and Older Adults",
+   "weight_percent": 16
+  }
+ ]
+}
