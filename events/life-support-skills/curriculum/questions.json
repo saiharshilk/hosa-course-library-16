@@ -48,10 +48,10 @@
   "level": 1,
   "stem": "If a person gives consent but then withdraws it, you should",
   "choices": [
-   "Wash your hands as soon as possible",
-   "The language you believe the person speaks",
+   "Wait ten minutes and then ask again",
+   "Ask a bystander to hold the person still",
    "Stop giving care and call EMS if you have not already",
-   "Ask a bystander to restrain them"
+   "Keep giving care until EMS arrives anyway"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -153,9 +153,9 @@
   "level": 2,
   "stem": "How should disposable gloves fit?",
   "choices": [
-   "Less than 10 seconds",
-   "One size too small",
-   "Very general and nonspecific",
+   "With the cuffs rolled down over the fingers",
+   "Loosely, a size too large, so they slip off easily",
+   "Tightly doubled up with one latex and one cotton pair",
    "Properly, and free of rips or tears"
   ],
   "correct_index": 3,
@@ -195,10 +195,10 @@
   "level": 2,
   "stem": "If gloves are not available, what should you do after giving care?",
   "choices": [
-   "Stop giving care and call EMS if you have not already",
+   "Wait until the next day to wash them",
    "Wash your hands as soon as possible",
-   "The language you believe the person speaks",
-   "Wait until the next day"
+   "Rinse your hands with water only when you get home",
+   "Wipe your hands on your clothing and move on"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -216,10 +216,10 @@
   "level": 2,
   "stem": "What do you do for a person who is unresponsive and not breathing?",
   "choices": [
-   "Check for injuries first",
-   "Public awareness programs and training",
+   "Check for injuries first and then call a friend",
+   "Move them to a chair and let them rest",
    "Start CPR and use an AED immediately",
-   "Chest compressions (Hands-Only CPR)"
+   "Give the person water and wait for symptoms"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -279,10 +279,10 @@
   "level": 3,
   "stem": "If you have language difficulty with the person, what should you tell the dispatcher?",
   "choices": [
-   "The person's name only",
+   "Only the person's age and where they were born",
    "The language you believe the person speaks",
-   "Wash your hands as soon as possible",
-   "Stop giving care and call EMS if you have not already"
+   "That you cannot help because of the barrier",
+   "The name of the nearest interpreter service"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -405,9 +405,9 @@
   "level": 1,
   "stem": "What does the Chain of Survival show?",
   "choices": [
-   "Public awareness programs and training",
-   "CPR certificate levels",
-   "Early high-quality CPR and rapid defibrillation",
+   "Levels of CPR certification and renewal dates",
+   "Steps for billing and records after an ambulance call",
+   "Types of AEDs and where they are installed in buildings",
    "Actions needed to give a cardiac arrest victim the best chance of survival"
   ],
   "correct_index": 3,
@@ -429,7 +429,7 @@
    "Early high-quality CPR and rapid defibrillation",
    "Public awareness programs and training",
    "Waiting for EMS only",
-   "Start CPR and use an AED immediately"
+   "Chest compressions (Hands-Only CPR)"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -449,8 +449,8 @@
   "choices": [
    "Rescue breaths only",
    "Chest compressions (Hands-Only CPR)",
-   "Start CPR and use an AED immediately",
-   "Public awareness programs and training"
+   "Public awareness programs and training",
+   "Early high-quality CPR and rapid defibrillation"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -489,9 +489,9 @@
   "level": 1,
   "stem": "In children, cardiac arrest is often secondary to",
   "choices": [
-   "A heart attack",
-   "Very general and nonspecific",
-   "Emergency telecommunicators",
+   "A heart attack caused by blocked arteries",
+   "Old age and chronic kidney disease",
+   "Sudden exercise in a warm room",
    "Respiratory failure or shock"
   ],
   "correct_index": 3,
@@ -511,8 +511,8 @@
   "stem": "What does preparedness include?",
   "choices": [
    "Public awareness programs and training",
+   "Early high-quality CPR and rapid defibrillation",
    "Chest compressions (Hands-Only CPR)",
-   "Start CPR and use an AED immediately",
    "Hospital building"
   ],
   "correct_index": 0,
@@ -615,10 +615,10 @@
   "level": 1,
   "stem": "Which term means: A lightweight, portable, computerized device that can identify an abnormal heart rhythm that may need a shock. If the AED identifies a shockable rhythm, it then can deliver an electrical shock through pads placed on the cardiac arrest victim's chest. The shock can reset an abnormal heart rhythm?",
   "choices": [
-   "Ventricular fibrillation",
+   "Ventricular fibrillation (the shockable rhythm)",
    "Automated external defibrillator (AED)",
-   "Start CPR and use an AED immediately",
-   "Public awareness programs and training"
+   "Return of spontaneous circulation (ROSC)",
+   "Public access defibrillation (PAD) programs"
   ],
   "correct_index": 1,
   "explanation": "The BLS glossary defines Automated external defibrillator (AED).",
@@ -1140,10 +1140,10 @@
   "level": 1,
   "stem": "What are signs of cardiac arrest?",
   "choices": [
-   "Delivers a shock that can stop an abnormal rhythm",
+   "The weight of your upper body",
    "Pale but breathing normally",
    "Unresponsive and not breathing or only gasping",
-   "Frequently ask for observations and feedback"
+   "The chest returns to its normal position"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -1203,10 +1203,10 @@
   "level": 1,
   "stem": "Compressing an adult more than what depth may decrease effectiveness and cause injury?",
   "choices": [
-   "3 cm",
+   "3 cm (about 1.2 inches)",
    "6 cm (2.4 inches)",
-   "Check electrodes",
-   "Their limitations"
+   "10 cm (about 4 inches)",
+   "4 cm (about 1.6 inches)"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -1224,10 +1224,10 @@
   "level": 1,
   "stem": "What is the single-rescuer compression-to-breath ratio for adults?",
   "choices": [
-   "The weight of your upper body",
+   "100 to 120 per minute",
    "15 to 2",
    "30 compressions to 2 breaths",
-   "Do not delay chest compressions"
+   "60 percent"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -1246,8 +1246,8 @@
   "stem": "What must happen after each compression?",
   "choices": [
    "The rescuer pauses 5 seconds",
-   "Resume CPR starting with compressions",
-   "Frequently ask for observations and feedback",
+   "Unresponsive and not breathing or only gasping",
+   "The weight of your upper body",
    "The chest returns to its normal position"
   ],
   "correct_index": 3,
@@ -1329,9 +1329,9 @@
   "level": 2,
   "stem": "How often should two trained responders switch compressions?",
   "choices": [
-   "By verbally acknowledging it",
+   "At least 5 but no more than 10 seconds",
    "Every 30 seconds",
-   "According to each member's skill level",
+   "Less than 10 seconds",
    "Every 2 minutes or when tiring"
   ],
   "correct_index": 3,
@@ -1371,10 +1371,10 @@
   "level": 2,
   "stem": "How long should a pulse check take?",
   "choices": [
-   "Call the member by name and make eye contact",
+   "About every 2 minutes",
    "At least 5 but no more than 10 seconds",
    "30 seconds",
-   "According to each member's skill level"
+   "Every 2 minutes or when tiring"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -1413,9 +1413,9 @@
   "level": 3,
   "stem": "If an adult has a pulse but is not breathing normally, how often is a rescue breath given?",
   "choices": [
-   "1 every 2 to 3 seconds",
-   "The chest returns to its normal position",
-   "According to each member's skill level",
+   "1 breath every 2 to 3 seconds (20 to 30 per minute)",
+   "1 breath every 10 seconds (6 per minute)",
+   "1 breath every minute (1 per minute)",
    "1 breath every 6 seconds (10 per minute)"
   ],
   "correct_index": 3,
@@ -1476,10 +1476,10 @@
   "level": 3,
   "stem": "What should be done for a pregnant woman in cardiac arrest?",
   "choices": [
-   "Return of spontaneous circulation",
+   "Check electrodes",
    "Place her face down",
    "Do not delay chest compressions",
-   "The status indicator and battery"
+   "Tell the Team Leader"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -1497,9 +1497,9 @@
   "level": 3,
   "stem": "When should the victim be moved during CPR?",
   "choices": [
-   "As soon as possible",
-   "Never under any circumstance",
-   "Early, before the situation gets worse",
+   "As soon as the person starts to gasp",
+   "Only after every cycle of 30 compressions and 2 breaths",
+   "Whenever a bystander asks you to move them",
    "Only if in a dangerous environment or CPR cannot be done effectively"
   ],
   "correct_index": 3,
@@ -1519,9 +1519,9 @@
   "stem": "What is the 1-way valve on a pocket mask for?",
   "choices": [
    "To let the rescuer's breath in and divert exhaled air away from the rescuer",
-   "What to do and how to communicate as part of a multirescuer team",
-   "Breathing, coughing, movement and a pulse or measurable blood pressure",
-   "To cool the victim"
+   "To keep the victim's mouth closed during compressions",
+   "To measure the victim's breathing rate for the rescuer",
+   "To let the rescuer's exhaled air mix with the victim's air freely"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -1539,7 +1539,7 @@
   "level": 1,
   "stem": "What does an AED do?",
   "choices": [
-   "Unresponsive and not breathing or only gasping",
+   "Resume CPR starting with compressions",
    "Delivers a shock that can stop an abnormal rhythm",
    "Starts the heart by itself always",
    "The shock dose is too low and likely unsuccessful"
@@ -1582,8 +1582,8 @@
   "stem": "What should you do immediately after a shock?",
   "choices": [
    "Check the pulse",
-   "The chest returns to its normal position",
    "Return of spontaneous circulation",
+   "The status indicator and battery",
    "Resume CPR starting with compressions"
   ],
   "correct_index": 3,
@@ -1666,7 +1666,7 @@
   "stem": "What happens if child pads are used on an adult?",
   "choices": [
    "The dose is too high",
-   "Unresponsive and not breathing or only gasping",
+   "Resume CPR starting with compressions",
    "Delivers a shock that can stop an abnormal rhythm",
    "The shock dose is too low and likely unsuccessful"
   ],
@@ -1687,9 +1687,9 @@
   "stem": "If only child pads are available for an adult, what is better?",
   "choices": [
    "High-quality CPR rather than shocking with child pads",
-   "Removing clothing only",
-   "A team discussion of how it went and what could improve",
-   "To perform effectively as part of a multirescuer team"
+   "Waiting for an adult AED before doing anything else",
+   "Placing the child pads on the back instead",
+   "Using the child pads and giving several shocks"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -1707,10 +1707,10 @@
   "level": 2,
   "stem": "Where should pads go when there is an implanted device?",
   "choices": [
-   "The shock dose is too low and likely unsuccessful",
+   "On the stomach, away from the chest",
    "Just below the device, with the pads not touching",
-   "Delivers a shock that can stop an abnormal rhythm",
-   "Directly over the device"
+   "On the person's back at the shoulder blade",
+   "Directly on top of the device with the pads touching"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -1791,10 +1791,10 @@
   "level": 3,
   "stem": "Does jewelry have to be removed before using an AED?",
   "choices": [
-   "Return of spontaneous circulation",
+   "Only rings must be removed",
    "Not unless it contacts the AED pads",
-   "Resume CPR starting with compressions",
-   "Only necklaces"
+   "Only necklaces, but earrings can stay",
+   "Yes, all jewelry must come off before pads are placed"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -1833,9 +1833,9 @@
   "level": 3,
   "stem": "What are signs of ROSC?",
   "choices": [
-   "Identifies themselves and prompts the Compressor to begin compressions",
-   "To let the rescuer's breath in and divert exhaled air away from the rescuer",
-   "Gasping only",
+   "Dilated pupils and shivering",
+   "A rash, itching and watery eyes",
+   "Pale skin, blue lips and loud gasping",
    "Breathing, coughing, movement and a pulse or measurable blood pressure"
   ],
   "correct_index": 3,
@@ -1875,9 +1875,9 @@
   "level": 3,
   "stem": "What should be inspected regularly on an AED?",
   "choices": [
-   "Do not delay chest compressions",
-   "The status indicator and battery",
    "Return of spontaneous circulation",
+   "The status indicator and battery",
+   "Resume CPR starting with compressions",
    "The case color"
   ],
   "correct_index": 1,
@@ -1917,8 +1917,8 @@
   "level": 1,
   "stem": "What must every team member understand?",
   "choices": [
+   "Frequently ask for observations and feedback",
    "Identifies themselves and prompts the Compressor to begin compressions",
-   "Breathing, coughing, movement and a pulse or measurable blood pressure",
    "Nothing about others",
    "What to do and how to communicate as part of a multirescuer team"
   ],
@@ -1959,10 +1959,10 @@
   "level": 1,
   "stem": "How should tasks be delegated?",
   "choices": [
-   "At least 5 but no more than 10 seconds",
+   "By verbally acknowledging it",
    "According to each member's skill level",
    "To the newest member",
-   "Call the member by name and make eye contact"
+   "In a friendly, controlled voice, avoiding shouting"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -1980,10 +1980,10 @@
   "level": 1,
   "stem": "What does the CPR Coach do when the victim is pulseless?",
   "choices": [
-   "What to do and how to communicate as part of a multirescuer team",
+   "A team discussion of how it went and what could improve",
    "Takes the pulse again",
    "Identifies themselves and prompts the Compressor to begin compressions",
-   "Breathing, coughing, movement and a pulse or measurable blood pressure"
+   "What to do and how to communicate as part of a multirescuer team"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -2043,10 +2043,10 @@
   "level": 1,
   "stem": "Who may speak up to stop a mistake?",
   "choices": [
-   "Only the leader",
+   "Only the Team Leader or the senior physician",
    "Anyone on the team regardless of role",
-   "At least 5 but no more than 10 seconds",
-   "Resume CPR starting with compressions"
+   "Only a member who has finished their own task",
+   "Only the CPR Coach, during a pause"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -2065,9 +2065,9 @@
   "stem": "What should the Team Leader do with observations?",
   "choices": [
    "Discuss them later",
-   "Unresponsive and not breathing or only gasping",
+   "A team discussion of how it went and what could improve",
    "Frequently ask for observations and feedback",
-   "The chest returns to its normal position"
+   "What to do and how to communicate as part of a multirescuer team"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -2085,9 +2085,9 @@
   "level": 2,
   "stem": "In closed-loop communication, the receiver",
   "choices": [
-   "Delivers a shock that can stop an abnormal rhythm",
-   "Writes it down only",
-   "Just below the device, with the pads not touching",
+   "Nods and starts the task without speaking",
+   "Writes the message down and waits for the leader to ask",
+   "Waits and repeats it after the event ends",
    "Repeats the message back and the sender confirms"
   ],
   "correct_index": 3,
@@ -2107,9 +2107,9 @@
   "stem": "How should the Team Leader give an instruction?",
   "choices": [
    "Call the member by name and make eye contact",
-   "According to each member's skill level",
-   "At least 5 but no more than 10 seconds",
-   "Shout across the room"
+   "Point and rely on gestures to avoid noise",
+   "Send the instruction through a nearby bystander",
+   "Shout the instruction toward the whole room at once"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -2191,9 +2191,9 @@
   "stem": "Why is communication practiced in teams?",
   "choices": [
    "To perform effectively as part of a multirescuer team",
-   "To avoid training",
-   "Administering medications and performing intubation",
-   "High-quality CPR rather than shocking with child pads"
+   "To replace the need for training in compressions",
+   "To lengthen the time between shocks",
+   "To keep team members from speaking up during the event"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -2211,10 +2211,10 @@
   "level": 3,
   "stem": "What is debriefing after a resuscitation?",
   "choices": [
-   "Delivers a shock that can stop an abnormal rhythm",
+   "Frequently ask for observations and feedback",
    "A team discussion of how it went and what could improve",
    "A skipped step",
-   "The shock dose is too low and likely unsuccessful"
+   "Identifies themselves and prompts the Compressor to begin compressions"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -2232,10 +2232,10 @@
   "level": 3,
   "stem": "How should a Team Leader speak during a resuscitation?",
   "choices": [
-   "Call the member by name and make eye contact",
+   "According to each member's skill level",
    "Loudly and aggressively",
    "In a friendly, controlled voice, avoiding shouting",
-   "According to each member's skill level"
+   "By verbally acknowledging it"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -2276,8 +2276,8 @@
   "choices": [
    "By verbally acknowledging it",
    "By nodding only",
-   "Every 2 minutes or when tiring",
-   "About every 2 minutes"
+   "According to each member's skill level",
+   "In a friendly, controlled voice, avoiding shouting"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -2295,10 +2295,10 @@
   "level": 3,
   "stem": "Which tasks may advanced providers do that BLS providers may not?",
   "choices": [
-   "Giving compressions",
+   "Giving chest compressions and using an AED",
    "Administering medications and performing intubation",
-   "In a friendly, controlled voice, avoiding shouting",
-   "Delivers a shock that can stop an abnormal rhythm"
+   "Calling 9-1-1 and getting the first aid kit",
+   "Checking the scene for safety and giving breaths"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -2316,10 +2316,10 @@
   "level": 1,
   "stem": "What are common causes of cardiac arrest in children?",
   "choices": [
-   "Exercise only",
-   "Retilt the head, ensure a proper seal and give the second breath",
+   "Falls from bed, old age and kidney disease",
+   "Sudden exercise, cold weather and poor diet",
    "Breathing emergencies, shock, congenital heart disorders and trauma",
-   "About 1 1/2 inches (about 4 cm, one third of the chest)"
+   "Diabetes, hearing loss and allergies"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -2339,7 +2339,7 @@
   "choices": [
    "At least 5 but no more than 10 seconds",
    "Faster",
-   "Anterior and posterior (front and back)",
+   "1 breath every 2 to 3 seconds (20 to 30 per minute)",
    "It is the same, 100 to 120 per minute"
   ],
   "correct_index": 3,
@@ -2359,9 +2359,9 @@
   "stem": "What is the compression depth for a child?",
   "choices": [
    "At least 2 inches (about 5 cm, one third of the chest)",
-   "Retilt the head, ensure a proper seal and give the second breath",
-   "Breathing emergencies, shock, congenital heart disorders and trauma",
-   "About 4 inches"
+   "About 3 inches (about 7.5 cm, half of the chest)",
+   "About 4 inches (about 10 cm, the whole chest)",
+   "About 1 inch (about 2.5 cm, one tenth of the chest)"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -2379,10 +2379,10 @@
   "level": 1,
   "stem": "What is the compression depth for an infant?",
   "choices": [
-   "Breathing emergencies, shock, congenital heart disorders and trauma",
+   "At least 2 inches (about 5 cm, as for a child)",
    "About 1 1/2 inches (about 4 cm, one third of the chest)",
-   "Retilt the head, ensure a proper seal and give the second breath",
-   "At least 2 inches"
+   "About 3 inches (about 7.5 cm, half of the chest)",
+   "About 1/2 inch (about 1 cm, one tenth of the chest)"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -2443,9 +2443,9 @@
   "stem": "How often is a rescue breath given to a child or infant who has a pulse?",
   "choices": [
    "1 breath every 2 to 3 seconds (20 to 30 per minute)",
-   "Follow the AED instructions and pad illustrations",
+   "At least 5 but no more than 10 seconds",
    "1 every 10 seconds",
-   "Anterior and posterior (front and back)"
+   "It is the same, 100 to 120 per minute"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -2463,7 +2463,7 @@
   "level": 2,
   "stem": "How long should a pulse check on a child take?",
   "choices": [
-   "Anterior and posterior (front and back)",
+   "1 breath every 2 to 3 seconds (20 to 30 per minute)",
    "At least 5 but no more than 10 seconds",
    "It is the same, 100 to 120 per minute",
    "30 seconds"
@@ -2484,10 +2484,10 @@
   "level": 2,
   "stem": "Which pulse is checked on a child?",
   "choices": [
-   "Radial only",
-   "One hand about 2 inches deep",
+   "Femoral at the groin, which is hard to find",
+   "Brachial in the arm, as for an infant",
    "Carotid, as for an adult",
-   "100 to 120 per minute"
+   "Radial at the wrist, as for an infant"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -2547,10 +2547,10 @@
   "level": 2,
   "stem": "If the collapse was witnessed in a child (BLS), what do you do first?",
   "choices": [
-   "Start 2 minutes of CPR",
+   "Start 2 minutes of CPR and then go find the AED",
    "Activate the emergency response system and get the AED",
-   "The adult dose",
-   "After about 2 minutes of CPR"
+   "Wait for another rescuer to check for a pulse",
+   "Give 5 rescue breaths before doing anything else"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -2568,8 +2568,8 @@
   "level": 3,
   "stem": "How much air does a child's breath need?",
   "choices": [
+   "Anterior and posterior (front and back)",
    "Follow the AED instructions and pad illustrations",
-   "1 breath every 2 to 3 seconds (20 to 30 per minute)",
    "Less, because lungs are smaller; just enough to begin chest rise",
    "The same as an adult"
   ],
@@ -2612,8 +2612,8 @@
   "choices": [
    "Retilt the head, ensure a proper seal and give the second breath",
    "Give 10 breaths",
-   "Breathing emergencies, shock, congenital heart disorders and trauma",
-   "About 1 1/2 inches (about 4 cm, one third of the chest)"
+   "About 1 1/2 inches (about 4 cm, one third of the chest)",
+   "At least 2 inches (about 5 cm, one third of the chest)"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -2695,9 +2695,9 @@
   "stem": "When are pediatric AED pads used?",
   "choices": [
    "For a child younger than 8 years or under 55 pounds (25 kg)",
-   "Retilt the head, ensure a proper seal and give the second breath",
-   "Only in hospitals",
-   "About 1 1/2 inches (about 4 cm, one third of the chest)"
+   "For infants only, never for a child of 5 years",
+   "For anyone older than 8 years or over 55 pounds (25 kg)",
+   "For adults only, never for a child"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -2820,10 +2820,10 @@
   "level": 2,
   "stem": "Where do pads go?",
   "choices": [
-   "Anterior and posterior (front and back)",
-   "Reduces the shock dose the AED delivers",
+   "On the arms and legs to keep the pads from touching",
+   "Over any jewelry, to keep it from touching the skin",
    "Directly on bare skin, not over clothing",
-   "Over clothing"
+   "Over a thin shirt, as long as it is cotton and dry"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -2841,9 +2841,9 @@
   "level": 2,
   "stem": "How may adult pads be placed on a small child to avoid touching?",
   "choices": [
-   "At least 5 but no more than 10 seconds",
+   "Follow the AED instructions and pad illustrations",
    "Both on the legs",
-   "It is the same, 100 to 120 per minute",
+   "They should be about equal",
    "Anterior and posterior (front and back)"
   ],
   "correct_index": 3,
@@ -2925,8 +2925,8 @@
   "level": 2,
   "stem": "How is pad placement determined?",
   "choices": [
+   "Less, because lungs are smaller; just enough to begin chest rise",
    "Anterior and posterior (front and back)",
-   "1 breath every 2 to 3 seconds (20 to 30 per minute)",
    "Always use the back",
    "Follow the AED instructions and pad illustrations"
   ],
@@ -2967,10 +2967,10 @@
   "level": 3,
   "stem": "Which child compression technique does the Red Cross describe for a small child?",
   "choices": [
-   "Carotid, as for an adult",
+   "Two fingers placed just below the nipple line",
    "One hand about 2 inches deep",
-   "Two elbows",
-   "100 to 120 per minute"
+   "Two hands, one on top of the other, about 3 inches deep",
+   "The heel of one hand only, about 1/2 inch deep"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -3051,10 +3051,10 @@
   "level": 1,
   "stem": "Why do young children choke on food?",
   "choices": [
-   "It may push the object deeper",
+   "They drink too little water with their food",
    "They do not chew thoroughly and swallow whole",
-   "Potential complications",
-   "They drink too little"
+   "They talk quietly and forget to swallow",
+   "They eat too slowly and get tired during meals"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -3072,10 +3072,10 @@
   "level": 1,
   "stem": "What should you do before giving care to a choking person?",
   "choices": [
-   "Start thrusts blindly",
-   "Back slaps and chest thrusts",
+   "Give the person water and wait to see if they cough",
+   "Start abdominal thrusts without looking or asking",
    "Check the scene, form an initial impression and obtain consent",
-   "Do not let them leave your presence or be alone"
+   "Walk away and call a relative to come help"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -3093,9 +3093,9 @@
   "level": 1,
   "stem": "In the Red Cross chapter, adult and child choking care is",
   "choices": [
-   "Do not let them leave your presence or be alone",
-   "Only a pat on the head",
-   "They do not chew thoroughly and swallow whole",
+   "Water, rest and a slap on the back every minute",
+   "Finger sweeps and mouth-to-mouth breaths until help arrives",
+   "Chest compressions only, with no back blows",
    "Sets of 5 back blows and 5 abdominal thrusts"
   ],
   "correct_index": 3,
@@ -3199,9 +3199,9 @@
   "stem": "Where are infant chest thrusts delivered?",
   "choices": [
    "Over the lower half of the breastbone",
-   "CPR starting with compressions",
-   "On the stomach",
-   "Activate the emergency response system"
+   "Over the upper back between the shoulder blades",
+   "Over the stomach, just below the breastbone",
+   "On the neck, just above the collarbone"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -3240,10 +3240,10 @@
   "level": 2,
   "stem": "If a choking adult becomes unresponsive, what do you do?",
   "choices": [
-   "Activate the emergency response system",
-   "Compressions, then look in the mouth, then try breaths",
+   "Do a blind finger sweep to remove the object",
+   "Give water and a back blow to clear the airway",
    "Lower to a firm flat surface and begin CPR with compressions",
-   "Use a finger sweep"
+   "Wait for EMS and monitor for breathing"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -3261,9 +3261,9 @@
   "level": 2,
   "stem": "When should you do a finger sweep?",
   "choices": [
-   "After every thrust",
-   "When the person can cough or speak or becomes unresponsive",
-   "About 2 minutes",
+   "Always, after every back blow or abdominal thrust",
+   "Only for infants, using a hooked finger",
+   "Never, even when the object can be seen",
    "Only when an object is seen; never a blind sweep"
   ],
   "correct_index": 3,
@@ -3408,10 +3408,10 @@
   "level": 2,
   "stem": "If mild obstruction continues or becomes severe, what do you do?",
   "choices": [
-   "Stop watching",
-   "CPR starting with compressions",
+   "Stop watching the person because the choking has ended",
+   "Give the person water to wash the object down",
    "Activate the emergency response system",
-   "After about 2 minutes of CPR"
+   "Leave so you can tell the family later"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -3429,9 +3429,9 @@
   "level": 3,
   "stem": "What should you do if a choking person tries to leave?",
   "choices": [
-   "Back slaps and chest thrusts",
-   "Call tomorrow",
-   "Check the scene, form an initial impression and obtain consent",
+   "Ask them to promise to come back later",
+   "Let them leave to go to the restroom alone",
+   "Follow them only after you have finished your shift",
    "Do not let them leave your presence or be alone"
   ],
   "correct_index": 3,
@@ -3451,9 +3451,9 @@
   "stem": "How should each of the 5 back blows be given to an infant (Red Cross)?",
   "choices": [
    "Separately from the others",
-   "A call to 9-1-1 and care",
-   "Back slaps and chest thrusts",
-   "Very softly"
+   "With the heel of the hand on the stomach",
+   "Very softly, as a pat on the head",
+   "All at once as a single rubbing motion"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -3471,10 +3471,10 @@
   "level": 3,
   "stem": "If an infant becomes unresponsive while choking, what is started?",
   "choices": [
-   "Activate the emergency response system",
+   "Water and a finger sweep",
    "CPR starting with compressions",
-   "After about 2 minutes of CPR",
-   "Abdominal thrusts"
+   "Back slaps again, up to 10 more",
+   "Abdominal thrusts, one every 5 seconds"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -3492,10 +3492,10 @@
   "level": 3,
   "stem": "If breaths do not go in during choking CPR, what is repeated?",
   "choices": [
-   "Lower to a firm flat surface and begin CPR with compressions",
-   "Only pulse checks",
+   "Only pulse checks and then a wait of 5 minutes",
+   "Only breaths, and nothing else, until EMS arrives",
    "Compressions, then look in the mouth, then try breaths",
-   "Activate the emergency response system"
+   "Only back blows between each cycle"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -3535,9 +3535,9 @@
   "stem": "What should a person who is choking and unable to speak, cry or cough receive?",
   "choices": [
    "A call to 9-1-1 and care",
-   "Look for the object",
-   "Nothing",
-   "Back slaps and chest thrusts"
+   "Only a back blow and then nothing",
+   "A walk outside and a glass of water",
+   "A pat on the back and a rest on the bed"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -3555,10 +3555,10 @@
   "level": 3,
   "stem": "When do you stop the 5 and 5 sets in the Red Cross chapter?",
   "choices": [
-   "About 2 minutes",
+   "Only when the ambulance has arrived",
    "When the person can cough or speak or becomes unresponsive",
-   "Only when an object is seen; never a blind sweep",
-   "After 10 sets exactly"
+   "After 10 sets exactly, no matter what happens",
+   "After exactly 1 minute, no matter what happens"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -3619,9 +3619,9 @@
   "stem": "How is respiratory arrest recognized?",
   "choices": [
    "Unresponsive, not breathing or only gasping, with a pulse",
-   "Just enough to make the chest rise",
-   "No pulse and no breathing",
-   "Into the infant's nose and mouth"
+   "Unresponsive with no breathing and no pulse",
+   "Awake and coughing, with no pulse at all",
+   "Responsive, pale and sweating with a fast pulse"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -3661,7 +3661,7 @@
   "stem": "How is a breath given without a barrier to an infant?",
   "choices": [
    "Into the stomach",
-   "1 breath every 6 seconds",
+   "Unresponsive, not breathing or only gasping, with a pulse",
    "Into the infant's nose and mouth",
    "Just enough to make the chest rise"
   ],
@@ -3681,9 +3681,9 @@
   "level": 1,
   "stem": "If the chest does not rise during a breath, what is done?",
   "choices": [
-   "Women, the elderly and people with diabetes",
-   "Signs of injection or a medication patch",
-   "Press the stomach",
+   "Press on the stomach to push air into the lungs",
+   "Shake the person gently to wake them",
+   "Stop giving breaths and begin 10 more compressions",
    "Repeat the head tilt-chin lift and try again"
   ],
   "correct_index": 3,
@@ -3705,7 +3705,7 @@
    "Just enough to make the chest rise",
    "As hard as possible",
    "Into the infant's nose and mouth",
-   "1 breath every 6 seconds"
+   "Unresponsive, not breathing or only gasping, with a pulse"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -3744,10 +3744,10 @@
   "level": 2,
   "stem": "Which are examples of opioids?",
   "choices": [
-   "Every minute counts in heart attack care",
-   "Signs of injection or a medication patch",
+   "Vitamin C, iron, calcium and zinc",
+   "Insulin, glucose, adrenaline and caffeine",
    "Morphine, oxycodone, fentanyl and heroin",
-   "Aspirin and ibuprofen"
+   "Aspirin, ibuprofen, acetaminophen and naproxen"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -3765,9 +3765,9 @@
   "level": 2,
   "stem": "What is naloxone?",
   "choices": [
-   "Victims and bystanders fail to recognize the signs",
-   "A pain medicine",
-   "Check to see if the person responds and call for help",
+   "A device that delivers shocks to the heart",
+   "A vitamin that helps the body heal faster",
+   "A pain medicine that treats mild overdoses",
    "An antidote that reverses the effects of an opioid overdose"
   ],
   "correct_index": 3,
@@ -3809,8 +3809,8 @@
   "choices": [
    "Chest compressions",
    "1 rescue breath every 6 seconds",
-   "The receiving hospital is alerted",
-   "Onset time or last known well time"
+   "Every minute counts in heart attack care",
+   "Less than 90 minutes"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -3828,8 +3828,8 @@
   "level": 3,
   "stem": "What do you look for on the skin when opioid use is suspected?",
   "choices": [
-   "Onset time or last known well time",
-   "Every minute counts in heart attack care",
+   "High-quality CPR",
+   "An antidote that reverses the effects of an opioid overdose",
    "Signs of injection or a medication patch",
    "Hair color"
   ],
@@ -3912,10 +3912,10 @@
   "level": 3,
   "stem": "What do you do first if you suspect opioid poisoning?",
   "choices": [
-   "Walk away",
-   "Every minute counts in heart attack care",
+   "Leave the person alone and watch from across the room",
+   "Give food and wait for them to wake up",
    "Check to see if the person responds and call for help",
-   "An antidote that reverses the effects of an opioid overdose"
+   "Give them water and ask them to sit up"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -3955,9 +3955,9 @@
   "stem": "In F.A.S.T., what does the S check for?",
   "choices": [
    "Speech that is slurred or jumbled",
-   "Face drooping",
-   "Strength",
-   "Time to call 9-1-1 right away"
+   "Sleep that is deeper than normal at night",
+   "Sweating that comes on after a long meal",
+   "Strength in the legs while walking"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -3975,10 +3975,10 @@
   "level": 1,
   "stem": "In F.A.S.T., what does the T mean?",
   "choices": [
-   "Treatment later",
+   "Temperature taken by mouth every 15 minutes",
    "Time to call 9-1-1 right away",
-   "Speech that is slurred or jumbled",
-   "Face drooping"
+   "Treatment that can wait until the next morning",
+   "Time to take the person for a walk"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -3997,9 +3997,9 @@
   "stem": "What is the most common heart attack symptom?",
   "choices": [
    "Cough",
-   "Less than 90 minutes",
+   "Onset time or last known well time",
    "Chest pain or discomfort",
-   "Begin to die within minutes"
+   "The receiving hospital is alerted"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -4017,9 +4017,9 @@
   "level": 1,
   "stem": "Who may have less typical heart attack signs?",
   "choices": [
-   "Signs of injection or a medication patch",
-   "Only teenagers",
-   "Repeat the head tilt-chin lift and try again",
+   "Only children under 8 years of age",
+   "Healthy teenagers and young adult athletes",
+   "Only middle-aged men who smoke heavily",
    "Women, the elderly and people with diabetes"
   ],
   "correct_index": 3,
@@ -4040,8 +4040,8 @@
   "choices": [
    "Shortness of breath, weakness, unusual fatigue, cold sweat, dizziness",
    "Itching",
-   "Check to see if the person responds and call for help",
-   "An antidote that reverses the effects of an opioid overdose"
+   "Onset time or last known well time",
+   "Victims and bystanders fail to recognize the signs"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4080,10 +4080,10 @@
   "level": 2,
   "stem": "What is the goal time from contact to treatment for heart attack?",
   "choices": [
-   "Mild pain or discomfort",
+   "1 breath every 2 to 3 seconds",
    "24 hours",
    "Less than 90 minutes",
-   "High-quality CPR"
+   "1 rescue breath every 6 seconds"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -4102,8 +4102,8 @@
   "stem": "What does \"Time is muscle\" mean?",
   "choices": [
    "Exercise builds heart",
-   "Signs of injection or a medication patch",
-   "Onset time or last known well time",
+   "1 rescue breath every 6 seconds",
+   "1 breath every 2 to 3 seconds",
    "Every minute counts in heart attack care"
   ],
   "correct_index": 3,
@@ -4164,7 +4164,7 @@
   "level": 2,
   "stem": "What time must providers know in a stroke?",
   "choices": [
-   "1 rescue breath every 6 seconds",
+   "Chest pain or discomfort",
    "The receiving hospital is alerted",
    "Onset time or last known well time",
    "Shift time"
@@ -4208,7 +4208,7 @@
   "choices": [
    "The receiving hospital is alerted",
    "Onset time or last known well time",
-   "1 rescue breath every 6 seconds",
+   "Chest pain or discomfort",
    "The family is billed"
   ],
   "correct_index": 0,
@@ -4248,10 +4248,10 @@
   "level": 3,
   "stem": "What delays EMS access in heart attacks?",
   "choices": [
-   "Every minute counts in heart attack care",
-   "An antidote that reverses the effects of an opioid overdose",
+   "A shortage of trained emergency staff",
+   "The cost of the ambulance ride",
    "Victims and bystanders fail to recognize the signs",
-   "Ambulance cost"
+   "Weather and traffic on the way to the hospital"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -4291,9 +4291,9 @@
   "stem": "Where should a stroke patient be triaged?",
   "choices": [
    "To the closest stroke centre or hospital with emergency stroke care",
-   "An antidote that reverses the effects of an opioid overdose",
-   "To a pharmacy",
-   "Shortness of breath, weakness, unusual fatigue, cold sweat, dizziness"
+   "To a pharmacy, to buy an aspirin",
+   "To any clinic that is open and nearby",
+   "To the person's home, for rest and fluids"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4332,10 +4332,10 @@
   "level": 1,
   "stem": "What if you are unsure how severe the illness is?",
   "choices": [
-   "A life-threatening allergic reaction",
+   "Begin giving care immediately",
    "Give medicine",
    "Call for help early rather than wait",
-   "Blood flowing continuously or spurting"
+   "Pack as close to the source of bleeding as possible"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -4375,9 +4375,9 @@
   "stem": "When may you give medications?",
   "choices": [
    "Only if allowed by state law and you are trained and authorized",
-   "If bleeding has not stopped after tightening the first",
-   "For anyone",
-   "Within 2 hours of first signs"
+   "Whenever you have the medicine in your own bag",
+   "Anytime the person asks you for a pill",
+   "Only when the person's family says it is fine"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4395,10 +4395,10 @@
   "level": 1,
   "stem": "When do most people who die of a heart attack die?",
   "choices": [
-   "Call 9-1-1 and give care",
+   "Within 3 hours of arriving at the hospital",
    "Within 2 hours of first signs",
-   "At night only",
-   "If bleeding has not stopped after tightening the first"
+   "Within 2 days after they first feel unwell",
+   "Within 1 week of the first signs"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -4461,7 +4461,7 @@
    "Coordinating the inhaler to get the full dose",
    "Measuring the pulse",
    "Confusion, seizures or unresponsiveness",
-   "Pack as close to the source of bleeding as possible"
+   "A life-threatening allergic reaction"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4500,8 +4500,8 @@
   "level": 2,
   "stem": "What is anaphylaxis?",
   "choices": [
-   "Blood flowing continuously or spurting",
-   "Call for help early rather than wait",
+   "Coordinating the inhaler to get the full dose",
+   "Confusion, seizures or unresponsiveness",
    "A life-threatening allergic reaction",
    "A mild rash"
   ],
@@ -4521,9 +4521,9 @@
   "level": 2,
   "stem": "What is done at the auto-injector site after use?",
   "choices": [
-   "Call 9-1-1 or tell someone to",
+   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
    "Rub with water",
-   "Begin giving care immediately",
+   "Call 9-1-1 or tell someone to",
    "Massage for several seconds"
   ],
   "correct_index": 3,
@@ -4543,9 +4543,9 @@
   "stem": "What can severe low or high blood sugar cause?",
   "choices": [
    "Confusion, seizures or unresponsiveness",
-   "Blood flowing continuously or spurting",
+   "A life-threatening allergic reaction",
    "Better sleep",
-   "Call for help early rather than wait"
+   "Coordinating the inhaler to get the full dose"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4563,10 +4563,10 @@
   "level": 3,
   "stem": "When unsure about a diabetic emergency, what is safest?",
   "choices": [
-   "Give insulin",
+   "Wait and see whether the person improves on their own",
    "Call 9-1-1 and give care",
-   "If bleeding has not stopped after tightening the first",
-   "Within 2 hours of first signs"
+   "Give a large meal and ask the person to rest",
+   "Give insulin from the person's own supply"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -4627,9 +4627,9 @@
   "stem": "What can cause shock?",
   "choices": [
    "Life-threatening bleeding, infection, dehydration, heart problems and anaphylaxis",
-   "Cold weather only",
-   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
-   "Circulation beyond the injury (temperature, color, feeling)"
+   "Heat exposure, lack of sleep, boredom and headaches",
+   "Loud noise, bright light, thirst and sneezing",
+   "A slight cold, mild hunger and a short walk"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4668,10 +4668,10 @@
   "level": 1,
   "stem": "What shows life-threatening bleeding?",
   "choices": [
-   "Confusion, seizures or unresponsiveness",
+   "Shock, if necessary",
    "Slow oozing only",
    "Blood flowing continuously or spurting",
-   "Call for help early rather than wait"
+   "Circulation beyond the injury (temperature, color, feeling)"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -4689,9 +4689,9 @@
   "level": 1,
   "stem": "What should you do when bleeding is life-threatening?",
   "choices": [
-   "Pack as close to the source of bleeding as possible",
-   "Elevate only",
-   "Circulation beyond the injury (temperature, color, feeling)",
+   "Give the person food and water to rest",
+   "Wash the wound well with soap and then wait",
+   "Wait for the bleeding to stop on its own first",
    "Call 9-1-1 and get a bleeding control kit, first aid kit and AED"
   ],
   "correct_index": 3,
@@ -4773,9 +4773,9 @@
   "level": 1,
   "stem": "What do you check after the bleeding stops?",
   "choices": [
-   "Height",
-   "Pack as close to the source of bleeding as possible",
-   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
+   "Hair color, height and the person's weight",
+   "Only the skin color on the face and neck",
+   "Only whether the person feels thirsty or hungry",
    "Circulation beyond the injury (temperature, color, feeling)"
   ],
   "correct_index": 3,
@@ -4795,9 +4795,9 @@
   "stem": "Where do you check circulation?",
   "choices": [
    "On the side of the injury farthest from the heart",
-   "Under the arm",
-   "2 to 3 inches above the first, closer to the heart",
-   "Between the wound and the heart"
+   "On the side of the injury closest to the heart",
+   "Only on the person's other, uninjured limb",
+   "On the person's forehead and neck"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4815,10 +4815,10 @@
   "level": 2,
   "stem": "If bleeding recurs, what do you do?",
   "choices": [
-   "Remove all dressings",
+   "Add several new dressings and bandages over the first one",
    "Remove the bandage, leave the single dressing and apply direct pressure",
-   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
-   "Only if allowed by state law and you are trained and authorized"
+   "Remove every dressing and start the wound over",
+   "Wait and let the bleeding settle without doing anything"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -4836,10 +4836,10 @@
   "level": 2,
   "stem": "What do you give care for after bleeding is controlled?",
   "choices": [
-   "Use bandage splitting",
+   "Circulation beyond the injury (temperature, color, feeling)",
    "Thirst",
    "Shock, if necessary",
-   "A position of comfort"
+   "Blood flowing continuously or spurting"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -4879,9 +4879,9 @@
   "stem": "When may a second tourniquet be used?",
   "choices": [
    "If bleeding has not stopped after tightening the first",
-   "Before the first",
-   "Only if allowed by state law and you are trained and authorized",
-   "Within 2 hours of first signs"
+   "Before the first one is placed on the limb",
+   "Only when a doctor asks for a second one",
+   "Never, because one tourniquet is always enough"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4899,10 +4899,10 @@
   "level": 3,
   "stem": "Where does the second tourniquet go?",
   "choices": [
-   "Between the wound and the heart",
+   "At the wound edge, directly over the bleeding",
    "2 to 3 inches above the first, closer to the heart",
-   "On the side of the injury farthest from the heart",
-   "At the wound edge"
+   "On the other limb, to balance the pressure",
+   "Below the first one, nearer the wound"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -4920,10 +4920,10 @@
   "level": 3,
   "stem": "What is the goal when packing a wound?",
   "choices": [
-   "Pack lightly at the edge",
-   "Coordinating the inhaler to get the full dose",
+   "Pack lightly at the edge of the wound only",
+   "Pour water into the wound to wash out blood",
    "Pack as close to the source of bleeding as possible",
-   "Circulation beyond the injury (temperature, color, feeling)"
+   "Wrap the wound loosely and leave it open"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -4941,9 +4941,9 @@
   "level": 3,
   "stem": "What if you lack gloves and bleeding is life-threatening?",
   "choices": [
-   "Call 9-1-1 or tell someone to",
+   "Use bandage splitting",
    "Wait for gloves",
-   "Massage for several seconds",
+   "Pack as close to the source of bleeding as possible",
    "Begin giving care immediately"
   ],
   "correct_index": 3,
@@ -4983,10 +4983,10 @@
   "level": 3,
   "stem": "What should you do after a traumatic amputation?",
   "choices": [
-   "Begin giving care immediately",
+   "Wash the wound and take a nap",
    "Call 9-1-1 or tell someone to",
-   "Take a nap",
-   "Massage for several seconds"
+   "Wait and check back in an hour",
+   "Ignore it unless the person asks"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",

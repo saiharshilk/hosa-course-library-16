@@ -27,8 +27,8 @@
   "id": "ls04",
   "category": "distractors",
   "severity": "medium",
-  "status": "open",
-  "issue": "For about 120 questions the wrong answers were taken from other answers in the same topic to balance answer length. Many are easy to eliminate.",
+  "status": "partly-resolved",
+  "issue": "Review pass: for 64 questions the wrong answers were rewritten by hand to match the correct answer in length and type. About 68 others still use wrong answers taken from other answers of the same type in the same topic; these are easier to eliminate. Glossary 'which term' questions use other glossary terms.",
   "affects": "all"
  },
  {

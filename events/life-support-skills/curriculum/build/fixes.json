@@ -7,14 +7,6 @@
    "Only if specifically trained to perform in-water rescues"
   ]
  },
- "ls-u1-q003": {
-  "choices": [
-   "Stop giving care and call EMS if you have not already",
-   "Ask a bystander to restrain them",
-   "The language you believe the person speaks",
-   "Wash your hands as soon as possible"
-  ]
- },
  "ls-u1-q006": {
   "choices": [
    "When there is evidence of criminal activity or a hostile or suicidal person",
@@ -31,30 +23,6 @@
    "After forming an initial impression but before touching the person"
   ]
  },
- "ls-u1-q008": {
-  "choices": [
-   "Properly, and free of rips or tears",
-   "One size too small",
-   "Very general and nonspecific",
-   "Less than 10 seconds"
-  ]
- },
- "ls-u1-q010": {
-  "choices": [
-   "Wash your hands as soon as possible",
-   "Wait until the next day",
-   "The language you believe the person speaks",
-   "Stop giving care and call EMS if you have not already"
-  ]
- },
- "ls-u1-q011": {
-  "choices": [
-   "Start CPR and use an AED immediately",
-   "Check for injuries first",
-   "Chest compressions (Hands-Only CPR)",
-   "Public awareness programs and training"
-  ]
- },
  "ls-u1-q013": {
   "choices": [
    "Always, if you think the situation is an emergency",
@@ -63,20 +31,12 @@
    "After forming an initial impression but before touching the person"
   ]
  },
- "ls-u1-q014": {
-  "choices": [
-   "The language you believe the person speaks",
-   "The person's name only",
-   "Wash your hands as soon as possible",
-   "Stop giving care and call EMS if you have not already"
-  ]
- },
  "ls-u2-q001": {
   "choices": [
    "Actions needed to give a cardiac arrest victim the best chance of survival",
-   "CPR certificate levels",
-   "Early high-quality CPR and rapid defibrillation",
-   "Public awareness programs and training"
+   "Steps for billing and records after an ambulance call",
+   "Types of AEDs and where they are installed in buildings",
+   "Levels of CPR certification and renewal dates"
   ]
  },
  "ls-u2-q002": {
@@ -84,119 +44,87 @@
    "Early high-quality CPR and rapid defibrillation",
    "Waiting for EMS only",
    "Public awareness programs and training",
-   "Start CPR and use an AED immediately"
+   "Chest compressions (Hands-Only CPR)"
   ]
  },
  "ls-u2-q003": {
   "choices": [
    "Chest compressions (Hands-Only CPR)",
    "Rescue breaths only",
-   "Start CPR and use an AED immediately",
-   "Public awareness programs and training"
-  ]
- },
- "ls-u2-q005": {
-  "choices": [
-   "Respiratory failure or shock",
-   "A heart attack",
-   "Very general and nonspecific",
-   "Emergency telecommunicators"
+   "Public awareness programs and training",
+   "Early high-quality CPR and rapid defibrillation"
   ]
  },
  "ls-u2-q006": {
   "choices": [
    "Public awareness programs and training",
    "Hospital building",
-   "Start CPR and use an AED immediately",
-   "Chest compressions (Hands-Only CPR)"
-  ]
- },
- "ls-u2-q011": {
-  "choices": [
-   "Automated external defibrillator (AED)",
-   "Ventricular fibrillation",
-   "Public awareness programs and training",
-   "Start CPR and use an AED immediately"
+   "Chest compressions (Hands-Only CPR)",
+   "Early high-quality CPR and rapid defibrillation"
   ]
  },
  "ls-u3-q001": {
   "choices": [
    "Unresponsive and not breathing or only gasping",
    "Pale but breathing normally",
-   "Frequently ask for observations and feedback",
-   "Delivers a shock that can stop an abnormal rhythm"
-  ]
- },
- "ls-u3-q004": {
-  "choices": [
-   "6 cm (2.4 inches)",
-   "3 cm",
-   "Their limitations",
-   "Check electrodes"
+   "The chest returns to its normal position",
+   "The weight of your upper body"
   ]
  },
  "ls-u3-q005": {
   "choices": [
    "30 compressions to 2 breaths",
    "15 to 2",
-   "The weight of your upper body",
-   "Do not delay chest compressions"
+   "100 to 120 per minute",
+   "60 percent"
   ]
  },
  "ls-u3-q006": {
   "choices": [
    "The chest returns to its normal position",
    "The rescuer pauses 5 seconds",
-   "Resume CPR starting with compressions",
-   "Frequently ask for observations and feedback"
+   "Unresponsive and not breathing or only gasping",
+   "The weight of your upper body"
   ]
  },
  "ls-u3-q010": {
   "choices": [
    "Every 2 minutes or when tiring",
    "Every 30 seconds",
-   "By verbally acknowledging it",
-   "According to each member's skill level"
+   "At least 5 but no more than 10 seconds",
+   "Less than 10 seconds"
   ]
  },
  "ls-u3-q012": {
   "choices": [
    "At least 5 but no more than 10 seconds",
    "30 seconds",
-   "According to each member's skill level",
-   "Call the member by name and make eye contact"
-  ]
- },
- "ls-u3-q014": {
-  "choices": [
-   "1 breath every 6 seconds (10 per minute)",
-   "1 every 2 to 3 seconds",
-   "The chest returns to its normal position",
-   "According to each member's skill level"
+   "Every 2 minutes or when tiring",
+   "About every 2 minutes"
   ]
  },
  "ls-u3-q017": {
   "choices": [
    "Do not delay chest compressions",
    "Place her face down",
-   "The status indicator and battery",
-   "Return of spontaneous circulation"
+   "Tell the Team Leader",
+   "Check electrodes"
   ]
  },
  "ls-u3-q018": {
   "choices": [
    "Only if in a dangerous environment or CPR cannot be done effectively",
-   "Never under any circumstance",
-   "Early, before the situation gets worse",
-   "As soon as possible"
+   "Only after every cycle of 30 compressions and 2 breaths",
+   "Whenever a bystander asks you to move them",
+   "As soon as the person starts to gasp"
   ]
  },
  "ls-u3-q019": {
   "choices": [
    "To let the rescuer's breath in and divert exhaled air away from the rescuer",
-   "To cool the victim",
-   "Breathing, coughing, movement and a pulse or measurable blood pressure",
-   "What to do and how to communicate as part of a multirescuer team"
+   "To let the rescuer's exhaled air mix with the victim's air freely",
+   "To measure the victim's breathing rate for the rescuer",
+   "To keep the victim's mouth closed during compressions"
   ]
  },
  "ls-u4-q001": {
@@ -204,15 +132,15 @@
    "Delivers a shock that can stop an abnormal rhythm",
    "Starts the heart by itself always",
    "The shock dose is too low and likely unsuccessful",
-   "Unresponsive and not breathing or only gasping"
+   "Resume CPR starting with compressions"
   ]
  },
  "ls-u4-q003": {
   "choices": [
    "Resume CPR starting with compressions",
    "Check the pulse",
-   "The chest returns to its normal position",
-   "Return of spontaneous circulation"
+   "Return of spontaneous circulation",
+   "The status indicator and battery"
   ]
  },
  "ls-u4-q007": {
@@ -220,71 +148,47 @@
    "The shock dose is too low and likely unsuccessful",
    "The dose is too high",
    "Delivers a shock that can stop an abnormal rhythm",
-   "Unresponsive and not breathing or only gasping"
-  ]
- },
- "ls-u4-q008": {
-  "choices": [
-   "High-quality CPR rather than shocking with child pads",
-   "Removing clothing only",
-   "To perform effectively as part of a multirescuer team",
-   "A team discussion of how it went and what could improve"
-  ]
- },
- "ls-u4-q009": {
-  "choices": [
-   "Just below the device, with the pads not touching",
-   "Directly over the device",
-   "Delivers a shock that can stop an abnormal rhythm",
-   "The shock dose is too low and likely unsuccessful"
-  ]
- },
- "ls-u4-q013": {
-  "choices": [
-   "Not unless it contacts the AED pads",
-   "Only necklaces",
-   "Return of spontaneous circulation",
    "Resume CPR starting with compressions"
   ]
  },
  "ls-u4-q015": {
   "choices": [
    "Breathing, coughing, movement and a pulse or measurable blood pressure",
-   "Gasping only",
-   "Identifies themselves and prompts the Compressor to begin compressions",
-   "To let the rescuer's breath in and divert exhaled air away from the rescuer"
+   "Pale skin, blue lips and loud gasping",
+   "Dilated pupils and shivering",
+   "A rash, itching and watery eyes"
   ]
  },
  "ls-u4-q017": {
   "choices": [
    "The status indicator and battery",
    "The case color",
-   "Do not delay chest compressions",
-   "Return of spontaneous circulation"
+   "Return of spontaneous circulation",
+   "Resume CPR starting with compressions"
   ]
  },
  "ls-u5-q001": {
   "choices": [
    "What to do and how to communicate as part of a multirescuer team",
    "Nothing about others",
-   "Breathing, coughing, movement and a pulse or measurable blood pressure",
-   "Identifies themselves and prompts the Compressor to begin compressions"
+   "Identifies themselves and prompts the Compressor to begin compressions",
+   "Frequently ask for observations and feedback"
   ]
  },
  "ls-u5-q003": {
   "choices": [
    "According to each member's skill level",
    "To the newest member",
-   "At least 5 but no more than 10 seconds",
-   "Call the member by name and make eye contact"
+   "By verbally acknowledging it",
+   "In a friendly, controlled voice, avoiding shouting"
   ]
  },
  "ls-u5-q004": {
   "choices": [
    "Identifies themselves and prompts the Compressor to begin compressions",
    "Takes the pulse again",
-   "Breathing, coughing, movement and a pulse or measurable blood pressure",
-   "What to do and how to communicate as part of a multirescuer team"
+   "What to do and how to communicate as part of a multirescuer team",
+   "A team discussion of how it went and what could improve"
   ]
  },
  "ls-u5-q006": {
@@ -295,84 +199,44 @@
    "Only if in a dangerous environment or CPR cannot be done effectively"
   ]
  },
- "ls-u5-q007": {
-  "choices": [
-   "Anyone on the team regardless of role",
-   "Only the leader",
-   "Resume CPR starting with compressions",
-   "At least 5 but no more than 10 seconds"
-  ]
- },
  "ls-u5-q008": {
   "choices": [
    "Frequently ask for observations and feedback",
    "Discuss them later",
-   "Unresponsive and not breathing or only gasping",
-   "The chest returns to its normal position"
-  ]
- },
- "ls-u5-q009": {
-  "choices": [
-   "Repeats the message back and the sender confirms",
-   "Writes it down only",
-   "Delivers a shock that can stop an abnormal rhythm",
-   "Just below the device, with the pads not touching"
-  ]
- },
- "ls-u5-q010": {
-  "choices": [
-   "Call the member by name and make eye contact",
-   "Shout across the room",
-   "According to each member's skill level",
-   "At least 5 but no more than 10 seconds"
-  ]
- },
- "ls-u5-q014": {
-  "choices": [
-   "To perform effectively as part of a multirescuer team",
-   "To avoid training",
-   "High-quality CPR rather than shocking with child pads",
-   "Administering medications and performing intubation"
+   "A team discussion of how it went and what could improve",
+   "What to do and how to communicate as part of a multirescuer team"
   ]
  },
  "ls-u5-q015": {
   "choices": [
    "A team discussion of how it went and what could improve",
    "A skipped step",
-   "Delivers a shock that can stop an abnormal rhythm",
-   "The shock dose is too low and likely unsuccessful"
+   "Frequently ask for observations and feedback",
+   "Identifies themselves and prompts the Compressor to begin compressions"
   ]
  },
  "ls-u5-q016": {
   "choices": [
    "In a friendly, controlled voice, avoiding shouting",
    "Loudly and aggressively",
-   "Call the member by name and make eye contact",
-   "According to each member's skill level"
+   "According to each member's skill level",
+   "By verbally acknowledging it"
   ]
  },
  "ls-u5-q018": {
   "choices": [
    "By verbally acknowledging it",
    "By nodding only",
-   "Every 2 minutes or when tiring",
-   "About every 2 minutes"
-  ]
- },
- "ls-u5-q019": {
-  "choices": [
-   "Administering medications and performing intubation",
-   "Giving compressions",
-   "In a friendly, controlled voice, avoiding shouting",
-   "Delivers a shock that can stop an abnormal rhythm"
+   "According to each member's skill level",
+   "In a friendly, controlled voice, avoiding shouting"
   ]
  },
  "ls-u6-q001": {
   "choices": [
    "Breathing emergencies, shock, congenital heart disorders and trauma",
-   "Exercise only",
-   "Retilt the head, ensure a proper seal and give the second breath",
-   "About 1 1/2 inches (about 4 cm, one third of the chest)"
+   "Falls from bed, old age and kidney disease",
+   "Sudden exercise, cold weather and poor diet",
+   "Diabetes, hearing loss and allergies"
   ]
  },
  "ls-u6-q002": {
@@ -380,31 +244,15 @@
    "It is the same, 100 to 120 per minute",
    "Faster",
    "At least 5 but no more than 10 seconds",
-   "Anterior and posterior (front and back)"
-  ]
- },
- "ls-u6-q003": {
-  "choices": [
-   "At least 2 inches (about 5 cm, one third of the chest)",
-   "About 4 inches",
-   "Retilt the head, ensure a proper seal and give the second breath",
-   "Breathing emergencies, shock, congenital heart disorders and trauma"
-  ]
- },
- "ls-u6-q004": {
-  "choices": [
-   "About 1 1/2 inches (about 4 cm, one third of the chest)",
-   "At least 2 inches",
-   "Retilt the head, ensure a proper seal and give the second breath",
-   "Breathing emergencies, shock, congenital heart disorders and trauma"
+   "1 breath every 2 to 3 seconds (20 to 30 per minute)"
   ]
  },
  "ls-u6-q007": {
   "choices": [
    "1 breath every 2 to 3 seconds (20 to 30 per minute)",
    "1 every 10 seconds",
-   "Follow the AED instructions and pad illustrations",
-   "Anterior and posterior (front and back)"
+   "At least 5 but no more than 10 seconds",
+   "It is the same, 100 to 120 per minute"
   ]
  },
  "ls-u6-q008": {
@@ -412,47 +260,23 @@
    "At least 5 but no more than 10 seconds",
    "30 seconds",
    "It is the same, 100 to 120 per minute",
-   "Anterior and posterior (front and back)"
-  ]
- },
- "ls-u6-q009": {
-  "choices": [
-   "Carotid, as for an adult",
-   "Radial only",
-   "100 to 120 per minute",
-   "One hand about 2 inches deep"
-  ]
- },
- "ls-u6-q012": {
-  "choices": [
-   "Activate the emergency response system and get the AED",
-   "Start 2 minutes of CPR",
-   "After about 2 minutes of CPR",
-   "The adult dose"
+   "1 breath every 2 to 3 seconds (20 to 30 per minute)"
   ]
  },
  "ls-u6-q013": {
   "choices": [
    "Less, because lungs are smaller; just enough to begin chest rise",
    "The same as an adult",
-   "1 breath every 2 to 3 seconds (20 to 30 per minute)",
-   "Follow the AED instructions and pad illustrations"
+   "Follow the AED instructions and pad illustrations",
+   "Anterior and posterior (front and back)"
   ]
  },
  "ls-u6-q015": {
   "choices": [
    "Retilt the head, ensure a proper seal and give the second breath",
    "Give 10 breaths",
-   "Breathing emergencies, shock, congenital heart disorders and trauma",
-   "About 1 1/2 inches (about 4 cm, one third of the chest)"
-  ]
- },
- "ls-u7-q001": {
-  "choices": [
-   "For a child younger than 8 years or under 55 pounds (25 kg)",
-   "Only in hospitals",
    "About 1 1/2 inches (about 4 cm, one third of the chest)",
-   "Retilt the head, ensure a proper seal and give the second breath"
+   "At least 2 inches (about 5 cm, one third of the chest)"
   ]
  },
  "ls-u7-q003": {
@@ -463,20 +287,12 @@
    "\"CLEAR!\" in a loud, commanding voice"
   ]
  },
- "ls-u7-q007": {
-  "choices": [
-   "Directly on bare skin, not over clothing",
-   "Over clothing",
-   "Anterior and posterior (front and back)",
-   "Reduces the shock dose the AED delivers"
-  ]
- },
  "ls-u7-q008": {
   "choices": [
    "Anterior and posterior (front and back)",
    "Both on the legs",
-   "At least 5 but no more than 10 seconds",
-   "It is the same, 100 to 120 per minute"
+   "Follow the AED instructions and pad illustrations",
+   "They should be about equal"
   ]
  },
  "ls-u7-q010": {
@@ -491,8 +307,8 @@
   "choices": [
    "Follow the AED instructions and pad illustrations",
    "Always use the back",
-   "1 breath every 2 to 3 seconds (20 to 30 per minute)",
-   "Anterior and posterior (front and back)"
+   "Anterior and posterior (front and back)",
+   "Less, because lungs are smaller; just enough to begin chest rise"
   ]
  },
  "ls-u7-q013": {
@@ -503,124 +319,20 @@
    "\"CLEAR!\" in a loud, commanding voice"
   ]
  },
- "ls-u7-q014": {
-  "choices": [
-   "One hand about 2 inches deep",
-   "Two elbows",
-   "Carotid, as for an adult",
-   "100 to 120 per minute"
-  ]
- },
  "ls-u8-q001": {
   "choices": [
    "They do not chew thoroughly and swallow whole",
-   "They drink too little",
-   "It may push the object deeper",
-   "Potential complications"
-  ]
- },
- "ls-u8-q002": {
-  "choices": [
-   "Check the scene, form an initial impression and obtain consent",
-   "Start thrusts blindly",
-   "Do not let them leave your presence or be alone",
-   "Back slaps and chest thrusts"
-  ]
- },
- "ls-u8-q003": {
-  "choices": [
-   "Sets of 5 back blows and 5 abdominal thrusts",
-   "Only a pat on the head",
-   "They do not chew thoroughly and swallow whole",
-   "Do not let them leave your presence or be alone"
-  ]
- },
- "ls-u8-q008": {
-  "choices": [
-   "Over the lower half of the breastbone",
-   "On the stomach",
-   "Activate the emergency response system",
-   "CPR starting with compressions"
-  ]
- },
- "ls-u8-q010": {
-  "choices": [
-   "Lower to a firm flat surface and begin CPR with compressions",
-   "Use a finger sweep",
-   "Compressions, then look in the mouth, then try breaths",
-   "Activate the emergency response system"
-  ]
- },
- "ls-u8-q011": {
-  "choices": [
-   "Only when an object is seen; never a blind sweep",
-   "After every thrust",
-   "When the person can cough or speak or becomes unresponsive",
-   "About 2 minutes"
-  ]
- },
- "ls-u8-q018": {
-  "choices": [
-   "Activate the emergency response system",
-   "Stop watching",
-   "CPR starting with compressions",
-   "After about 2 minutes of CPR"
-  ]
- },
- "ls-u8-q019": {
-  "choices": [
-   "Do not let them leave your presence or be alone",
-   "Call tomorrow",
-   "Check the scene, form an initial impression and obtain consent",
-   "Back slaps and chest thrusts"
-  ]
- },
- "ls-u8-q020": {
-  "choices": [
-   "Separately from the others",
-   "Very softly",
-   "Back slaps and chest thrusts",
-   "A call to 9-1-1 and care"
-  ]
- },
- "ls-u8-q021": {
-  "choices": [
-   "CPR starting with compressions",
-   "Abdominal thrusts",
-   "After about 2 minutes of CPR",
-   "Activate the emergency response system"
-  ]
- },
- "ls-u8-q022": {
-  "choices": [
-   "Compressions, then look in the mouth, then try breaths",
-   "Only pulse checks",
-   "Lower to a firm flat surface and begin CPR with compressions",
-   "Activate the emergency response system"
-  ]
- },
- "ls-u8-q024": {
-  "choices": [
-   "A call to 9-1-1 and care",
-   "Nothing",
-   "Back slaps and chest thrusts",
-   "Look for the object"
-  ]
- },
- "ls-u8-q025": {
-  "choices": [
-   "When the person can cough or speak or becomes unresponsive",
-   "After 10 sets exactly",
-   "Only when an object is seen; never a blind sweep",
-   "About 2 minutes"
+   "They eat too slowly and get tired during meals",
+   "They drink too little water with their food",
+   "They talk quietly and forget to swallow"
   ]
  },
  "ls-u9-q002": {
   "choices": [
    "Unresponsive, not breathing or only gasping, with a pulse",
-   "No pulse and no breathing",
-   "Just enough to make the chest rise",
-   "Into the infant's nose and mouth"
+   "Awake and coughing, with no pulse at all",
+   "Unresponsive with no breathing and no pulse",
+   "Responsive, pale and sweating with a fast pulse"
   ]
  },
  "ls-u9-q004": {
@@ -628,15 +340,7 @@
    "Into the infant's nose and mouth",
    "Into the stomach",
    "Just enough to make the chest rise",
-   "1 breath every 6 seconds"
-  ]
- },
- "ls-u9-q005": {
-  "choices": [
-   "Repeat the head tilt-chin lift and try again",
-   "Press the stomach",
-   "Women, the elderly and people with diabetes",
-   "Signs of injection or a medication patch"
+   "Unresponsive, not breathing or only gasping, with a pulse"
   ]
  },
  "ls-u9-q006": {
@@ -644,103 +348,63 @@
    "Just enough to make the chest rise",
    "As hard as possible",
    "Into the infant's nose and mouth",
-   "1 breath every 6 seconds"
-  ]
- },
- "ls-u9-q008": {
-  "choices": [
-   "Morphine, oxycodone, fentanyl and heroin",
-   "Aspirin and ibuprofen",
-   "Signs of injection or a medication patch",
-   "Every minute counts in heart attack care"
+   "Unresponsive, not breathing or only gasping, with a pulse"
   ]
  },
  "ls-u9-q009": {
   "choices": [
    "An antidote that reverses the effects of an opioid overdose",
-   "A pain medicine",
-   "Check to see if the person responds and call for help",
-   "Victims and bystanders fail to recognize the signs"
+   "A vitamin that helps the body heal faster",
+   "A pain medicine that treats mild overdoses",
+   "A device that delivers shocks to the heart"
   ]
  },
  "ls-u9-q011": {
   "choices": [
    "1 rescue breath every 6 seconds",
    "Chest compressions",
-   "The receiving hospital is alerted",
-   "Onset time or last known well time"
+   "Every minute counts in heart attack care",
+   "Less than 90 minutes"
   ]
  },
  "ls-u9-q012": {
   "choices": [
    "Signs of injection or a medication patch",
    "Hair color",
-   "Every minute counts in heart attack care",
-   "Onset time or last known well time"
-  ]
- },
- "ls-u9-q016": {
-  "choices": [
-   "Check to see if the person responds and call for help",
-   "Walk away",
    "An antidote that reverses the effects of an opioid overdose",
-   "Every minute counts in heart attack care"
-  ]
- },
- "ls-u10-q002": {
-  "choices": [
-   "Speech that is slurred or jumbled",
-   "Strength",
-   "Time to call 9-1-1 right away",
-   "Face drooping"
-  ]
- },
- "ls-u10-q003": {
-  "choices": [
-   "Time to call 9-1-1 right away",
-   "Treatment later",
-   "Speech that is slurred or jumbled",
-   "Face drooping"
+   "High-quality CPR"
   ]
  },
  "ls-u10-q004": {
   "choices": [
    "Chest pain or discomfort",
    "Cough",
-   "Begin to die within minutes",
-   "Less than 90 minutes"
-  ]
- },
- "ls-u10-q005": {
-  "choices": [
-   "Women, the elderly and people with diabetes",
-   "Only teenagers",
-   "Repeat the head tilt-chin lift and try again",
-   "Signs of injection or a medication patch"
+   "The receiving hospital is alerted",
+   "Onset time or last known well time"
   ]
  },
  "ls-u10-q006": {
   "choices": [
    "Shortness of breath, weakness, unusual fatigue, cold sweat, dizziness",
    "Itching",
-   "An antidote that reverses the effects of an opioid overdose",
-   "Check to see if the person responds and call for help"
+   "Victims and bystanders fail to recognize the signs",
+   "Onset time or last known well time"
   ]
  },
  "ls-u10-q008": {
   "choices": [
    "Less than 90 minutes",
    "24 hours",
-   "Mild pain or discomfort",
-   "High-quality CPR"
+   "1 breath every 2 to 3 seconds",
+   "1 rescue breath every 6 seconds"
   ]
  },
  "ls-u10-q009": {
   "choices": [
    "Every minute counts in heart attack care",
    "Exercise builds heart",
-   "Signs of injection or a medication patch",
-   "Onset time or last known well time"
+   "1 rescue breath every 6 seconds",
+   "1 breath every 2 to 3 seconds"
   ]
  },
  "ls-u10-q012": {
@@ -748,7 +412,7 @@
    "Onset time or last known well time",
    "Shift time",
    "The receiving hospital is alerted",
-   "1 rescue breath every 6 seconds"
+   "Chest pain or discomfort"
   ]
  },
  "ls-u10-q014": {
@@ -756,47 +420,23 @@
    "The receiving hospital is alerted",
    "The family is billed",
    "Onset time or last known well time",
-   "1 rescue breath every 6 seconds"
+   "Chest pain or discomfort"
   ]
  },
  "ls-u10-q016": {
   "choices": [
    "Victims and bystanders fail to recognize the signs",
-   "Ambulance cost",
-   "An antidote that reverses the effects of an opioid overdose",
-   "Every minute counts in heart attack care"
-  ]
- },
- "ls-u10-q018": {
-  "choices": [
-   "To the closest stroke centre or hospital with emergency stroke care",
-   "To a pharmacy",
-   "Shortness of breath, weakness, unusual fatigue, cold sweat, dizziness",
-   "An antidote that reverses the effects of an opioid overdose"
+   "Weather and traffic on the way to the hospital",
+   "The cost of the ambulance ride",
+   "A shortage of trained emergency staff"
   ]
  },
  "ls-u11-q002": {
   "choices": [
    "Call for help early rather than wait",
    "Give medicine",
-   "A life-threatening allergic reaction",
-   "Blood flowing continuously or spurting"
-  ]
- },
- "ls-u11-q004": {
-  "choices": [
-   "Only if allowed by state law and you are trained and authorized",
-   "For anyone",
-   "If bleeding has not stopped after tightening the first",
-   "Within 2 hours of first signs"
-  ]
- },
- "ls-u11-q005": {
-  "choices": [
-   "Within 2 hours of first signs",
-   "At night only",
-   "Call 9-1-1 and give care",
-   "If bleeding has not stopped after tightening the first"
+   "Begin giving care immediately",
+   "Pack as close to the source of bleeding as possible"
   ]
  },
  "ls-u11-q008": {
@@ -804,39 +444,31 @@
    "Coordinating the inhaler to get the full dose",
    "Measuring the pulse",
    "Confusion, seizures or unresponsiveness",
-   "Pack as close to the source of bleeding as possible"
+   "A life-threatening allergic reaction"
   ]
  },
  "ls-u11-q010": {
   "choices": [
    "A life-threatening allergic reaction",
    "A mild rash",
-   "Call for help early rather than wait",
-   "Blood flowing continuously or spurting"
+   "Confusion, seizures or unresponsiveness",
+   "Coordinating the inhaler to get the full dose"
   ]
  },
  "ls-u11-q011": {
   "choices": [
    "Massage for several seconds",
    "Rub with water",
-   "Begin giving care immediately",
-   "Call 9-1-1 or tell someone to"
+   "Call 9-1-1 or tell someone to",
+   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED"
   ]
  },
  "ls-u11-q012": {
   "choices": [
    "Confusion, seizures or unresponsiveness",
    "Better sleep",
-   "Blood flowing continuously or spurting",
-   "Call for help early rather than wait"
-  ]
- },
- "ls-u11-q013": {
-  "choices": [
-   "Call 9-1-1 and give care",
-   "Give insulin",
-   "Within 2 hours of first signs",
-   "If bleeding has not stopped after tightening the first"
+   "A life-threatening allergic reaction",
+   "Coordinating the inhaler to get the full dose"
   ]
  },
  "ls-u11-q014": {
@@ -850,57 +482,41 @@
  "ls-u11-q016": {
   "choices": [
    "Life-threatening bleeding, infection, dehydration, heart problems and anaphylaxis",
-   "Cold weather only",
-   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
-   "Circulation beyond the injury (temperature, color, feeling)"
+   "Heat exposure, lack of sleep, boredom and headaches",
+   "Loud noise, bright light, thirst and sneezing",
+   "A slight cold, mild hunger and a short walk"
   ]
  },
  "ls-u12-q001": {
   "choices": [
    "Blood flowing continuously or spurting",
    "Slow oozing only",
-   "Confusion, seizures or unresponsiveness",
-   "Call for help early rather than wait"
-  ]
- },
- "ls-u12-q002": {
-  "choices": [
-   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
-   "Elevate only",
-   "Circulation beyond the injury (temperature, color, feeling)",
-   "Pack as close to the source of bleeding as possible"
+   "Shock, if necessary",
+   "Circulation beyond the injury (temperature, color, feeling)"
   ]
  },
  "ls-u12-q006": {
   "choices": [
    "Circulation beyond the injury (temperature, color, feeling)",
-   "Height",
-   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
-   "Pack as close to the source of bleeding as possible"
+   "Hair color, height and the person's weight",
+   "Only whether the person feels thirsty or hungry",
+   "Only the skin color on the face and neck"
   ]
  },
  "ls-u12-q007": {
   "choices": [
    "On the side of the injury farthest from the heart",
-   "Under the arm",
-   "2 to 3 inches above the first, closer to the heart",
-   "Between the wound and the heart"
-  ]
- },
- "ls-u12-q008": {
-  "choices": [
-   "Remove the bandage, leave the single dressing and apply direct pressure",
-   "Remove all dressings",
-   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
-   "Only if allowed by state law and you are trained and authorized"
+   "On the side of the injury closest to the heart",
+   "Only on the person's other, uninjured limb",
+   "On the person's forehead and neck"
   ]
  },
  "ls-u12-q009": {
   "choices": [
    "Shock, if necessary",
    "Thirst",
-   "A position of comfort",
-   "Use bandage splitting"
+   "Blood flowing continuously or spurting",
+   "Circulation beyond the injury (temperature, color, feeling)"
   ]
  },
  "ls-u12-q010": {
@@ -911,44 +527,428 @@
    "On the side of the injury farthest from the heart"
   ]
  },
- "ls-u12-q011": {
-  "choices": [
-   "If bleeding has not stopped after tightening the first",
-   "Before the first",
-   "Only if allowed by state law and you are trained and authorized",
-   "Within 2 hours of first signs"
-  ]
- },
- "ls-u12-q012": {
-  "choices": [
-   "2 to 3 inches above the first, closer to the heart",
-   "At the wound edge",
-   "On the side of the injury farthest from the heart",
-   "Between the wound and the heart"
-  ]
- },
  "ls-u12-q013": {
   "choices": [
    "Pack as close to the source of bleeding as possible",
-   "Pack lightly at the edge",
-   "Coordinating the inhaler to get the full dose",
-   "Circulation beyond the injury (temperature, color, feeling)"
+   "Pack lightly at the edge of the wound only",
+   "Pour water into the wound to wash out blood",
+   "Wrap the wound loosely and leave it open"
   ]
  },
  "ls-u12-q014": {
   "choices": [
    "Begin giving care immediately",
    "Wait for gloves",
-   "Call 9-1-1 or tell someone to",
-   "Massage for several seconds"
+   "Use bandage splitting",
+   "Pack as close to the source of bleeding as possible"
+  ]
+ },
+ "ls-u1-q003": {
+  "choices": [
+   "Stop giving care and call EMS if you have not already",
+   "Keep giving care until EMS arrives anyway",
+   "Ask a bystander to hold the person still",
+   "Wait ten minutes and then ask again"
+  ]
+ },
+ "ls-u1-q008": {
+  "choices": [
+   "Properly, and free of rips or tears",
+   "Loosely, a size too large, so they slip off easily",
+   "Tightly doubled up with one latex and one cotton pair",
+   "With the cuffs rolled down over the fingers"
+  ]
+ },
+ "ls-u1-q010": {
+  "choices": [
+   "Wash your hands as soon as possible",
+   "Wipe your hands on your clothing and move on",
+   "Rinse your hands with water only when you get home",
+   "Wait until the next day to wash them"
+  ]
+ },
+ "ls-u1-q011": {
+  "choices": [
+   "Start CPR and use an AED immediately",
+   "Check for injuries first and then call a friend",
+   "Give the person water and wait for symptoms",
+   "Move them to a chair and let them rest"
+  ]
+ },
+ "ls-u1-q014": {
+  "choices": [
+   "The language you believe the person speaks",
+   "Only the person's age and where they were born",
+   "That you cannot help because of the barrier",
+   "The name of the nearest interpreter service"
+  ]
+ },
+ "ls-u2-q005": {
+  "choices": [
+   "Respiratory failure or shock",
+   "A heart attack caused by blocked arteries",
+   "Old age and chronic kidney disease",
+   "Sudden exercise in a warm room"
+  ]
+ },
+ "ls-u2-q011": {
+  "choices": [
+   "Automated external defibrillator (AED)",
+   "Ventricular fibrillation (the shockable rhythm)",
+   "Public access defibrillation (PAD) programs",
+   "Return of spontaneous circulation (ROSC)"
+  ]
+ },
+ "ls-u3-q004": {
+  "choices": [
+   "6 cm (2.4 inches)",
+   "3 cm (about 1.2 inches)",
+   "4 cm (about 1.6 inches)",
+   "10 cm (about 4 inches)"
+  ]
+ },
+ "ls-u3-q014": {
+  "choices": [
+   "1 breath every 6 seconds (10 per minute)",
+   "1 breath every 2 to 3 seconds (20 to 30 per minute)",
+   "1 breath every 10 seconds (6 per minute)",
+   "1 breath every minute (1 per minute)"
+  ]
+ },
+ "ls-u4-q008": {
+  "choices": [
+   "High-quality CPR rather than shocking with child pads",
+   "Waiting for an adult AED before doing anything else",
+   "Using the child pads and giving several shocks",
+   "Placing the child pads on the back instead"
+  ]
+ },
+ "ls-u4-q009": {
+  "choices": [
+   "Just below the device, with the pads not touching",
+   "Directly on top of the device with the pads touching",
+   "On the person's back at the shoulder blade",
+   "On the stomach, away from the chest"
+  ]
+ },
+ "ls-u4-q013": {
+  "choices": [
+   "Not unless it contacts the AED pads",
+   "Yes, all jewelry must come off before pads are placed",
+   "Only rings must be removed",
+   "Only necklaces, but earrings can stay"
+  ]
+ },
+ "ls-u5-q007": {
+  "choices": [
+   "Anyone on the team regardless of role",
+   "Only the Team Leader or the senior physician",
+   "Only the CPR Coach, during a pause",
+   "Only a member who has finished their own task"
+  ]
+ },
+ "ls-u5-q009": {
+  "choices": [
+   "Repeats the message back and the sender confirms",
+   "Writes the message down and waits for the leader to ask",
+   "Nods and starts the task without speaking",
+   "Waits and repeats it after the event ends"
+  ]
+ },
+ "ls-u5-q010": {
+  "choices": [
+   "Call the member by name and make eye contact",
+   "Shout the instruction toward the whole room at once",
+   "Point and rely on gestures to avoid noise",
+   "Send the instruction through a nearby bystander"
+  ]
+ },
+ "ls-u5-q014": {
+  "choices": [
+   "To perform effectively as part of a multirescuer team",
+   "To replace the need for training in compressions",
+   "To keep team members from speaking up during the event",
+   "To lengthen the time between shocks"
+  ]
+ },
+ "ls-u5-q019": {
+  "choices": [
+   "Administering medications and performing intubation",
+   "Giving chest compressions and using an AED",
+   "Calling 9-1-1 and getting the first aid kit",
+   "Checking the scene for safety and giving breaths"
+  ]
+ },
+ "ls-u6-q003": {
+  "choices": [
+   "At least 2 inches (about 5 cm, one third of the chest)",
+   "About 1 inch (about 2.5 cm, one tenth of the chest)",
+   "About 3 inches (about 7.5 cm, half of the chest)",
+   "About 4 inches (about 10 cm, the whole chest)"
+  ]
+ },
+ "ls-u6-q004": {
+  "choices": [
+   "About 1 1/2 inches (about 4 cm, one third of the chest)",
+   "About 1/2 inch (about 1 cm, one tenth of the chest)",
+   "About 3 inches (about 7.5 cm, half of the chest)",
+   "At least 2 inches (about 5 cm, as for a child)"
+  ]
+ },
+ "ls-u6-q009": {
+  "choices": [
+   "Carotid, as for an adult",
+   "Femoral at the groin, which is hard to find",
+   "Radial at the wrist, as for an infant",
+   "Brachial in the arm, as for an infant"
+  ]
+ },
+ "ls-u6-q012": {
+  "choices": [
+   "Activate the emergency response system and get the AED",
+   "Start 2 minutes of CPR and then go find the AED",
+   "Give 5 rescue breaths before doing anything else",
+   "Wait for another rescuer to check for a pulse"
+  ]
+ },
+ "ls-u7-q001": {
+  "choices": [
+   "For a child younger than 8 years or under 55 pounds (25 kg)",
+   "For anyone older than 8 years or over 55 pounds (25 kg)",
+   "For adults only, never for a child",
+   "For infants only, never for a child of 5 years"
+  ]
+ },
+ "ls-u7-q007": {
+  "choices": [
+   "Directly on bare skin, not over clothing",
+   "Over a thin shirt, as long as it is cotton and dry",
+   "On the arms and legs to keep the pads from touching",
+   "Over any jewelry, to keep it from touching the skin"
+  ]
+ },
+ "ls-u7-q014": {
+  "choices": [
+   "One hand about 2 inches deep",
+   "Two hands, one on top of the other, about 3 inches deep",
+   "Two fingers placed just below the nipple line",
+   "The heel of one hand only, about 1/2 inch deep"
+  ]
+ },
+ "ls-u8-q002": {
+  "choices": [
+   "Check the scene, form an initial impression and obtain consent",
+   "Give the person water and wait to see if they cough",
+   "Walk away and call a relative to come help",
+   "Start abdominal thrusts without looking or asking"
+  ]
+ },
+ "ls-u8-q003": {
+  "choices": [
+   "Sets of 5 back blows and 5 abdominal thrusts",
+   "Finger sweeps and mouth-to-mouth breaths until help arrives",
+   "Chest compressions only, with no back blows",
+   "Water, rest and a slap on the back every minute"
+  ]
+ },
+ "ls-u8-q008": {
+  "choices": [
+   "Over the lower half of the breastbone",
+   "Over the stomach, just below the breastbone",
+   "On the neck, just above the collarbone",
+   "Over the upper back between the shoulder blades"
+  ]
+ },
+ "ls-u8-q010": {
+  "choices": [
+   "Lower to a firm flat surface and begin CPR with compressions",
+   "Wait for EMS and monitor for breathing",
+   "Give water and a back blow to clear the airway",
+   "Do a blind finger sweep to remove the object"
+  ]
+ },
+ "ls-u8-q011": {
+  "choices": [
+   "Only when an object is seen; never a blind sweep",
+   "Always, after every back blow or abdominal thrust",
+   "Only for infants, using a hooked finger",
+   "Never, even when the object can be seen"
+  ]
+ },
+ "ls-u8-q018": {
+  "choices": [
+   "Activate the emergency response system",
+   "Stop watching the person because the choking has ended",
+   "Give the person water to wash the object down",
+   "Leave so you can tell the family later"
+  ]
+ },
+ "ls-u8-q019": {
+  "choices": [
+   "Do not let them leave your presence or be alone",
+   "Let them leave to go to the restroom alone",
+   "Follow them only after you have finished your shift",
+   "Ask them to promise to come back later"
+  ]
+ },
+ "ls-u8-q020": {
+  "choices": [
+   "Separately from the others",
+   "All at once as a single rubbing motion",
+   "Very softly, as a pat on the head",
+   "With the heel of the hand on the stomach"
+  ]
+ },
+ "ls-u8-q021": {
+  "choices": [
+   "CPR starting with compressions",
+   "Abdominal thrusts, one every 5 seconds",
+   "Back slaps again, up to 10 more",
+   "Water and a finger sweep"
+  ]
+ },
+ "ls-u8-q022": {
+  "choices": [
+   "Compressions, then look in the mouth, then try breaths",
+   "Only breaths, and nothing else, until EMS arrives",
+   "Only pulse checks and then a wait of 5 minutes",
+   "Only back blows between each cycle"
+  ]
+ },
+ "ls-u8-q024": {
+  "choices": [
+   "A call to 9-1-1 and care",
+   "A walk outside and a glass of water",
+   "A pat on the back and a rest on the bed",
+   "Only a back blow and then nothing"
+  ]
+ },
+ "ls-u8-q025": {
+  "choices": [
+   "When the person can cough or speak or becomes unresponsive",
+   "After exactly 1 minute, no matter what happens",
+   "After 10 sets exactly, no matter what happens",
+   "Only when the ambulance has arrived"
+  ]
+ },
+ "ls-u9-q005": {
+  "choices": [
+   "Repeat the head tilt-chin lift and try again",
+   "Stop giving breaths and begin 10 more compressions",
+   "Press on the stomach to push air into the lungs",
+   "Shake the person gently to wake them"
+  ]
+ },
+ "ls-u9-q008": {
+  "choices": [
+   "Morphine, oxycodone, fentanyl and heroin",
+   "Aspirin, ibuprofen, acetaminophen and naproxen",
+   "Insulin, glucose, adrenaline and caffeine",
+   "Vitamin C, iron, calcium and zinc"
+  ]
+ },
+ "ls-u9-q016": {
+  "choices": [
+   "Check to see if the person responds and call for help",
+   "Leave the person alone and watch from across the room",
+   "Give them water and ask them to sit up",
+   "Give food and wait for them to wake up"
+  ]
+ },
+ "ls-u10-q002": {
+  "choices": [
+   "Speech that is slurred or jumbled",
+   "Sweating that comes on after a long meal",
+   "Strength in the legs while walking",
+   "Sleep that is deeper than normal at night"
+  ]
+ },
+ "ls-u10-q003": {
+  "choices": [
+   "Time to call 9-1-1 right away",
+   "Temperature taken by mouth every 15 minutes",
+   "Treatment that can wait until the next morning",
+   "Time to take the person for a walk"
+  ]
+ },
+ "ls-u10-q005": {
+  "choices": [
+   "Women, the elderly and people with diabetes",
+   "Healthy teenagers and young adult athletes",
+   "Only middle-aged men who smoke heavily",
+   "Only children under 8 years of age"
+  ]
+ },
+ "ls-u10-q018": {
+  "choices": [
+   "To the closest stroke centre or hospital with emergency stroke care",
+   "To any clinic that is open and nearby",
+   "To the person's home, for rest and fluids",
+   "To a pharmacy, to buy an aspirin"
+  ]
+ },
+ "ls-u11-q004": {
+  "choices": [
+   "Only if allowed by state law and you are trained and authorized",
+   "Anytime the person asks you for a pill",
+   "Whenever you have the medicine in your own bag",
+   "Only when the person's family says it is fine"
+  ]
+ },
+ "ls-u11-q005": {
+  "choices": [
+   "Within 2 hours of first signs",
+   "Within 2 days after they first feel unwell",
+   "Within 3 hours of arriving at the hospital",
+   "Within 1 week of the first signs"
+  ]
+ },
+ "ls-u11-q013": {
+  "choices": [
+   "Call 9-1-1 and give care",
+   "Wait and see whether the person improves on their own",
+   "Give insulin from the person's own supply",
+   "Give a large meal and ask the person to rest"
+  ]
+ },
+ "ls-u12-q002": {
+  "choices": [
+   "Call 9-1-1 and get a bleeding control kit, first aid kit and AED",
+   "Wash the wound well with soap and then wait",
+   "Wait for the bleeding to stop on its own first",
+   "Give the person food and water to rest"
+  ]
+ },
+ "ls-u12-q008": {
+  "choices": [
+   "Remove the bandage, leave the single dressing and apply direct pressure",
+   "Add several new dressings and bandages over the first one",
+   "Remove every dressing and start the wound over",
+   "Wait and let the bleeding settle without doing anything"
+  ]
+ },
+ "ls-u12-q011": {
+  "choices": [
+   "If bleeding has not stopped after tightening the first",
+   "Before the first one is placed on the limb",
+   "Only when a doctor asks for a second one",
+   "Never, because one tourniquet is always enough"
+  ]
+ },
+ "ls-u12-q012": {
+  "choices": [
+   "2 to 3 inches above the first, closer to the heart",
+   "Below the first one, nearer the wound",
+   "On the other limb, to balance the pressure",
+   "At the wound edge, directly over the bleeding"
   ]
  },
  "ls-u12-q016": {
   "choices": [
    "Call 9-1-1 or tell someone to",
-   "Take a nap",
-   "Begin giving care immediately",
-   "Massage for several seconds"
+   "Wait and check back in an hour",
+   "Wash the wound and take a nap",
+   "Ignore it unless the person asks"
   ]
  }
 }
