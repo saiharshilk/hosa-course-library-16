@@ -151,35 +151,14 @@
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
-  "stem": "Which term means: in a long-term care facility, to find a problem through a survey. wrong; principled?",
-  "choices": [
-   "assisted living",
-   "intergenerational care",
-   "care team",
-   "cite"
-  ],
-  "correct_index": 3,
-  "explanation": "The chapter glossary defines cite.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
-   "heading": "cite"
-  },
-  "objective_id": "o-role",
-  "support": "source"
- },
- {
-  "id": "na-u1-q009",
-  "event_id": "nursing-assisting",
-  "unit_id": "u1",
-  "level": 1,
   "stem": "Which term means: polite, kind, and considerate?",
   "choices": [
-   "courteous",
    "first impression",
+   "cite",
    "chain of command",
-   "cite"
+   "courteous"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines courteous.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -189,18 +168,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q010",
+  "id": "na-u1-q009",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
   "stem": "Which term means: transferring responsibility to a person for a specific task?",
   "choices": [
-   "home health care",
    "delegation",
+   "length of stay",
    "empathetic",
-   "length of stay"
+   "home health care"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines delegation.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -210,18 +189,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q011",
+  "id": "na-u1-q010",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
   "stem": "Which term means: the serious loss of mental abilities, such as thinking, remembering, reasoning, and communicating?",
   "choices": [
-   "assistive devices",
-   "adult day services",
+   "cite",
    "dementia",
-   "cite"
+   "adult day services",
+   "assistive devices"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines dementia.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -231,18 +210,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q012",
+  "id": "na-u1-q011",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
   "stem": "Which term means: the identification of disease or condition by its signs and symptoms and through test results?",
   "choices": [
-   "functional nursing",
    "chain of command",
    "person-centered care",
-   "diagnosis"
+   "diagnosis",
+   "functional nursing"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines diagnosis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -252,18 +231,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q013",
+  "id": "na-u1-q012",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
   "stem": "Which term means: being able to identify with and understand the feelings of others?",
   "choices": [
-   "empathetic",
+   "adult day services",
    "assistive devices",
    "functional nursing",
-   "adult day services"
+   "empathetic"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines empathetic.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -273,18 +252,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q014",
+  "id": "na-u1-q013",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
   "stem": "Which term means: a way of classifying or categorizing someone or something at the first meeting?",
   "choices": [
-   "holistic care",
    "first impression",
+   "holistic care",
    "acute care",
    "courteous"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines first impression.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -294,18 +273,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q015",
+  "id": "na-u1-q014",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: method of nursing care that involves assigning specific tasks to each team member?",
   "choices": [
    "assisted living",
-   "empathetic",
    "functional nursing",
+   "empathetic",
    "delegation"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines functional nursing.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -315,18 +294,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q016",
+  "id": "na-u1-q015",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: care that involves the whole person; this includes his or her physical, social, emotional, and spiritual needs?",
   "choices": [
-   "assisted living",
-   "charge nurse",
    "person-centered care",
-   "holistic care"
+   "charge nurse",
+   "holistic care",
+   "assisted living"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines holistic care.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -336,18 +315,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q017",
+  "id": "na-u1-q016",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: health care that is provided in a person’s home?",
   "choices": [
-   "home health care",
-   "person-centered care",
+   "hospice care",
    "diagnosis",
-   "hospice care"
+   "person-centered care",
+   "home health care"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines home health care.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -357,18 +336,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q018",
+  "id": "na-u1-q017",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: holistic, compassionate care for people who have approximately six months or less to live; care is available until the person dies?",
   "choices": [
-   "dementia",
    "hospice care",
-   "home health care",
-   "courteous"
+   "dementia",
+   "courteous",
+   "home health care"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines hospice care.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -378,18 +357,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q019",
+  "id": "na-u1-q018",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: caring for children and the elderly in the same setting?",
   "choices": [
-   "diagnosis",
-   "acute care",
+   "assisted living",
    "intergenerational care",
-   "assisted living"
+   "acute care",
+   "diagnosis"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines intergenerational care.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -399,18 +378,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q020",
+  "id": "na-u1-q019",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: the number of days a person stays in a healthcare facility?",
   "choices": [
-   "holistic care",
    "empathetic",
-   "dementia",
-   "length of stay"
+   "holistic care",
+   "length of stay",
+   "dementia"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines length of stay.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -420,18 +399,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q021",
+  "id": "na-u1-q020",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: care given to people who have had treatments, procedures, or surgeries and need short-term skilled care?",
   "choices": [
-   "outpatient care",
    "care team",
    "assisted living",
-   "home health care"
+   "home health care",
+   "outpatient care"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines outpatient care.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -441,18 +420,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q022",
+  "id": "na-u1-q021",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: a type of care that places the emphasis on the person needing care and his or her individuality and capabilities?",
   "choices": [
-   "courteous",
    "person-centered care",
-   "intergenerational care",
-   "care team"
+   "care team",
+   "courteous",
+   "intergenerational care"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines person-centered care.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
@@ -462,18 +441,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q023",
+  "id": "na-u1-q022",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: the intentional touching of a person without her consent?",
   "choices": [
-   "laws",
-   "neglect",
+   "negligence",
    "battery",
-   "negligence"
+   "neglect",
+   "laws"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines battery.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -483,18 +462,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q024",
+  "id": "na-u1-q023",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: private law; law between individuals?",
   "choices": [
-   "battery",
    "malpractice",
-   "neglect",
-   "civil law"
+   "battery",
+   "civil law",
+   "neglect"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines civil law.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -504,18 +483,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q025",
+  "id": "na-u1-q024",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: public law; law related to committing a crime against the community?",
   "choices": [
-   "criminal law",
    "neglect",
+   "malpractice",
    "libel",
-   "malpractice"
+   "criminal law"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines criminal law.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -525,18 +504,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q026",
+  "id": "na-u1-q025",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: any untrue statement (written or oral) that injures a person’s reputation and/or damages the person’s ability to make a living?",
   "choices": [
-   "financial abuse",
    "defamation",
-   "living will",
-   "invasion of privacy"
+   "financial abuse",
+   "invasion of privacy",
+   "living will"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines defamation.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -546,39 +525,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q027",
-  "event_id": "nursing-assisting",
-  "unit_id": "u1",
-  "level": 2,
-  "stem": "Which term means: the knowledge of right and wrong; standards of conduct. tesy in a certain setting?",
-  "choices": [
-   "substance abuse",
-   "defamation",
-   "ethics",
-   "libel"
-  ],
-  "correct_index": 2,
-  "explanation": "The chapter glossary defines ethics.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
-   "heading": "ethics"
-  },
-  "objective_id": "o-role",
-  "support": "source"
- },
- {
-  "id": "na-u1-q028",
+  "id": "na-u1-q026",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "Which term means: improper or illegal use of a person’s money, possessions, property, or other assets?",
   "choices": [
-   "laws",
-   "civil law",
    "invasion of privacy",
-   "financial abuse"
+   "financial abuse",
+   "laws",
+   "civil law"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines financial abuse.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -588,18 +546,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q029",
+  "id": "na-u1-q027",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: the violation of the right to be left alone and the right to control personal information?",
   "choices": [
-   "invasion of privacy",
-   "living will",
    "libel",
+   "living will",
+   "invasion of privacy",
    "ethics"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines invasion of privacy.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -609,18 +567,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q030",
+  "id": "na-u1-q028",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: the separation of a person from others against the person’s will?",
   "choices": [
    "libel",
-   "involuntary seclusion",
+   "laws",
    "civil law",
-   "laws"
+   "involuntary seclusion"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines involuntary seclusion.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -630,18 +588,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q031",
+  "id": "na-u1-q029",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: rules set by the government to help protect the public?",
   "choices": [
-   "living will",
-   "substance abuse",
    "laws",
-   "defamation"
+   "living will",
+   "defamation",
+   "substance abuse"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines laws.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -651,18 +609,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q032",
+  "id": "na-u1-q030",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: defamation in written form?",
   "choices": [
    "battery",
+   "libel",
    "negligence",
-   "workplace violence",
-   "libel"
+   "workplace violence"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines libel.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -672,18 +630,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q033",
+  "id": "na-u1-q031",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: a document that states the medical care a person wants, or does not want, in case she becomes unable to make those decisions?",
   "choices": [
-   "living will",
-   "negligence",
+   "criminal law",
    "neglect",
-   "criminal law"
+   "living will",
+   "negligence"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines living will.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -693,18 +651,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q034",
+  "id": "na-u1-q032",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: professional misconduct that results in damage or injury to a person?",
   "choices": [
-   "defamation",
-   "malpractice",
+   "laws",
    "mandated reporters",
-   "laws"
+   "defamation",
+   "malpractice"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines malpractice.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -714,39 +672,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q035",
-  "event_id": "nursing-assisting",
-  "unit_id": "u1",
-  "level": 3,
-  "stem": "Which term means: people who are required to report suspected<suporobservedabuseorneglect</sup due to their regular<supcontactwithvulnerablepop-</sup ulations, such as the<supelderlyin long-termcare</sup facilities. consent?",
-  "choices": [
-   "civil law",
-   "financial abuse",
-   "mandated reporters",
-   "verbal abuse"
-  ],
-  "correct_index": 2,
-  "explanation": "The chapter glossary defines mandated reporters.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
-   "heading": "mandated reporters"
-  },
-  "objective_id": "o-role",
-  "support": "source"
- },
- {
-  "id": "na-u1-q036",
+  "id": "na-u1-q033",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: failure to provide necessary care or services, resulting in physical, physical, mental, or emotional harm to a person?",
   "choices": [
+   "neglect",
    "laws",
    "financial abuse",
-   "psychological abuse",
-   "neglect"
+   "psychological abuse"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines neglect.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -756,18 +693,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q037",
+  "id": "na-u1-q034",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: actions, or the failure to act or provide proper care for a person, resulting in unintended injury?",
   "choices": [
+   "neglect",
    "negligence",
    "defamation",
-   "neglect",
    "ethics"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines negligence.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -777,18 +714,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q038",
+  "id": "na-u1-q035",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: a legal advocate for residents in long-term care facilities?",
   "choices": [
    "libel",
-   "ombudsman",
    "financial abuse",
+   "ombudsman",
    "neglect"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines ombudsman.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -798,18 +735,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q039",
+  "id": "na-u1-q036",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: emotional harm caused by threatening, frightening, isolating, intimidating, humiliating, or insulting a person?",
   "choices": [
    "neglect",
+   "verbal abuse",
    "ombudsman",
-   "psychological abuse",
-   "verbal abuse"
+   "psychological abuse"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines psychological abuse.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -819,18 +756,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q040",
+  "id": "na-u1-q037",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: the repeated use of legal or illegal drugs, cigarettes, or alcohol in a way that causes harm to oneself or others?",
   "choices": [
-   "malpractice",
-   "libel",
+   "substance abuse",
    "civil law",
-   "substance abuse"
+   "malpractice",
+   "libel"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines substance abuse.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -840,18 +777,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q041",
+  "id": "na-u1-q038",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: the use of language that threatens, embarrasses, or insults a person?",
   "choices": [
-   "verbal abuse",
    "ethics",
+   "verbal abuse",
    "workplace violence",
    "laws"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines verbal abuse.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -861,18 +798,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q042",
+  "id": "na-u1-q039",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
   "stem": "Which term means: verbal, physical, or sexual abuse of staff by other staff members, residents, or visitors. 2. Define law, ethics, and etiquette There are many legal and ethical terms that relate to resident care?",
   "choices": [
+   "financial abuse",
    "laws",
    "workplace violence",
-   "substance abuse",
-   "financial abuse"
+   "substance abuse"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines workplace violence.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -882,18 +819,18 @@
   "support": "source"
  },
  {
-  "id": "na-u1-q043",
+  "id": "na-u1-q040",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
   "stem": "What is the minimum yearly in-service education for nursing assistants?",
   "choices": [
+   "6 hours",
    "40 hours",
    "24 hours",
-   "12 hours",
-   "6 hours"
+   "12 hours"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
@@ -909,12 +846,12 @@
   "level": 1,
   "stem": "Which term means: an unexpected event that causes serious injury or death; also called sentinel event?",
   "choices": [
+   "adverse event",
    "charting",
    "root",
-   "medical chart",
-   "adverse event"
+   "medical chart"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines adverse event.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -930,12 +867,12 @@
   "level": 1,
   "stem": "Which term means: a block or an obstacle?",
   "choices": [
-   "barrier",
    "code status",
+   "barrier",
    "care plan",
    "critical thinking"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines barrier.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -952,11 +889,11 @@
   "stem": "Which term means: all of the conscious or unconscious messages a person’s body sends as she communicates; facial expressions, gestures, and posture are examples?",
   "choices": [
    "code",
-   "body language",
    "root",
+   "body language",
    "culture"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines body language.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -974,10 +911,10 @@
   "choices": [
    "code status",
    "adverse event",
-   "care plan",
-   "prioritize"
+   "prioritize",
+   "care plan"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines care plan.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -993,12 +930,12 @@
   "level": 1,
   "stem": "Which term means: the act of noting care and observations; documenting?",
   "choices": [
+   "charting",
    "code status",
    "culture",
-   "critical thinking",
-   "charting"
+   "critical thinking"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines charting.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1014,12 +951,12 @@
   "level": 1,
   "stem": "Which term means: in health care, an emergent medical situation in which specially trained responders provide the necessary care?",
   "choices": [
-   "code",
    "prioritize",
+   "code",
    "culture",
    "barrier"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines code.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1036,11 +973,11 @@
   "stem": "Which term means: formal documentation of the type and scope of care that should be provided to a particular resident in the event of a cardiac arrest, other catastrophic organ failure, or terminal illness?",
   "choices": [
    "medical chart",
-   "code status",
    "sentinel event",
+   "code status",
    "culture"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines code status.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1058,10 +995,10 @@
   "choices": [
    "root",
    "orientation",
-   "critical thinking",
-   "prefix"
+   "prefix",
+   "critical thinking"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines critical thinking.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1077,12 +1014,12 @@
   "level": 1,
   "stem": "Which term means: a set of learned beliefs, values, traditions, and behaviors shared by a social or ethnic group?",
   "choices": [
+   "culture",
    "charting",
    "body language",
-   "orientation",
-   "culture"
+   "orientation"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines culture.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1098,12 +1035,12 @@
   "level": 1,
   "stem": "Which term means: swelling in body tissues caused by excess fluid?",
   "choices": [
-   "edema",
    "charting",
+   "edema",
    "culture",
    "adverse event"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines edema.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1120,11 +1057,11 @@
   "stem": "Which term means: legal record of all medical care a report?",
   "choices": [
    "prefix",
-   "medical chart",
    "critical thinking",
+   "medical chart",
    "rounds"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines medical chart.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1142,10 +1079,10 @@
   "choices": [
    "edema",
    "charting",
-   "incident report",
-   "orientation"
+   "orientation",
+   "incident report"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines incident report.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1161,12 +1098,12 @@
   "level": 1,
   "stem": "Which term means: a person’s awareness of person, place, and time?",
   "choices": [
+   "orientation",
    "subjective information",
    "medical chart",
-   "incident report",
-   "orientation"
+   "incident report"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines orientation.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1182,12 +1119,12 @@
   "level": 2,
   "stem": "Which term means: a word part that comes before the root to help form a new term?",
   "choices": [
-   "prefix",
    "orientation",
+   "prefix",
    "root",
    "care plan"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines prefix.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1204,11 +1141,11 @@
   "stem": "Which term means: to place things in order of importance?",
   "choices": [
    "incident report",
-   "prioritize",
    "sentinel event",
+   "prioritize",
    "root"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines prioritize.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1226,10 +1163,10 @@
   "choices": [
    "code",
    "charting",
-   "root",
-   "prioritize"
+   "prioritize",
+   "root"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines root.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1245,12 +1182,12 @@
   "level": 2,
   "stem": "Which term means: scheduled visits to each resident’s room to assess the resident’s condition and needs and to discuss the care plan with participating staff?",
   "choices": [
+   "rounds",
    "subjective information",
    "body language",
-   "sentinel event",
-   "rounds"
+   "sentinel event"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines rounds.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1266,12 +1203,12 @@
   "level": 2,
   "stem": "Which term means: an unexpected event that causes serious injury or death; also called adverse event?",
   "choices": [
-   "sentinel event",
    "body language",
+   "sentinel event",
    "edema",
    "medical chart"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines sentinel event.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1288,11 +1225,11 @@
   "stem": "Which term means: information collected from residents, their family members, and their friends; information may not be true, but is what the person reported; also called symptoms?",
   "choices": [
    "edema",
-   "subjective information",
    "code status",
+   "subjective information",
    "sentinel event"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines subjective information.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch03-nursing-assisting-communication-skills.md",
@@ -1310,10 +1247,10 @@
   "choices": [
    "tracheostomy",
    "ventilation",
-   "airway",
-   "confusion"
+   "confusion",
+   "airway"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines airway.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch04-nursing-assisting-communication-challenges.md",
@@ -1329,12 +1266,12 @@
   "level": 2,
   "stem": "Which term means: unease or worry, often about a situation spiratory tract for the purpose of maintaining an airway and facilitating ventilation?",
   "choices": [
+   "anxiety",
    "confusion",
    "major depressive disorder",
-   "impairment",
-   "anxiety"
+   "impairment"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines anxiety.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch04-nursing-assisting-communication-challenges.md",
@@ -1350,12 +1287,12 @@
   "level": 2,
   "stem": "Which term means: the inability to think clearly and logically?",
   "choices": [
-   "confusion",
    "ventilation",
+   "confusion",
    "impairment",
    "airway"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines confusion.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch04-nursing-assisting-communication-challenges.md",
@@ -1372,11 +1309,11 @@
   "stem": "Which term means: confusion about person, place, or time; may be permanent or temporary?",
   "choices": [
    "impairment",
-   "disorientation",
    "airway",
+   "disorientation",
    "masturbation"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines disorientation.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch04-nursing-assisting-communication-challenges.md",
@@ -1390,14 +1327,14 @@
   "event_id": "nursing-assisting",
   "unit_id": "u2",
   "level": 2,
-  "stem": "Which term means: a partial or complete loss of func tion or ability?",
+  "stem": "Which term means: a partial or complete loss of function or ability?",
   "choices": [
    "major depressive disorder",
    "confusion",
-   "impairment",
-   "disorientation"
+   "disorientation",
+   "impairment"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines impairment.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch04-nursing-assisting-communication-challenges.md",
@@ -1413,12 +1350,12 @@
   "level": 2,
   "stem": "Which term means: an illness that causes social withdrawal, lack of energy, and loss of interest in activities, as well as other symptoms?",
   "choices": [
+   "major depressive disorder",
    "disorientation",
    "impairment",
-   "confusion",
-   "major depressive disorder"
+   "confusion"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines major depressive disorder.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch04-nursing-assisting-communication-challenges.md",
@@ -1434,12 +1371,12 @@
   "level": 3,
   "stem": "Which term means: to touch or rub sexual organs in order to give oneself or another person sexual pleasure?",
   "choices": [
-   "masturbation",
    "impairment",
+   "masturbation",
    "confusion",
    "disorientation"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines masturbation.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch04-nursing-assisting-communication-challenges.md",
@@ -1456,11 +1393,11 @@
   "stem": "Which term means: a surgically-created opening through the neck into the trachea?",
   "choices": [
    "masturbation",
-   "tracheostomy",
    "ventilation",
+   "tracheostomy",
    "confusion"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines tracheostomy.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch04-nursing-assisting-communication-challenges.md",
@@ -1478,10 +1415,10 @@
   "choices": [
    "major depressive disorder",
    "masturbation",
-   "ventilation",
-   "tracheostomy"
+   "tracheostomy",
+   "ventilation"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines ventilation.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch04-nursing-assisting-communication-challenges.md",
@@ -1497,12 +1434,12 @@
   "level": 3,
   "stem": "Which term means: a person who believes that he does not know or cannot know if God exists?",
   "choices": [
+   "agnostic",
    "health",
    "developmental disability",
-   "cultural competence",
-   "agnostic"
+   "cultural competence"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines agnostic.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch05-nursing-assisting-diversity-and-human-needs-and-development.md",
@@ -1518,12 +1455,12 @@
   "level": 3,
   "stem": "Which term means: a person who believes that there is no God?",
   "choices": [
-   "atheist",
    "cultural competence",
+   "atheist",
    "health",
    "agnostic"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines atheist.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch05-nursing-assisting-diversity-and-human-needs-and-development.md",
@@ -1540,11 +1477,11 @@
   "stem": "Which term means: an ongoing process of learning about other cultures and applying that knowledge to provide better health care?",
   "choices": [
    "agnostic",
-   "cultural competence",
    "transcultural nursing",
+   "cultural competence",
    "atheist"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines cultural competence.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch05-nursing-assisting-diversity-and-human-needs-and-development.md",
@@ -1562,10 +1499,10 @@
   "choices": [
    "transcultural nursing",
    "agnostic",
-   "developmental disability",
-   "psychosocial needs"
+   "psychosocial needs",
+   "developmental disability"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines developmental disability.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch05-nursing-assisting-diversity-and-human-needs-and-development.md",
@@ -1581,12 +1518,12 @@
   "level": 3,
   "stem": "Which term means: state of physical, mental, and social well-being?",
   "choices": [
+   "health",
    "mores",
    "psychosocial needs",
-   "transcultural nursing",
-   "health"
+   "transcultural nursing"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines health.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch05-nursing-assisting-diversity-and-human-needs-and-development.md",
@@ -1602,12 +1539,12 @@
   "level": 3,
   "stem": "Which term means: the accepted traditional customs of a particular social group?",
   "choices": [
-   "mores",
    "need",
+   "mores",
    "atheist",
    "health"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines mores.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch05-nursing-assisting-diversity-and-human-needs-and-development.md",
@@ -1624,11 +1561,11 @@
   "stem": "Which term means: something necessary or required?",
   "choices": [
    "cultural competence",
-   "need",
    "mores",
+   "need",
    "health"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines need.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch05-nursing-assisting-diversity-and-human-needs-and-development.md",
@@ -1646,10 +1583,10 @@
   "choices": [
    "developmental disability",
    "transcultural nursing",
-   "psychosocial needs",
-   "need"
+   "need",
+   "psychosocial needs"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines psychosocial needs.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch05-nursing-assisting-diversity-and-human-needs-and-development.md",
@@ -1665,12 +1602,12 @@
   "level": 3,
   "stem": "Which term means: the study of various culgroup that is usually based on opinions and distorted ideas?",
   "choices": [
+   "transcultural nursing",
    "atheist",
    "need",
-   "cultural competence",
-   "transcultural nursing"
+   "cultural competence"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines transcultural nursing.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch05-nursing-assisting-diversity-and-human-needs-and-development.md",
@@ -1686,12 +1623,12 @@
   "level": 1,
   "stem": "Which term means: microorganisms found in human blood that can cause infection and disease?",
   "choices": [
-   "bloodborne pathogens",
    "indirect contact",
+   "bloodborne pathogens",
    "medical asepsis",
    "hepatitis"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines bloodborne pathogens.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1708,11 +1645,11 @@
   "stem": "Which term means: person who carries a pathogen, usually without signs or symptoms of disease, but who can still spread the disease?",
   "choices": [
    "infectious disease",
-   "carrier",
    "bloodborne pathogens",
+   "carrier",
    "direct contact"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines carrier.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1730,10 +1667,10 @@
   "choices": [
    "malnutrition",
    "infectious disease",
-   "catheter",
-   "indirect contact"
+   "indirect contact",
+   "catheter"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines catheter.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1749,12 +1686,12 @@
   "level": 1,
   "stem": "Which term means: inflammation of the liver caused by O Sy — c certain viruses and other factors, such as alcohol \\S) ie) me} abuse, some medications, and trauma?",
   "choices": [
+   "hepatitis",
    "contaminated",
    "direct contact",
-   "hand rub",
-   "hepatitis"
+   "hand rub"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines hepatitis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1770,12 +1707,12 @@
   "level": 1,
   "stem": "Which term means: soiled, unclean; having diseasecausing organisms or infectious material on it?",
   "choices": [
-   "contaminated",
    "disinfection",
+   "contaminated",
    "medical asepsis",
    "hand rub"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines contaminated.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1792,11 +1729,11 @@
   "stem": "Which term means: the physical movement or transfer of harmful bacteria from one person, object, or place to another, or from one part of the body to another?",
   "choices": [
    "infectious disease",
-   "cross-infection",
    "carrier",
+   "cross-infection",
    "disinfection"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines cross-infection.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1814,10 +1751,10 @@
   "choices": [
    "malnutrition",
    "infection",
-   "dehydration",
-   "hepatitis"
+   "hepatitis",
+   "dehydration"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines dehydration.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1833,12 +1770,12 @@
   "level": 1,
   "stem": "Which term means: way to transmit pathogens through touching the infected person or his secretions?",
   "choices": [
+   "direct contact",
    "bloodborne pathogens",
    "contaminated",
-   "disinfection",
-   "direct contact"
+   "disinfection"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines direct contact.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1854,12 +1791,12 @@
   "level": 2,
   "stem": "Which term means: in health care, a condition in which an object has been contaminated with pathogens?",
   "choices": [
-   "dirty",
    "contaminated",
+   "dirty",
    "infectious disease",
    "hand rub"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines dirty.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1876,11 +1813,11 @@
   "stem": "Which term means: process that destroys most, but not all, pathogens and other types of microorganisms?",
   "choices": [
    "medical asepsis",
-   "disinfection",
    "bloodborne pathogens",
+   "disinfection",
    "drainage"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines disinfection.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1898,10 +1835,10 @@
   "choices": [
    "cross-infection",
    "fomite",
-   "drainage",
-   "carrier"
+   "carrier",
+   "drainage"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines drainage.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1917,12 +1854,12 @@
   "level": 2,
   "stem": "Which term means: an object that is contaminated with a pathogen and can spread the pathogen to another person?",
   "choices": [
+   "fomite",
    "dirty",
    "dehydration",
-   "malnutrition",
-   "fomite"
+   "malnutrition"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines fomite.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1938,12 +1875,12 @@
   "level": 2,
   "stem": "Which term means: washing hands with either plain or antiseptic soap and water and using alcoholbased hand rubs?",
   "choices": [
-   "hand hygiene",
    "dehydration",
+   "hand hygiene",
    "drainage",
    "infection prevention"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines hand hygiene.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1960,11 +1897,11 @@
   "stem": "Which term means: an alcohol-containing preparation designed for application to the hands for reducing the number of microorganisms on the hands?",
   "choices": [
    "direct contact",
-   "hand rub",
    "catheter",
+   "hand rub",
    "malnutrition"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines hand rub.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -1982,10 +1919,10 @@
   "choices": [
    "catheter",
    "fomite",
-   "indirect contact",
-   "hepatitis"
+   "hepatitis",
+   "indirect contact"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines indirect contact.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2001,12 +1938,12 @@
   "level": 3,
   "stem": "Which term means: the state resulting from pathogens invading the body and multiplying?",
   "choices": [
+   "infection",
    "cross-infection",
    "infection prevention",
-   "carrier",
-   "infection"
+   "carrier"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines infection.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2022,12 +1959,12 @@
   "level": 3,
   "stem": "Which term means: set of methods used to prevent and control the spread of disease?",
   "choices": [
-   "infection prevention",
    "fomite",
+   "infection prevention",
    "medical asepsis",
    "direct contact"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines infection prevention.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2044,11 +1981,11 @@
   "stem": "Which term means: any disease caused by growth of a pathogen?",
   "choices": [
    "disinfection",
-   "infectious disease",
    "dirty",
+   "infectious disease",
    "contaminated"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines infectious disease.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2066,10 +2003,10 @@
   "choices": [
    "drainage",
    "medical asepsis",
-   "isolate",
-   "disinfection"
+   "disinfection",
+   "isolate"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines isolate.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2085,12 +2022,12 @@
   "level": 3,
   "stem": "Which term means: an infection that is limited to a specific location in the body and has local symptoms?",
   "choices": [
+   "localized infection",
    "catheter",
    "fomite",
-   "cross-infection",
-   "localized infection"
+   "cross-infection"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines localized infection.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2106,12 +2043,12 @@
   "level": 3,
   "stem": "Which term means: a serious condition in which a person is not getting proper nutrition?",
   "choices": [
-   "malnutrition",
    "medical asepsis",
+   "malnutrition",
    "catheter",
    "direct contact"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines malnutrition.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2128,11 +2065,11 @@
   "stem": "Which term means: measures used to reduce, remove, and control the spread of pathogens?",
   "choices": [
    "infection",
-   "medical asepsis",
    "bloodborne pathogens",
+   "medical asepsis",
    "drainage"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines medical asepsis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2150,10 +2087,10 @@
   "choices": [
    "At least 2 minutes",
    "About 10 seconds",
-   "At least 20 seconds",
-   "About 5 seconds"
+   "About 5 seconds",
+   "At least 20 seconds"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2169,12 +2106,12 @@
   "level": 2,
   "stem": "Standard Precautions treat blood, body fluids, nonintact skin and mucous membranes as",
   "choices": [
+   "If they were infected",
    "Infected only with a fever",
    "Safe in a closed room",
-   "Safe if visibly clean",
-   "If they were infected"
+   "Safe if visibly clean"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch06-nursing-assisting-infection-prevention-and-control.md",
@@ -2190,12 +2127,12 @@
   "level": 1,
   "stem": "Which term means: weakening or wasting away of muscles?",
   "choices": [
-   "atrophy",
    "flammable",
+   "atrophy",
    "intravenous therapy",
    "cyanosis"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines atrophy.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2212,11 +2149,11 @@
   "stem": "Which term means: the way the parts of the body work together when a person moves?",
   "choices": [
    "flammable",
-   "body mechanics",
    "intravenous therapy",
+   "body mechanics",
    "contracture"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines body mechanics.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2234,10 +2171,10 @@
   "choices": [
    "intravenous therapy",
    "restraint",
-   "chemical restraint",
-   "combustion"
+   "combustion",
+   "chemical restraint"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines chemical restraint.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2253,12 +2190,12 @@
   "level": 1,
   "stem": "Which term means: the process of burning?",
   "choices": [
+   "combustion",
    "flammable",
    "hoarding",
-   "intravenous therapy",
-   "combustion"
+   "intravenous therapy"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines combustion.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2274,12 +2211,12 @@
   "level": 1,
   "stem": "Which term means: the permanent and painful shortening of a muscle, tendon, or ligament that can restrict movement?",
   "choices": [
-   "contracture",
    "cyanosis",
+   "contracture",
    "flammable",
    "combustion"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines contracture.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2296,11 +2233,11 @@
   "stem": "Which term means: blue or pale skin and/or mucous membranes due to decreased oxygen in the blood?",
   "choices": [
    "restraint",
-   "cyanosis",
    "physical restraint",
+   "cyanosis",
    "intravenous therapy"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines cyanosis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2318,10 +2255,10 @@
   "choices": [
    "contracture",
    "atrophy",
-   "flammable",
-   "cyanosis"
+   "cyanosis",
+   "flammable"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines flammable.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2337,12 +2274,12 @@
   "level": 2,
   "stem": "Which term means: collecting and putting things away in a guarded way?",
   "choices": [
+   "hoarding",
    "physical restraint",
    "body mechanics",
-   "cyanosis",
-   "hoarding"
+   "cyanosis"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines hoarding.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2358,12 +2295,12 @@
   "level": 2,
   "stem": "Which term means: the delivery of medication, nutrition, or fluids through a person’s vein?",
   "choices": [
-   "intravenous therapy",
    "cyanosis",
+   "intravenous therapy",
    "hoarding",
    "restraint"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines intravenous therapy.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2380,11 +2317,11 @@
   "stem": "Which term means: any method, device, material, or equipment that restricts a person’s freedom of movement?",
   "choices": [
    "intravenous therapy",
-   "physical restraint",
    "body mechanics",
+   "physical restraint",
    "combustion"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines physical restraint.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2402,10 +2339,10 @@
   "choices": [
    "intravenous therapy",
    "restraint alternatives",
-   "restraint",
-   "flammable"
+   "flammable",
+   "restraint"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines restraint.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2421,12 +2358,12 @@
   "level": 2,
   "stem": "Which term means: measures used in place of a restraint or that reduce the need for a restraint?",
   "choices": [
+   "restraint alternatives",
    "physical restraint",
    "atrophy",
-   "cyanosis",
-   "restraint alternatives"
+   "cyanosis"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines restraint alternatives.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch07-nursing-assisting-safety-and-body-mechanics.md",
@@ -2442,12 +2379,12 @@
   "level": 2,
   "stem": "Which term means: sudden stopping/cessation of the heartbeat?",
   "choices": [
-   "cardiac arrest",
    "hemiparesis",
+   "cardiac arrest",
    "conscious",
    "hemiplegia"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines cardiac arrest.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
@@ -2464,11 +2401,11 @@
   "stem": "Which term means: group of people chosen for a particular shift to respond to resident emergencies?",
   "choices": [
    "emesis",
-   "code team",
    "conscious",
+   "code team",
    "first aid"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines code team.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
@@ -2486,10 +2423,10 @@
   "choices": [
    "code team",
    "respiratory arrest",
-   "conscious",
-   "hemiparesis"
+   "hemiparesis",
+   "conscious"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines conscious.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
@@ -2505,12 +2442,12 @@
   "level": 3,
   "stem": "Which term means: the act of vomiting, or ejecting stomach contents through the mouth and/or nose?",
   "choices": [
+   "emesis",
    "cardiac arrest",
    "first aid",
-   "hemiparesis",
-   "emesis"
+   "hemiparesis"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines emesis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
@@ -2526,12 +2463,12 @@
   "level": 3,
   "stem": "Which term means: difficulty communicating through speech or writing?",
   "choices": [
-   "expressive aphasia",
    "respiratory arrest",
+   "expressive aphasia",
    "hemiparesis",
    "code team"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines expressive aphasia.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
@@ -2548,11 +2485,11 @@
   "stem": "Which term means: care given to an injured person by the first people to respond to an emergency?",
   "choices": [
    "cardiac arrest",
-   "first aid",
    "hemiplegia",
+   "first aid",
    "respiratory arrest"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines first aid.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
@@ -2570,10 +2507,10 @@
   "choices": [
    "respiratory arrest",
    "expressive aphasia",
-   "hemiparesis",
-   "emesis"
+   "emesis",
+   "hemiparesis"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines hemiparesis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
@@ -2589,12 +2526,12 @@
   "level": 3,
   "stem": "Which term means: paralysis of one side of the body?",
   "choices": [
+   "hemiplegia",
    "first aid",
    "expressive aphasia",
-   "emesis",
-   "hemiplegia"
+   "emesis"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines hemiplegia.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
@@ -2607,33 +2544,12 @@
   "id": "na-u4-q021",
   "event_id": "nursing-assisting",
   "unit_id": "u4",
-  "level": 3,
-  "stem": "Which term means: stopping/cessation of breathing. creased blood flow to organs and tissues?",
-  "choices": [
-   "respiratory arrest",
-   "first aid",
-   "conscious",
-   "emesis"
-  ],
-  "correct_index": 0,
-  "explanation": "The chapter glossary defines respiratory arrest.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
-   "heading": "respiratory arrest"
-  },
-  "objective_id": "o-inf",
-  "support": "source"
- },
- {
-  "id": "na-u4-q022",
-  "event_id": "nursing-assisting",
-  "unit_id": "u4",
   "level": 2,
   "stem": "What does RACE stand for in a fire?",
   "choices": [
-   "Run-Alert-Close-Evacuate",
-   "Rescue-Activate-Contain-Extinguish",
    "Remove-Assist-Cover-Escape",
+   "Rescue-Activate-Contain-Extinguish",
+   "Run-Alert-Close-Evacuate",
    "Report-Alarm-Call-Exit"
   ],
   "correct_index": 1,
@@ -3045,27 +2961,6 @@
   "support": "source"
  },
  {
-  "id": "na-u5-q020",
-  "event_id": "nursing-assisting",
-  "unit_id": "u5",
-  "level": 2,
-  "stem": "Which term means: a bed made so that a person can easily move onto it from a stretcher. is in the bed?",
-  "choices": [
-   "biorhythms",
-   "surgical bed",
-   "closed bed",
-   "insomnia"
-  ],
-  "correct_index": 1,
-  "explanation": "The chapter glossary defines surgical bed.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch10-nursing-assisting-bedmaking-and-unit-care.md",
-   "heading": "surgical bed"
-  },
-  "objective_id": "o-care",
-  "support": "source"
- },
- {
   "id": "na-u6-q001",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
@@ -3073,11 +2968,11 @@
   "stem": "Which term means: underarm or armpit area?",
   "choices": [
    "hygiene",
-   "tartar",
    "axilla",
+   "tartar",
    "partial bath"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines axilla.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3095,10 +2990,10 @@
   "choices": [
    "hygiene",
    "grooming",
-   "plaque",
-   "bridge"
+   "bridge",
+   "plaque"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines bridge.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3114,12 +3009,12 @@
   "level": 1,
   "stem": "Which term means: excessive shedding of dead skin cells from the scalp?",
   "choices": [
-   "dandruff",
    "bridge",
    "axilla",
-   "hygiene"
+   "hygiene",
+   "dandruff"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines dandruff.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3135,12 +3030,12 @@
   "level": 1,
   "stem": "Which term means: an inflammation of the gums?",
   "choices": [
-   "tartar",
    "gingivitis",
+   "tartar",
    "dandruff",
    "partial bath"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines gingivitis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3157,11 +3052,11 @@
   "stem": "Which term means: practices to care for oneself, such as caring for fingernails and hair?",
   "choices": [
    "partial bath",
-   "axilla",
    "grooming",
+   "axilla",
    "pediculosis"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines grooming.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3179,10 +3074,10 @@
   "choices": [
    "bridge",
    "partial bath",
-   "plaque",
-   "hygiene"
+   "hygiene",
+   "plaque"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines hygiene.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3198,12 +3093,12 @@
   "level": 2,
   "stem": "Which term means: bath that includes washing the face, underarms, hands, and perineal area?",
   "choices": [
-   "partial bath",
    "plaque",
    "axilla",
-   "bridge"
+   "bridge",
+   "partial bath"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines partial bath.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3219,12 +3114,12 @@
   "level": 3,
   "stem": "Which term means: an infestation of lice?",
   "choices": [
-   "partial bath",
    "pediculosis",
+   "partial bath",
    "tartar",
    "gingivitis"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines pediculosis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3241,11 +3136,11 @@
   "stem": "Which term means: a substance that accumulates on the teeth from food and bacteria?",
   "choices": [
    "tartar",
-   "gingivitis",
    "plaque",
+   "gingivitis",
    "hygiene"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines plaque.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3263,10 +3158,10 @@
   "choices": [
    "pediculosis",
    "hygiene",
-   "partial bath",
-   "tartar"
+   "tartar",
+   "partial bath"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines tartar.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch12-nursing-assisting-personal-care.md",
@@ -3280,35 +3175,14 @@
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
-  "stem": "Which term means: the act of moving or walking, with or without an assistive device. ment, areas, and tasks to make them safer and to suit the worker’s abilities?",
-  "choices": [
-   "ambulation",
-   "positioning",
-   "shearing",
-   "supine"
-  ],
-  "correct_index": 0,
-  "explanation": "The chapter glossary defines ambulation.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
-   "heading": "ambulation"
-  },
-  "objective_id": "o-care",
-  "support": "source"
- },
- {
-  "id": "na-u6-q012",
-  "event_id": "nursing-assisting",
-  "unit_id": "u6",
-  "level": 3,
   "stem": "Which term means: special equipment used to lift and move or lift and weigh a person; also called hydraulic lift?",
   "choices": [
-   "supine",
-   "mechanical lift",
    "prone",
-   "positioning"
+   "positioning",
+   "supine",
+   "mechanical lift"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines mechanical lift.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3318,18 +3192,18 @@
   "support": "source"
  },
  {
-  "id": "na-u6-q013",
+  "id": "na-u6-q012",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
   "stem": "Which term means: the act of helping people into positions that promote comfort and health?",
   "choices": [
-   "prone",
-   "supine",
    "positioning",
-   "shearing"
+   "supine",
+   "shearing",
+   "prone"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines positioning.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3339,18 +3213,18 @@
   "support": "source"
  },
  {
-  "id": "na-u6-q014",
+  "id": "na-u6-q013",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
   "stem": "Which term means: the way a person holds and positions his body?",
   "choices": [
-   "supine",
-   "positioning",
    "mechanical lift",
-   "posture"
+   "posture",
+   "positioning",
+   "supine"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines posture.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3360,18 +3234,18 @@
   "support": "source"
  },
  {
-  "id": "na-u6-q015",
+  "id": "na-u6-q014",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
   "stem": "Which term means: body position in which a person is lying on either side?",
   "choices": [
-   "lateral",
    "prone",
    "posture",
+   "lateral",
    "transfer belt"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines lateral.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3381,18 +3255,18 @@
   "support": "source"
  },
  {
-  "id": "na-u6-q016",
+  "id": "na-u6-q015",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
   "stem": "Which term means: body position in which a person is lying on his stomach, or front side of the body?",
   "choices": [
    "ambulation",
-   "prone",
+   "positioning",
    "posture",
-   "positioning"
+   "prone"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines prone.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3402,18 +3276,18 @@
   "support": "source"
  },
  {
-  "id": "na-u6-q017",
+  "id": "na-u6-q016",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
   "stem": "Which term means: rubbing or friction resulting from the skin moving one way and the bone underneath it remaining fixed or moving in the opposite direction?",
   "choices": [
-   "supine",
-   "mechanical lift",
    "shearing",
+   "mechanical lift",
+   "supine",
    "ambulation"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines shearing.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3423,18 +3297,18 @@
   "support": "source"
  },
  {
-  "id": "na-u6-q018",
+  "id": "na-u6-q017",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
   "stem": "Which term means: body position in which a person is lying flat on his back?",
   "choices": [
-   "mechanical lift",
-   "lateral",
    "prone",
-   "supine"
+   "supine",
+   "lateral",
+   "mechanical lift"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines supine.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3444,39 +3318,18 @@
   "support": "source"
  },
  {
-  "id": "na-u6-q019",
-  "event_id": "nursing-assisting",
-  "unit_id": "u6",
-  "level": 3,
-  "stem": "Which term means: a belt made of canvas or other heavy material used to help people who are weak, unsteady, or uncoordinated to stand, sit, or walk. stance to increase support, and keep this stance when walking?",
-  "choices": [
-   "transfer belt",
-   "prone",
-   "positioning",
-   "lateral"
-  ],
-  "correct_index": 0,
-  "explanation": "The chapter glossary defines transfer belt.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
-   "heading": "transfer belt"
-  },
-  "objective_id": "o-care",
-  "support": "source"
- },
- {
-  "id": "na-u6-q020",
+  "id": "na-u6-q018",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 2,
   "stem": "In Fowler's position the head and shoulders are raised",
   "choices": [
+   "90 to 120 degrees",
    "Below the heart",
    "45 to 60 degrees",
-   "90 to 120 degrees",
    "10 to 20 degrees"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3486,18 +3339,18 @@
   "support": "source"
  },
  {
-  "id": "na-u6-q021",
+  "id": "na-u6-q019",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 2,
   "stem": "Bedbound residents should be repositioned at least every",
   "choices": [
-   "Four hours",
+   "Eight hours",
    "Twelve hours",
-   "Two hours",
-   "Eight hours"
+   "Four hours",
+   "Two hours"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3507,18 +3360,18 @@
   "support": "source"
  },
  {
-  "id": "na-u6-q022",
+  "id": "na-u6-q020",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 2,
   "stem": "Residents in wheelchairs or chairs should be repositioned at least every",
   "choices": [
+   "Hour",
    "Shift",
    "Four hours",
-   "Two hours",
-   "Hour"
+   "Two hours"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
@@ -3534,12 +3387,12 @@
   "level": 1,
   "stem": "Which term means: the absence of breathing?",
   "choices": [
-   "apnea",
    "tachypnea",
+   "apnea",
    "sphygmomanometer",
    "stethoscope"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines apnea.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3556,11 +3409,11 @@
   "stem": "Which term means: slow heart rate, under 60 beats per minute?",
   "choices": [
    "stethoscope",
-   "bradycardia",
    "sphygmomanometer",
+   "bradycardia",
    "expiration"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines bradycardia.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3578,10 +3431,10 @@
   "choices": [
    "tachypnea",
    "radial pulse",
-   "diastolic",
-   "sphygmomanometer"
+   "sphygmomanometer",
+   "diastolic"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines diastolic.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3597,12 +3450,12 @@
   "level": 1,
   "stem": "Which term means: the process of exhaling air out of the lungs?",
   "choices": [
+   "expiration",
    "stethoscope",
    "tachypnea",
-   "radial pulse",
-   "expiration"
+   "radial pulse"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines expiration.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3618,12 +3471,12 @@
   "level": 1,
   "stem": "Which term means: a sudden drop in blood pressure that occurs when a person stands or sits up; also called postural hypotension?",
   "choices": [
-   "orthostatic hypotension",
    "bradycardia",
+   "orthostatic hypotension",
    "sphygmomanometer",
    "apnea"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines orthostatic hypotension.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3640,11 +3493,11 @@
   "stem": "Which term means: the pulse located on the inside of the wrist, where the radial artery runs just beneath the skin?",
   "choices": [
    "sphygmomanometer",
-   "radial pulse",
    "apnea",
+   "radial pulse",
    "tachypnea"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines radial pulse.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3662,10 +3515,10 @@
   "choices": [
    "apnea",
    "tachypnea",
-   "respiration",
-   "diastolic"
+   "diastolic",
+   "respiration"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines respiration.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3681,12 +3534,12 @@
   "level": 1,
   "stem": "Which term means: a device that measures blood pressure?",
   "choices": [
+   "sphygmomanometer",
    "expiration",
    "stethoscope",
-   "thermometer",
-   "sphygmomanometer"
+   "thermometer"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines sphygmomanometer.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3702,12 +3555,12 @@
   "level": 1,
   "stem": "Which term means: an instrument used to hear sounds in the human body, such as the heartbeat or pulse, breathing sounds, or bowel sounds?",
   "choices": [
-   "stethoscope",
    "apnea",
+   "stethoscope",
    "systolic",
    "radial pulse"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines stethoscope.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3724,11 +3577,11 @@
   "stem": "Which term means: first measurement of blood pressure; phase when the heart is at work, contracting and pushing blood out of the left ventricle?",
   "choices": [
    "tachypnea",
-   "systolic",
    "thermometer",
+   "systolic",
    "orthostatic hypotension"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines systolic.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3746,10 +3599,10 @@
   "choices": [
    "thermometer",
    "sphygmomanometer",
-   "tachypnea",
-   "stethoscope"
+   "stethoscope",
+   "tachypnea"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines tachypnea.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3765,12 +3618,12 @@
   "level": 2,
   "stem": "Which term means: a device used for measuring the degree of heat or cold?",
   "choices": [
+   "thermometer",
    "tachypnea",
    "radial pulse",
-   "apnea",
-   "thermometer"
+   "apnea"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines thermometer.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -3786,12 +3639,12 @@
   "level": 2,
   "stem": "Which term means: cards that list residents’ names and information about special diets, allergies, likes and dislikes, and any other dietary instructions?",
   "choices": [
-   "diet cards",
    "input",
+   "diet cards",
    "diuretics",
    "lactose intolerance"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines diet cards.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3808,11 +3661,11 @@
   "stem": "Which term means: substances that increase urine formation and cause the body to excrete sodium, potassium, and water through the kidneys?",
   "choices": [
    "output",
-   "diuretics",
    "fluid balance",
+   "diuretics",
    "intake"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines diuretics.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3830,10 +3683,10 @@
   "choices": [
    "output",
    "vegans",
-   "fasting",
-   "diet cards"
+   "diet cards",
+   "fasting"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines fasting.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3849,12 +3702,12 @@
   "level": 2,
   "stem": "Which term means: maintaining equal input and output?",
   "choices": [
+   "fluid balance",
    "graduate",
    "nutrition",
-   "diuretics",
-   "fluid balance"
+   "diuretics"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines fluid balance.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3870,12 +3723,12 @@
   "level": 2,
   "stem": "Which term means: a condition in which the body cannot eliminate the fluid consumed?",
   "choices": [
-   "fluid overload",
    "output",
+   "fluid overload",
    "input",
    "diuretics"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines fluid overload.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3892,11 +3745,11 @@
   "stem": "Which term means: container for measuring fluid volume?",
   "choices": [
    "fasting",
-   "graduate",
    "fluid balance",
+   "graduate",
    "diet cards"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines graduate.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3914,10 +3767,10 @@
   "choices": [
    "graduate",
    "vegans",
-   "input",
-   "fluid balance"
+   "fluid balance",
+   "input"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines input.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3933,12 +3786,12 @@
   "level": 3,
   "stem": "Which term means: the fluid a person consumes; also called input?",
   "choices": [
+   "intake",
    "diet cards",
    "graduate",
-   "input",
-   "intake"
+   "input"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines intake.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3954,12 +3807,12 @@
   "level": 3,
   "stem": "Which term means: inability of the body to digest lactose, a type of sugar found in milk and other dairy products?",
   "choices": [
-   "lactose intolerance",
    "diet cards",
+   "lactose intolerance",
    "graduate",
    "intake"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines lactose intolerance.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3976,11 +3829,11 @@
   "stem": "Which term means: a necessary substance that provides energy, promotes growth and health, and helps regulate metabolism?",
   "choices": [
    "diuretics",
-   "nutrient",
    "lactose intolerance",
+   "nutrient",
    "diet cards"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines nutrient.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -3998,10 +3851,10 @@
   "choices": [
    "output",
    "fluid balance",
-   "nutrition",
-   "intake"
+   "intake",
+   "nutrition"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines nutrition.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -4017,12 +3870,12 @@
   "level": 3,
   "stem": "Which term means: fluid that is eliminated each day through urine, feces, vomitus, and perspiration; also includes suctioned material and wound drainage?",
   "choices": [
+   "output",
    "graduate",
    "fasting",
-   "diuretics",
-   "output"
+   "diuretics"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines output.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -4038,12 +3891,12 @@
   "level": 3,
   "stem": "Which term means: people who do not eat any animals or animal products, including milk, cheese, other dairy items, or eggs; vegans may also choose not to use or wear any animal products?",
   "choices": [
-   "vegans",
    "nutrition",
+   "vegans",
    "diet cards",
    "intake"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines vegans.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -4060,11 +3913,11 @@
   "stem": "A normal adult pulse rate is",
   "choices": [
    "40 to 60 beats per minute",
-   "60 to 100 beats per minute",
    "100 to 140 beats per minute",
+   "60 to 100 beats per minute",
    "120 to 160 beats per minute"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -4082,10 +3935,10 @@
   "choices": [
    "Exactly 72 beats per minute",
    "Over 20 beats per minute",
-   "Over 100 beats per minute",
-   "Under 60 beats per minute"
+   "Under 60 beats per minute",
+   "Over 100 beats per minute"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -4101,12 +3954,12 @@
   "level": 2,
   "stem": "Bradycardia is a pulse",
   "choices": [
+   "Under 60 beats per minute",
    "Over 100 beats per minute",
    "Exactly 80 beats per minute",
-   "Over 20 beats per minute",
-   "Under 60 beats per minute"
+   "Over 20 beats per minute"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -4122,12 +3975,12 @@
   "level": 2,
   "stem": "A normal adult respiration rate is",
   "choices": [
-   "12 to 20 breaths per minute",
    "60 to 100 breaths per minute",
+   "12 to 20 breaths per minute",
    "30 to 40 breaths per minute",
    "4 to 8 breaths per minute"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -4144,11 +3997,11 @@
   "stem": "Hypotension is a blood pressure below",
   "choices": [
    "60/30",
-   "90/60",
    "140/90",
+   "90/60",
    "120/80"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -4166,10 +4019,10 @@
   "choices": [
    "100.5 to 102.5 degrees F",
    "85.0 to 90.0 degrees F",
-   "97.6 to 99.6 degrees F",
-   "94.0 to 95.0 degrees F"
+   "94.0 to 95.0 degrees F",
+   "97.6 to 99.6 degrees F"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch13-nursing-assisting-vital-signs.md",
@@ -4185,12 +4038,12 @@
   "level": 2,
   "stem": "One ounce equals how many milliliters?",
   "choices": [
+   "30",
    "60",
    "10",
-   "100",
-   "30"
+   "100"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch14-nursing-assisting-nutrition-and-fluid-balance.md",
@@ -4206,12 +4059,12 @@
   "level": 1,
   "stem": "Which term means: the study of body structure?",
   "choices": [
-   "anatomy",
    "diverticulitis",
+   "anatomy",
    "constipation",
    "digestion"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines anatomy.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4228,11 +4081,11 @@
   "stem": "Which term means: the study of all life forms?",
   "choices": [
    "bowel elimination",
-   "biology",
    "colon",
+   "biology",
    "pathophysiology"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines biology.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4250,10 +4103,10 @@
   "choices": [
    "defecation",
    "feces",
-   "body systems",
-   "diarrhea"
+   "diarrhea",
+   "body systems"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines body systems.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4269,12 +4122,12 @@
   "level": 1,
   "stem": "Which term means: the physical process of releasing or emptying the colon or large intestine of solid waste, called stool or feces?",
   "choices": [
+   "bowel elimination",
    "digestion",
    "diverticulitis",
-   "constipation",
-   "bowel elimination"
+   "constipation"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines bowel elimination.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4290,12 +4143,12 @@
   "level": 1,
   "stem": "Which term means: the basic structural units of all organisms?",
   "choices": [
-   "cells",
    "peristalsis",
+   "cells",
    "flatulence",
    "colon"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines cells.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4312,11 +4165,11 @@
   "stem": "Which term means: the large intestine. Privies Over the Centuries “Sewage disposal was not unprovided for in the 14th century, though far from adequate?",
   "choices": [
    "cells",
-   "colon",
    "gastrointestinal tract",
+   "colon",
    "duodenum"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines colon.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4334,10 +4187,10 @@
   "choices": [
    "body systems",
    "diverticulosis",
-   "constipation",
-   "anatomy"
+   "anatomy",
+   "constipation"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines constipation.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4353,12 +4206,12 @@
   "level": 1,
   "stem": "Which term means: the process of eliminating feces from the rectum through the anus?",
   "choices": [
+   "defecation",
    "peristalsis",
    "flatulence",
-   "digestion",
-   "defecation"
+   "digestion"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines defecation.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4374,12 +4227,12 @@
   "level": 1,
   "stem": "Which term means: frequent elimination of liquid or semiliquid feces?",
   "choices": [
-   "diarrhea",
    "constipation",
+   "diarrhea",
    "peristalsis",
    "biology"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines diarrhea.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4396,11 +4249,11 @@
   "stem": "Which term means: the process of converting food so that it can be absorbed into the blood and used by body tissues?",
   "choices": [
    "peristalsis",
-   "digestion",
    "defecation",
+   "digestion",
    "ostomy"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines digestion.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4418,10 +4271,10 @@
   "choices": [
    "bowel elimination",
    "anatomy",
-   "diverticulitis",
-   "ostomy"
+   "ostomy",
+   "diverticulitis"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines diverticulitis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4437,12 +4290,12 @@
   "level": 1,
   "stem": "Which term means: a disorder in which sac-like pouchings develop in weakened areas of the wall of the large intestine (colon)?",
   "choices": [
+   "diverticulosis",
    "diarrhea",
    "anatomy",
-   "peristalsis",
-   "diverticulosis"
+   "peristalsis"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines diverticulosis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4458,12 +4311,12 @@
   "level": 1,
   "stem": "Which term means: the first part of the small intestine, where the common bile duct enters the small intestine?",
   "choices": [
-   "duodenum",
    "defecation",
+   "duodenum",
    "gastrointestinal tract",
    "flatulence"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines duodenum.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4480,11 +4333,11 @@
   "stem": "Which term means: an inability to control the muscles of the bowels, which leads to an involuntary passage of stool or gas?",
   "choices": [
    "flatulence",
-   "fecal incontinence",
    "ostomy",
+   "fecal incontinence",
    "digestion"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines fecal incontinence.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4502,10 +4355,10 @@
   "choices": [
    "body systems",
    "colon",
-   "feces",
-   "biology"
+   "biology",
+   "feces"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines feces.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4521,12 +4374,12 @@
   "level": 2,
   "stem": "Which term means: air in the intestine that is passed through the rectum; also called gas or flatus?",
   "choices": [
+   "flatulence",
    "anatomy",
    "fecal incontinence",
-   "diverticulitis",
-   "flatulence"
+   "diverticulitis"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines flatulence.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4542,12 +4395,12 @@
   "level": 2,
   "stem": "Which term means: a continuous tube from the opening of the mouth all the way to the anus, where solid wastes are eliminated from the body?",
   "choices": [
-   "gastrointestinal tract",
    "anatomy",
+   "gastrointestinal tract",
    "flatulence",
    "diverticulosis"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines gastrointestinal tract.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
@@ -4561,31 +4414,10 @@
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
-  "stem": "Which term means: the condition in which all of the their best. end of the small intestine, the ileum, to allow feces to be expelled?",
-  "choices": [
-   "digestion",
-   "homeostasis",
-   "diverticulosis",
-   "bowel elimination"
-  ],
-  "correct_index": 1,
-  "explanation": "The chapter glossary defines homeostasis.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
-   "heading": "homeostasis"
-  },
-  "objective_id": "o-body",
-  "support": "source"
- },
- {
-  "id": "na-u8-q019",
-  "event_id": "nursing-assisting",
-  "unit_id": "u8",
-  "level": 2,
   "stem": "Which term means: a structural unit in the human body that performs a specific function?",
   "choices": [
-   "defecation",
    "diverticulosis",
+   "defecation",
    "organ",
    "flatulence"
   ],
@@ -4599,15 +4431,15 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q020",
+  "id": "na-u8-q019",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
   "stem": "Which term means: surgical creation of an opening from an area inside the body to the outside?",
   "choices": [
+   "pathophysiology",
    "anatomy",
    "homeostasis",
-   "pathophysiology",
    "ostomy"
   ],
   "correct_index": 3,
@@ -4620,16 +4452,16 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q021",
+  "id": "na-u8-q020",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
   "stem": "Which term means: the study of the disorders that occur in the body?",
   "choices": [
    "pathophysiology",
+   "flatulence",
    "digestion",
-   "peristalsis",
-   "flatulence"
+   "peristalsis"
   ],
   "correct_index": 0,
   "explanation": "The chapter glossary defines pathophysiology.",
@@ -4641,7 +4473,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q022",
+  "id": "na-u8-q021",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
@@ -4649,8 +4481,8 @@
   "choices": [
    "diverticulitis",
    "peristalsis",
-   "colon",
-   "bowel elimination"
+   "bowel elimination",
+   "colon"
   ],
   "correct_index": 1,
   "explanation": "The chapter glossary defines peristalsis.",
@@ -4662,16 +4494,16 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q023",
+  "id": "na-u8-q022",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
   "stem": "Which term means: a urine specimen that does not include the first and last urine voided; also called midstream specimen?",
   "choices": [
-   "specific gravity",
    "indwelling catheter",
+   "voiding",
    "clean-catch specimen",
-   "voiding"
+   "specific gravity"
   ],
   "correct_index": 2,
   "explanation": "The chapter glossary defines clean-catch specimen.",
@@ -4683,15 +4515,15 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q024",
+  "id": "na-u8-q023",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
   "stem": "Which term means: a catheter that remains inside the bladder for a period of time, with urine draining into a bag?",
   "choices": [
-   "clean-catch specimen",
    "specific gravity",
    "ketones",
+   "clean-catch specimen",
    "indwelling catheter"
   ],
   "correct_index": 3,
@@ -4704,15 +4536,15 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q025",
+  "id": "na-u8-q024",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
   "stem": "Which term means: chemical substances that the body produces when it does not have enough insulin in the blood?",
   "choices": [
    "ketones",
-   "indwelling catheter",
    "routine urine specimen",
+   "indwelling catheter",
    "specific gravity"
   ],
   "correct_index": 0,
@@ -4725,7 +4557,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q026",
+  "id": "na-u8-q025",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
@@ -4746,39 +4578,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q027",
-  "event_id": "nursing-assisting",
-  "unit_id": "u8",
-  "level": 3,
-  "stem": "Which term means: a test performed to measure the density of urine. closes an opening in the body?",
-  "choices": [
-   "routine urine specimen",
-   "indwelling catheter",
-   "specific gravity",
-   "clean-catch specimen"
-  ],
-  "correct_index": 2,
-  "explanation": "The chapter glossary defines specific gravity.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch16-nursing-assisting-the-urinary-system.md",
-   "heading": "specific gravity"
-  },
-  "objective_id": "o-body",
-  "support": "source"
- },
- {
-  "id": "na-u8-q028",
+  "id": "na-u8-q026",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: the process process of emptying emptying the bladder the urethra, bladder, ureter, or kidney?",
   "choices": [
-   "specific gravity",
    "ketones",
-   "indwelling catheter",
-   "voiding"
+   "specific gravity",
+   "voiding",
+   "indwelling catheter"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines voiding.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch16-nursing-assisting-the-urinary-system.md",
@@ -4788,18 +4599,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q029",
+  "id": "na-u8-q027",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: a form of female reproductive cancer that begins in the cervix?",
   "choices": [
-   "cervical cancer",
-   "ovum",
    "glands",
-   "ovarian cancer"
+   "ovarian cancer",
+   "ovum",
+   "cervical cancer"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines cervical cancer.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
@@ -4809,18 +4620,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q030",
+  "id": "na-u8-q028",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: a sexually transmitted infection caused by bacteria?",
   "choices": [
-   "cervical cancer",
    "chlamydia",
-   "menopause",
-   "ovum"
+   "ovum",
+   "cervical cancer",
+   "menopause"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines chlamydia.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
@@ -4830,39 +4641,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q031",
-  "event_id": "nursing-assisting",
-  "unit_id": "u8",
-  "level": 3,
-  "stem": "Which term means: organs that produce and secrete chemicals called hormones. tive glands?",
-  "choices": [
-   "ovum",
-   "chlamydia",
-   "glands",
-   "gonorrhea"
-  ],
-  "correct_index": 2,
-  "explanation": "The chapter glossary defines glands.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
-   "heading": "glands"
-  },
-  "objective_id": "o-body",
-  "support": "source"
- },
- {
-  "id": "na-u8-q032",
+  "id": "na-u8-q029",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: the male and female sexual reproduc caused by bacteria?",
   "choices": [
-   "gonorrhea",
-   "cervical cancer",
    "prostate cancer",
-   "gonads"
+   "gonads",
+   "cervical cancer",
+   "gonorrhea"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines gonads.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
@@ -4872,18 +4662,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q033",
+  "id": "na-u8-q030",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: a sexually transmitted infection the body that control numerous body functions?",
   "choices": [
-   "gonorrhea",
-   "gonads",
+   "glands",
    "ovarian cancer",
-   "glands"
+   "gonorrhea",
+   "gonads"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines gonorrhea.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
@@ -4893,18 +4683,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q034",
+  "id": "na-u8-q031",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: the end of menstruation; occurs when a woman has not had a menstrual period for 12 months?",
   "choices": [
-   "chlamydia",
-   "menopause",
    "prostate cancer",
-   "ovum"
+   "ovum",
+   "chlamydia",
+   "menopause"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines menopause.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
@@ -4914,18 +4704,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q035",
+  "id": "na-u8-q032",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: a form of female reproductive cancer that begins in the ovaries?",
   "choices": [
-   "ovum",
-   "gonads",
    "ovarian cancer",
-   "gonorrhea"
+   "ovum",
+   "gonorrhea",
+   "gonads"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines ovarian cancer.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
@@ -4935,18 +4725,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q036",
+  "id": "na-u8-q033",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: female sex cell or egg?",
   "choices": [
    "prostate cancer",
-   "menopause",
+   "ovum",
    "chlamydia",
-   "ovum"
+   "menopause"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines ovum.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
@@ -4956,18 +4746,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q037",
+  "id": "na-u8-q034",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: a form of male reproductive cancer that begins in the prostate gland?",
   "choices": [
-   "prostate cancer",
-   "gonorrhea",
    "glands",
+   "gonorrhea",
+   "prostate cancer",
    "menopause"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines prostate cancer.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
@@ -4977,18 +4767,18 @@
   "support": "source"
  },
  {
-  "id": "na-u8-q038",
+  "id": "na-u8-q035",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
   "stem": "Which term means: an inflammation of the vagina. 2. Explain the structure and function of the reproductive system The reproductive system consists of the reproductive organs, which are different in men and women?",
   "choices": [
    "gonorrhea",
-   "vaginitis",
    "gonads",
-   "cervical cancer"
+   "cervical cancer",
+   "vaginitis"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines vaginitis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
@@ -5004,12 +4794,12 @@
   "level": 1,
   "stem": "Which term means: a purple, black, or blue discoloration on the skin caused by the leakage of blood from broken blood vessels into the surrounding tissues; also called contusion?",
   "choices": [
+   "bruise",
    "necrosis",
    "closed wound",
-   "bruise",
    "lesion"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines bruise.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5026,11 +4816,11 @@
   "stem": "Which term means: a skin infection caused by bacteria moving into the tissues due to a break in the skin?",
   "choices": [
    "open wound",
+   "cellulitis",
    "tinea",
-   "pressure points",
-   "cellulitis"
+   "pressure points"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines cellulitis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5046,12 +4836,12 @@
   "level": 1,
   "stem": "Which term means: a type of wound in which the skin’s surface is not broken?",
   "choices": [
-   "closed wound",
    "melanocyte",
    "bruise",
+   "closed wound",
    "tinea"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines closed wound.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5068,11 +4858,11 @@
   "stem": "Which term means: inflammation of the skin?",
   "choices": [
    "melanin",
-   "dermatitis",
    "pressure points",
-   "open wound"
+   "open wound",
+   "dermatitis"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines dermatitis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5088,12 +4878,12 @@
   "level": 1,
   "stem": "Which term means: the inner layer of the two main layers of tissue that make up the skin?",
   "choices": [
+   "dermis",
    "gangrene",
    "tinea",
-   "dermis",
    "lesion"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines dermis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5110,11 +4900,11 @@
   "stem": "Which term means: the outer layer of the two main layers of tissue that make up the skin?",
   "choices": [
    "melanocyte",
+   "epidermis",
    "closed wound",
-   "pressure points",
-   "epidermis"
+   "pressure points"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines epidermis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5130,12 +4920,12 @@
   "level": 1,
   "stem": "Which term means: death of tissue caused by infection or lack of blood flow?",
   "choices": [
-   "gangrene",
    "bruise",
    "pressure points",
+   "gangrene",
    "melanocyte"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines gangrene.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5152,11 +4942,11 @@
   "stem": "Which term means: an area of abnormal tissue or an injury or wound?",
   "choices": [
    "cellulitis",
-   "lesion",
    "open wound",
-   "dermis"
+   "dermis",
+   "lesion"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines lesion.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5172,12 +4962,12 @@
   "level": 1,
   "stem": "Which term means: the pigment that gives skin its color?",
   "choices": [
+   "melanin",
    "dermatitis",
    "gangrene",
-   "melanin",
    "open wound"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines melanin.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5194,11 +4984,11 @@
   "stem": "Which term means: cell in the skin that produces and contains the pigment called melanin?",
   "choices": [
    "melanin",
+   "melanocyte",
    "epidermis",
-   "dermis",
-   "melanocyte"
+   "dermis"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines melanocyte.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5214,12 +5004,12 @@
   "level": 2,
   "stem": "Which term means: the death of living cells or tissues caused by disease or injury?",
   "choices": [
-   "necrosis",
    "epidermis",
    "gangrene",
+   "necrosis",
    "pressure points"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines necrosis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5236,11 +5026,11 @@
   "stem": "Which term means: a type of wound in which the skin’s surface is not intact?",
   "choices": [
    "pressure points",
-   "open wound",
    "tinea",
-   "gangrene"
+   "gangrene",
+   "open wound"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines open wound.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5256,12 +5046,12 @@
   "level": 2,
   "stem": "Which term means: areas of the body that bear the skin cells growing too quickly that results in red, white, or silver patches, itching, and discomfort?",
   "choices": [
+   "pressure points",
    "tinea",
    "melanin",
-   "pressure points",
    "gangrene"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines pressure points.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5275,35 +5065,14 @@
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
-  "stem": "Which term means: a contagious skin infection caused by mites burrowing into the skin that results in pimple-like irritations, rashes, intense itching, Baz duces, the darker a person’s skin color. gives skin its color?",
-  "choices": [
-   "epidermis",
-   "gangrene",
-   "dermis",
-   "scabies"
-  ],
-  "correct_index": 3,
-  "explanation": "The chapter glossary defines scabies.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
-   "heading": "scabies"
-  },
-  "objective_id": "o-body",
-  "support": "source"
- },
- {
-  "id": "na-u9-q015",
-  "event_id": "nursing-assisting",
-  "unit_id": "u9",
-  "level": 2,
   "stem": "Which term means: the growth of abnormal skin cells?",
   "choices": [
-   "skin cancer",
    "tinea",
+   "skin cancer",
    "dermis",
    "melanocyte"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines skin cancer.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5313,18 +5082,18 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q016",
+  "id": "na-u9-q015",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
   "stem": "Which term means: a fungal infection that causes red, scaly patches to appear in a ring shape, generally on the upper body or on the hands and feet?",
   "choices": [
-   "dermatitis",
-   "tinea",
+   "melanin",
    "closed wound",
-   "melanin"
+   "tinea",
+   "dermatitis"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines tinea.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
@@ -5334,7 +5103,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q017",
+  "id": "na-u9-q016",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
@@ -5342,10 +5111,10 @@
   "choices": [
    "artery",
    "sudden cardiac arrest",
-   "angina pectoris",
-   "thrombus"
+   "thrombus",
+   "angina pectoris"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines angina pectoris.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
@@ -5355,18 +5124,18 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q018",
+  "id": "na-u9-q017",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
   "stem": "Which term means: vessel that carries blood away from the heart?",
   "choices": [
-   "angina pectoris",
-   "sudden cardiac arrest",
+   "artery",
    "myocardial ischemia",
-   "artery"
+   "angina pectoris",
+   "sudden cardiac arrest"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines artery.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
@@ -5376,18 +5145,18 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q019",
+  "id": "na-u9-q018",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
   "stem": "Which term means: the upper two chambers of the heart?",
   "choices": [
-   "atria",
    "occlusion",
-   "sudden cardiac arrest",
-   "angina pectoris"
+   "atria",
+   "angina pectoris",
+   "sudden cardiac arrest"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines atria.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
@@ -5397,18 +5166,18 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q020",
+  "id": "na-u9-q019",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
   "stem": "Which term means: tiny blood vessels in which the exchange of gases, nutrients, and waste products occurs between blood and cells?",
   "choices": [
-   "phlebitis",
-   "capillaries",
+   "systole",
    "thrombus",
-   "systole"
+   "capillaries",
+   "phlebitis"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines capillaries.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
@@ -5418,7 +5187,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q021",
+  "id": "na-u9-q020",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -5426,10 +5195,10 @@
   "choices": [
    "systole",
    "nitroglycerin",
-   "myocardial ischemia",
-   "occlusion"
+   "occlusion",
+   "myocardial ischemia"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines myocardial ischemia.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
@@ -5439,18 +5208,18 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q022",
+  "id": "na-u9-q021",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
   "stem": "Which term means: medication that relaxes the walls of the coronary arteries?",
   "choices": [
-   "occlusion",
-   "phlebitis",
+   "nitroglycerin",
    "capillaries",
-   "nitroglycerin"
+   "phlebitis",
+   "occlusion"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines nitroglycerin.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
@@ -5460,18 +5229,18 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q023",
+  "id": "na-u9-q022",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
   "stem": "Which term means: a complete obstruction of a blood vessel?",
   "choices": [
-   "occlusion",
    "phlebitis",
-   "atria",
-   "angina pectoris"
+   "occlusion",
+   "angina pectoris",
+   "atria"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines occlusion.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
@@ -5481,18 +5250,18 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q024",
+  "id": "na-u9-q023",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
   "stem": "Which term means: inflammation of the veins, usually in the lower extremities?",
   "choices": [
-   "angina pectoris",
-   "phlebitis",
    "artery",
-   "myocardial ischemia"
+   "myocardial ischemia",
+   "phlebitis",
+   "angina pectoris"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines phlebitis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
@@ -5502,28 +5271,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q025",
-  "event_id": "nursing-assisting",
-  "unit_id": "u9",
-  "level": 3,
-  "stem": "Which term means: chest pain that occurs when a person is active or under severe stress. condition in which there is a loss of heart func?",
-  "choices": [
-   "angina pectoris",
-   "thrombus",
-   "stable angina",
-   "systole"
-  ],
-  "correct_index": 2,
-  "explanation": "The chapter glossary defines stable angina.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
-   "heading": "stable angina"
-  },
-  "objective_id": "o-body",
-  "support": "source"
- },
- {
-  "id": "na-u9-q026",
+  "id": "na-u9-q024",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -5544,7 +5292,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q027",
+  "id": "na-u9-q025",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -5565,27 +5313,6 @@
   "support": "source"
  },
  {
-  "id": "na-u9-q028",
-  "event_id": "nursing-assisting",
-  "unit_id": "u9",
-  "level": 3,
-  "stem": "Which term means: a blood clot in a blood vessel. person is at rest and not exerting himself?",
-  "choices": [
-   "occlusion",
-   "thrombus",
-   "angina pectoris",
-   "artery"
-  ],
-  "correct_index": 1,
-  "explanation": "The chapter glossary defines thrombus.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
-   "heading": "thrombus"
-  },
-  "objective_id": "o-body",
-  "support": "source"
- },
- {
   "id": "na-u10-q001",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
@@ -5593,11 +5320,11 @@
   "stem": "Which term means: branches of the passages of the respiratory system that lead from the trachea into the lungs?",
   "choices": [
    "trachea",
-   "hemoptysis",
    "bronchi",
+   "hemoptysis",
    "bronchitis"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines bronchi.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
@@ -5615,10 +5342,10 @@
   "choices": [
    "hemoptysis",
    "pneumonia",
-   "bronchi",
-   "bronchiectasis"
+   "bronchiectasis",
+   "bronchi"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines bronchiectasis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
@@ -5634,12 +5361,12 @@
   "level": 1,
   "stem": "Which term means: an irritation.and inflammation of the lining of the bronchi?",
   "choices": [
-   "bronchitis",
    "emphysema",
    "hemoptysis",
-   "bronchi"
+   "bronchi",
+   "bronchitis"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines bronchitis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
@@ -5655,12 +5382,12 @@
   "level": 1,
   "stem": "Which term means: a chronic, incurable lung disease in which the alveoli in lungs become filled with trapped air; usually results from smoking and chronic bronchitis?",
   "choices": [
-   "pneumonia",
    "emphysema",
+   "pneumonia",
    "hemoptysis",
    "oxygen therapy"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines emphysema.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
@@ -5674,35 +5401,14 @@
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
-  "stem": "Which term means: the coughing up of blood from the respiratory tract. lungs?",
-  "choices": [
-   "bronchitis",
-   "bronchi",
-   "hemoptysis",
-   "pneumonia"
-  ],
-  "correct_index": 2,
-  "explanation": "The chapter glossary defines hemoptysis.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
-   "heading": "hemoptysis"
-  },
-  "objective_id": "o-sys",
-  "support": "source"
- },
- {
-  "id": "na-u10-q006",
-  "event_id": "nursing-assisting",
-  "unit_id": "u10",
-  "level": 1,
   "stem": "Which term means: the administration of oxygen to increase the supply of oxygen to the lungs?",
   "choices": [
-   "bronchiectasis",
    "emphysema",
-   "bronchi",
-   "oxygen therapy"
+   "oxygen therapy",
+   "bronchiectasis",
+   "bronchi"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines oxygen therapy.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
@@ -5712,39 +5418,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q007",
-  "event_id": "nursing-assisting",
-  "unit_id": "u10",
-  "level": 1,
-  "stem": "Which term means: acute inflammation in the lung tissue caused by a bacterial, viral, or fungal infec. tion or chemical irritants?",
-  "choices": [
-   "pneumonia",
-   "bronchiectasis",
-   "oxygen therapy",
-   "bronchitis"
-  ],
-  "correct_index": 0,
-  "explanation": "The chapter glossary defines pneumonia.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
-   "heading": "pneumonia"
-  },
-  "objective_id": "o-sys",
-  "support": "source"
- },
- {
-  "id": "na-u10-q008",
+  "id": "na-u10-q006",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term means: an air passage that goes from the throat (pharynx) to the bronchi; also called windpipe?",
   "choices": [
    "oxygen therapy",
+   "emphysema",
    "trachea",
-   "bronchitis",
-   "emphysema"
+   "bronchitis"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines trachea.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
@@ -5754,18 +5439,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q009",
+  "id": "na-u10-q007",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term means: moving a body part toward the mid- line of the body?",
   "choices": [
-   "bones",
    "sling",
-   "adduction",
-   "muscles"
+   "bones",
+   "muscles",
+   "adduction"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines adduction.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5775,18 +5460,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q010",
+  "id": "na-u10-q008",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term means: the surgical removal of part or all of a body part?",
   "choices": [
+   "amputation",
    "bones",
-   "joints",
    "adduction",
-   "amputation"
+   "joints"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines amputation.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5796,18 +5481,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q011",
+  "id": "na-u10-q009",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term means: a general term that refers to inflammation of the joints?",
   "choices": [
-   "arthritis",
    "adduction",
-   "bones",
-   "muscles"
+   "arthritis",
+   "muscles",
+   "bones"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines arthritis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5817,18 +5502,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q012",
+  "id": "na-u10-q010",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term means: rigid connective tissues that make up the skeleton, lend support to body structures, allow the body to move, and protect the organs?",
   "choices": [
+   "amputation",
    "ligaments",
    "bones",
-   "amputation",
    "arthritis"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines bones.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5838,18 +5523,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q013",
+  "id": "na-u10-q011",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term means: a condition in which the bursae become inflamed and painful?",
   "choices": [
-   "muscles",
+   "amputation",
    "cartilage",
-   "bursitis",
-   "amputation"
+   "muscles",
+   "bursitis"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines bursitis.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5859,18 +5544,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q014",
+  "id": "na-u10-q012",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term means: the protective substance that covers the ends of bones and makes up the discs that are found between vertebrae?",
   "choices": [
-   "rheumatoid arthritis",
+   "cartilage",
    "amputation",
-   "adduction",
-   "cartilage"
+   "rheumatoid arthritis",
+   "adduction"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines cartilage.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5880,18 +5565,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q015",
+  "id": "na-u10-q013",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
   "stem": "Which term means: the points where two bones meet; provide movement and flexibility?",
   "choices": [
+   "phantom sensation",
    "joints",
    "bursitis",
-   "arthritis",
-   "phantom sensation"
+   "arthritis"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The chapter glossary defines joints.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5901,18 +5586,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q016",
+  "id": "na-u10-q014",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
   "stem": "Which term means: strong bands of fibrous connective tissue that connect bones or cartilage and support the joints and joint movement?",
   "choices": [
+   "bursitis",
    "cartilage",
    "ligaments",
-   "joints",
-   "bursitis"
+   "joints"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The chapter glossary defines ligaments.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5922,18 +5607,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q017",
+  "id": "na-u10-q015",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
   "stem": "Which term means: groups of tissues that contract and relax, allowing motion, supporting the body, protecting organs, and creating heat?",
   "choices": [
-   "sling",
+   "bones",
    "arthritis",
-   "muscles",
-   "bones"
+   "sling",
+   "muscles"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The chapter glossary defines muscles.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5943,18 +5628,18 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q018",
+  "id": "na-u10-q016",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
   "stem": "Which term means: pain in a limb (or extremity) that has been amputated?",
   "choices": [
+   "phantom limb pain",
    "cartilage",
    "arthritis",
-   "bursitis",
-   "phantom limb pain"
+   "bursitis"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The chapter glossary defines phantom limb pain.",
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
@@ -5964,37 +5649,16 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q019",
-  "event_id": "nursing-assisting",
-  "unit_id": "u10",
-  "level": 2,
-  "stem": "Which term means: warmth, itching, or tingling from a body part that has been amputated. and knees; also called degenerative joint disease?",
-  "choices": [
-   "phantom sensation",
-   "bursitis",
-   "amputation",
-   "bones"
-  ],
-  "correct_index": 0,
-  "explanation": "The chapter glossary defines phantom sensation.",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
-   "heading": "phantom sensation"
-  },
-  "objective_id": "o-sys",
-  "support": "source"
- },
- {
-  "id": "na-u10-q020",
+  "id": "na-u10-q017",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
   "stem": "Which term means: a type of arthritis in which joints become red, swollen, and very painful; movement is restricted and deformities of the hands are common?",
   "choices": [
-   "adduction",
+   "sling",
    "rheumatoid arthritis",
    "phantom limb pain",
-   "sling"
+   "adduction"
   ],
   "correct_index": 1,
   "explanation": "The chapter glossary defines rheumatoid arthritis.",
@@ -6006,14 +5670,14 @@
   "support": "source"
  },
  {
-  "id": "na-u10-q021",
+  "id": "na-u10-q018",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
   "stem": "Which term means: a bandage or piece of material that is suspended from the neck for the purpose of holding and supporting a forearm?",
   "choices": [
-   "phantom limb pain",
    "ligaments",
+   "phantom limb pain",
    "sling",
    "cartilage"
   ],

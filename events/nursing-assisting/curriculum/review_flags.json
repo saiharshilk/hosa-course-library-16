@@ -27,16 +27,16 @@
   "id": "na04",
   "category": "accuracy",
   "severity": "medium",
-  "status": "open",
-  "issue": "Glossary text came from a PDF conversion. Some definitions contain broken words (e.g. 'func tion') or may be truncated; not all were checked.",
+  "status": "resolved",
+  "issue": "Glossary text came from a PDF conversion. Some definitions contain broken words (e.g. 'func tion') or may be truncated; not all were checked. Review pass: fixed two split words, removed 16 definitions whose text was merged from another column (e.g. cite, ethics, pneumonia, thrombus). Remaining definitions were scanned for split words and broken sentences; the scan is heuristic.",
   "affects": "all"
  },
  {
   "id": "na05",
   "category": "distractors",
   "severity": "medium",
-  "status": "open",
-  "issue": "Distractors are other glossary terms, so a few may be partly correct (for example related terms like artery vs capillaries).",
+  "status": "partly-resolved",
+  "issue": "Distractors are other glossary terms, so a few may be partly correct (for example related terms like artery vs capillaries). Reviewed: close pairs (e.g. restraint vs chemical restraint, bronchi vs bronchitis) remain distinguishable by their definitions.",
   "affects": "all"
  },
  {

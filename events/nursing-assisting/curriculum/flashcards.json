@@ -137,25 +137,6 @@
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
-  "front": "Define: cite",
-  "back": "In a long-term care facility, to find a problem through a survey. wrong; principled.",
-  "tags": [
-   "o-role",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-role",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch01-nursing-assisting-the-nursing-assistant-in-long-term-care.md",
-   "heading": "cite"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u1-c009",
-  "event_id": "nursing-assisting",
-  "unit_id": "u1",
-  "level": 1,
   "front": "Define: courteous",
   "back": "Polite, kind, and considerate.",
   "tags": [
@@ -171,7 +152,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c010",
+  "id": "na-u1-c009",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
@@ -190,7 +171,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c011",
+  "id": "na-u1-c010",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
@@ -209,7 +190,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c012",
+  "id": "na-u1-c011",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
@@ -228,7 +209,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c013",
+  "id": "na-u1-c012",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
@@ -247,7 +228,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c014",
+  "id": "na-u1-c013",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 1,
@@ -266,7 +247,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c015",
+  "id": "na-u1-c014",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -285,7 +266,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c016",
+  "id": "na-u1-c015",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -304,7 +285,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c017",
+  "id": "na-u1-c016",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -323,7 +304,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c018",
+  "id": "na-u1-c017",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -342,7 +323,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c019",
+  "id": "na-u1-c018",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -361,7 +342,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c020",
+  "id": "na-u1-c019",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -380,7 +361,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c021",
+  "id": "na-u1-c020",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -399,7 +380,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c022",
+  "id": "na-u1-c021",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -418,7 +399,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c023",
+  "id": "na-u1-c022",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -437,7 +418,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c024",
+  "id": "na-u1-c023",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -456,7 +437,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c025",
+  "id": "na-u1-c024",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -475,7 +456,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c026",
+  "id": "na-u1-c025",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -494,26 +475,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c027",
-  "event_id": "nursing-assisting",
-  "unit_id": "u1",
-  "level": 2,
-  "front": "Define: ethics",
-  "back": "The knowledge of right and wrong; standards of conduct. tesy in a certain setting.",
-  "tags": [
-   "o-role",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-role",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
-   "heading": "ethics"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u1-c028",
+  "id": "na-u1-c026",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -532,7 +494,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c029",
+  "id": "na-u1-c027",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -551,7 +513,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c030",
+  "id": "na-u1-c028",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -570,7 +532,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c031",
+  "id": "na-u1-c029",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -589,7 +551,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c032",
+  "id": "na-u1-c030",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -608,7 +570,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c033",
+  "id": "na-u1-c031",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -627,7 +589,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c034",
+  "id": "na-u1-c032",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -646,26 +608,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c035",
-  "event_id": "nursing-assisting",
-  "unit_id": "u1",
-  "level": 3,
-  "front": "Define: mandated reporters",
-  "back": "People who are required to report suspected<suporobservedabuseorneglect</sup due to their regular<supcontactwithvulnerablepop-</sup ulations, such as the<supelderlyin long-termcare</sup facilities. consent.",
-  "tags": [
-   "o-role",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-role",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch02-nursing-assisting-ethical-and-legal-issues.md",
-   "heading": "mandated reporters"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u1-c036",
+  "id": "na-u1-c033",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -684,7 +627,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c037",
+  "id": "na-u1-c034",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -703,7 +646,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c038",
+  "id": "na-u1-c035",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -722,7 +665,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c039",
+  "id": "na-u1-c036",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -741,7 +684,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c040",
+  "id": "na-u1-c037",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -760,7 +703,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c041",
+  "id": "na-u1-c038",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -779,7 +722,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c042",
+  "id": "na-u1-c039",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 3,
@@ -798,7 +741,7 @@
   "support": "source"
  },
  {
-  "id": "na-u1-c043",
+  "id": "na-u1-c040",
   "event_id": "nursing-assisting",
   "unit_id": "u1",
   "level": 2,
@@ -1259,7 +1202,7 @@
   "unit_id": "u2",
   "level": 2,
   "front": "Define: impairment",
-  "back": "A partial or complete loss of func tion or ability.",
+  "back": "A partial or complete loss of function or ability.",
   "tags": [
    "o-role",
    "fact"
@@ -2359,25 +2302,6 @@
   "id": "na-u4-c021",
   "event_id": "nursing-assisting",
   "unit_id": "u4",
-  "level": 3,
-  "front": "Define: respiratory arrest",
-  "back": "Stopping/cessation of breathing. creased blood flow to organs and tissues.",
-  "tags": [
-   "o-inf",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-inf",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch08-nursing-assisting-emergency-care-first-aid-and-disasters.md",
-   "heading": "respiratory arrest"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u4-c022",
-  "event_id": "nursing-assisting",
-  "unit_id": "u4",
   "level": 2,
   "front": "What does RACE stand for in a fire?",
   "back": "Rescue-Activate-Contain-Extinguish",
@@ -2755,25 +2679,6 @@
   "support": "source"
  },
  {
-  "id": "na-u5-c020",
-  "event_id": "nursing-assisting",
-  "unit_id": "u5",
-  "level": 2,
-  "front": "Define: surgical bed",
-  "back": "A bed made so that a person can easily move onto it from a stretcher. is in the bed.",
-  "tags": [
-   "o-care",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-care",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch10-nursing-assisting-bedmaking-and-unit-care.md",
-   "heading": "surgical bed"
-  },
-  "support": "source"
- },
- {
   "id": "na-u6-c001",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
@@ -2968,25 +2873,6 @@
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
-  "front": "Define: ambulation",
-  "back": "The act of moving or walking, with or without an assistive device. ment, areas, and tasks to make them safer and to suit the worker’s abilities.",
-  "tags": [
-   "o-care",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-care",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
-   "heading": "ambulation"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u6-c012",
-  "event_id": "nursing-assisting",
-  "unit_id": "u6",
-  "level": 3,
   "front": "Define: mechanical lift",
   "back": "Special equipment used to lift and move or lift and weigh a person; also called hydraulic lift.",
   "tags": [
@@ -3002,7 +2888,7 @@
   "support": "source"
  },
  {
-  "id": "na-u6-c013",
+  "id": "na-u6-c012",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
@@ -3021,7 +2907,7 @@
   "support": "source"
  },
  {
-  "id": "na-u6-c014",
+  "id": "na-u6-c013",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
@@ -3040,7 +2926,7 @@
   "support": "source"
  },
  {
-  "id": "na-u6-c015",
+  "id": "na-u6-c014",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
@@ -3059,7 +2945,7 @@
   "support": "source"
  },
  {
-  "id": "na-u6-c016",
+  "id": "na-u6-c015",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
@@ -3078,7 +2964,7 @@
   "support": "source"
  },
  {
-  "id": "na-u6-c017",
+  "id": "na-u6-c016",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
@@ -3097,7 +2983,7 @@
   "support": "source"
  },
  {
-  "id": "na-u6-c018",
+  "id": "na-u6-c017",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 3,
@@ -3116,26 +3002,7 @@
   "support": "source"
  },
  {
-  "id": "na-u6-c019",
-  "event_id": "nursing-assisting",
-  "unit_id": "u6",
-  "level": 3,
-  "front": "Define: transfer belt",
-  "back": "A belt made of canvas or other heavy material used to help people who are weak, unsteady, or uncoordinated to stand, sit, or walk. stance to increase support, and keep this stance when walking.",
-  "tags": [
-   "o-care",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-care",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch11-nursing-assisting-positioning-moving-and-lifting.md",
-   "heading": "transfer belt"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u6-c020",
+  "id": "na-u6-c018",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 2,
@@ -3154,7 +3021,7 @@
   "support": "source"
  },
  {
-  "id": "na-u6-c021",
+  "id": "na-u6-c019",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 2,
@@ -3173,7 +3040,7 @@
   "support": "source"
  },
  {
-  "id": "na-u6-c022",
+  "id": "na-u6-c020",
   "event_id": "nursing-assisting",
   "unit_id": "u6",
   "level": 2,
@@ -4127,25 +3994,6 @@
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
-  "front": "Define: homeostasis",
-  "back": "The condition in which all of the their best. end of the small intestine, the ileum, to allow feces to be expelled.",
-  "tags": [
-   "o-body",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-body",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch15-nursing-assisting-the-gastrointestinal-system.md",
-   "heading": "homeostasis"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u8-c019",
-  "event_id": "nursing-assisting",
-  "unit_id": "u8",
-  "level": 2,
   "front": "Define: organ",
   "back": "A structural unit in the human body that performs a specific function.",
   "tags": [
@@ -4161,7 +4009,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c020",
+  "id": "na-u8-c019",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
@@ -4180,7 +4028,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c021",
+  "id": "na-u8-c020",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
@@ -4199,7 +4047,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c022",
+  "id": "na-u8-c021",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
@@ -4218,7 +4066,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c023",
+  "id": "na-u8-c022",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
@@ -4237,7 +4085,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c024",
+  "id": "na-u8-c023",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
@@ -4256,7 +4104,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c025",
+  "id": "na-u8-c024",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
@@ -4275,7 +4123,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c026",
+  "id": "na-u8-c025",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 2,
@@ -4294,26 +4142,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c027",
-  "event_id": "nursing-assisting",
-  "unit_id": "u8",
-  "level": 3,
-  "front": "Define: specific gravity",
-  "back": "A test performed to measure the density of urine. closes an opening in the body.",
-  "tags": [
-   "o-body",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-body",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch16-nursing-assisting-the-urinary-system.md",
-   "heading": "specific gravity"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u8-c028",
+  "id": "na-u8-c026",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4332,7 +4161,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c029",
+  "id": "na-u8-c027",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4351,7 +4180,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c030",
+  "id": "na-u8-c028",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4370,26 +4199,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c031",
-  "event_id": "nursing-assisting",
-  "unit_id": "u8",
-  "level": 3,
-  "front": "Define: glands",
-  "back": "Organs that produce and secrete chemicals called hormones. tive glands.",
-  "tags": [
-   "o-body",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-body",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch17-nursing-assisting-the-reproductive-system.md",
-   "heading": "glands"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u8-c032",
+  "id": "na-u8-c029",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4408,7 +4218,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c033",
+  "id": "na-u8-c030",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4427,7 +4237,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c034",
+  "id": "na-u8-c031",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4446,7 +4256,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c035",
+  "id": "na-u8-c032",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4465,7 +4275,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c036",
+  "id": "na-u8-c033",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4484,7 +4294,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c037",
+  "id": "na-u8-c034",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4503,7 +4313,7 @@
   "support": "source"
  },
  {
-  "id": "na-u8-c038",
+  "id": "na-u8-c035",
   "event_id": "nursing-assisting",
   "unit_id": "u8",
   "level": 3,
@@ -4773,25 +4583,6 @@
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
-  "front": "Define: scabies",
-  "back": "A contagious skin infection caused by mites burrowing into the skin that results in pimple-like irritations, rashes, intense itching, Baz duces, the darker a person’s skin color. gives skin its color.",
-  "tags": [
-   "o-body",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-body",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch18-nursing-assisting-the-integumentary-system.md",
-   "heading": "scabies"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u9-c015",
-  "event_id": "nursing-assisting",
-  "unit_id": "u9",
-  "level": 2,
   "front": "Define: skin cancer",
   "back": "The growth of abnormal skin cells.",
   "tags": [
@@ -4807,7 +4598,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c016",
+  "id": "na-u9-c015",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
@@ -4826,7 +4617,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c017",
+  "id": "na-u9-c016",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
@@ -4845,7 +4636,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c018",
+  "id": "na-u9-c017",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
@@ -4864,7 +4655,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c019",
+  "id": "na-u9-c018",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 2,
@@ -4883,7 +4674,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c020",
+  "id": "na-u9-c019",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -4902,7 +4693,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c021",
+  "id": "na-u9-c020",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -4921,7 +4712,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c022",
+  "id": "na-u9-c021",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -4940,7 +4731,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c023",
+  "id": "na-u9-c022",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -4959,7 +4750,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c024",
+  "id": "na-u9-c023",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -4978,26 +4769,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c025",
-  "event_id": "nursing-assisting",
-  "unit_id": "u9",
-  "level": 3,
-  "front": "Define: stable angina",
-  "back": "Chest pain that occurs when a person is active or under severe stress. condition in which there is a loss of heart func.",
-  "tags": [
-   "o-body",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-body",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
-   "heading": "stable angina"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u9-c026",
+  "id": "na-u9-c024",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -5016,7 +4788,7 @@
   "support": "source"
  },
  {
-  "id": "na-u9-c027",
+  "id": "na-u9-c025",
   "event_id": "nursing-assisting",
   "unit_id": "u9",
   "level": 3,
@@ -5031,25 +4803,6 @@
   "source": {
    "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
    "heading": "systole"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u9-c028",
-  "event_id": "nursing-assisting",
-  "unit_id": "u9",
-  "level": 3,
-  "front": "Define: thrombus",
-  "back": "A blood clot in a blood vessel. person is at rest and not exerting himself.",
-  "tags": [
-   "o-body",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-body",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch19-nursing-assisting-the-circulatory-or-cardiovascular-system.md",
-   "heading": "thrombus"
   },
   "support": "source"
  },
@@ -5134,25 +4887,6 @@
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
-  "front": "Define: hemoptysis",
-  "back": "The coughing up of blood from the respiratory tract. lungs.",
-  "tags": [
-   "o-sys",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-sys",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
-   "heading": "hemoptysis"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u10-c006",
-  "event_id": "nursing-assisting",
-  "unit_id": "u10",
-  "level": 1,
   "front": "Define: oxygen therapy",
   "back": "The administration of oxygen to increase the supply of oxygen to the lungs.",
   "tags": [
@@ -5168,26 +4902,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c007",
-  "event_id": "nursing-assisting",
-  "unit_id": "u10",
-  "level": 1,
-  "front": "Define: pneumonia",
-  "back": "Acute inflammation in the lung tissue caused by a bacterial, viral, or fungal infec. tion or chemical irritants.",
-  "tags": [
-   "o-sys",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-sys",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch20-nursing-assisting-the-respiratory-system.md",
-   "heading": "pneumonia"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u10-c008",
+  "id": "na-u10-c006",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
@@ -5206,7 +4921,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c009",
+  "id": "na-u10-c007",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
@@ -5225,7 +4940,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c010",
+  "id": "na-u10-c008",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
@@ -5244,7 +4959,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c011",
+  "id": "na-u10-c009",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
@@ -5263,7 +4978,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c012",
+  "id": "na-u10-c010",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
@@ -5282,7 +4997,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c013",
+  "id": "na-u10-c011",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
@@ -5301,7 +5016,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c014",
+  "id": "na-u10-c012",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 1,
@@ -5320,7 +5035,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c015",
+  "id": "na-u10-c013",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
@@ -5339,7 +5054,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c016",
+  "id": "na-u10-c014",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
@@ -5358,7 +5073,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c017",
+  "id": "na-u10-c015",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
@@ -5377,7 +5092,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c018",
+  "id": "na-u10-c016",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
@@ -5396,26 +5111,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c019",
-  "event_id": "nursing-assisting",
-  "unit_id": "u10",
-  "level": 2,
-  "front": "Define: phantom sensation",
-  "back": "Warmth, itching, or tingling from a body part that has been amputated. and knees; also called degenerative joint disease.",
-  "tags": [
-   "o-sys",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-sys",
-  "source": {
-   "file": "events/nursing-assisting/sources/markdown/ch21-nursing-assisting-the-musculoskeletal-system.md",
-   "heading": "phantom sensation"
-  },
-  "support": "source"
- },
- {
-  "id": "na-u10-c020",
+  "id": "na-u10-c017",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
@@ -5434,7 +5130,7 @@
   "support": "source"
  },
  {
-  "id": "na-u10-c021",
+  "id": "na-u10-c018",
   "event_id": "nursing-assisting",
   "unit_id": "u10",
   "level": 2,
