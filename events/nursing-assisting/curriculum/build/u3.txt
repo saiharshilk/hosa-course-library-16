@@ -1,0 +1,48 @@
+C|1|fact|o-inf|Define: bloodborne pathogens|Microorganisms found in human blood that can cause infection and disease.|N06|bloodborne pathogens
+C|1|fact|o-inf|Define: carrier|Person who carries a pathogen, usually without signs or symptoms of disease, but who can still spread the disease.|N06|carrier
+C|1|fact|o-inf|Define: catheter|Tube inserted through the skin or into a body opening that is used to administer or drain fluid.|N06|catheter
+C|1|fact|o-inf|Define: hepatitis|Inflammation of the liver caused by O Sy — c certain viruses and other factors, such as alcohol \S) ie) me} abuse, some medications, and trauma.|N06|hepatitis
+C|1|fact|o-inf|Define: contaminated|Soiled, unclean; having diseasecausing organisms or infectious material on it.|N06|contaminated
+C|1|fact|o-inf|Define: cross-infection|The physical movement or transfer of harmful bacteria from one person, object, or place to another, or from one part of the body to another.|N06|cross-infection
+C|1|fact|o-inf|Define: dehydration|An excessive loss of water from the body; a condition that occurs when fluid loss is greater than fluid intake.|N06|dehydration
+C|1|fact|o-inf|Define: direct contact|Way to transmit pathogens through touching the infected person or his secretions.|N06|direct contact
+C|2|fact|o-inf|Define: dirty|In health care, a condition in which an object has been contaminated with pathogens.|N06|dirty
+C|2|fact|o-inf|Define: disinfection|Process that destroys most, but not all, pathogens and other types of microorganisms.|N06|disinfection
+C|2|fact|o-inf|Define: drainage|Flow of fluids from a wound or cavity.|N06|drainage
+C|2|fact|o-inf|Define: fomite|An object that is contaminated with a pathogen and can spread the pathogen to another person.|N06|fomite
+C|2|fact|o-inf|Define: hand hygiene|Washing hands with either plain or antiseptic soap and water and using alcoholbased hand rubs.|N06|hand hygiene
+C|2|fact|o-inf|Define: hand rub|An alcohol-containing preparation designed for application to the hands for reducing the number of microorganisms on the hands.|N06|hand rub
+C|2|fact|o-inf|Define: indirect contact|Way to transmit pathogens by touching something contaminated by the infected person.|N06|indirect contact
+C|3|fact|o-inf|Define: infection|The state resulting from pathogens invading the body and multiplying.|N06|infection
+C|3|fact|o-inf|Define: infection prevention|Set of methods used to prevent and control the spread of disease.|N06|infection prevention
+C|3|fact|o-inf|Define: infectious disease|Any disease caused by growth of a pathogen.|N06|infectious disease
+C|3|fact|o-inf|Define: isolate|To keep something separate, or by itself.|N06|isolate
+C|3|fact|o-inf|Define: localized infection|An infection that is limited to a specific location in the body and has local symptoms.|N06|localized infection
+C|3|fact|o-inf|Define: malnutrition|A serious condition in which a person is not getting proper nutrition.|N06|malnutrition
+C|3|fact|o-inf|Define: medical asepsis|Measures used to reduce, remove, and control the spread of pathogens.|N06|medical asepsis
+Q|1|o-inf|Which term means: microorganisms found in human blood that can cause infection and disease?|bloodborne pathogens|hepatitis|indirect contact|medical asepsis|The chapter glossary defines bloodborne pathogens.|N06|bloodborne pathogens
+Q|1|o-inf|Which term means: person who carries a pathogen, usually without signs or symptoms of disease, but who can still spread the disease?|carrier|bloodborne pathogens|direct contact|infectious disease|The chapter glossary defines carrier.|N06|carrier
+Q|1|o-inf|Which term means: tube inserted through the skin or into a body opening that is used to administer or drain fluid?|catheter|indirect contact|infectious disease|malnutrition|The chapter glossary defines catheter.|N06|catheter
+Q|1|o-inf|Which term means: inflammation of the liver caused by O Sy — c certain viruses and other factors, such as alcohol \S) ie) me} abuse, some medications, and trauma?|hepatitis|direct contact|hand rub|contaminated|The chapter glossary defines hepatitis.|N06|hepatitis
+Q|1|o-inf|Which term means: soiled, unclean; having diseasecausing organisms or infectious material on it?|contaminated|disinfection|medical asepsis|hand rub|The chapter glossary defines contaminated.|N06|contaminated
+Q|1|o-inf|Which term means: the physical movement or transfer of harmful bacteria from one person, object, or place to another, or from one part of the body to another?|cross-infection|carrier|infectious disease|disinfection|The chapter glossary defines cross-infection.|N06|cross-infection
+Q|1|o-inf|Which term means: an excessive loss of water from the body; a condition that occurs when fluid loss is greater than fluid intake?|dehydration|hepatitis|malnutrition|infection|The chapter glossary defines dehydration.|N06|dehydration
+Q|1|o-inf|Which term means: way to transmit pathogens through touching the infected person or his secretions?|direct contact|contaminated|bloodborne pathogens|disinfection|The chapter glossary defines direct contact.|N06|direct contact
+Q|2|o-inf|Which term means: in health care, a condition in which an object has been contaminated with pathogens?|dirty|contaminated|hand rub|infectious disease|The chapter glossary defines dirty.|N06|dirty
+Q|2|o-inf|Which term means: process that destroys most, but not all, pathogens and other types of microorganisms?|disinfection|bloodborne pathogens|medical asepsis|drainage|The chapter glossary defines disinfection.|N06|disinfection
+Q|2|o-inf|Which term means: flow of fluids from a wound or cavity?|drainage|cross-infection|carrier|fomite|The chapter glossary defines drainage.|N06|drainage
+Q|2|o-inf|Which term means: an object that is contaminated with a pathogen and can spread the pathogen to another person?|fomite|dirty|dehydration|malnutrition|The chapter glossary defines fomite.|N06|fomite
+Q|2|o-inf|Which term means: washing hands with either plain or antiseptic soap and water and using alcoholbased hand rubs?|hand hygiene|infection prevention|dehydration|drainage|The chapter glossary defines hand hygiene.|N06|hand hygiene
+Q|2|o-inf|Which term means: an alcohol-containing preparation designed for application to the hands for reducing the number of microorganisms on the hands?|hand rub|catheter|direct contact|malnutrition|The chapter glossary defines hand rub.|N06|hand rub
+Q|2|o-inf|Which term means: way to transmit pathogens by touching something contaminated by the infected person?|indirect contact|catheter|hepatitis|fomite|The chapter glossary defines indirect contact.|N06|indirect contact
+Q|3|o-inf|Which term means: the state resulting from pathogens invading the body and multiplying?|infection|cross-infection|infection prevention|carrier|The chapter glossary defines infection.|N06|infection
+Q|3|o-inf|Which term means: set of methods used to prevent and control the spread of disease?|infection prevention|medical asepsis|fomite|direct contact|The chapter glossary defines infection prevention.|N06|infection prevention
+Q|3|o-inf|Which term means: any disease caused by growth of a pathogen?|infectious disease|contaminated|dirty|disinfection|The chapter glossary defines infectious disease.|N06|infectious disease
+Q|3|o-inf|Which term means: to keep something separate, or by itself?|isolate|medical asepsis|disinfection|drainage|The chapter glossary defines isolate.|N06|isolate
+Q|3|o-inf|Which term means: an infection that is limited to a specific location in the body and has local symptoms?|localized infection|cross-infection|catheter|fomite|The chapter glossary defines localized infection.|N06|localized infection
+Q|3|o-inf|Which term means: a serious condition in which a person is not getting proper nutrition?|malnutrition|direct contact|medical asepsis|catheter|The chapter glossary defines malnutrition.|N06|malnutrition
+Q|3|o-inf|Which term means: measures used to reduce, remove, and control the spread of pathogens?|medical asepsis|bloodborne pathogens|infection|drainage|The chapter glossary defines medical asepsis.|N06|medical asepsis
+C|2|fact|o-inf|How long should friction be used when washing hands?|At least 20 seconds|N06|using friction for at least 20 seconds
+Q|2|o-inf|How long should friction be used when washing hands?|At least 20 seconds|About 5 seconds|About 10 seconds|At least 2 minutes|The text states this.|N06|using friction for at least 20 seconds
+C|2|fact|o-inf|Standard Precautions treat blood, body fluids, nonintact skin and mucous membranes as|If they were infected|N06|treating blood, body fluids, nonintact skin, and mucous membranes as if they were infected
+Q|2|o-inf|Standard Precautions treat blood, body fluids, nonintact skin and mucous membranes as|If they were infected|Safe if visibly clean|Infected only with a fever|Safe in a closed room|The text states this.|N06|treating blood, body fluids, nonintact skin, and mucous membranes as if they were infected
