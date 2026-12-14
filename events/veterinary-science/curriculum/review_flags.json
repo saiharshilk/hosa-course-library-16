@@ -1,0 +1,58 @@
+[
+ {
+  "id": "vs01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Chapter license is `unknown`. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "vs02",
+  "category": "weights",
+  "severity": "high",
+  "status": "open",
+  "issue": "No official test plan: equal topic weights were assumed. Mocks may not match the real exam mix.",
+  "affects": "mock_tests.json"
+ },
+ {
+  "id": "vs03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Thin coverage: about 10 cards per chapter from key sentences; tables, normal values and doses are mostly absent.",
+  "affects": "all"
+ },
+ {
+  "id": "vs04",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Questions were built quickly from single sentences. Some stems have little context (e.g. u11 and u12 items); review before release.",
+  "affects": "questions.json"
+ },
+ {
+  "id": "vs05",
+  "category": "distractors",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Many distractors were drawn automatically from other answers in the same topic to balance answer length; some are less plausible than hand-written ones.",
+  "affects": "questions.json"
+ },
+ {
+  "id": "vs06",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The textbook is American and general; HOSA may test species details not in these chapters. Not checked against the HOSA guidelines.",
+  "affects": "all"
+ },
+ {
+  "id": "vs07",
+  "category": "sources",
+  "severity": "low",
+  "status": "open",
+  "issue": "Skill I Quizlet links were not used (needs-manual).",
+  "affects": "all"
+ }
+]

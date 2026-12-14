@@ -1,0 +1,4181 @@
+[
+ {
+  "id": "vs-u1-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Specialized structures within cells are",
+  "choices": [
+   "Organelles",
+   "Organs",
+   "Membranes",
+   "Tissues"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch01-chapter-1-basic-cell-biology.md",
+   "heading": "Specialized structures within the cells are called organelles"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The powerhouse of the cell is the",
+  "choices": [
+   "Ribosome",
+   "Mitochondrion",
+   "Nucleus",
+   "Vacuole"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch01-chapter-1-basic-cell-biology.md",
+   "heading": "mitochondria are called the powerhouses of the cell"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Semipermeability means",
+  "choices": [
+   "All molecules cross",
+   "Only water crosses",
+   "Only certain molecules cross",
+   "None cross"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch01-chapter-1-basic-cell-biology.md",
+   "heading": "the property of allowing only certain molecules to diffuse through the membrane is called semipermeability"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Cytokinesis produces",
+  "choices": [
+   "One cell",
+   "Four cells",
+   "No cells",
+   "Two identical cells"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch01-chapter-1-basic-cell-biology.md",
+   "heading": "a process called cytokinesis"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The centromere joins",
+  "choices": [
+   "Two chromatids",
+   "Two cells",
+   "Two genes",
+   "Two nuclei"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch01-chapter-1-basic-cell-biology.md",
+   "heading": "joined at a small point called the centromere"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Metastasis is",
+  "choices": [
+   "Healing",
+   "Spread of a tumor",
+   "Cell death",
+   "Cell division"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch01-chapter-1-basic-cell-biology.md",
+   "heading": "The spread of a tumor from its primary location is called metastasis"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "A tissue is",
+  "choices": [
+   "Deliver blood through the body",
+   "A single cell",
+   "Cells organized for a function",
+   "The membrane around the heart"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch02-chapter-2-tissue-types-and-functions.md",
+   "heading": "A collection of cells, organized for a particular function, is called a tissue"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The basement membrane ties epithelium to",
+  "choices": [
+   "Nerve",
+   "Bone",
+   "Muscle",
+   "Connective tissue"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch02-chapter-2-tissue-types-and-functions.md",
+   "heading": "A basement membrane is a collection of fibers that ties the epithelial layer"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Milk fever is",
+  "choices": [
+   "Hypocalcemia",
+   "Hyperkalemia",
+   "Hypoglycemia",
+   "Hyperthermia"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch02-chapter-2-tissue-types-and-functions.md",
+   "heading": "This is technically called hypocalcemia but is commonly referred to as milk fever"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Fasciculation is",
+  "choices": [
+   "Weakness",
+   "Muscle twitching",
+   "Seizure",
+   "Paralysis"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch02-chapter-2-tissue-types-and-functions.md",
+   "heading": "muscle twitching (fasciculation)"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The CNS is",
+  "choices": [
+   "Nerves only",
+   "Heart and lungs",
+   "Brain and spinal cord",
+   "Brain only"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch02-chapter-2-tissue-types-and-functions.md",
+   "heading": "Together the brain and spinal cord are called the central nervous system"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Spongy bone is also called",
+  "choices": [
+   "Periosteum",
+   "Compact bone",
+   "Marrow",
+   "Cancellous bone"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch03-chapter-3-the-musculoskeletal-system.md",
+   "heading": "Within compact bone lies a more loosely arranged bone"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Bone is",
+  "choices": [
+   "Living and constantly remodeled",
+   "Cells organized for a function",
+   "Only mineral",
+   "The opening between vocal folds"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch03-chapter-3-the-musculoskeletal-system.md",
+   "heading": "Bone is a living tissue that is always being remodeled"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Ossification replaces",
+  "choices": [
+   "Fat with bone",
+   "Cartilage with bone",
+   "Muscle with bone",
+   "Bone with cartilage"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch03-chapter-3-the-musculoskeletal-system.md",
+   "heading": "In this process, called ossification, the cartilage is replaced by bone tissue"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The withers are formed by",
+  "choices": [
+   "Longer sounds like a wheeze without music",
+   "A firm structure at a fracture site",
+   "Long spinous processes of thoracic vertebrae",
+   "The pelvis"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch03-chapter-3-the-musculoskeletal-system.md",
+   "heading": "creating the region called the withers"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A fracture heals when bone ends are",
+  "choices": [
+   "The opening between vocal folds",
+   "A firm structure at a fracture site",
+   "Moved often",
+   "Aligned and held without movement"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch03-chapter-3-the-musculoskeletal-system.md",
+   "heading": "the bone ends must be put back in alignment and held without movement"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q017",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "A callus is",
+  "choices": [
+   "A firm structure at a fracture site",
+   "A scar on skin",
+   "Aligned and held without movement",
+   "The opening between vocal folds"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch03-chapter-3-the-musculoskeletal-system.md",
+   "heading": "a firm structure called a callus"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u1-q018",
+  "event_id": "veterinary-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "The pivot joint at C1-C2 allows",
+  "choices": [
+   "Jaw movement",
+   "Head rotation",
+   "Tail wag",
+   "Leg swing"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch03-chapter-3-the-musculoskeletal-system.md",
+   "heading": "The pivot joint between the first and second vertebrae allows the head to rotate"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The heart and vessels",
+  "choices": [
+   "Make hormones",
+   "Cells organized for a function",
+   "Deliver blood through the body",
+   "The membrane around the heart"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch04-chapter-4-the-circulatory-system.md",
+   "heading": "The heart and blood vessels provide the means to deliver blood throughout the body"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The pericardium is",
+  "choices": [
+   "A heart valve",
+   "Cells organized for a function",
+   "Deliver blood through the body",
+   "The membrane around the heart"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch04-chapter-4-the-circulatory-system.md",
+   "heading": "The heart is contained within a fine membrane, called the pericardium"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "The pacemaker system maintains",
+  "choices": [
+   "Regular heart rhythm",
+   "Breathing",
+   "Blood pressure only",
+   "Digestion"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch04-chapter-4-the-circulatory-system.md",
+   "heading": "The pacemaker system is important in maintaining the heart’s regular rhythm"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "A typical cat blood pressure is near",
+  "choices": [
+   "90/10",
+   "125/88",
+   "200/150",
+   "60/30"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch04-chapter-4-the-circulatory-system.md",
+   "heading": "Cats tend to have a tighter normal range, typically close to 125/88"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Hyper- means",
+  "choices": [
+   "Absent",
+   "Normal",
+   "Above normal",
+   "Below normal"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch04-chapter-4-the-circulatory-system.md",
+   "heading": "The prefix hyper- is often used when the value is above normal"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "After a vessel is cut it",
+  "choices": [
+   "Closes forever",
+   "Grows",
+   "Dilates",
+   "Constricts"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch04-chapter-4-the-circulatory-system.md",
+   "heading": "Immediately after a blood vessel is cut, there is a constriction"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "The glottis is",
+  "choices": [
+   "The opening between vocal folds",
+   "The windpipe",
+   "Living and constantly remodeled",
+   "Cells organized for a function"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch05-chapter-5-the-respiratory-system.md",
+   "heading": "The opening in the larynx, between the vocal folds, is called the glottis"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Surfactant coats the",
+  "choices": [
+   "Larynx",
+   "Alveoli",
+   "Trachea",
+   "Bronchi"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch05-chapter-5-the-respiratory-system.md",
+   "heading": "a product called surfactant, which coats the alveoli"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Normal lung sounds are",
+  "choices": [
+   "Loud wheezes",
+   "Silent",
+   "Quiet and wispy",
+   "Crackles"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch05-chapter-5-the-respiratory-system.md",
+   "heading": "The normal lung sounds are a quiet, wispy noise"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Rhonchi are",
+  "choices": [
+   "Long spinous processes of thoracic vertebrae",
+   "Musical whistles",
+   "A firm structure at a fracture site",
+   "Longer sounds like a wheeze without music"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch05-chapter-5-the-respiratory-system.md",
+   "heading": "Rhonchi are a longer sound, similar to a wheeze"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Respiration is stimulated by oxygen only when",
+  "choices": [
+   "Very low",
+   "Normal",
+   "High",
+   "Never"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch05-chapter-5-the-respiratory-system.md",
+   "heading": "Oxygen levels must fall very low before they stimulate respiration"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Bowman's capsule wraps the",
+  "choices": [
+   "Bladder",
+   "Glomerulus",
+   "Ureter",
+   "Loop of Henle"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch06-chapter-6-the-renal-system.md",
+   "heading": "Bowman’s capsule is wrapped around a bundle of capillaries called the glomerulus"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Primary renal azotemia needs damage to more than",
+  "choices": [
+   "Equipment and laboratory",
+   "Brain and spinal cord",
+   "75 percent of nephrons",
+   "50 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch06-chapter-6-the-renal-system.md",
+   "heading": "more than 75% of the nephrons must be damaged"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "A sign of uremia is",
+  "choices": [
+   "Rash",
+   "Limping",
+   "Fever",
+   "Bad breath"
+  ],
+  "correct_index": 3,
+  "explanation": "The text lists it.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch06-chapter-6-the-renal-system.md",
+   "heading": "Indications of uremia may include one or more of the following"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Renal failure can be",
+  "choices": [
+   "Acute or chronic",
+   "Never",
+   "Only chronic",
+   "Only acute"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch06-chapter-6-the-renal-system.md",
+   "heading": "Renal failure can be either acute (of sudden onset) or chronic"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Earliest renal changes are found by",
+  "choices": [
+   "Palpation",
+   "A chemistry profile",
+   "Smell",
+   "Listening"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch06-chapter-6-the-renal-system.md",
+   "heading": "performing a chemistry profile would detect the earliest changes"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q017",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Reference ranges vary with",
+  "choices": [
+   "Brain and spinal cord",
+   "Weather",
+   "Equipment and laboratory",
+   "75 percent of nephrons"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch06-chapter-6-the-renal-system.md",
+   "heading": "A reference range is important because variation occurs with the equipment used"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u2-q018",
+  "event_id": "veterinary-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Uric acid comes from",
+  "choices": [
+   "Two identical cells",
+   "Minerals",
+   "Regular heart rhythm",
+   "Nucleotide breakdown"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch06-chapter-6-the-renal-system.md",
+   "heading": "The breakdown of nucleotides results in the formation of uric acid"
+  },
+  "objective_id": "o-found",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "The oral cavity includes",
+  "choices": [
+   "Lips, teeth, tongue and palates",
+   "Inner ear or cerebellum damage",
+   "Nutrient- and oxygen-rich blood",
+   "Pancreas"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch07-chapter-7-the-digestive-system.md",
+   "heading": "The oral cavity includes the lips, teeth, tongue, hard and soft palates"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Salivary glands are",
+  "choices": [
+   "Inner ear or cerebellum damage",
+   "Exocrine glands for digestion",
+   "Endocrine glands",
+   "Jellylike material in the eye"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch07-chapter-7-the-digestive-system.md",
+   "heading": "Salivary glands are the first of several exocrine glands necessary for digestion"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "The pancreas lies near the",
+  "choices": [
+   "Brain",
+   "Colon",
+   "Duodenum",
+   "Heart"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch07-chapter-7-the-digestive-system.md",
+   "heading": "The pancreas is a long, pale white gland that is closely associated with the duodenum"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Urea is made by the",
+  "choices": [
+   "Heart",
+   "Spleen",
+   "Kidney",
+   "Liver"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch07-chapter-7-the-digestive-system.md",
+   "heading": "Urea is a waste product produced by the liver"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "A healthy rumen contracts",
+  "choices": [
+   "2 to 3 times per minute",
+   "Never",
+   "Once per hour",
+   "20 times"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch07-chapter-7-the-digestive-system.md",
+   "heading": "two to three rumen contractions every minute"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The horse cecum is",
+  "choices": [
+   "Short",
+   "Very long",
+   "Absent",
+   "Tiny"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch07-chapter-7-the-digestive-system.md",
+   "heading": "At the beginning of the horse’s large intestine is a very long cecum"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Vomiting can occur with",
+  "choices": [
+   "Only GI disease",
+   "Fractures",
+   "Kidney failure",
+   "Cataracts"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch07-chapter-7-the-digestive-system.md",
+   "heading": "Vomiting is a complex process that is not always a direct result of gastrointestinal disease"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Interstitial cells make",
+  "choices": [
+   "Estrogen",
+   "Insulin",
+   "Milk",
+   "Testosterone"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch08-chapter-8-the-reproductive-system.md",
+   "heading": "Interstitial cells found between the seminiferous tubules produce a hormone called testosterone"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "The os penis is",
+  "choices": [
+   "A bone in the dog's penis",
+   "A muscle",
+   "Daily rectal temperatures",
+   "Distant regions chemically"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch08-chapter-8-the-reproductive-system.md",
+   "heading": "a small bone, the os penis"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Cow placentomes number",
+  "choices": [
+   "1000",
+   "80 to 100",
+   "2 to 3",
+   "10"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch08-chapter-8-the-reproductive-system.md",
+   "heading": "In the cow, 80 to 100 of these sites, called placentomes"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Falling progesterone raises",
+  "choices": [
+   "Thyroxine",
+   "Insulin",
+   "FSH and LH",
+   "Cortisol"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch08-chapter-8-the-reproductive-system.md",
+   "heading": "The declining progesterone results in increased activity of the pituitary gland"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Dog delivery can be predicted by",
+  "choices": [
+   "Heart rate",
+   "A bone in the dog's penis",
+   "Distant regions chemically",
+   "Daily rectal temperatures"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch08-chapter-8-the-reproductive-system.md",
+   "heading": "daily rectal temperatures can accurately predict the date for the delivery"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "A C-section removes the fetus through",
+  "choices": [
+   "The body wall and uterus",
+   "The vagina",
+   "Sneezing and watery eyes",
+   "A bone in the dog's penis"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch08-chapter-8-the-reproductive-system.md",
+   "heading": "The c-section is a surgical procedure in which the body wall and uterus are incised"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Castration ligates the",
+  "choices": [
+   "Colon",
+   "Spermatic cord",
+   "Urethra",
+   "Penis"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch08-chapter-8-the-reproductive-system.md",
+   "heading": "The spermatic cord, which includes the testicular artery and vein"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "The umbilical vein carries",
+  "choices": [
+   "Inner ear or cerebellum damage",
+   "Waste",
+   "Nutrient- and oxygen-rich blood",
+   "Lips, teeth, tongue and palates"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch08-chapter-8-the-reproductive-system.md",
+   "heading": "nutrient- and oxygen-rich blood is supplied from the placenta in the umbilical vein"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Chronic vomiting leads to",
+  "choices": [
+   "Rash",
+   "Fever",
+   "Weight gain",
+   "Weight loss"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch07-chapter-7-the-digestive-system.md",
+   "heading": "usually present with severe weight loss"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u3-q017",
+  "event_id": "veterinary-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "The uterus after birth",
+  "choices": [
+   "Shrinks to normal size",
+   "Not essential for life",
+   "Disappears",
+   "2 to 3 times per minute"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch08-chapter-8-the-reproductive-system.md",
+   "heading": "the uterus begins to shrink back to its normal size"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "White matter is",
+  "choices": [
+   "Blood",
+   "Myelinated axons",
+   "Neuron bodies",
+   "Fat"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch09-chapter-9-the-nervous-system.md",
+   "heading": "regions of myelinated axons within the central nervous system are called white matter"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "A reflex pulls the leg from pain by",
+  "choices": [
+   "Relaxation",
+   "Paralysis",
+   "Muscle contraction",
+   "Vision"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch09-chapter-9-the-nervous-system.md",
+   "heading": "The result is a muscle contraction, pulling the leg away from the painful stimuli"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Right brain damage causes weakness on the",
+  "choices": [
+   "Both sides",
+   "No side",
+   "Right side",
+   "Left side"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch09-chapter-9-the-nervous-system.md",
+   "heading": "may result in a weakness in the left side of the body"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Vitreous humor is",
+  "choices": [
+   "Jellylike material in the eye",
+   "Inner ear or cerebellum damage",
+   "Retina",
+   "Exocrine glands for digestion"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch09-chapter-9-the-nervous-system.md",
+   "heading": "called vitreous humor"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Nystagmus can come from",
+  "choices": [
+   "Lips, teeth, tongue and palates",
+   "Inner ear or cerebellum damage",
+   "Jellylike material in the eye",
+   "Dental disease"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch09-chapter-9-the-nervous-system.md",
+   "heading": "Nystagmus can result from damage in the inner ear"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The most common seizure diagnosis is",
+  "choices": [
+   "Infection",
+   "Trauma",
+   "Epilepsy",
+   "Tumor"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch09-chapter-9-the-nervous-system.md",
+   "heading": "The most common seizure diagnosis in private practice is epilepsy"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "The endocrine system controls",
+  "choices": [
+   "Local nerves",
+   "A bone in the dog's penis",
+   "Excess thirst and urination",
+   "Distant regions chemically"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch10-chapter-10-the-endocrine-system.md",
+   "heading": "The endocrine system provides a chemical means of controlling distant regions"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Polydipsia and polyuria are",
+  "choices": [
+   "Excess thirst and urination",
+   "Low thirst",
+   "Distant regions chemically",
+   "Warmth, redness, edema, pain"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch10-chapter-10-the-endocrine-system.md",
+   "heading": "polydipsia and polyuria, respectively"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Vitamin D lack affects",
+  "choices": [
+   "Sodium",
+   "Calcium absorption",
+   "Cellular metabolism",
+   "Muscle contraction"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch10-chapter-10-the-endocrine-system.md",
+   "heading": "Lack of vitamin D prevents normal absorption of calcium"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Thyroxine increases",
+  "choices": [
+   "Sleep",
+   "Appetite only",
+   "Cellular metabolism",
+   "Calcium"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch10-chapter-10-the-endocrine-system.md",
+   "heading": "the effect of thyroxine in increasing cellular metabolism"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Hypoadrenocorticism is treated with",
+  "choices": [
+   "Antibiotics",
+   "Thyroxine",
+   "Insulin",
+   "A mineralocorticoid"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch10-chapter-10-the-endocrine-system.md",
+   "heading": "a mineralocorticoid must be administered"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The four signs of inflammation include",
+  "choices": [
+   "Warmth, redness, edema, pain",
+   "Jellylike material in the eye",
+   "Exocrine glands for digestion",
+   "Fever only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch11-chapter-11-the-immune-system.md",
+   "heading": "The four classic signs of inflammation are warmth, redness, edema, and pain"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The spleen is",
+  "choices": [
+   "A bone",
+   "Not essential for life",
+   "A gland of the brain",
+   "Essential"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch11-chapter-11-the-immune-system.md",
+   "heading": "it is not essential for the animal to live"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "The first puppy vaccine is at",
+  "choices": [
+   "1 year",
+   "6 months",
+   "6 to 8 weeks",
+   "Birth"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch11-chapter-11-the-immune-system.md",
+   "heading": "the first vaccine to be given at six to eight weeks of age"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Maternal immunity comes via",
+  "choices": [
+   "Water",
+   "The placenta only",
+   "Food",
+   "The first milk"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch11-chapter-11-the-immune-system.md",
+   "heading": "from the mother to her offspring through the first milk produced"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Histamine causes",
+  "choices": [
+   "Sneezing and watery eyes",
+   "Bleeding",
+   "The body wall and uterus",
+   "A bone in the dog's penis"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch11-chapter-11-the-immune-system.md",
+   "heading": "The release of histamine in the upper airways and eyes causes"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u4-q017",
+  "event_id": "veterinary-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Cortisol levels",
+  "choices": [
+   "Never change",
+   "Vary during the day",
+   "Are zero",
+   "Are constant"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch10-chapter-10-the-endocrine-system.md",
+   "heading": "Cortisol levels rise and decline during the day"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Lactose is",
+  "choices": [
+   "Glucose plus fructose",
+   "Two fructose",
+   "Glucose plus galactose",
+   "Starch"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "lactose (glucose + galactose)"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "RDP stands for",
+  "choices": [
+   "Rumen dairy protein",
+   "Rapid digestible protein",
+   "Red digestible protein",
+   "Rumen degradable protein"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "called rumen degradable protein (RDP)"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "High biologic value protein gives",
+  "choices": [
+   "Less waste",
+   "Less digestion",
+   "No protein",
+   "More waste"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "Proteins with high biologic value are more highly digested"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Dry matter is",
+  "choices": [
+   "Thirst, vomiting and diarrhea",
+   "Feed left after water removal",
+   "Water content",
+   "Manufacturer name and address"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "Dry matter is the percentage of the feed ingredient that remains when all the water is removed"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Percent dry matter equals",
+  "choices": [
+   "RUP plus digested microbes",
+   "Distinct nutritional needs",
+   "100 minus percent moisture",
+   "Twice moisture"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "100% = Percent dry matter + Percent moisture"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "The excess energy not used becomes",
+  "choices": [
+   "Water",
+   "Fat only",
+   "Bone",
+   "Heat"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "some is released as heat, which maintains the normal body temperature"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which species is much more sensitive to excess copper?",
+  "choices": [
+   "Sheep",
+   "Dogs",
+   "Cats",
+   "Horses"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states sheep are much more sensitive.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "are much more sensitive to excess copper"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Metabolizable protein comes from",
+  "choices": [
+   "100 minus percent moisture",
+   "RUP and digested microbes",
+   "Starch",
+   "It has high water content"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "called metabolizable protein"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Animals in cold, wet conditions need",
+  "choices": [
+   "Less energy",
+   "No change",
+   "More energy",
+   "Less water"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "in cold wet conditions must expend more energy"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Organic labeling needs over",
+  "choices": [
+   "Manufacturer name and address",
+   "Thirst, vomiting and diarrhea",
+   "50 percent",
+   "95 percent organic ingredients"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "More than 95% of the ingredients must be from organic sources"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Whole grain includes",
+  "choices": [
+   "The entire grain",
+   "Only the starch",
+   "Only the germ",
+   "Only the bran"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "a whole grain source includes the entire grain"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Animals should have water",
+  "choices": [
+   "Never",
+   "Free access all day",
+   "Only at feeding",
+   "Once a day"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "Most animals should also have free access to water throughout the day"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A meat first ingredient may be misleading because",
+  "choices": [
+   "It is spoiled",
+   "100 minus percent moisture",
+   "It has high water content",
+   "RUP and digested microbes"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "this source may contain much higher water content than the second ingredient"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "The normal liver copper range in the example (ppm) is",
+  "choices": [
+   "0",
+   "1 to 2",
+   "500 to 900",
+   "25 to 100"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "The normal range for this test is 25 to 100"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Fecal coliforms exceeding fecal strep suggest",
+  "choices": [
+   "Human waste pollution",
+   "Clean water",
+   "Rain",
+   "Animal waste"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "fecal coliform should exceed fecal strep by several times"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u5-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "A cow is fed the same",
+  "choices": [
+   "Distinct nutritional needs",
+   "Amount of dry matter daily",
+   "Calories only",
+   "100 minus percent moisture"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch12-chapter-12-basic-nutrients.md",
+   "heading": "a farmer wants to feed a cow the same amount of dry matter every day"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Pet food labels must show",
+  "choices": [
+   "Feed left after water removal",
+   "Owner's name",
+   "Manufacturer name and address",
+   "Thirst, vomiting and diarrhea"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "the name and address of the manufacturer or distributor must be identified"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Cats and dogs have",
+  "choices": [
+   "Identical needs",
+   "No needs",
+   "Same food",
+   "Distinct nutritional needs"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "cats and dogs have distinct nutritional differences"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A horse's diet should be at least half",
+  "choices": [
+   "Forage",
+   "Treats",
+   "Supplements",
+   "Grain"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "Roughages or forages, such as hay, should comprise at least half the diet for horses"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Concentrates are fed",
+  "choices": [
+   "It has high water content",
+   "In small meals as needed",
+   "Rumen degradable protein",
+   "Once weekly"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "Concentrates should only be fed based on the horse’s need"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The cecum is",
+  "choices": [
+   "A stomach",
+   "95 percent organic ingredients",
+   "A blind sac of the large intestine",
+   "Prompt owner calls to the clinic"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "the large blind sac, the cecum"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The true stomach of a ruminant is the",
+  "choices": [
+   "Reticulum",
+   "Omasum",
+   "Rumen",
+   "Abomasum"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "The abomasum is called the true stomach"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The laminae",
+  "choices": [
+   "Suspend P3 in the hoof",
+   "Are skin",
+   "Cover the hoof",
+   "Are bone"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "called laminae"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Toxicity signs include",
+  "choices": [
+   "Manufacturer name and address",
+   "Thirst, vomiting and diarrhea",
+   "Feed left after water removal",
+   "Fast growth"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "increased thirst and urine production, vomiting, diarrhea"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "The abomasum works like a",
+  "choices": [
+   "Free access all day",
+   "Cecum",
+   "Monogastric stomach",
+   "Human waste pollution"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "functions like that of a monogastric"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "A first-listed meat ingredient may mislead due to",
+  "choices": [
+   "Color",
+   "Cost",
+   "Smell",
+   "Water content"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "Although meat products may be listed as the first ingredient"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Whole grain means",
+  "choices": [
+   "The entire grain is included",
+   "Thirst, vomiting and diarrhea",
+   "Manufacturer name and address",
+   "Only starch"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "a whole grain source includes the entire grain"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Cold wet animals require",
+  "choices": [
+   "Less feed",
+   "More energy",
+   "No change",
+   "Less energy"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "The same animal in cold wet conditions"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Organic ingredients must exceed",
+  "choices": [
+   "25 percent",
+   "50 percent",
+   "95 percent",
+   "10 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "More than 95% of the ingredients must be from organic sources"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "P3 is the",
+  "choices": [
+   "Second phalange",
+   "Femur",
+   "Tibia",
+   "Third phalange"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "The third phalange (P3)"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Pet food labels are compared for",
+  "choices": [
+   "Dogs and cats",
+   "Horses only",
+   "Birds only",
+   "Fish only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "Describe the important features found on pet food labels"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Roughages are",
+  "choices": [
+   "Minerals",
+   "Forages like hay",
+   "Salt",
+   "Grains"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "Roughages or forages, such as hay"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q017",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Goats that appear to vomit",
+  "choices": [
+   "95 percent organic ingredients",
+   "Need no care",
+   "Prompt owner calls to the clinic",
+   "A blind sac of the large intestine"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "goats are vomiting"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u6-q018",
+  "event_id": "veterinary-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Metabolizable protein equals",
+  "choices": [
+   "Distinct nutritional needs",
+   "100 minus percent moisture",
+   "Water",
+   "RUP plus digested microbes"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
+   "heading": "called metabolizable protein"
+  },
+  "objective_id": "o-nut",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "An incubation period is the time from",
+  "choices": [
+   "Exposure to an infectious agent until signs develop",
+   "Vaccination to immunity",
+   "So deadly they are in all vaccination programs",
+   "Distemper, adenovirus, parvovirus and rabies"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "An incubation period is the time it takes from the animal being exposed to an infectious agent to the point when clinical signs of the disease develop"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The first signs of illness occur in the",
+  "choices": [
+   "Latent phase",
+   "Prodromal phase",
+   "Terminal phase",
+   "Recovery phase"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "The first signs of illness occur in what is called the prodromal phase"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "The animal carrying the adult form of a parasite is the",
+  "choices": [
+   "Vector",
+   "Reservoir of larvae",
+   "Definitive host",
+   "Intermediate host"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "The animal that carries the adult form of the parasite is called the definitive host"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Winter dormancy of parasite larvae is called",
+  "choices": [
+   "Metastasis",
+   "Incubation",
+   "Hibernation",
+   "Hypobiosis"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "This period of dormancy, called hypobiosis, occurs over the winter months"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Fleas can cause skin irritation, anemia and transmit",
+  "choices": [
+   "Tapeworms",
+   "Distemper",
+   "Rabies",
+   "Parvovirus"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "The flea is a blood-sucking insect that can cause significant skin irritation, transmit tapeworms, and cause anemia"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Two key features in bacterial classification are Gram stain and",
+  "choices": [
+   "Weight",
+   "Shape",
+   "Age",
+   "Color of the owner"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "the Gram stain characteristic and the shape of the bacteria are two important features"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "In some diseases the signs are caused by a",
+  "choices": [
+   "Vitamin lack",
+   "Not always required routinely",
+   "Toxin released by the organism",
+   "Sweetener in gum and baked goods"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "symptoms are caused by a toxin released by the organism"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Listeriosis is caused by bacteria infecting the",
+  "choices": [
+   "Hoof",
+   "Skin",
+   "Eye lens only",
+   "Brain"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "Listeriosis is a disease caused by bacteria infecting the brain"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Treatment should begin",
+  "choices": [
+   "Early in the disease",
+   "Only after death",
+   "Late",
+   "Never"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "Beginning treatment early in the disease is very important in improving the outcome"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Plasmid genes are typically less than what share of the main chromosome?",
+  "choices": [
+   "100 percent",
+   "5 percent",
+   "75 percent",
+   "50 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
+   "heading": "typically less than 5% of the size of the main chromosome"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Antibiotics also reduce the",
+  "choices": [
+   "Vaccines",
+   "Hair",
+   "Normal flora",
+   "Bones"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
+   "heading": "antibiotics also cause a decline in the normal flora"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Core vaccines for all dogs include",
+  "choices": [
+   "Leptospirosis only",
+   "So deadly they are in all vaccination programs",
+   "Can result from several different diseases",
+   "Distemper, adenovirus, parvovirus and rabies"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
+   "heading": "These core vaccines include distemper, adenovirus, parvovirus, and rabies for all dogs"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "A vaccine must be given before exposure",
+  "choices": [
+   "Long enough for immunity to develop",
+   "Never",
+   "Only once the animal is ill",
+   "Right after exposure"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
+   "heading": "the vaccine must be given long enough before exposure to allow immunity to develop"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Facility airflow should move from",
+  "choices": [
+   "Outside to inside only",
+   "Youngest to oldest",
+   "Sick to well",
+   "Oldest to youngest"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
+   "heading": "it is important for the airflow to move from the youngest to the oldest"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Kennel cough vaccination is",
+  "choices": [
+   "Toxin released by the organism",
+   "Loose enough for circulation",
+   "Not always required routinely",
+   "Always required"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
+   "heading": "routine vaccination is not always required"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Distemper in dogs and panleukopenia in cats are",
+  "choices": [
+   "Can result from several different diseases",
+   "Not vaccine-preventable",
+   "Distemper, adenovirus, parvovirus and rabies",
+   "So deadly they are in all vaccination programs"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
+   "heading": "are so deadly that they are included in all vaccination programs for these species"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u7-q017",
+  "event_id": "veterinary-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Biosecurity begins at the",
+  "choices": [
+   "Farm level",
+   "Hospital only",
+   "Pharmacy",
+   "Border only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
+   "heading": "biosecurity begins at the farm level"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Signs of a disease",
+  "choices": [
+   "So deadly they are in all vaccination programs",
+   "Can result from several different diseases",
+   "Always indicate one disease",
+   "Distemper, adenovirus, parvovirus and rabies"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
+   "heading": "the clinical signs that an animal presents could be the result of several different diseases"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "A high white blood cell count helps detect",
+  "choices": [
+   "Central nervous system",
+   "Pregnancy",
+   "Generalized infection",
+   "Food animal medicine"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
+   "heading": "The white blood cell count is very valuable in determining if there is a generalized infection"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Peritonitis is inflammation",
+  "choices": [
+   "Of the eye",
+   "Of the lung",
+   "Of the skin",
+   "Throughout the abdomen"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
+   "heading": "an inflammation throughout the abdomen"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Xylitol is a",
+  "choices": [
+   "Sweetener in gum and baked goods",
+   "Mutate into a human epidemic form",
+   "Antibiotic",
+   "Toxin released by the organism"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
+   "heading": "Xylitol is a sweetener used in many foods, including chewing gum and baked goods"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Animals exposed to caustic toxins should",
+  "choices": [
+   "Be made to vomit",
+   "Not be made to vomit",
+   "Be fed",
+   "Be exercised"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
+   "heading": "Animals exposed to caustic or irritating toxins should not be induced to vomit"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "A congenital condition",
+  "choices": [
+   "Long enough for immunity to develop",
+   "Mutate into a human epidemic form",
+   "May not show signs until months old",
+   "Always shows at birth"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
+   "heading": "a condition that was present at birth may not produce signs until the animal is six months old"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Pregnancy toxemia is minimized by",
+  "choices": [
+   "Surgery",
+   "Exercise only",
+   "Vaccines",
+   "Proper nutrition"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
+   "heading": "proper nutrition is essential for minimizing the number of cases"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "A leg splint must be tight enough to stop movement but",
+  "choices": [
+   "Loose enough for circulation",
+   "Removed hourly",
+   "Loose enough to slip",
+   "Tight enough to stop blood"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
+   "heading": "tightly enough to keep the leg from moving and loosely enough to allow normal circulation"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Larvae can infect pups through the",
+  "choices": [
+   "Eyes",
+   "Mother's milk",
+   "Bone",
+   "Fur"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
+   "heading": "Larvae can enter the pup through the mother’s milk"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Young children should contact pets",
+  "choices": [
+   "Only at night",
+   "Never",
+   "Only when supervised",
+   "Freely"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
+   "heading": "Young children should have contact with pets only when supervised"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Rabies signs involve the",
+  "choices": [
+   "Generalized infection",
+   "Throughout the abdomen",
+   "Bone only",
+   "Central nervous system"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
+   "heading": "all involve the central nervous system"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Dogs are commonly vaccinated for",
+  "choices": [
+   "Leptospirosis",
+   "Anemia",
+   "Rickets",
+   "Scurvy"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
+   "heading": "Dogs are commonly vaccinated for a disease called leptospirosis"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Food-borne pathogens are a major concern in",
+  "choices": [
+   "Pets only",
+   "Food animal medicine",
+   "Exotics only",
+   "Horses only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
+   "heading": "Food-borne pathogens are a major concern in food animal medicine"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Zoonotic disease with fast progress needs",
+  "choices": [
+   "Late treatment",
+   "No treatment",
+   "Early treatment",
+   "Only isolation"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
+   "heading": "the disease progresses rapidly and treatment must begin early"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Direct contact with cats spreading the disease is",
+  "choices": [
+   "Certain",
+   "Common",
+   "Required",
+   "Very unusual"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
+   "heading": "Direct contact with cats is a very unusual means of spreading the disease"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u8-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Concern about avian flu is that the virus could",
+  "choices": [
+   "Mutate into a human epidemic form",
+   "Only infect fish",
+   "Sweetener in gum and baked goods",
+   "Long enough for immunity to develop"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
+   "heading": "the virus could mutate into a form that could result in a flu epidemic in people"
+  },
+  "objective_id": "o-dis",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Diagnosis requires a",
+  "choices": [
+   "Single test only",
+   "Systematic approach",
+   "Owner opinion",
+   "Random guess"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "Every clinician must develop a systematic approach to reaching a diagnosis"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Owners may",
+  "choices": [
+   "Know all facts",
+   "Always diagnose",
+   "Miss valuable information",
+   "Never help"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "Owners have their own perceptions of what is important and may not recognize other valuable points of information"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Gums should return to pink",
+  "choices": [
+   "Lead to other considerations",
+   "Size, shape and sensitivity",
+   "Only in disease",
+   "Quickly after finger release"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "When the finger is released, the gum should quickly return to its pink color"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "A common blood sample site is",
+  "choices": [
+   "A vein in the front leg",
+   "Hoof",
+   "The ear tip only",
+   "Tail tip"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "A vein in the front leg is a common site to obtain a blood sample"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "In horses one must also evaluate",
+  "choices": [
+   "A vein in the front leg",
+   "Normal intestinal sounds",
+   "Special equipment needs",
+   "Hair length"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "it is also essential to evaluate the normal sounds of the intestinal tract"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A first visit requires",
+  "choices": [
+   "No history",
+   "Only weight",
+   "A complete history",
+   "Only a vaccine"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "a complete history is necessary"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Hormone testing evaluates",
+  "choices": [
+   "Vision",
+   "Size, shape and sensitivity",
+   "Present unique difficulties",
+   "Hormone levels and feedback"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "Hormone levels and the normal feedback control of these hormones can be evaluated"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "A benign tumor with clean margins usually needs",
+  "choices": [
+   "No further treatment",
+   "Euthanasia",
+   "Amputation",
+   "Chemotherapy always"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "If the diagnosis is a benign tumor and no tumor cells are present in the surgical margins, no further treatment is usually required"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Detecting problems in all systems helps find",
+  "choices": [
+   "Only the cost",
+   "The underlying cause",
+   "The owner",
+   "Nothing"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "Detecting the problems in all systems is important in determining the underlying cause"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Imaging must interpret",
+  "choices": [
+   "Only weight",
+   "Abdominal distension and attempts to vomit",
+   "Position and size relative to other structures",
+   "Breathe for the animal and coordinate with the surgeon"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "the normal size in relation to other structures must also be interpreted"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Male and female anatomy differences",
+  "choices": [
+   "Quickly after finger release",
+   "Size, shape and sensitivity",
+   "Are identical",
+   "Lead to other considerations"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "The obvious differences in male and female anatomy lead to other important considerations"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Lymph nodes and other structures can be felt",
+  "choices": [
+   "Even when normal",
+   "Only when diseased",
+   "Only in horses",
+   "Never"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "These structures can be felt in many animals even when they are normal"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "If a CNS disease is suspected",
+  "choices": [
+   "All microorganisms including spores",
+   "Additional CNS samples may be taken",
+   "Forceps, needle holders and scissors",
+   "No samples are taken"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "additional samples may be harvested from the central nervous system"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "A tired, poorly eating pet is an example of",
+  "choices": [
+   "A vaccine",
+   "A treatment",
+   "A presenting complaint",
+   "A diagnosis"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "has been lying around more than normal and is not eating well"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u9-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Normal structures are evaluated for",
+  "choices": [
+   "Present unique difficulties",
+   "Hormone levels and feedback",
+   "Smell",
+   "Size, shape and sensitivity"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
+   "heading": "These can be evaluated for normal size, shape, and sensitivity"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Sterilization destroys",
+  "choices": [
+   "All microorganisms including spores",
+   "Only bacteria",
+   "Forceps, needle holders and scissors",
+   "Additional CNS samples may be taken"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "Sterilization is a procedure in which all microorganisms, including spores are destroyed"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Antiseptic effectiveness depends on",
+  "choices": [
+   "Brand",
+   "Contact time",
+   "Cost",
+   "Color"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "Contact time is extremely important with the use of antiseptics"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "The golden period for wounds is the first",
+  "choices": [
+   "One week",
+   "One hour",
+   "Six to eight hours",
+   "Two days"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "The golden period describes the first six to eight hours"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Proud flesh must be removed before",
+  "choices": [
+   "Lead to other considerations",
+   "Anesthesia",
+   "Quickly after finger release",
+   "Epithelium can cross the wound"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "it must be removed before the epithelium can grow across the wound"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Catgut is",
+  "choices": [
+   "An absorbable suture",
+   "An antiseptic",
+   "A bandage",
+   "Non-absorbable wire"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "Surgical gut or catgut is a commonly used absorbable suture material"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "High-velocity projectile wounds",
+  "choices": [
+   "Hormone levels and feedback",
+   "Present unique difficulties",
+   "Never occur",
+   "Size, shape and sensitivity"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "Wounds caused by a high-velocity projectile"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Tail docking too close to the body can cause",
+  "choices": [
+   "Cataracts",
+   "Rabies",
+   "Rectal prolapse",
+   "Fever"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "removing the tail too close to the body can result in subsequent rectal prolapse"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "GDV signs include",
+  "choices": [
+   "Position and size relative to other structures",
+   "Sneezing",
+   "Clinical significance for lacerations",
+   "Abdominal distension and attempts to vomit"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "Dogs with GDV develop signs of abdominal distension and make frequent attempts at vomiting"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "The anesthetist must",
+  "choices": [
+   "Breathe for the animal and coordinate with the surgeon",
+   "Ignore breathing",
+   "Position and size relative to other structures",
+   "Abdominal distension and attempts to vomit"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "The anesthetist must breathe regularly for the animal but must also coordinate the breaths with the surgeon"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Endoscope tips can hold",
+  "choices": [
+   "Clinical significance for lacerations",
+   "Forceps, needle holders and scissors",
+   "Only a camera",
+   "Additional CNS samples may be taken"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "Instruments available for the tip of the endoscope include forceps, needle holders, and scissors"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Staff must anticipate",
+  "choices": [
+   "Normal intestinal sounds",
+   "A vein in the front leg",
+   "Special equipment needs",
+   "Only cost"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "the staff must anticipate the need for special equipment"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A twisted loop of intestine is a possible",
+  "choices": [
+   "Skin sign",
+   "Vaccine reaction",
+   "Eye sign",
+   "Surgical finding"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "a loop of intestine or colon that has twisted upon itself"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Healing by first and second intention is of",
+  "choices": [
+   "Clinical significance for lacerations",
+   "Only for skin color",
+   "Forceps, needle holders and scissors",
+   "Additional CNS samples may be taken"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "Explain the clinical significance of healing of lacerations by first and second intention"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "A minimally invasive approach is",
+  "choices": [
+   "Impossible",
+   "Much less painful",
+   "Much more painful",
+   "Identical"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "This is much less painful for the animal"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u10-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Wounds are closed in the golden period because bacteria numbers are",
+  "choices": [
+   "Very high",
+   "Zero",
+   "Still moderate",
+   "Unknown"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
+   "heading": "allowing the wound to be closed"
+  },
+  "objective_id": "o-clin",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Vet safety must protect",
+  "choices": [
+   "Prevent anesthetic leakage",
+   "Only animals",
+   "A difficult part of the job",
+   "Self, coworkers and clients"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "maintain safety for themselves, but they must also protect their coworkers and clients"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "The MSDS should be kept",
+  "choices": [
+   "In a convenient accessible location",
+   "Medical answers about the animal",
+   "Sets a plan, monitors and evaluates",
+   "Online only"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "The MSDS should be organized in a convenient location for ready access in case of an emergency"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Staff footwear should have",
+  "choices": [
+   "Open toes",
+   "Good traction",
+   "High heels",
+   "Slick soles"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "wear shoes with soles that provide good traction"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "While driving, texting is",
+  "choices": [
+   "Allowed",
+   "Safe",
+   "Critical to avoid",
+   "Required"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "texting should not be done while driving"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Bites and scratches commonly affect the",
+  "choices": [
+   "Feet",
+   "Knees",
+   "Ears",
+   "Hands"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "the hands are often the first site to be bitten or scratched"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "In a two-person lift",
+  "choices": [
+   "One person directs when to begin",
+   "Vaccinate the remainder quickly",
+   "Neither coordinates",
+   "Medical answers about the animal"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "one person should be in charge to communicate when to begin lifting"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "During anesthesia or x-ray risk, the room should have",
+  "choices": [
+   "Bite wounds and scratches",
+   "Only essential personnel",
+   "Amount and value of milk",
+   "Visitors"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "only essential personnel should be in the room"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Endotracheal tube cuffs",
+  "choices": [
+   "Bite wounds and scratches",
+   "Self, coworkers and clients",
+   "Prevent anesthetic leakage",
+   "Measure pulse"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "have an inflatable cuff preventing leakage"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Team members should be aware of",
+  "choices": [
+   "Only prices",
+   "Nothing",
+   "Only hours",
+   "Safety practices"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "It is important for all of the veterinary team members to be aware of safety practices"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Rolling a cow requires",
+  "choices": [
+   "Awareness of the helper's position and strength",
+   "A 2-year or 4-year degree and a state exam",
+   "Is not designed to replace the previous one",
+   "No planning"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "As we prepared to roll the cow onto her back"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Awareness of an assistant's hands avoids",
+  "choices": [
+   "Medical answers about the animal",
+   "Accidentally hurting that person",
+   "Vaccinate the remainder quickly",
+   "Waiting"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "to avoid accidentally hurting that individual"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Phone use while driving should be",
+  "choices": [
+   "Video",
+   "Texting",
+   "Hands-free only",
+   "Anytime"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "even talking on the phone should only be done with a hands-free device"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Fractious pets cause",
+  "choices": [
+   "Prevent anesthetic leakage",
+   "Vaccines",
+   "Amount and value of milk",
+   "Bite wounds and scratches"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "Bite wounds and scratches are a common injury when dealing with fractious pets"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Sterile technique protects",
+  "choices": [
+   "Staff and patients",
+   "Only floors",
+   "Only drugs",
+   "Nobody"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "It is important for all of the veterinary team members to be aware of safety practices"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Safety is a duty of",
+  "choices": [
+   "Nobody",
+   "The whole team",
+   "Owner only",
+   "Vet only"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "It is important for all of the veterinary team members to be aware of safety practices"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Heavy animals are lifted by",
+  "choices": [
+   "No one",
+   "One rushing person",
+   "Two coordinated people",
+   "Jumping"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "When lifting with two people"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q001",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "A veterinary technician needs",
+  "choices": [
+   "Only a certificate",
+   "Is not designed to replace the previous one",
+   "Support and explanation of medical facts",
+   "A 2-year or 4-year degree and a state exam"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "Veterinary technicians must complete either a twoyear associate degree or four-year bachelor of science degree program, and pass a state licensing exam"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q002",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Vet school applicants first complete",
+  "choices": [
+   "A bachelor of science degree",
+   "A high school diploma only",
+   "A nursing diploma",
+   "Nothing"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "must first successfully complete a bachelor of science degree in a related field"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q003",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "The final decision about a pet's care is made by the",
+  "choices": [
+   "Banker",
+   "Owner",
+   "Technician",
+   "Veterinarian"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "ultimately the owner must make the final decision"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q004",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Owners in denial and guilt need",
+  "choices": [
+   "Ignoring",
+   "A 2-year or 4-year degree and a state exam",
+   "Support and explanation of medical facts",
+   "Is not designed to replace the previous one"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "it is important for veterinarians to offer support and attempt to explain the medical facts"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q005",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "A new pet",
+  "choices": [
+   "A 2-year or 4-year degree and a state exam",
+   "Replaces the old pet",
+   "Support and explanation of medical facts",
+   "Is not designed to replace the previous one"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "a new pet is not designed to replace the previous one"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q006",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Euthanasia is",
+  "choices": [
+   "A difficult part of the job",
+   "Cheerful",
+   "Prevent anesthetic leakage",
+   "Self, coworkers and clients"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "Euthanasia is a difficult part of the job, often very sad and never easy"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q007",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Dairy decisions weigh",
+  "choices": [
+   "Only feed color",
+   "Amount and value of milk",
+   "Only barn age",
+   "Weather"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "the amount and value of milk being produced"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q008",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A farm management team may include a",
+  "choices": [
+   "Pilot",
+   "Chef",
+   "Banker",
+   "Actor"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "Banker: Usually expansions require borrowing"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q009",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "A 50 percent chance example is",
+  "choices": [
+   "Rolling dice",
+   "Drawing cards",
+   "Rain",
+   "Flipping a coin"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "when flipping a coin, there is a 50% chance"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q010",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Teams should review records to see if an SOP is",
+  "choices": [
+   "Being followed",
+   "Short",
+   "Pretty",
+   "Printed"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "review the records to see if the SOP is being followed"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q011",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Owners place value on",
+  "choices": [
+   "Only age",
+   "Emotional attachment",
+   "Only price",
+   "Only color"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "Owners must place a value on the emotional attachment"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q012",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Veterinarians are often",
+  "choices": [
+   "Never on call",
+   "Retired",
+   "On call at night",
+   "Only daytime"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "frequently is called to attend to patients at night"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "A herd decision may be to",
+  "choices": [
+   "One person directs when to begin",
+   "Sell all",
+   "Medical answers about the animal",
+   "Vaccinate the remainder quickly"
+  ],
+  "correct_index": 3,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "quickly vac cinate the remainder of the he"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "A management team",
+  "choices": [
+   "Sets a plan, monitors and evaluates",
+   "Medical answers about the animal",
+   "Ignores results",
+   "In a convenient accessible location"
+  ],
+  "correct_index": 0,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "The management team tries to establish a plan, and then must monitor the farm"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q015",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Tests normal means",
+  "choices": [
+   "Cancel",
+   "Surgery can proceed",
+   "Euthanize",
+   "Death"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "If the tests came back normal, we could proceed with the surgery"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u12-q016",
+  "event_id": "veterinary-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "The veterinarian provides",
+  "choices": [
+   "The final choice",
+   "Accidentally hurting that person",
+   "Medical answers about the animal",
+   "One person directs when to begin"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
+   "heading": "The veterinarian can provide medical answers about an animal’s condition"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ }
+]

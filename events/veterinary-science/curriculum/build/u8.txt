@@ -1,0 +1,32 @@
+C|1|fact|o-dis|Signs of a disease?|Can result from several different diseases|V16|the clinical signs that an animal presents could be the result of several different diseases
+C|1|fact|o-dis|A high white blood cell count helps detect?|Generalized infection|V16|The white blood cell count is very valuable in determining if there is a generalized infection
+C|1|fact|o-dis|Peritonitis is inflammation?|Throughout the abdomen|V16|an inflammation throughout the abdomen
+C|1|fact|o-dis|Xylitol is a?|Sweetener in gum and baked goods|V16|Xylitol is a sweetener used in many foods, including chewing gum and baked goods
+C|1|fact|o-dis|Animals exposed to caustic toxins should?|Not be made to vomit|V16|Animals exposed to caustic or irritating toxins should not be induced to vomit
+C|1|fact|o-dis|A congenital condition?|May not show signs until months old|V16|a condition that was present at birth may not produce signs until the animal is six months old
+C|2|fact|o-dis|Pregnancy toxemia is minimized by?|Proper nutrition|V16|proper nutrition is essential for minimizing the number of cases
+C|2|fact|o-dis|A leg splint must be tight enough to stop movement but?|Loose enough for circulation|V16|tightly enough to keep the leg from moving and loosely enough to allow normal circulation
+C|2|fact|o-dis|Larvae can infect pups through the?|Mother's milk|V17|Larvae can enter the pup through the mother’s milk
+C|2|fact|o-dis|Young children should contact pets?|Only when supervised|V17|Young children should have contact with pets only when supervised
+C|2|fact|o-dis|Rabies signs involve the?|Central nervous system|V17|all involve the central nervous system
+C|3|fact|o-dis|Dogs are commonly vaccinated for?|Leptospirosis|V17|Dogs are commonly vaccinated for a disease called leptospirosis
+C|3|fact|o-dis|Food-borne pathogens are a major concern in?|Food animal medicine|V17|Food-borne pathogens are a major concern in food animal medicine
+C|3|fact|o-dis|Zoonotic disease with fast progress needs?|Early treatment|V17|the disease progresses rapidly and treatment must begin early
+C|3|fact|o-dis|Direct contact with cats spreading the disease is?|Very unusual|V17|Direct contact with cats is a very unusual means of spreading the disease
+C|3|fact|o-dis|Concern about avian flu is that the virus could?|Mutate into a human epidemic form|V17|the virus could mutate into a form that could result in a flu epidemic in people
+Q|1|o-dis|Signs of a disease|Can result from several different diseases|Always indicate one disease|Never overlap|Prove trauma|The text states this.|V16|the clinical signs that an animal presents could be the result of several different diseases
+Q|1|o-dis|A high white blood cell count helps detect|Generalized infection|Fracture|Hair loss|Pregnancy|The text states this.|V16|The white blood cell count is very valuable in determining if there is a generalized infection
+Q|1|o-dis|Peritonitis is inflammation|Throughout the abdomen|Of the lung|Of the eye|Of the skin|The text states this.|V16|an inflammation throughout the abdomen
+Q|1|o-dis|Xylitol is a|Sweetener in gum and baked goods|Antibiotic|Vaccine|Parasite|The text states this.|V16|Xylitol is a sweetener used in many foods, including chewing gum and baked goods
+Q|1|o-dis|Animals exposed to caustic toxins should|Not be made to vomit|Be made to vomit|Be fed|Be exercised|The text states this.|V16|Animals exposed to caustic or irritating toxins should not be induced to vomit
+Q|1|o-dis|A congenital condition|May not show signs until months old|Always shows at birth|Is never inherited|Only affects adults|The text states this.|V16|a condition that was present at birth may not produce signs until the animal is six months old
+Q|2|o-dis|Pregnancy toxemia is minimized by|Proper nutrition|Surgery|Vaccines|Exercise only|The text states this.|V16|proper nutrition is essential for minimizing the number of cases
+Q|2|o-dis|A leg splint must be tight enough to stop movement but|Loose enough for circulation|Tight enough to stop blood|Loose enough to slip|Removed hourly|The text states this.|V16|tightly enough to keep the leg from moving and loosely enough to allow normal circulation
+Q|2|o-dis|Larvae can infect pups through the|Mother's milk|Eyes|Bone|Fur|The text states this.|V17|Larvae can enter the pup through the mother’s milk
+Q|2|o-dis|Young children should contact pets|Only when supervised|Never|Freely|Only at night|The text states this.|V17|Young children should have contact with pets only when supervised
+Q|2|o-dis|Rabies signs involve the|Central nervous system|Skin only|Hoof|Bone only|The text states this.|V17|all involve the central nervous system
+Q|3|o-dis|Dogs are commonly vaccinated for|Leptospirosis|Scurvy|Rickets|Anemia|The text states this.|V17|Dogs are commonly vaccinated for a disease called leptospirosis
+Q|3|o-dis|Food-borne pathogens are a major concern in|Food animal medicine|Pets only|Exotics only|Horses only|The text states this.|V17|Food-borne pathogens are a major concern in food animal medicine
+Q|3|o-dis|Zoonotic disease with fast progress needs|Early treatment|Late treatment|No treatment|Only isolation|The text states this.|V17|the disease progresses rapidly and treatment must begin early
+Q|3|o-dis|Direct contact with cats spreading the disease is|Very unusual|Common|Required|Certain|The text states this.|V17|Direct contact with cats is a very unusual means of spreading the disease
+Q|3|o-dis|Concern about avian flu is that the virus could|Mutate into a human epidemic form|Disappear|Become harmless|Only infect fish|The text states this.|V17|the virus could mutate into a form that could result in a flu epidemic in people
