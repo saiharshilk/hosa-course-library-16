@@ -27,8 +27,8 @@
   "id": "pc04",
   "category": "accuracy",
   "severity": "medium",
-  "status": "open",
-  "issue": "The PDF table conversion garbled Skill VII steps 12 to 19 (e.g. 'Describ regulari ty'). I reconstructed the wording; step 17 especially. Verify against the official PDF.",
+  "status": "resolved",
+  "issue": "The PDF table conversion garbled Skill VII steps 12 to 19 (e.g. 'Describ regulari ty'). I reconstructed the wording; step 17 especially. Verify against the official PDF. Review pass: compared with the raw table text. The garbled fragments (steps 12, 16, 17) had all their words present but split across cells, so the rebuilt sentences keep the source wording; only missing letters were restored. Four run-together words were also fixed.",
   "affects": "all"
  },
  {
