@@ -1,0 +1,37 @@
+{
+ "event_id": "respiratory-therapy",
+ "derived": false,
+ "authority": "HOSA Respiratory Therapy Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-found",
+   "title": "Foundations of Respiratory Care",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-ap",
+   "title": "Applied Anatomy and Physiology",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-assess",
+   "title": "Assessment of Respiratory Disorders",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-disease",
+   "title": "Cardiopulmonary Diseases",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-thera",
+   "title": "Basic Therapeutics",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-educ",
+   "title": "Patient Education and Long-Term Care",
+   "weight_percent": 10
+  }
+ ]
+}
