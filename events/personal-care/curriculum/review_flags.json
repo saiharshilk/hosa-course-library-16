@@ -1,0 +1,58 @@
+[
+ {
+  "id": "pc01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Rating-sheet step text is copied from HOSA's guidelines (license `unknown`). Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "pc02",
+  "category": "weights",
+  "severity": "medium",
+  "status": "open",
+  "issue": "No test plan exists (skills-only event). Skill weights of 12% each and 4% rules are assumed. Mocks are study quizzes, not an exam.",
+  "affects": "all"
+ },
+ {
+  "id": "pc03",
+  "category": "accuracy",
+  "severity": "high",
+  "status": "open",
+  "issue": "Rating-sheet order is HOSA's scoring order, not always the only safe real-world order. Questions test the sheet order; check against the current sheets and the sample scenario.",
+  "affects": "all"
+ },
+ {
+  "id": "pc04",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The PDF table conversion garbled Skill VII steps 12 to 19 (e.g. 'Describ regulari ty'). I reconstructed the wording; step 17 especially. Verify against the official PDF.",
+  "affects": "all"
+ },
+ {
+  "id": "pc05",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "No textbook reasoning, sample scenarios, Appendix I supply list or Roe reference. Competitors need practice, not only recall.",
+  "affects": "all"
+ },
+ {
+  "id": "pc06",
+  "category": "accuracy",
+  "severity": "low",
+  "status": "open",
+  "issue": "Points totals for skills IV-VIII were summed from the listed steps; only skills I-III totals were read from the sheet.",
+  "affects": "all"
+ },
+ {
+  "id": "pc07",
+  "category": "distractors",
+  "severity": "low",
+  "status": "open",
+  "issue": "Repeated steps (hand hygiene, standard precautions) were left out of order questions to avoid ambiguity, so those steps are not drilled by sequence.",
+  "affects": "all"
+ }
+]
