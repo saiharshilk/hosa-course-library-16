@@ -2056,7 +2056,7 @@
   "event_id": "veterinary-science",
   "unit_id": "u6",
   "level": 2,
-  "front": "What signs show toxicity?",
+  "front": "What are early signs of chocolate toxicity?",
   "back": "Thirst, urination, vomiting, diarrhea and incontinence",
   "tags": [
    "o-nut",
@@ -2075,25 +2075,6 @@
   "event_id": "veterinary-science",
   "unit_id": "u6",
   "level": 2,
-  "front": "Why do goat owners call about vomiting?",
-  "back": "Goats are ruminants and are not vomiting; they regurgitate",
-  "tags": [
-   "o-nut",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-nut",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
-   "heading": "goats are vomiting"
-  },
-  "support": "source"
- },
- {
-  "id": "vs-u6-c010",
-  "event_id": "veterinary-science",
-  "unit_id": "u6",
-  "level": 2,
   "front": "What labels are compared in nutrition?",
   "back": "Pet food labels for dogs and cats",
   "tags": [
@@ -2109,26 +2090,7 @@
   "support": "source"
  },
  {
-  "id": "vs-u6-c011",
-  "event_id": "veterinary-science",
-  "unit_id": "u6",
-  "level": 2,
-  "front": "What does the abomasum resemble?",
-  "back": "A monogastric stomach",
-  "tags": [
-   "o-nut",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-nut",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
-   "heading": "functions like that of a monogastric"
-  },
-  "support": "source"
- },
- {
-  "id": "vs-u6-c012",
+  "id": "vs-u6-c010",
   "event_id": "veterinary-science",
   "unit_id": "u6",
   "level": 2,
@@ -2147,7 +2109,7 @@
   "support": "source"
  },
  {
-  "id": "vs-u6-c013",
+  "id": "vs-u6-c011",
   "event_id": "veterinary-science",
   "unit_id": "u6",
   "level": 3,
@@ -2166,7 +2128,7 @@
   "support": "source"
  },
  {
-  "id": "vs-u6-c014",
+  "id": "vs-u6-c012",
   "event_id": "veterinary-science",
   "unit_id": "u6",
   "level": 3,
@@ -2185,64 +2147,7 @@
   "support": "source"
  },
  {
-  "id": "vs-u6-c015",
-  "event_id": "veterinary-science",
-  "unit_id": "u6",
-  "level": 3,
-  "front": "What do horses need regarding forage?",
-  "back": "At least half of the diet as roughage",
-  "tags": [
-   "o-nut",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-nut",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
-   "heading": "should comprise at least half the diet for horses"
-  },
-  "support": "source"
- },
- {
-  "id": "vs-u6-c016",
-  "event_id": "veterinary-science",
-  "unit_id": "u6",
-  "level": 3,
-  "front": "What is the stomach compartment order in ruminants?",
-  "back": "The abomasum is the true stomach",
-  "tags": [
-   "o-nut",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-nut",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
-   "heading": "The abomasum is called the true stomach"
-  },
-  "support": "source"
- },
- {
-  "id": "vs-u6-c017",
-  "event_id": "veterinary-science",
-  "unit_id": "u6",
-  "level": 3,
-  "front": "What does the cecum do in horses?",
-  "back": "Hindgut fermentation",
-  "tags": [
-   "o-nut",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-nut",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
-   "heading": "The first portion of the large intestine is the large blind sac"
-  },
-  "support": "source"
- },
- {
-  "id": "vs-u6-c018",
+  "id": "vs-u6-c013",
   "event_id": "veterinary-science",
   "unit_id": "u6",
   "level": 3,
@@ -2873,7 +2778,7 @@
   "event_id": "veterinary-science",
   "unit_id": "u8",
   "level": 3,
-  "front": "Concern about avian flu is that the virus could?",
+  "front": "There is concern that the avian flu virus could?",
   "back": "Mutate into a human epidemic form",
   "tags": [
    "o-dis",
@@ -3576,7 +3481,7 @@
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 2,
-  "front": "During anesthesia or x-ray risk, the room should have?",
+  "front": "During x-ray exposure the room should hold?",
   "back": "Only essential personnel",
   "tags": [
    "o-prof",
@@ -3632,44 +3537,6 @@
   "id": "vs-u11-c010",
   "event_id": "veterinary-science",
   "unit_id": "u11",
-  "level": 2,
-  "front": "Rolling a cow requires?",
-  "back": "Awareness of the helper's position and strength",
-  "tags": [
-   "o-prof",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-prof",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "As we prepared to roll the cow onto her back"
-  },
-  "support": "source"
- },
- {
-  "id": "vs-u11-c011",
-  "event_id": "veterinary-science",
-  "unit_id": "u11",
-  "level": 2,
-  "front": "Awareness of an assistant's hands avoids?",
-  "back": "Accidentally hurting that person",
-  "tags": [
-   "o-prof",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-prof",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "to avoid accidentally hurting that individual"
-  },
-  "support": "source"
- },
- {
-  "id": "vs-u11-c012",
-  "event_id": "veterinary-science",
-  "unit_id": "u11",
   "level": 3,
   "front": "Phone use while driving should be?",
   "back": "Hands-free only",
@@ -3686,7 +3553,7 @@
   "support": "source"
  },
  {
-  "id": "vs-u11-c013",
+  "id": "vs-u11-c011",
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 3,
@@ -3705,12 +3572,12 @@
   "support": "source"
  },
  {
-  "id": "vs-u11-c014",
+  "id": "vs-u11-c012",
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 3,
-  "front": "Sterile technique protects?",
-  "back": "Staff and patients",
+  "front": "During x-ray exposure the technician must wear",
+  "back": "A lead apron and gloves",
   "tags": [
    "o-prof",
    "fact"
@@ -3719,7 +3586,45 @@
   "objective_id": "o-prof",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "It is important for all of the veterinary team members to be aware of safety practices"
+   "heading": "It is essential for the technician to be wearing a lead apron and gloves"
+  },
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-c013",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "Sedation or anesthesia for x-rays can",
+  "back": "Minimize the restraint necessary",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "If possible sedation or anesthesia can minimize the restraint necessary for the pet"
+  },
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-c014",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "Thyroid collars are worn around the",
+  "back": "Neck",
+  "tags": [
+   "o-prof",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-prof",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "In addition, thyroid collars, worn around the nec"
   },
   "support": "source"
  },
@@ -3728,8 +3633,8 @@
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 3,
-  "front": "Safety is a duty of?",
-  "back": "The whole team",
+  "front": "Workers face higher radiation exposure than patients because of",
+  "back": "Repeated usage on patients",
   "tags": [
    "o-prof",
    "fact"
@@ -3738,7 +3643,7 @@
   "objective_id": "o-prof",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "It is important for all of the veterinary team members to be aware of safety practices"
+   "heading": "workers have the potential for higher levels of exposure due to repeated usage on patients"
   },
   "support": "source"
  },
@@ -3747,8 +3652,8 @@
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 3,
-  "front": "Heavy animals are lifted by?",
-  "back": "Two coordinated people",
+  "front": "Diagnostic x-rays for health reasons carry",
+  "back": "Minimal risk with a high return of benefit",
   "tags": [
    "o-prof",
    "fact"
@@ -3757,7 +3662,7 @@
   "objective_id": "o-prof",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "When lifting with two people"
+   "heading": "is of minimal risk with a high return of benefit for diagnosing disease"
   },
   "support": "source"
  },
@@ -4032,8 +3937,8 @@
   "event_id": "veterinary-science",
   "unit_id": "u12",
   "level": 3,
-  "front": "Tests normal means?",
-  "back": "Surgery can proceed",
+  "front": "In the 20-year-old cat example, what did normal pre-surgery tests allow?",
+  "back": "Surgery to proceed",
   "tags": [
    "o-prof",
    "fact"

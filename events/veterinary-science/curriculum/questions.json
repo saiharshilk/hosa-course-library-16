@@ -135,7 +135,7 @@
    "Deliver blood through the body",
    "A single cell",
    "Cells organized for a function",
-   "The membrane around the heart"
+   "The opening between vocal folds"
   ],
   "correct_index": 2,
   "explanation": "The text states this.",
@@ -259,7 +259,7 @@
   "stem": "Bone is",
   "choices": [
    "Living and constantly remodeled",
-   "Cells organized for a function",
+   "Deliver blood through the body",
    "Only mineral",
    "The opening between vocal folds"
   ],
@@ -321,8 +321,8 @@
   "level": 3,
   "stem": "A fracture heals when bone ends are",
   "choices": [
+   "Living and constantly remodeled",
    "The opening between vocal folds",
-   "A firm structure at a fracture site",
    "Moved often",
    "Aligned and held without movement"
   ],
@@ -387,7 +387,7 @@
    "Make hormones",
    "Cells organized for a function",
    "Deliver blood through the body",
-   "The membrane around the heart"
+   "The opening between vocal folds"
   ],
   "correct_index": 2,
   "explanation": "The text states this.",
@@ -406,8 +406,8 @@
   "stem": "The pericardium is",
   "choices": [
    "A heart valve",
-   "Cells organized for a function",
    "Deliver blood through the body",
+   "Cells organized for a function",
    "The membrane around the heart"
   ],
   "correct_index": 3,
@@ -513,7 +513,7 @@
    "The opening between vocal folds",
    "The windpipe",
    "Living and constantly remodeled",
-   "Cells organized for a function"
+   "Deliver blood through the body"
   ],
   "correct_index": 0,
   "explanation": "The text states this.",
@@ -636,7 +636,7 @@
   "level": 3,
   "stem": "Primary renal azotemia needs damage to more than",
   "choices": [
-   "Equipment and laboratory",
+   "Nucleotide breakdown",
    "Brain and spinal cord",
    "75 percent of nephrons",
    "50 percent"
@@ -741,7 +741,7 @@
   "level": 3,
   "stem": "Uric acid comes from",
   "choices": [
-   "Two identical cells",
+   "Cartilage with bone",
    "Minerals",
    "Regular heart rhythm",
    "Nucleotide breakdown"
@@ -1289,7 +1289,7 @@
   "choices": [
    "Sodium",
    "Calcium absorption",
-   "Cellular metabolism",
+   "A mineralocorticoid",
    "Muscle contraction"
   ],
   "correct_index": 1,
@@ -1352,7 +1352,7 @@
   "choices": [
    "Warmth, redness, edema, pain",
    "Jellylike material in the eye",
-   "Exocrine glands for digestion",
+   "Excess thirst and urination",
    "Fever only"
   ],
   "correct_index": 0,
@@ -1560,7 +1560,7 @@
   "level": 2,
   "stem": "Percent dry matter equals",
   "choices": [
-   "RUP plus digested microbes",
+   "Amount of dry matter daily",
    "Distinct nutritional needs",
    "100 minus percent moisture",
    "Twice moisture"
@@ -1623,7 +1623,7 @@
   "level": 2,
   "stem": "Metabolizable protein comes from",
   "choices": [
-   "100 minus percent moisture",
+   "In small meals as needed",
    "RUP and digested microbes",
    "Starch",
    "It has high water content"
@@ -1665,8 +1665,8 @@
   "level": 2,
   "stem": "Organic labeling needs over",
   "choices": [
+   "Feed left after water removal",
    "Manufacturer name and address",
-   "Thirst, vomiting and diarrhea",
    "50 percent",
    "95 percent organic ingredients"
   ],
@@ -1729,7 +1729,7 @@
   "stem": "A meat first ingredient may be misleading because",
   "choices": [
    "It is spoiled",
-   "100 minus percent moisture",
+   "In small meals as needed",
    "It has high water content",
    "RUP and digested microbes"
   ],
@@ -1791,10 +1791,10 @@
   "level": 3,
   "stem": "A cow is fed the same",
   "choices": [
-   "Distinct nutritional needs",
+   "100 minus percent moisture",
    "Amount of dry matter daily",
    "Calories only",
-   "100 minus percent moisture"
+   "Distinct nutritional needs"
   ],
   "correct_index": 1,
   "explanation": "The text states this.",
@@ -1812,10 +1812,10 @@
   "level": 1,
   "stem": "Pet food labels must show",
   "choices": [
-   "Feed left after water removal",
+   "Thirst, vomiting and diarrhea",
    "Owner's name",
    "Manufacturer name and address",
-   "Thirst, vomiting and diarrhea"
+   "Feed left after water removal"
   ],
   "correct_index": 2,
   "explanation": "The text states this.",
@@ -1875,7 +1875,7 @@
   "level": 1,
   "stem": "Concentrates are fed",
   "choices": [
-   "It has high water content",
+   "RUP and digested microbes",
    "In small meals as needed",
    "Rumen degradable protein",
    "Once weekly"
@@ -1897,9 +1897,9 @@
   "stem": "The cecum is",
   "choices": [
    "A stomach",
-   "95 percent organic ingredients",
+   "Feed left after water removal",
    "A blind sac of the large intestine",
-   "Prompt owner calls to the clinic"
+   "95 percent organic ingredients"
   ],
   "correct_index": 2,
   "explanation": "The text states this.",
@@ -1957,11 +1957,11 @@
   "event_id": "veterinary-science",
   "unit_id": "u6",
   "level": 2,
-  "stem": "Toxicity signs include",
+  "stem": "Early signs of chocolate toxicity include",
   "choices": [
-   "Manufacturer name and address",
-   "Thirst, vomiting and diarrhea",
    "Feed left after water removal",
+   "Thirst, vomiting and diarrhea",
+   "Manufacturer name and address",
    "Fast growth"
   ],
   "correct_index": 1,
@@ -2023,8 +2023,8 @@
   "stem": "Whole grain means",
   "choices": [
    "The entire grain is included",
-   "Thirst, vomiting and diarrhea",
    "Manufacturer name and address",
+   "Feed left after water removal",
    "Only starch"
   ],
   "correct_index": 0,
@@ -2142,60 +2142,18 @@
   "support": "source"
  },
  {
-  "id": "vs-u6-q017",
-  "event_id": "veterinary-science",
-  "unit_id": "u6",
-  "level": 3,
-  "stem": "Goats that appear to vomit",
-  "choices": [
-   "95 percent organic ingredients",
-   "Need no care",
-   "Prompt owner calls to the clinic",
-   "A blind sac of the large intestine"
-  ],
-  "correct_index": 2,
-  "explanation": "The text states this.",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
-   "heading": "goats are vomiting"
-  },
-  "objective_id": "o-nut",
-  "support": "source"
- },
- {
-  "id": "vs-u6-q018",
-  "event_id": "veterinary-science",
-  "unit_id": "u6",
-  "level": 3,
-  "stem": "Metabolizable protein equals",
-  "choices": [
-   "Distinct nutritional needs",
-   "100 minus percent moisture",
-   "Water",
-   "RUP plus digested microbes"
-  ],
-  "correct_index": 3,
-  "explanation": "The text states this.",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch13-chapter-13-species-comparison.md",
-   "heading": "called metabolizable protein"
-  },
-  "objective_id": "o-nut",
-  "support": "source"
- },
- {
   "id": "vs-u7-q001",
   "event_id": "veterinary-science",
   "unit_id": "u7",
   "level": 1,
   "stem": "An incubation period is the time from",
   "choices": [
-   "Exposure to an infectious agent until signs develop",
    "Vaccination to immunity",
    "So deadly they are in all vaccination programs",
+   "Exposure to an infectious agent until signs develop",
    "Distemper, adenovirus, parvovirus and rabies"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2212,11 +2170,11 @@
   "stem": "The first signs of illness occur in the",
   "choices": [
    "Latent phase",
-   "Prodromal phase",
    "Terminal phase",
-   "Recovery phase"
+   "Recovery phase",
+   "Prodromal phase"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2232,12 +2190,12 @@
   "level": 1,
   "stem": "The animal carrying the adult form of a parasite is the",
   "choices": [
+   "Definitive host",
    "Vector",
    "Reservoir of larvae",
-   "Definitive host",
    "Intermediate host"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2254,11 +2212,11 @@
   "stem": "Winter dormancy of parasite larvae is called",
   "choices": [
    "Metastasis",
+   "Hypobiosis",
    "Incubation",
-   "Hibernation",
-   "Hypobiosis"
+   "Hibernation"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2274,12 +2232,12 @@
   "level": 1,
   "stem": "Fleas can cause skin irritation, anemia and transmit",
   "choices": [
-   "Tapeworms",
    "Distemper",
    "Rabies",
+   "Tapeworms",
    "Parvovirus"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2296,11 +2254,11 @@
   "stem": "Two key features in bacterial classification are Gram stain and",
   "choices": [
    "Weight",
-   "Shape",
    "Age",
-   "Color of the owner"
+   "Color of the owner",
+   "Shape"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2316,12 +2274,12 @@
   "level": 2,
   "stem": "In some diseases the signs are caused by a",
   "choices": [
+   "Toxin released by the organism",
    "Vitamin lack",
    "Not always required routinely",
-   "Toxin released by the organism",
    "Sweetener in gum and baked goods"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2338,11 +2296,11 @@
   "stem": "Listeriosis is caused by bacteria infecting the",
   "choices": [
    "Hoof",
+   "Brain",
    "Skin",
-   "Eye lens only",
-   "Brain"
+   "Eye lens only"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2358,12 +2316,12 @@
   "level": 2,
   "stem": "Treatment should begin",
   "choices": [
-   "Early in the disease",
    "Only after death",
    "Late",
+   "Early in the disease",
    "Never"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2380,11 +2338,11 @@
   "stem": "Plasmid genes are typically less than what share of the main chromosome?",
   "choices": [
    "100 percent",
-   "5 percent",
    "75 percent",
-   "50 percent"
+   "50 percent",
+   "5 percent"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch14-chapter-14-principles-of-infectious-disease.md",
@@ -2400,12 +2358,12 @@
   "level": 2,
   "stem": "Antibiotics also reduce the",
   "choices": [
+   "Normal flora",
    "Vaccines",
    "Hair",
-   "Normal flora",
    "Bones"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
@@ -2422,11 +2380,11 @@
   "stem": "Core vaccines for all dogs include",
   "choices": [
    "Leptospirosis only",
+   "Distemper, adenovirus, parvovirus and rabies",
    "So deadly they are in all vaccination programs",
-   "Can result from several different diseases",
-   "Distemper, adenovirus, parvovirus and rabies"
+   "Can result from several different diseases"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
@@ -2442,12 +2400,12 @@
   "level": 3,
   "stem": "A vaccine must be given before exposure",
   "choices": [
-   "Long enough for immunity to develop",
    "Never",
    "Only once the animal is ill",
+   "Long enough for immunity to develop",
    "Right after exposure"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
@@ -2464,11 +2422,11 @@
   "stem": "Facility airflow should move from",
   "choices": [
    "Outside to inside only",
-   "Youngest to oldest",
    "Sick to well",
-   "Oldest to youngest"
+   "Oldest to youngest",
+   "Youngest to oldest"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
@@ -2484,12 +2442,12 @@
   "level": 3,
   "stem": "Kennel cough vaccination is",
   "choices": [
+   "Not always required routinely",
    "Toxin released by the organism",
    "Loose enough for circulation",
-   "Not always required routinely",
    "Always required"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
@@ -2506,11 +2464,11 @@
   "stem": "Distemper in dogs and panleukopenia in cats are",
   "choices": [
    "Can result from several different diseases",
+   "So deadly they are in all vaccination programs",
    "Not vaccine-preventable",
-   "Distemper, adenovirus, parvovirus and rabies",
-   "So deadly they are in all vaccination programs"
+   "Distemper, adenovirus, parvovirus and rabies"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
@@ -2526,12 +2484,12 @@
   "level": 3,
   "stem": "Biosecurity begins at the",
   "choices": [
-   "Farm level",
    "Hospital only",
    "Pharmacy",
+   "Farm level",
    "Border only"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch15-chapter-15-disease-prevention.md",
@@ -2548,11 +2506,11 @@
   "stem": "Signs of a disease",
   "choices": [
    "So deadly they are in all vaccination programs",
-   "Can result from several different diseases",
    "Always indicate one disease",
-   "Distemper, adenovirus, parvovirus and rabies"
+   "Distemper, adenovirus, parvovirus and rabies",
+   "Can result from several different diseases"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
@@ -2568,12 +2526,12 @@
   "level": 1,
   "stem": "A high white blood cell count helps detect",
   "choices": [
-   "Central nervous system",
-   "Pregnancy",
    "Generalized infection",
-   "Food animal medicine"
+   "Food animal medicine",
+   "Pregnancy",
+   "Only when supervised"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
@@ -2590,11 +2548,11 @@
   "stem": "Peritonitis is inflammation",
   "choices": [
    "Of the eye",
+   "Throughout the abdomen",
    "Of the lung",
-   "Of the skin",
-   "Throughout the abdomen"
+   "Of the skin"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
@@ -2610,12 +2568,12 @@
   "level": 1,
   "stem": "Xylitol is a",
   "choices": [
-   "Sweetener in gum and baked goods",
    "Mutate into a human epidemic form",
    "Antibiotic",
+   "Sweetener in gum and baked goods",
    "Toxin released by the organism"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
@@ -2632,11 +2590,11 @@
   "stem": "Animals exposed to caustic toxins should",
   "choices": [
    "Be made to vomit",
-   "Not be made to vomit",
    "Be fed",
-   "Be exercised"
+   "Be exercised",
+   "Not be made to vomit"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
@@ -2652,12 +2610,12 @@
   "level": 1,
   "stem": "A congenital condition",
   "choices": [
+   "May not show signs until months old",
    "Long enough for immunity to develop",
    "Mutate into a human epidemic form",
-   "May not show signs until months old",
    "Always shows at birth"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
@@ -2674,11 +2632,11 @@
   "stem": "Pregnancy toxemia is minimized by",
   "choices": [
    "Surgery",
+   "Proper nutrition",
    "Exercise only",
-   "Vaccines",
-   "Proper nutrition"
+   "Vaccines"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
@@ -2694,12 +2652,12 @@
   "level": 2,
   "stem": "A leg splint must be tight enough to stop movement but",
   "choices": [
-   "Loose enough for circulation",
    "Removed hourly",
    "Loose enough to slip",
+   "Loose enough for circulation",
    "Tight enough to stop blood"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch16-chapter-16-classification-of-diseases.md",
@@ -2716,11 +2674,11 @@
   "stem": "Larvae can infect pups through the",
   "choices": [
    "Eyes",
-   "Mother's milk",
    "Bone",
-   "Fur"
+   "Fur",
+   "Mother's milk"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
@@ -2736,12 +2694,12 @@
   "level": 2,
   "stem": "Young children should contact pets",
   "choices": [
+   "Only when supervised",
    "Only at night",
    "Never",
-   "Only when supervised",
    "Freely"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
@@ -2758,11 +2716,11 @@
   "stem": "Rabies signs involve the",
   "choices": [
    "Generalized infection",
+   "Central nervous system",
    "Throughout the abdomen",
-   "Bone only",
-   "Central nervous system"
+   "Bone only"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
@@ -2778,12 +2736,12 @@
   "level": 3,
   "stem": "Dogs are commonly vaccinated for",
   "choices": [
-   "Leptospirosis",
    "Anemia",
    "Rickets",
+   "Leptospirosis",
    "Scurvy"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
@@ -2800,11 +2758,11 @@
   "stem": "Food-borne pathogens are a major concern in",
   "choices": [
    "Pets only",
-   "Food animal medicine",
    "Exotics only",
-   "Horses only"
+   "Horses only",
+   "Food animal medicine"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
@@ -2820,12 +2778,12 @@
   "level": 3,
   "stem": "Zoonotic disease with fast progress needs",
   "choices": [
+   "Early treatment",
    "Late treatment",
    "No treatment",
-   "Early treatment",
    "Only isolation"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
@@ -2842,11 +2800,11 @@
   "stem": "Direct contact with cats spreading the disease is",
   "choices": [
    "Certain",
+   "Very unusual",
    "Common",
-   "Required",
-   "Very unusual"
+   "Required"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
@@ -2860,14 +2818,14 @@
   "event_id": "veterinary-science",
   "unit_id": "u8",
   "level": 3,
-  "stem": "Concern about avian flu is that the virus could",
+  "stem": "There is concern that the avian flu virus could",
   "choices": [
-   "Mutate into a human epidemic form",
    "Only infect fish",
    "Sweetener in gum and baked goods",
+   "Mutate into a human epidemic form",
    "Long enough for immunity to develop"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch17-chapter-17-zoonoses.md",
@@ -2884,11 +2842,11 @@
   "stem": "Diagnosis requires a",
   "choices": [
    "Single test only",
-   "Systematic approach",
    "Owner opinion",
-   "Random guess"
+   "Random guess",
+   "Systematic approach"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -2904,12 +2862,12 @@
   "level": 1,
   "stem": "Owners may",
   "choices": [
+   "Miss valuable information",
    "Know all facts",
    "Always diagnose",
-   "Miss valuable information",
    "Never help"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -2926,11 +2884,11 @@
   "stem": "Gums should return to pink",
   "choices": [
    "Lead to other considerations",
-   "Size, shape and sensitivity",
-   "Only in disease",
-   "Quickly after finger release"
+   "Quickly after finger release",
+   "Hormone levels and feedback",
+   "Only in disease"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -2946,12 +2904,12 @@
   "level": 1,
   "stem": "A common blood sample site is",
   "choices": [
-   "A vein in the front leg",
    "Hoof",
    "The ear tip only",
+   "A vein in the front leg",
    "Tail tip"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -2967,12 +2925,12 @@
   "level": 1,
   "stem": "In horses one must also evaluate",
   "choices": [
-   "A vein in the front leg",
-   "Normal intestinal sounds",
    "Special equipment needs",
-   "Hair length"
+   "A vein in the front leg",
+   "Hair length",
+   "Normal intestinal sounds"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -2988,12 +2946,12 @@
   "level": 2,
   "stem": "A first visit requires",
   "choices": [
+   "A complete history",
    "No history",
    "Only weight",
-   "A complete history",
    "Only a vaccine"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3010,11 +2968,11 @@
   "stem": "Hormone testing evaluates",
   "choices": [
    "Vision",
+   "Hormone levels and feedback",
    "Size, shape and sensitivity",
-   "Present unique difficulties",
-   "Hormone levels and feedback"
+   "Present unique difficulties"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3030,12 +2988,12 @@
   "level": 2,
   "stem": "A benign tumor with clean margins usually needs",
   "choices": [
-   "No further treatment",
    "Euthanasia",
    "Amputation",
+   "No further treatment",
    "Chemotherapy always"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3052,11 +3010,11 @@
   "stem": "Detecting problems in all systems helps find",
   "choices": [
    "Only the cost",
-   "The underlying cause",
    "The owner",
-   "Nothing"
+   "Nothing",
+   "The underlying cause"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3072,12 +3030,12 @@
   "level": 2,
   "stem": "Imaging must interpret",
   "choices": [
+   "Position and size relative to other structures",
    "Only weight",
    "Abdominal distension and attempts to vomit",
-   "Position and size relative to other structures",
    "Breathe for the animal and coordinate with the surgeon"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3094,11 +3052,11 @@
   "stem": "Male and female anatomy differences",
   "choices": [
    "Quickly after finger release",
-   "Size, shape and sensitivity",
-   "Are identical",
-   "Lead to other considerations"
+   "Lead to other considerations",
+   "Hormone levels and feedback",
+   "Are identical"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3114,12 +3072,12 @@
   "level": 3,
   "stem": "Lymph nodes and other structures can be felt",
   "choices": [
-   "Even when normal",
    "Only when diseased",
    "Only in horses",
+   "Even when normal",
    "Never"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3136,11 +3094,11 @@
   "stem": "If a CNS disease is suspected",
   "choices": [
    "All microorganisms including spores",
-   "Additional CNS samples may be taken",
    "Forceps, needle holders and scissors",
-   "No samples are taken"
+   "No samples are taken",
+   "Additional CNS samples may be taken"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3156,12 +3114,12 @@
   "level": 3,
   "stem": "A tired, poorly eating pet is an example of",
   "choices": [
+   "A presenting complaint",
    "A vaccine",
    "A treatment",
-   "A presenting complaint",
    "A diagnosis"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3177,12 +3135,12 @@
   "level": 3,
   "stem": "Normal structures are evaluated for",
   "choices": [
-   "Present unique difficulties",
    "Hormone levels and feedback",
-   "Smell",
-   "Size, shape and sensitivity"
+   "Size, shape and sensitivity",
+   "Present unique difficulties",
+   "Smell"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch18-chapter-18-diagnosis-of-disease.md",
@@ -3198,12 +3156,12 @@
   "level": 1,
   "stem": "Sterilization destroys",
   "choices": [
-   "All microorganisms including spores",
    "Only bacteria",
    "Forceps, needle holders and scissors",
+   "All microorganisms including spores",
    "Additional CNS samples may be taken"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3220,11 +3178,11 @@
   "stem": "Antiseptic effectiveness depends on",
   "choices": [
    "Brand",
-   "Contact time",
    "Cost",
-   "Color"
+   "Color",
+   "Contact time"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3240,12 +3198,12 @@
   "level": 1,
   "stem": "The golden period for wounds is the first",
   "choices": [
+   "Six to eight hours",
    "One week",
    "One hour",
-   "Six to eight hours",
    "Two days"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3262,11 +3220,11 @@
   "stem": "Proud flesh must be removed before",
   "choices": [
    "Lead to other considerations",
+   "Epithelium can cross the wound",
    "Anesthesia",
-   "Quickly after finger release",
-   "Epithelium can cross the wound"
+   "Quickly after finger release"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3282,12 +3240,12 @@
   "level": 1,
   "stem": "Catgut is",
   "choices": [
-   "An absorbable suture",
    "An antiseptic",
    "A bandage",
+   "An absorbable suture",
    "Non-absorbable wire"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3303,12 +3261,12 @@
   "level": 2,
   "stem": "High-velocity projectile wounds",
   "choices": [
-   "Hormone levels and feedback",
-   "Present unique difficulties",
+   "Size, shape and sensitivity",
    "Never occur",
-   "Size, shape and sensitivity"
+   "Hormone levels and feedback",
+   "Present unique difficulties"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3324,12 +3282,12 @@
   "level": 2,
   "stem": "Tail docking too close to the body can cause",
   "choices": [
+   "Rectal prolapse",
    "Cataracts",
    "Rabies",
-   "Rectal prolapse",
    "Fever"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3346,11 +3304,11 @@
   "stem": "GDV signs include",
   "choices": [
    "Position and size relative to other structures",
+   "Abdominal distension and attempts to vomit",
    "Sneezing",
-   "Clinical significance for lacerations",
-   "Abdominal distension and attempts to vomit"
+   "Clinical significance for lacerations"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3366,12 +3324,12 @@
   "level": 2,
   "stem": "The anesthetist must",
   "choices": [
-   "Breathe for the animal and coordinate with the surgeon",
    "Ignore breathing",
    "Position and size relative to other structures",
+   "Breathe for the animal and coordinate with the surgeon",
    "Abdominal distension and attempts to vomit"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3388,11 +3346,11 @@
   "stem": "Endoscope tips can hold",
   "choices": [
    "Clinical significance for lacerations",
-   "Forceps, needle holders and scissors",
    "Only a camera",
-   "Additional CNS samples may be taken"
+   "All microorganisms including spores",
+   "Forceps, needle holders and scissors"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3408,12 +3366,12 @@
   "level": 3,
   "stem": "Staff must anticipate",
   "choices": [
+   "Special equipment needs",
    "Normal intestinal sounds",
    "A vein in the front leg",
-   "Special equipment needs",
    "Only cost"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3430,11 +3388,11 @@
   "stem": "A twisted loop of intestine is a possible",
   "choices": [
    "Skin sign",
+   "Surgical finding",
    "Vaccine reaction",
-   "Eye sign",
-   "Surgical finding"
+   "Eye sign"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3450,12 +3408,12 @@
   "level": 3,
   "stem": "Healing by first and second intention is of",
   "choices": [
-   "Clinical significance for lacerations",
    "Only for skin color",
    "Forceps, needle holders and scissors",
-   "Additional CNS samples may be taken"
+   "Clinical significance for lacerations",
+   "All microorganisms including spores"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3472,11 +3430,11 @@
   "stem": "A minimally invasive approach is",
   "choices": [
    "Impossible",
-   "Much less painful",
    "Much more painful",
-   "Identical"
+   "Identical",
+   "Much less painful"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3492,12 +3450,12 @@
   "level": 3,
   "stem": "Wounds are closed in the golden period because bacteria numbers are",
   "choices": [
+   "Still moderate",
    "Very high",
    "Zero",
-   "Still moderate",
    "Unknown"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch19-chapter-19-principles-of-surgery.md",
@@ -3513,12 +3471,12 @@
   "level": 1,
   "stem": "Vet safety must protect",
   "choices": [
-   "Prevent anesthetic leakage",
+   "A bachelor of science degree",
+   "Self, coworkers and clients",
    "Only animals",
-   "A difficult part of the job",
-   "Self, coworkers and clients"
+   "A difficult part of the job"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
@@ -3534,12 +3492,12 @@
   "level": 1,
   "stem": "The MSDS should be kept",
   "choices": [
-   "In a convenient accessible location",
-   "Medical answers about the animal",
+   "Minimize the restraint necessary",
    "Sets a plan, monitors and evaluates",
+   "In a convenient accessible location",
    "Online only"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
@@ -3556,11 +3514,11 @@
   "stem": "Staff footwear should have",
   "choices": [
    "Open toes",
-   "Good traction",
    "High heels",
-   "Slick soles"
+   "Slick soles",
+   "Good traction"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
@@ -3576,12 +3534,12 @@
   "level": 1,
   "stem": "While driving, texting is",
   "choices": [
+   "Critical to avoid",
    "Allowed",
    "Safe",
-   "Critical to avoid",
    "Required"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
@@ -3598,11 +3556,11 @@
   "stem": "Bites and scratches commonly affect the",
   "choices": [
    "Feet",
+   "Hands",
    "Knees",
-   "Ears",
-   "Hands"
+   "Ears"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
@@ -3618,12 +3576,12 @@
   "level": 1,
   "stem": "In a two-person lift",
   "choices": [
-   "One person directs when to begin",
-   "Vaccinate the remainder quickly",
+   "Medical answers about the animal",
    "Neither coordinates",
-   "Medical answers about the animal"
+   "One person directs when to begin",
+   "Minimize the restraint necessary"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
@@ -3637,14 +3595,14 @@
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 2,
-  "stem": "During anesthesia or x-ray risk, the room should have",
+  "stem": "During x-ray exposure the room should hold",
   "choices": [
    "Bite wounds and scratches",
-   "Only essential personnel",
    "Amount and value of milk",
-   "Visitors"
+   "Visitors",
+   "Only essential personnel"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
@@ -3660,12 +3618,12 @@
   "level": 2,
   "stem": "Endotracheal tube cuffs",
   "choices": [
-   "Bite wounds and scratches",
-   "Self, coworkers and clients",
    "Prevent anesthetic leakage",
+   "Bite wounds and scratches",
+   "Repeated usage on patients",
    "Measure pulse"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
@@ -3682,11 +3640,11 @@
   "stem": "Team members should be aware of",
   "choices": [
    "Only prices",
+   "Safety practices",
    "Nothing",
-   "Only hours",
-   "Safety practices"
+   "Only hours"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
@@ -3697,48 +3655,6 @@
  },
  {
   "id": "vs-u11-q010",
-  "event_id": "veterinary-science",
-  "unit_id": "u11",
-  "level": 2,
-  "stem": "Rolling a cow requires",
-  "choices": [
-   "Awareness of the helper's position and strength",
-   "A 2-year or 4-year degree and a state exam",
-   "Is not designed to replace the previous one",
-   "No planning"
-  ],
-  "correct_index": 0,
-  "explanation": "The text states this.",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "As we prepared to roll the cow onto her back"
-  },
-  "objective_id": "o-prof",
-  "support": "source"
- },
- {
-  "id": "vs-u11-q011",
-  "event_id": "veterinary-science",
-  "unit_id": "u11",
-  "level": 2,
-  "stem": "Awareness of an assistant's hands avoids",
-  "choices": [
-   "Medical answers about the animal",
-   "Accidentally hurting that person",
-   "Vaccinate the remainder quickly",
-   "Waiting"
-  ],
-  "correct_index": 1,
-  "explanation": "The text states this.",
-  "source": {
-   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "to avoid accidentally hurting that individual"
-  },
-  "objective_id": "o-prof",
-  "support": "source"
- },
- {
-  "id": "vs-u11-q012",
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 3,
@@ -3759,15 +3675,15 @@
   "support": "source"
  },
  {
-  "id": "vs-u11-q013",
+  "id": "vs-u11-q011",
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 3,
   "stem": "Fractious pets cause",
   "choices": [
+   "Repeated usage on patients",
    "Prevent anesthetic leakage",
    "Vaccines",
-   "Amount and value of milk",
    "Bite wounds and scratches"
   ],
   "correct_index": 3,
@@ -3780,22 +3696,64 @@
   "support": "source"
  },
  {
-  "id": "vs-u11-q014",
+  "id": "vs-u11-q012",
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 3,
-  "stem": "Sterile technique protects",
+  "stem": "During x-ray exposure the technician must wear",
   "choices": [
-   "Staff and patients",
-   "Only floors",
-   "Only drugs",
-   "Nobody"
+   "A lead apron and gloves",
+   "A paper mask",
+   "Nothing special",
+   "Only a lab coat"
   ],
   "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "It is important for all of the veterinary team members to be aware of safety practices"
+   "heading": "It is essential for the technician to be wearing a lead apron and gloves"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q013",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Sedation or anesthesia for x-rays can",
+  "choices": [
+   "Remove the need for a lead apron",
+   "Minimize the restraint necessary",
+   "Increase restraint",
+   "Increase exposure"
+  ],
+  "correct_index": 1,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "If possible sedation or anesthesia can minimize the restraint necessary for the pet"
+  },
+  "objective_id": "o-prof",
+  "support": "source"
+ },
+ {
+  "id": "vs-u11-q014",
+  "event_id": "veterinary-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Thyroid collars are worn around the",
+  "choices": [
+   "Ankle",
+   "Waist",
+   "Neck",
+   "Wrist"
+  ],
+  "correct_index": 2,
+  "explanation": "The text states this.",
+  "source": {
+   "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
+   "heading": "In addition, thyroid collars, worn around the nec"
   },
   "objective_id": "o-prof",
   "support": "source"
@@ -3805,18 +3763,18 @@
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 3,
-  "stem": "Safety is a duty of",
+  "stem": "Workers face higher radiation exposure than patients because of",
   "choices": [
-   "Nobody",
-   "The whole team",
-   "Owner only",
-   "Vet only"
+   "Bite wounds and scratches",
+   "Poor lighting",
+   "Prevent anesthetic leakage",
+   "Repeated usage on patients"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "It is important for all of the veterinary team members to be aware of safety practices"
+   "heading": "workers have the potential for higher levels of exposure due to repeated usage on patients"
   },
   "objective_id": "o-prof",
   "support": "source"
@@ -3826,18 +3784,18 @@
   "event_id": "veterinary-science",
   "unit_id": "u11",
   "level": 3,
-  "stem": "Heavy animals are lifted by",
+  "stem": "Diagnostic x-rays for health reasons carry",
   "choices": [
-   "No one",
-   "One rushing person",
-   "Two coordinated people",
-   "Jumping"
+   "Minimal risk with a high return of benefit",
+   "A 2-year or 4-year degree and a state exam",
+   "High risk and no benefit",
+   "Is not designed to replace the previous one"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch20-chapter-20-safety.md",
-   "heading": "When lifting with two people"
+   "heading": "is of minimal risk with a high return of benefit for diagnosing disease"
   },
   "objective_id": "o-prof",
   "support": "source"
@@ -3850,11 +3808,11 @@
   "stem": "A veterinary technician needs",
   "choices": [
    "Only a certificate",
-   "Is not designed to replace the previous one",
-   "Support and explanation of medical facts",
-   "A 2-year or 4-year degree and a state exam"
+   "A 2-year or 4-year degree and a state exam",
+   "Minimal risk with a high return of benefit",
+   "Is not designed to replace the previous one"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -3870,12 +3828,12 @@
   "level": 1,
   "stem": "Vet school applicants first complete",
   "choices": [
-   "A bachelor of science degree",
    "A high school diploma only",
    "A nursing diploma",
+   "A bachelor of science degree",
    "Nothing"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -3892,11 +3850,11 @@
   "stem": "The final decision about a pet's care is made by the",
   "choices": [
    "Banker",
-   "Owner",
    "Technician",
-   "Veterinarian"
+   "Veterinarian",
+   "Owner"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -3912,12 +3870,12 @@
   "level": 1,
   "stem": "Owners in denial and guilt need",
   "choices": [
+   "Support and explanation of medical facts",
    "Ignoring",
    "A 2-year or 4-year degree and a state exam",
-   "Support and explanation of medical facts",
-   "Is not designed to replace the previous one"
+   "Minimal risk with a high return of benefit"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -3934,11 +3892,11 @@
   "stem": "A new pet",
   "choices": [
    "A 2-year or 4-year degree and a state exam",
+   "Is not designed to replace the previous one",
    "Replaces the old pet",
-   "Support and explanation of medical facts",
-   "Is not designed to replace the previous one"
+   "Minimal risk with a high return of benefit"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -3954,12 +3912,12 @@
   "level": 1,
   "stem": "Euthanasia is",
   "choices": [
-   "A difficult part of the job",
    "Cheerful",
-   "Prevent anesthetic leakage",
+   "A bachelor of science degree",
+   "A difficult part of the job",
    "Self, coworkers and clients"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -3976,11 +3934,11 @@
   "stem": "Dairy decisions weigh",
   "choices": [
    "Only feed color",
-   "Amount and value of milk",
    "Only barn age",
-   "Weather"
+   "Weather",
+   "Amount and value of milk"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -3996,12 +3954,12 @@
   "level": 2,
   "stem": "A farm management team may include a",
   "choices": [
+   "Banker",
    "Pilot",
    "Chef",
-   "Banker",
    "Actor"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -4018,11 +3976,11 @@
   "stem": "A 50 percent chance example is",
   "choices": [
    "Rolling dice",
+   "Flipping a coin",
    "Drawing cards",
-   "Rain",
-   "Flipping a coin"
+   "Rain"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -4038,12 +3996,12 @@
   "level": 2,
   "stem": "Teams should review records to see if an SOP is",
   "choices": [
-   "Being followed",
    "Short",
    "Pretty",
+   "Being followed",
    "Printed"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -4060,11 +4018,11 @@
   "stem": "Owners place value on",
   "choices": [
    "Only age",
-   "Emotional attachment",
    "Only price",
-   "Only color"
+   "Only color",
+   "Emotional attachment"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -4080,12 +4038,12 @@
   "level": 3,
   "stem": "Veterinarians are often",
   "choices": [
+   "On call at night",
    "Never on call",
    "Retired",
-   "On call at night",
    "Only daytime"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -4102,11 +4060,11 @@
   "stem": "A herd decision may be to",
   "choices": [
    "One person directs when to begin",
+   "Vaccinate the remainder quickly",
    "Sell all",
-   "Medical answers about the animal",
-   "Vaccinate the remainder quickly"
+   "Minimize the restraint necessary"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -4122,12 +4080,12 @@
   "level": 3,
   "stem": "A management team",
   "choices": [
-   "Sets a plan, monitors and evaluates",
-   "Medical answers about the animal",
+   "Minimize the restraint necessary",
    "Ignores results",
+   "Sets a plan, monitors and evaluates",
    "In a convenient accessible location"
   ],
-  "correct_index": 0,
+  "correct_index": 2,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -4141,14 +4099,14 @@
   "event_id": "veterinary-science",
   "unit_id": "u12",
   "level": 3,
-  "stem": "Tests normal means",
+  "stem": "In the 20-year-old cat example, normal pre-surgery tests meant",
   "choices": [
-   "Cancel",
-   "Surgery can proceed",
-   "Euthanize",
-   "Death"
+   "Euthanasia was chosen",
+   "Surgery was delayed a year",
+   "Surgery was cancelled",
+   "Surgery could proceed"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
@@ -4164,12 +4122,12 @@
   "level": 3,
   "stem": "The veterinarian provides",
   "choices": [
-   "The final choice",
-   "Accidentally hurting that person",
    "Medical answers about the animal",
-   "One person directs when to begin"
+   "The final choice",
+   "One person directs when to begin",
+   "Minimize the restraint necessary"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The text states this.",
   "source": {
    "file": "events/veterinary-science/sources/markdown/ch21-chapter-21-careers-and-decision-making-in-veterinary-science.md",
