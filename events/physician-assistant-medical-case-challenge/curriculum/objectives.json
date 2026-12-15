@@ -1,0 +1,72 @@
+{
+ "event_id": "physician-assistant-medical-case-challenge",
+ "derived": false,
+ "authority": "HOSA Physician Assistant Medical Case Challenge Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-dis",
+   "title": "Disease Process and Terminology (including cancer and neoplasms)",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-integ",
+   "title": "Integumentary System",
+   "weight_percent": 4
+  },
+  {
+   "id": "o-msk",
+   "title": "Musculoskeletal System",
+   "weight_percent": 6
+  },
+  {
+   "id": "o-circ",
+   "title": "Circulatory and Lymphatic Systems",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-resp",
+   "title": "Respiratory System",
+   "weight_percent": 6
+  },
+  {
+   "id": "o-dig",
+   "title": "Digestive System",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-endo",
+   "title": "Endocrine System",
+   "weight_percent": 6
+  },
+  {
+   "id": "o-nerv",
+   "title": "Nervous System and Senses",
+   "weight_percent": 8
+  },
+  {
+   "id": "o-repro",
+   "title": "Reproductive System",
+   "weight_percent": 4
+  },
+  {
+   "id": "o-urin",
+   "title": "Urinary System",
+   "weight_percent": 4
+  },
+  {
+   "id": "o-mental",
+   "title": "Mental Disorders",
+   "weight_percent": 6
+  },
+  {
+   "id": "o-assess",
+   "title": "Patient Assessment",
+   "weight_percent": 12
+  },
+  {
+   "id": "o-diag",
+   "title": "Diagnosis",
+   "weight_percent": 14
+  }
+ ]
+}
