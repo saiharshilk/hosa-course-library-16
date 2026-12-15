@@ -53,6 +53,13 @@ export const IconEquipment = (p: IconProps) => (
   </Svg>
 );
 
+export const IconCourse = (p: IconProps) => (
+  <Svg {...p}>
+    <rect x="3.25" y="4" width="13.5" height="12.75" rx="1.5" />
+    <path d="M3.25 7.75h13.5M7 2.75v2.5M13 2.75v2.5M6.5 11l1.5 1.5 2.75-2.75" />
+  </Svg>
+);
+
 export const IconGuide = (p: IconProps) => (
   <Svg {...p}>
     <path d="M10 5.25C8.5 4 6 3.5 3.25 3.75v11.5C6 15 8.5 15.5 10 16.75 11.5 15.5 14 15 16.75 15.25V3.75C14 3.5 11.5 4 10 5.25Z" />

@@ -8,6 +8,7 @@ import { PASS_SHARE, type HosaEvent } from "@/lib/hosa-config";
 import { QUESTIONS, shuffle } from "@/lib/mock/questions";
 import type { Question } from "@/lib/mock/types";
 import { saveAttempt } from "@/lib/progress";
+import { api, useCourse } from "@/lib/api";
 import { Loading, PRACTICE_NOTE, pct, useAttempts, useEvent } from "./studyShared";
 import { FormPanel, ScoreLine, SectionLabel, TopicWeights, ago } from "../parts";
 import { Odometer } from "../Odometer";
@@ -27,7 +28,10 @@ export function Test() {
 function TestFor({ event }: { event: HosaEvent }) {
   const [phase, setPhase] = useState<Phase>({ kind: "setup" });
   const attempts = useAttempts();
-  const pool = useMemo(() => QUESTIONS.filter((q) => !q.event || q.event === event.slug), [event.slug]);
+  const course = useCourse(event.slug);
+  const mockPool = useMemo(() => QUESTIONS.filter((q) => !q.event || q.event === event.slug), [event.slug]);
+  const pool = course.status === "ready" ? course.questions : course.status === "none" ? mockPool : [];
+  const fromCourse = course.status === "ready";
 
   const noTest = !event.placeholder && event.roundOne.questions === null;
   const general = event.placeholder || noTest;
@@ -40,6 +44,7 @@ function TestFor({ event }: { event: HosaEvent }) {
 
   const finishFull = (qs: Question[], answers: (number | null)[]) => {
     const got = qs.reduce((a, q, i) => a + (answers[i] === q.answer ? 1 : 0), 0);
+    if (fromCourse) api.answers(event.slug, qs.map((q, i) => ({ id: q.id, correct: answers[i] === q.answer })));
     saveAttempt({ kind: "test", event: event.slug, label: "Full exam", got, of: qs.length });
     setPhase({ kind: "results", label: "Full exam", qs, answers });
   };
@@ -75,7 +80,7 @@ function TestFor({ event }: { event: HosaEvent }) {
         }
       >
         {pool.length === 0 ? (
-          <p className="text-[15px] text-ink/80">No practice questions are loaded yet.</p>
+          <p className="text-[15px] text-ink/80">{course.status === "loading" ? "Loading the question bank." : "No practice questions are loaded yet."}</p>
         ) : (
           <>
             {noTest && (
@@ -201,6 +206,7 @@ function TestFor({ event }: { event: HosaEvent }) {
             answer={q.answer}
             why={q.why}
             onDone={(ok) => {
+              if (fromCourse) api.answers(event.slug, [{ id: q.id, correct: ok }]);
               const r = right + (ok ? 1 : 0);
               const last = i + 1 >= total;
               if (last) saveAttempt({ kind: "test", event: event.slug, label: "Quick test", got: r, of: total });
@@ -229,7 +235,7 @@ function TestFor({ event }: { event: HosaEvent }) {
   );
 }
 
-function Result({ label, got, of }: { label: string; got: number; of: number }) {
+export function Result({ label, got, of }: { label: string; got: number; of: number }) {
   const share = of ? got / of : 0;
   return (
     <div>
@@ -245,7 +251,7 @@ function Result({ label, got, of }: { label: string; got: number; of: number }) 
   );
 }
 
-function FullTest({ qs, min, onSubmit, onLeave }: { qs: Question[]; min: number; onSubmit: (a: (number | null)[]) => void; onLeave: () => void }) {
+export function FullTest({ qs, min, onSubmit, onLeave }: { qs: Question[]; min: number; onSubmit: (a: (number | null)[]) => void; onLeave: () => void }) {
   const [answers, setAnswers] = useState<(number | null)[]>(() => qs.map(() => null));
   const [flags, setFlags] = useState<Set<number>>(new Set());
   const [i, setI] = useState(0);

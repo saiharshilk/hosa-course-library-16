@@ -5,7 +5,8 @@ export type Topic = "body-systems" | "infection-control" | "vital-signs" | "medi
 
 export interface Question {
   id: string;
-  topic: Topic;
+  /** a Topic for mock questions; an objective id of the event for course questions */
+  topic: string;
   /** event slug when the question belongs to one event, else undefined (general health science) */
   event?: string;
   q: string;

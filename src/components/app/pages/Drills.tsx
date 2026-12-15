@@ -5,12 +5,13 @@ import { AppShell } from "../AppShell";
 import { BTN, CARD, Choice, ScoreBar } from "@/components/ui";
 import type { HosaEvent } from "@/lib/hosa-config";
 import { PASS_SHARE } from "@/lib/hosa-config";
-import { questionsFor, shuffle } from "@/lib/mock/questions";
+import { questionsFor as mockQuestionsFor, shuffle } from "@/lib/mock/questions";
 import { TOPICS, type Question } from "@/lib/mock/types";
 import { bests, loadAttempts, saveAttempt } from "@/lib/progress";
 import { Loading, PRACTICE_NOTE, pct, useEvent } from "./studyShared";
 import { FormPanel, Meter, SectionLabel, ago } from "../parts";
 import { Odometer } from "../Odometer";
+import { api, useCourse } from "@/lib/api";
 
 const KEY = "hosa.missed";
 
@@ -28,11 +29,15 @@ type Run = { name: string; qs: Question[]; i: number; right: number; review: boo
 
 export function Drills() {
   const { event } = useEvent();
-  if (!event) return <AppShell title="Topic drills" room="ward"><Loading /></AppShell>;
-  return <DrillsFor key={event.slug} event={event} />;
+  const course = useCourse(event?.slug ?? "");
+  if (!event || course.status === "loading") return <AppShell title="Topic drills" room="ward"><Loading /></AppShell>;
+  const fromCourse = course.status === "ready";
+  const topics = fromCourse ? course.info!.topics : TOPICS;
+  const questionsFor = (topic: string, slug: string) => (fromCourse ? course.questions.filter((q) => q.topic === topic) : mockQuestionsFor(topic, slug));
+  return <DrillsFor key={event.slug} event={event} TOPICS={topics} questionsFor={questionsFor} fromCourse={fromCourse} />;
 }
 
-function DrillsFor({ event }: { event: HosaEvent }) {
+function DrillsFor({ event, TOPICS, questionsFor, fromCourse }: { event: HosaEvent; TOPICS: { id: string; name: string }[]; questionsFor: (topic: string, slug: string) => Question[]; fromCourse: boolean }) {
   const [run, setRun] = useState<Run | null>(null);
   const [missed, setMissed] = useState<Question[]>([]);
   const [best, setBest] = useState(() => new Map(bests("drill", event.slug).map((a) => [a.label, a])));
@@ -47,6 +52,7 @@ function DrillsFor({ event }: { event: HosaEvent }) {
   const record = (q: Question, ok: boolean) => {
     const rest = loadMissed().filter((m) => m.id !== q.id);
     const next = ok ? rest : [...rest, q];
+    if (fromCourse) api.answers(event.slug, [{ id: q.id, correct: ok }]);
     storeMissed(next);
     setMissed(next);
   };

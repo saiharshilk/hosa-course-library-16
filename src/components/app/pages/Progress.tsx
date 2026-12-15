@@ -7,6 +7,7 @@ import { eventBySlug, PASS_SHARE } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import type { Attempt } from "@/lib/progress";
 import { TOPICS } from "@/lib/mock/types";
+import { useCourse } from "@/lib/api";
 import { useAttempts } from "./shared";
 import { FormPanel, Meter, ScoreLine, SectionLabel } from "../parts";
 
@@ -28,6 +29,7 @@ export function Progress() {
   const { profile } = useProfile();
   const all = useAttempts();
   const ev = eventBySlug(profile?.event ?? "");
+  const course = useCourse(profile?.event ?? "");
 
   if (all === null) return <AppShell title="Progress" room="trophy">{null}</AppShell>;
 
@@ -51,7 +53,7 @@ export function Progress() {
     const hit = [...drillBest.entries()].find(([l]) => l.toLowerCase() === t.name.toLowerCase() || l.toLowerCase() === t.id);
     return hit ? share(hit[1]) : -1;
   };
-  const weakTopics = TOPICS.map((t) => ({ t, v: topicScore(t) }))
+  const weakTopics = (course.info?.topics ?? TOPICS).map((t) => ({ t, v: topicScore(t) }))
     .filter((x) => x.v < PASS_SHARE)
     .sort((a, b) => a.v - b.v)
     .slice(0, 3);

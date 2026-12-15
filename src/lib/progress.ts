@@ -1,6 +1,8 @@
 "use client";
 
-/* Scores saved on this device. // TODO(backend): sync to an account. */
+import { api } from "./api";
+
+/* Scores saved on this device and copied to the course API (anonymous id, no accounts yet). */
 
 export interface Attempt {
   kind: "skill" | "test" | "drill" | "buzz" | "supply" | "steps";
@@ -26,6 +28,7 @@ export function saveAttempt(a: Omit<Attempt, "at">) {
   const all = loadAttempts();
   all.push({ ...a, at: Date.now() });
   localStorage.setItem(KEY, JSON.stringify(all.slice(-500)));
+  api.saveAttempt(a);
 }
 
 /** best share per label within a kind */

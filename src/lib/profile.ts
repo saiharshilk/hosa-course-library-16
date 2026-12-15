@@ -1,8 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { api } from "./api";
 
-/* The player profile, saved on this device. // TODO(backend): sync to an account. */
+/* The player profile, saved on this device and copied to the course API (anonymous id, no accounts yet). */
 
 export interface Look {
   glasses: "none" | "round" | "square";
@@ -36,6 +37,7 @@ export interface Profile {
 
 const KEY = "hosa.profile.v1";
 const subs = new Set<() => void>();
+let copied = false; // a profile saved before the API existed is copied once per page load
 
 export function loadProfile(): Profile | null {
   if (typeof window === "undefined") return null;
@@ -49,6 +51,7 @@ export function loadProfile(): Profile | null {
 export function saveProfile(p: Profile) {
   localStorage.setItem(KEY, JSON.stringify(p));
   subs.forEach((f) => f());
+  api.saveProfile(p);
 }
 
 export function useProfile() {
@@ -57,6 +60,11 @@ export function useProfile() {
   useEffect(() => {
     const f = () => setProfile(loadProfile());
     f();
+    const local = loadProfile();
+    if (local && !copied) {
+      copied = true;
+      api.saveProfile(local);
+    }
     // eslint-disable-next-line react-hooks/set-state-in-effect -- reads localStorage once after mount
     setReady(true);
     subs.add(f);
