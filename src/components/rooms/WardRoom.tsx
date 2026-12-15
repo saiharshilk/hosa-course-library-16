@@ -10,7 +10,8 @@ import { bandOf } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import { saveAttempt } from "@/lib/progress";
 import { questionsFor, shuffle } from "@/lib/mock/questions";
-import { TOPICS, type Question, type Topic } from "@/lib/mock/types";
+import { TOPICS, type Question } from "@/lib/mock/types";
+import { api, useCourse } from "@/lib/api";
 
 const KEY = "hosa.missed";
 
@@ -88,26 +89,29 @@ export function WardRoom() {
 type Say = (s: string | null) => void;
 
 function Bed({ event, leave, say, onAnswer }: { event?: string; leave: () => void; say: Say; onAnswer: (q: Question, ok: boolean) => void }) {
-  const [topic, setTopic] = useState<Topic | null>(null);
+  const course = useCourse(event ?? "");
+  const fromCourse = course.status === "ready";
+  const topics = fromCourse ? course.info!.topics : TOPICS;
+  const [topic, setTopic] = useState<string | null>(null);
   const [qs, setQs] = useState<Question[]>([]);
   const [i, setI] = useState(0);
   const [right, setRight] = useState(0);
 
-  const pick = (t: Topic) => {
+  const pick = (t: string) => {
     setTopic(t);
-    setQs(shuffle(questionsFor(t, event)).slice(0, 10));
+    setQs(shuffle(fromCourse ? course.questions.filter((q) => q.topic === t) : questionsFor(t, event)).slice(0, 10));
     setI(0);
     setRight(0);
     say(null);
   };
-  const name = TOPICS.find((t) => t.id === topic)?.name ?? "";
+  const name = topics.find((t) => t.id === topic)?.name ?? "";
 
   if (!topic) {
     return (
       <div>
         <SheetHead title="Patient bed" sub="Pick a topic for a ten-question drill" onBack={leave} />
         <div className="grid gap-2 sm:grid-cols-2">
-          {TOPICS.map((t) => (
+          {topics.map((t) => (
             <button key={t.id} type="button" onClick={() => pick(t.id)} className="rounded-[8px] border border-line bg-white px-3 py-2 text-left text-[14.5px] font-semibold">
               {t.name}
             </button>
@@ -164,6 +168,7 @@ function Bed({ event, leave, say, onAnswer }: { event?: string; leave: () => voi
         onDone={(ok) => {
           const total = right + (ok ? 1 : 0);
           onAnswer(q, ok);
+          if (fromCourse && event) api.answers(event, [{ id: q.id, correct: ok }]);
           setRight(total);
           setI(i + 1);
           if (i + 1 >= qs.length) {

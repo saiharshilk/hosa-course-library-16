@@ -8,11 +8,33 @@ An independent study tool, not affiliated with or endorsed by HOSA-Future Health
 
     npm install
     npm run dev        # http://localhost:3100
+
+The real courses come from the course library branch (`backend/`, see its README), in one of two ways:
+
+- **Static (the default, and what GitHub Pages uses):** export the courses into `public/courses/`, and progress stays in the browser.
+
+      cd <library>/backend && npm run export -- .. <this folder>/public/courses
+
+- **Server:** run the course API and point the app at it. Progress is saved by the API.
+
+      cd <library>/backend && npm start
+      NEXT_PUBLIC_API_URL=http://localhost:3200/api npm run dev
+
+With neither, the app runs on the mock data below.
+
+## GitHub Pages
+
+`.github/workflows/pages.yml` builds a static export (`STATIC_EXPORT=1`, served under `/<repo name>/`) on every push to `frontend` and publishes it. It exports the courses from the `LIBRARY_REF` branch first. One-time setup in the repository settings:
+
+1. Settings > Pages > Build and deployment > Source: **GitHub Actions**. (Pages on a private repository needs a paid GitHub plan, and the published site is public.)
+2. Settings > Environments > `github-pages` > Deployment branches: allow `frontend` if only the default branch is listed.
+
+After the course library changes, run the workflow by hand (Actions > Deploy to GitHub Pages > Run workflow).
     npm run check      # no-clipping checks: corridor + all eight rooms (headless)
 
 ## Study app
 
-/app (overview), /app/skills, /app/test, /app/drills, /app/cards, /app/equipment, /app/guide, /app/progress.
+/app (overview), /app/course, /app/skills, /app/test, /app/drills, /app/cards, /app/equipment, /app/guide, /app/progress.
 
 ## Clinic tour rooms
 
@@ -24,10 +46,19 @@ See `ROOMS.md`. Skills Lab, Exam Hall, Rounds Ward, Terminology Buzzer, Flashcar
 - Life Support Skills, Nursing Assisting and Veterinary Science have no converted guideline yet, so they show as placeholders.
 - `src/lib/hosa-config.ts`: events, levels, the 70% Round Two mark, score bands.
 
-## What is mocked
+## What comes from the course library
 
-- `src/lib/mock/questions.ts`: 90 placeholder practice questions (not official test items).
+- `/app/course`: the event's 12-week plan. Each day is a lesson (reading, new flashcards, a short quiz), a flashcard review, a weak-area review or a timed mock test. Finished days, card reviews and missed questions are saved by the API, or in the browser in static mode.
+- The written test, topic drills (and the Ward room's bed) use the course question bank and the event's own test topics.
+- Profile and scores are kept in localStorage. In server mode they are also copied to the API under an anonymous id made in the browser (`hosa.uid.v1`). There are no accounts yet.
+- Static mode keeps course progress (finished days, card boxes, answers) in localStorage (`hosa.course.v1`), so it lives on one device.
+- Client: `src/lib/api.ts` (both modes), `src/lib/localCourse.ts` (static-mode progress).
+
+## What is still mocked
+
+- `src/lib/mock/questions.ts`: 90 placeholder practice questions (not official test items), used only when the API is down or has no course for the event.
 - `src/lib/mock/terms.ts`: 120 medical terms for flashcards and the buzzer.
 - `src/lib/mock/equipment.ts`: 45 equipment items for the supply room.
 - Equipment lists per skill are partial (most guidelines keep them in an appendix that wasn't converted).
-- Profile and scores live in localStorage (`// TODO(backend)`); the partner bean is a local stand-in, not synced.
+- The partner bean is a local stand-in, not synced.
+- The missed-question list on the drills page is kept separately from the course's own missed list that weak-area days use.

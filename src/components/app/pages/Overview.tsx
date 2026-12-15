@@ -6,6 +6,7 @@ import { BTN } from "@/components/ui";
 import { PASS_SHARE, type HosaEvent } from "@/lib/hosa-config";
 import type { Attempt } from "@/lib/progress";
 import { TOPICS } from "@/lib/mock/types";
+import { useCourse, useCourseProgress } from "@/lib/api";
 import { FormPanel, Meter, SectionLabel, TopicWeights, ago } from "../parts";
 import { Odometer } from "../Odometer";
 import { KIND_LABEL, Loading, pct, PlaceholderNote, useAttempts, useEvent } from "./studyShared";
@@ -21,6 +22,8 @@ function bestMap(list: Attempt[]) {
   return m;
 }
 
+const DAY_KIND = { lesson: "a lesson", review: "card review", "weak-area-review": "weak-area review", "mock-test": "a mock test" } as const;
+
 /** Where an attempt can be picked up again. */
 function hrefFor(a: Attempt, ev: HosaEvent) {
   if (a.kind === "skill") {
@@ -33,6 +36,8 @@ function hrefFor(a: Attempt, ev: HosaEvent) {
 export function Overview() {
   const { event } = useEvent();
   const attempts = useAttempts();
+  const course = useCourse(event?.slug ?? "");
+  const { progress } = useCourseProgress(event?.slug ?? "");
   if (!event) return <AppShell title="Overview" room="skills"><Loading /></AppShell>;
 
   const mine = attempts.filter((a) => a.event === event.slug);
@@ -62,8 +67,10 @@ export function Overview() {
     .sort((a, b) => share(a.b!) - share(b.b!))[0];
   const untried = event.skills.find((s) => !bestFor(s));
   const drillBest = bestMap(attempts.filter((a) => a.kind === "drill"));
-  const topic = TOPICS.map((t) => ({ t, b: drillBest.get(t.name) })).sort((a, b) => (a.b ? share(a.b) : -1) - (b.b ? share(b.b) : -1))[0];
+  const topics = course.info?.topics ?? TOPICS;
+  const topic = topics.map((t) => ({ t, b: drillBest.get(t.name) })).sort((a, b) => (a.b ? share(a.b) : -1) - (b.b ? share(b.b) : -1))[0];
   const next: { title: string; meta: string; href: string; critical?: boolean }[] = [];
+  if (progress?.next) next.push({ title: `Continue your course: week ${progress.next.week}, day ${progress.next.day}`, meta: `${progress.finished} of ${progress.total} days done. Today: ${DAY_KIND[progress.next.kind]}, about ${progress.next.minutes} minutes`, href: "/app/course" });
   if (weak) next.push({ title: `Run ${weak.s.code} ${weak.s.name} again`, meta: `Best ${pct(weak.b!.got, weak.b!.of)}%, ${Math.ceil(weak.s.totalPoints * PASS_SHARE) - weak.b!.got} points short of 70%`, href: `/app/skills/${weak.s.id}`, critical: true });
   if (untried) next.push({ title: `Try ${untried.code} ${untried.name}`, meta: `Not tried yet. ${untried.minutes ?? 5} minutes, ${untried.steps.length} steps, ${untried.totalPoints} points`, href: `/app/skills/${untried.id}` });
   if (!noTest) next.push(bestTest === null ? { title: "Take a quick written test", meta: "Ten questions, no clock, the reason after each answer", href: "/app/test" } : { title: "Sit a full written test", meta: `${q} questions in ${min} minutes. Your best is ${Math.round(bestTest * 100)}%`, href: "/app/test" });

@@ -10,7 +10,7 @@ import type { RoomId } from "@/lib/rooms";
 import { NOT_AFFILIATED } from "../ui";
 import { Mark } from "./Mark";
 import { PageHead, type Figure } from "./PageHead";
-import { IconCards, IconChevron, IconClose, IconDrills, IconEquipment, IconGuide, IconMenu, IconOverview, IconProgress, IconSkills, IconTest, TourThumb } from "./icons";
+import { IconCards, IconChevron, IconCourse, IconClose, IconDrills, IconEquipment, IconGuide, IconMenu, IconOverview, IconProgress, IconSkills, IconTest, TourThumb } from "./icons";
 
 /* The study app frame: a left rail on desktop, a top bar with a slide-down menu on phones.
    Pages render inside <AppShell title=... intro=... room=... figures=...>. With a `room`, the
@@ -19,6 +19,7 @@ import { IconCards, IconChevron, IconClose, IconDrills, IconEquipment, IconGuide
 
 export const NAV = [
   { href: "/app", label: "Overview", Icon: IconOverview },
+  { href: "/app/course", label: "Course", Icon: IconCourse },
   { href: "/app/skills", label: "Skills", Icon: IconSkills },
   { href: "/app/test", label: "Written test", Icon: IconTest },
   { href: "/app/drills", label: "Topic drills", Icon: IconDrills },

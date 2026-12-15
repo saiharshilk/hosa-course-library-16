@@ -5,3 +5,7 @@ next-env.d.ts
 .env*
 # raw official guideline text copied from the private course library: keep local, don't publish
 data/guidelines/
+
+# course JSON exported from the course library at build time (backend: npm run export)
+public/courses/
+out/
