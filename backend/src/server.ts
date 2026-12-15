@@ -1,7 +1,7 @@
 /* JSON API over the course library and per-user progress. Routes are listed in backend/README.md. */
 
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
-import { lessonMarkdown, type Card, type Course, type PlanDay, type Question } from "./content.ts";
+import { eventInfo, eventSummary, lessonMarkdown, type Card, type Course, type PlanDay, type Question } from "./content.ts";
 import type { Attempt, Grade, Store } from "./store.ts";
 
 const ATTEMPT_KINDS = ["skill", "test", "drill", "buzz", "supply", "steps"];
@@ -94,22 +94,9 @@ export function createApp(courses: Map<string, Course>, store: Store, opts: { co
   const routes: [string, RegExp, Handler][] = [
     ["GET", /^\/api\/health$/, () => ({ ok: true, courses: courses.size })],
 
-    ["GET", /^\/api\/events$/, () =>
-      [...courses.values()].map((c) => ({ slug: c.slug, name: c.name, units: c.units.length, cards: c.cards.size, questions: c.questions.size, mocks: c.mocks.length })),
-    ],
+    ["GET", /^\/api\/events$/, () => [...courses.values()].map(eventSummary)],
 
-    ["GET", /^\/api\/events\/([^/]+)$/, ([slug]) => {
-      const c = course(slug);
-      return {
-        slug: c.slug,
-        name: c.name,
-        topics: c.topics,
-        units: c.units.map(({ id, title, level, topics }) => ({ id, title, level, topics })),
-        mocks: c.mocks.map((m) => ({ id: m.id, title: m.title, minutes: m.minutes, questions: m.questionIds.length })),
-        counts: { cards: c.cards.size, questions: c.questions.size, days: c.plan.length },
-        openFlags: c.openFlags,
-      };
-    }],
+    ["GET", /^\/api\/events\/([^/]+)$/, ([slug]) => eventInfo(course(slug))],
 
     ["GET", /^\/api\/events\/([^/]+)\/units\/([^/]+)$/, ([slug, id]) => {
       const c = course(slug);

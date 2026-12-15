@@ -12,7 +12,13 @@ Environment: `PORT` (3200), `LIBRARY_ROOT` (the repo root), `DB_PATH` (`backend/
 
 ## Which courses are served
 
-Every event marked `done` in `curriculum_status.csv` that has a `curriculum/` folder: 16 today. The files are read once at startup, so restart after the course agent adds or changes a course. `medical-terminology` has a curriculum folder in a different format and isn't marked done, so it's skipped.
+Every event marked `done` in `curriculum_status.csv` that has a `curriculum/` folder: 18 today. The files are read once at startup, so restart after the course agent adds or changes a course. `medical-terminology` has a curriculum folder in a different format and isn't marked done, so it's skipped.
+
+## Static export (GitHub Pages)
+
+    npm run export -- .. ../static     # library root, output folder
+
+Writes every served course as JSON files laid out like the content routes (`events.json`, `events/<slug>.json`, `events/<slug>/questions.json`, `cards.json`, `plan.json`, `units/<id>.json`, `mocks/<id>.json`). The frontend's Pages build reads these, and keeps progress in the browser. The test suite checks that the files match the API's responses.
 
 ## Users
 

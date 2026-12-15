@@ -162,6 +162,20 @@ export function loadLibrary(root: string): Map<string, Course> {
   return out;
 }
 
+/** One line per course, as GET /events returns it. */
+export const eventSummary = (c: Course) => ({ slug: c.slug, name: c.name, units: c.units.length, cards: c.cards.size, questions: c.questions.size, mocks: c.mocks.length });
+
+/** The course outline, as GET /events/:slug returns it. */
+export const eventInfo = (c: Course) => ({
+  slug: c.slug,
+  name: c.name,
+  topics: c.topics,
+  units: c.units.map(({ id, title, level, topics }) => ({ id, title, level, topics })),
+  mocks: c.mocks.map((m) => ({ id: m.id, title: m.title, minutes: m.minutes, questions: m.questionIds.length })),
+  counts: { cards: c.cards.size, questions: c.questions.size, days: c.plan.length },
+  openFlags: c.openFlags,
+});
+
 /** The unit's lesson Markdown, lessons joined in order. Paths in units.json are relative to curriculum/. */
 export function lessonMarkdown(course: Course, unit: Unit): string {
   return unit.lessons

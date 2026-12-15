@@ -3,17 +3,19 @@
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { createServer, type Server } from "node:http";
-import { mkdtempSync, rmSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadLibrary } from "../src/content.ts";
 import { openStore, type Store } from "../src/store.ts";
 import { createApp } from "../src/server.ts";
+import { exportLibrary } from "../src/export.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const tmp = mkdtempSync(join(tmpdir(), "hosa-api-"));
 const courses = loadLibrary(root);
+const DONE = readFileSync(join(root, "curriculum_status.csv"), "utf8").split("\n").filter((l) => l.split(",")[1] === "done").length;
 let store: Store;
 let server: Server;
 let base = "";
@@ -41,7 +43,7 @@ const send = async (method: string, p: string, body: unknown) => {
 const U = "test-user-0001";
 
 test("loads every done course with consistent references", () => {
-  assert.equal(courses.size, 16);
+  assert.equal(courses.size, DONE);
   for (const c of courses.values()) {
     assert.ok(c.questions.size > 0 && c.cards.size > 0 && c.units.length > 0, c.slug);
     for (const q of c.questions.values()) {
@@ -59,7 +61,7 @@ test("loads every done course with consistent references", () => {
 
 test("content routes", async () => {
   const events = await get("/events");
-  assert.equal(events.body.length, 16);
+  assert.equal(events.body.length, DONE);
 
   const ev = await get("/events/genetics");
   assert.equal(ev.body.name, "Genetics");
@@ -149,4 +151,16 @@ test("working through the course plan", async () => {
   assert.ok(weak.questions.slice(1).every((q: { unit: string }) => q.unit === "u1"));
 
   assert.equal((await get(`${p}/days/13/1`)).status, 404);
+});
+
+test("static export matches the API's content routes", async () => {
+  const out = join(tmp, "static");
+  assert.equal(exportLibrary(root, out), DONE);
+  const file = (p: string) => JSON.parse(readFileSync(join(out, p), "utf8"));
+  assert.deepEqual(file("events.json"), (await get("/events")).body);
+  assert.deepEqual(file("events/genetics.json"), (await get("/events/genetics")).body);
+  assert.deepEqual(file("events/genetics/questions.json"), (await get("/events/genetics/questions")).body);
+  assert.deepEqual(file("events/genetics/units/u1.json"), (await get("/events/genetics/units/u1")).body);
+  assert.deepEqual(file("events/genetics/mocks/gen-mock-1.json"), (await get("/events/genetics/mocks/gen-mock-1")).body);
+  assert.equal(file("events/genetics/plan.json").length, 60);
 });
