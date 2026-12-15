@@ -1,0 +1,75 @@
+# Builds the study app as a static site and publishes it to GitHub Pages.
+# Course content comes from the course library branch (LIBRARY_REF): its backend exports every
+# finished course to JSON, which the site reads; progress stays in each visitor's browser.
+# Runs on every push to this branch; run it by hand (Actions > Deploy to GitHub Pages) after the
+# course library changes.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [frontend]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+env:
+  # The branch holding events/ and backend/. Switch to main once the backend is merged there.
+  LIBRARY_REF: claude/elegant-wozniak-ma3y0l
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out the course library (curriculum files only)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.LIBRARY_REF }}
+          path: library
+          lfs: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /backend/
+            /events/*/curriculum/
+            /events.json
+            /curriculum_status.csv
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Export the courses to JSON
+        run: node --disable-warning=ExperimentalWarning library/backend/src/export.ts library public/courses
+
+      - run: npm ci
+
+      - name: Build the static site
+        run: npx next build
+        env:
+          STATIC_EXPORT: "1"
+          NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+
+      - run: touch out/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -2,11 +2,18 @@
 
 import { useEffect, useState } from "react";
 import type { Question } from "./mock/types";
+import { courseProgress, local, resolveDay, type Content, type PlanDay } from "./localCourse";
 
-/* Client for the course API (backend/ on the course-library branch). Set NEXT_PUBLIC_API_URL to point elsewhere.
-   When the API is down, or has no course for the event, pages fall back to the mock data. */
+/* Course data for the pages, in one of two modes:
+   - server: NEXT_PUBLIC_API_URL is set (e.g. http://localhost:3200/api). Content and progress come from the
+     course API in backend/ on the course-library branch.
+   - static: no API URL (GitHub Pages). Content comes from JSON files exported into public/courses/ at build time
+     (backend: npm run export), and progress stays in this browser (src/lib/localCourse.ts).
+   When neither has a course for the event, pages fall back to the mock data. */
 
-export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:3200/api";
+export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "";
+export const MODE: "server" | "static" = API_URL ? "server" : "static";
+const STATIC_URL = `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/courses`;
 
 export interface Card { id: string; front: string; back: string; type: string; topic: string; unit: string; level: number }
 export interface CourseTopic { id: string; name: string; weight: number }
@@ -59,18 +66,61 @@ async function call<T>(path: string, init?: RequestInit & { json?: unknown }): P
   return r.json();
 }
 
+/** A content file in static mode, fetched once per page load. */
+const files = new Map<string, Promise<unknown>>();
+function file<T>(path: string): Promise<T> {
+  if (!files.has(path)) {
+    const p = fetch(`${STATIC_URL}${path}.json`).then((r) => {
+      if (!r.ok) throw new Error(`${r.status} ${path}`);
+      return r.json();
+    });
+    p.catch(() => files.delete(path));
+    files.set(path, p);
+  }
+  return files.get(path) as Promise<T>;
+}
+
+/** GET a content route: the API in server mode, the exported file in static mode. */
+const content = <T,>(path: string) => (MODE === "server" ? call<T>(path) : file<T>(path));
+
+async function staticContent(slug: string): Promise<Content> {
+  const e = `/events/${slug}`;
+  const [plan, questions, cards] = await Promise.all([file<PlanDay[]>(`${e}/plan`), file<(Question & { unit?: string })[]>(`${e}/questions`), file<Card[]>(`${e}/cards`)]);
+  return {
+    plan,
+    questions: new Map(questions.map((q) => [q.id, q])),
+    cards: new Map(cards.map((c) => [c.id, c])),
+    unit: (id) => file(`${e}/units/${id}`),
+    mock: (id) => file(`${e}/mocks/${id}`),
+  };
+}
+
 const me = () => `/users/${userId()}`;
 const quiet = (p: Promise<unknown>) => void p.catch(() => {});
+const server = MODE === "server";
 
 export const api = {
-  course: (slug: string) => call<CourseProgress>(`${me()}/events/${slug}/course`),
-  day: (slug: string, week: number, day: number) => call<CourseDay>(`${me()}/events/${slug}/days/${week}/${day}`),
-  finishDay: (slug: string, week: number, day: number) => call(`${me()}/events/${slug}/days/${week}/${day}/done`, { method: "POST" }),
-  review: (slug: string, card: string, grade: "again" | "good" | "easy") => call(`${me()}/events/${slug}/review`, { method: "POST", json: { card, grade } }),
+  course: async (slug: string): Promise<CourseProgress> => (server ? call(`${me()}/events/${slug}/course`) : courseProgress(slug, await staticContent(slug))),
+  day: async (slug: string, week: number, day: number): Promise<CourseDay> => {
+    if (server) return call(`${me()}/events/${slug}/days/${week}/${day}`);
+    const c = await staticContent(slug);
+    const p = c.plan.find((d) => d.week === week && d.day === day);
+    if (!p) throw new Error(`No day ${day} in week ${week}`);
+    return resolveDay(slug, c, p);
+  },
+  finishDay: async (slug: string, week: number, day: number) => {
+    if (server) return call(`${me()}/events/${slug}/days/${week}/${day}/done`, { method: "POST" });
+    const p = (await staticContent(slug)).plan.find((d) => d.week === week && d.day === day);
+    if (p) local.finishDay(slug, p);
+  },
+  review: async (slug: string, card: string, grade: "again" | "good" | "easy") =>
+    server ? call(`${me()}/events/${slug}/review`, { method: "POST", json: { card, grade } }) : local.review(slug, card, grade),
   /** Fire and forget: keeps the missed list and weak-area days current. Send only questions from the event's course. */
-  answers: (slug: string, list: { id: string; correct: boolean }[]) => quiet(call(`${me()}/events/${slug}/answers`, { method: "POST", json: list })),
-  saveProfile: (p: unknown) => quiet(call(`${me()}/profile`, { method: "PUT", json: p })),
-  saveAttempt: (a: unknown) => quiet(call(`${me()}/attempts`, { method: "POST", json: a })),
+  answers: (slug: string, list: { id: string; correct: boolean }[]) =>
+    server ? quiet(call(`${me()}/events/${slug}/answers`, { method: "POST", json: list })) : local.answers(slug, list),
+  /** Static mode keeps profile and scores in localStorage only, where they already are. */
+  saveProfile: (p: unknown) => server && quiet(call(`${me()}/profile`, { method: "PUT", json: p })),
+  saveAttempt: (a: unknown) => server && quiet(call(`${me()}/attempts`, { method: "POST", json: a })),
 };
 
 interface Bundle { info: CourseInfo; questions: Question[] }
@@ -78,7 +128,7 @@ const bundles = new Map<string, Promise<Bundle | null>>();
 
 function loadBundle(slug: string) {
   if (!bundles.has(slug)) {
-    const p = Promise.all([call<CourseInfo>(`/events/${slug}`), call<Question[]>(`/events/${slug}/questions`)])
+    const p = Promise.all([content<CourseInfo>(`/events/${slug}`), content<Question[]>(`/events/${slug}/questions`)])
       .then(([info, questions]) => ({ info, questions }))
       .catch(() => {
         bundles.delete(slug); // try again on the next page

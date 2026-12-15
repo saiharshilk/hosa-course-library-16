@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { roomById, type RoomId } from "@/lib/rooms";
 
 const Vignette = dynamic(() => import("./Vignette"), { ssr: false });
@@ -52,9 +53,9 @@ export function RoomVignette({ room, className = "", caption = true, tone = "fie
           <span className={`h-2 w-2 rounded-[1px] ${tone === "field" ? "bg-sun" : "bg-field"}`} aria-hidden />
           <span>
             {r.name}, from the{" "}
-            <a href={r.href} className={`underline decoration-1 underline-offset-2 ${tone === "field" ? "hover:text-linen" : "hover:text-ink"}`}>
+            <Link href={r.href} className={`underline decoration-1 underline-offset-2 ${tone === "field" ? "hover:text-linen" : "hover:text-ink"}`}>
               clinic tour
-            </a>
+            </Link>
           </span>
         </p>
       )}

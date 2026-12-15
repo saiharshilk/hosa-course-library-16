@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { AppShell } from "../AppShell";
 import { BTN, CARD, Choice } from "@/components/ui";
 import type { HosaEvent } from "@/lib/hosa-config";
-import { api, useCourse, useCourseProgress, type Card, type CourseDay, type CourseProgress, type DayKind } from "@/lib/api";
+import { api, MODE, useCourse, useCourseProgress, type Card, type CourseDay, type CourseProgress, type DayKind } from "@/lib/api";
 import type { Question } from "@/lib/mock/types";
 import { saveAttempt } from "@/lib/progress";
 import { Loading, PRACTICE_NOTE, useEvent } from "./studyShared";
@@ -24,7 +24,13 @@ export function Course() {
     return (
       <AppShell title="Course" room="library" intro="A day-by-day plan of lessons, flashcards, quizzes and mock tests.">
         <p className="max-w-[62ch] text-[15px] text-ink/80">
-          There is no course for {event.name} yet, or the course server isn&apos;t running. Start it with <code className="num">npm start</code> in the backend folder, then reload.
+          {MODE === "server" ? (
+            <>
+              There is no course for {event.name} yet, or the course server isn&apos;t running. Start it with <code className="num">npm start</code> in the backend folder, then reload.
+            </>
+          ) : (
+            <>There is no course for {event.name} yet.</>
+          )}
         </p>
       </AppShell>
     );
@@ -123,7 +129,7 @@ function DayRun({ event, at, preloaded, onLeave }: { event: HosaEvent; at: { wee
       Back to the plan
     </button>
   );
-  if (failed) return <AppShell title={title} actions={back}><p className="text-[15px]">This day couldn&apos;t be loaded. Check that the course server is running.</p></AppShell>;
+  if (failed) return <AppShell title={title} actions={back}><p className="text-[15px]">This day couldn&apos;t be loaded. Check your connection and try again.</p></AppShell>;
   if (!day) return <AppShell title={title}><Loading /></AppShell>;
 
   const finish = async () => {
