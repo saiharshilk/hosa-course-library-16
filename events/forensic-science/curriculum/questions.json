@@ -3322,15 +3322,15 @@
   "event_id": "forensic-science",
   "unit_id": "u9",
   "level": 2,
-  "stem": "What is laser dissection used for with fluorescent staining of sperm?",
+  "stem": "What is laser dissection, used with fluorescent staining of sperm cells?",
   "choices": [
-   "To heat a sample until a stain appears",
-   "To remove stains from a surface for cleaning",
-   "To isolate sperm cells for DNA typing",
-   "To cut tissue samples for display in court"
+   "Removing stains from a surface for cleaning",
+   "Scanning a scene to build a 3D map",
+   "Locating a cell under a microscope and cutting it from the sample",
+   "Heating a sample until a stain appears"
   ],
   "correct_index": 2,
-  "explanation": "The source states this.",
+  "explanation": "The text describes the cell being located under a microscope and then cut from the sample.",
   "source": {
    "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
    "heading": "laser dissection"

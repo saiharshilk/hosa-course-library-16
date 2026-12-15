@@ -27,8 +27,8 @@
   "id": "fs04",
   "category": "accuracy",
   "severity": "medium",
-  "status": "open",
-  "issue": "Some distractors were hand-written quickly and a few are loosely worded; some answers were shortened to a phrase. Review before use in competition.",
+  "status": "partly-resolved",
+  "issue": "Some distractors were hand-written quickly and a few are loosely worded; some answers were shortened to a phrase. Review before use in competition. Review pass: re-checked the riskiest facts against the chapter text (Locard and Lyon, Kumho as part of the Daubert trilogy, CODIS profile counts, back spatter, anthropologists at universities, first-pass metabolism). Reworded the laser dissection item, whose answer had gone beyond the text. Locard is named only in the other chapter, not in the sentence the card cites.",
   "affects": "all"
  },
  {
@@ -44,7 +44,7 @@
   "category": "accuracy",
   "severity": "low",
   "status": "open",
-  "issue": "OCR in some chapters scrambles figure text; facts were taken from clean prose, but a few entries (such as the DNA database size) rely on a sentence whose subject is implied.",
+  "issue": "OCR scrambles some figure text; facts were taken from clean prose. The CODIS profile counts are as of October 2017 in the book and are out of date.",
   "affects": "all"
  },
  {
