@@ -1,0 +1,4496 @@
+[
+ {
+  "id": "fs-u1-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does accreditation of a laboratory mean?",
+  "choices": [
+   "It has agreed to operate per a professional standard and proven it does",
+   "It has passed a written test covering its discipline",
+   "It has agreed to be run by the police department",
+   "It has been inspected once and found free of errors"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch01-forensic-introduction-justice-and-science.md",
+   "heading": "Accreditation means that a laboratory has agreed to operate per a professional or industry standard"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does certification of a forensic scientist mean?",
+  "choices": [
+   "The analyst has testified in at least ten trials",
+   "The analyst passed a written test in their discipline and takes proficiency tests",
+   "The lab has agreed to a professional industry standard",
+   "The analyst is employed by a police agency full time"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch01-forensic-introduction-justice-and-science.md",
+   "heading": "Certification means that a forensic scientist has completed a written test"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is the trier of fact?",
+  "choices": [
+   "The defendant",
+   "The prosecutor",
+   "A jury or a judge",
+   "The coroner"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch01-forensic-introduction-justice-and-science.md",
+   "heading": "This entity is defined as the trier of fact"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who files criminal charges and what are they called?",
+  "choices": [
+   "The trier of fact (a judge or jury)",
+   "The defense (the defendant in civil actions)",
+   "The medical examiner (the witness in civil actions)",
+   "The prosecution (the plaintiff in civil actions)"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch01-forensic-introduction-justice-and-science.md",
+   "heading": "the party that files criminal charges is called the prosecution"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is the forensic scientist's primary responsibility?",
+  "choices": [
+   "Perform scientific analyses and report results regardless of which side they help",
+   "Solve the case by naming the likely suspect",
+   "Help the defense win the case with negative results",
+   "Help the prosecution win the case with positive results"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch01-forensic-introduction-justice-and-science.md",
+   "heading": "primary responsibility, which is to perform scientific analyses and report their results"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "The legal system relies on what, making it slow to change?",
+  "choices": [
+   "Probability",
+   "Precedent",
+   "Lab speed",
+   "Opinion polls"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch01-forensic-introduction-justice-and-science.md",
+   "heading": "The legal system relies on and respects precedent"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Forensic science in its modern form coalesced in which century?",
+  "choices": [
+   "The 2000s",
+   "The 1500s in Asia",
+   "The 1800s in Europe",
+   "The 1950s in the US"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch01-forensic-introduction-justice-and-science.md",
+   "heading": "a recognizably modern form of the discipline coalesced in the 1800s in Europe"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The legal system in the US can be divided into which two realms?",
+  "choices": [
+   "Trial and appeal law",
+   "Common and statute law only",
+   "Federal and state law only",
+   "Civil law and criminal law"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch01-forensic-introduction-justice-and-science.md",
+   "heading": "can be divided into the realm of civil law and criminal law"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Does a screening test give a definitive result?",
+  "choices": [
+   "No, it is only a screening",
+   "Only when it is repeated by another examiner",
+   "Yes, if the sample is a fresh blood sample",
+   "Yes, because it is performed by a trained analyst"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch01-forensic-introduction-justice-and-science.md",
+   "heading": "A screening test is just that—not a definitive result"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which case set the first modern-era ruling on admissibility (Frye)?",
+  "choices": [
+   "The 1966 Miranda decision of the Supreme Court",
+   "The 1923 Frye decision",
+   "The 1993 Daubert decision of the Supreme Court",
+   "The 1999 Kumho Tire decision of the Supreme Court"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-forensic-introduction-evidence-origins-types-and-admissibility.md",
+   "heading": "handed down the first ruling that applied to the modern era of forensic science"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What did the Supreme Court say about general acceptance under Rule 702?",
+  "choices": [
+   "It must be proven in every case by two experts",
+   "It applies only to DNA and fingerprint evidence",
+   "It is not an absolute requirement for admissibility",
+   "It is the only requirement for admissibility of evidence"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-forensic-introduction-evidence-origins-types-and-admissibility.md",
+   "heading": "general acceptance (from the Frye decision) is not an absolute requirement"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "What was the Kumho decision about?",
+  "choices": [
+   "A fingerprint database used by federal agencies",
+   "A drug lab accused of falsifying its results",
+   "A DNA match in a murder trial in a major city",
+   "A tire company and a fatality attributed to tire failure"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-forensic-introduction-evidence-origins-types-and-admissibility.md",
+   "heading": "centered on the responsibility of the Kumho Tire Company"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "What is direct evidence?",
+  "choices": [
+   "Evidence that speaks directly to a fact and needs no inference",
+   "Evidence that needs further inference to link a fact",
+   "Evidence that is only presented by an expert witness",
+   "Evidence that can never be used in a civil trial"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-forensic-introduction-evidence-origins-types-and-admissibility.md",
+   "heading": "Direct evidence speaks directly about a fact in question"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "What kind of reasoning gives the simplest, most likely explanation from what is known?",
+  "choices": [
+   "Inductive reasoning",
+   "Abductive reasoning",
+   "Deductive reasoning",
+   "Circular reasoning"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-forensic-introduction-evidence-origins-types-and-admissibility.md",
+   "heading": "Abductive reasoning is based on gathering what is known"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Inductive reasoning is useful for what?",
+  "choices": [
+   "Choosing the best way to package physical items",
+   "Checking the chain of custody on collected items",
+   "Proposing hypotheses that can be tested with deduction",
+   "Proving a final conclusion with certainty by algebra"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-forensic-introduction-evidence-origins-types-and-admissibility.md",
+   "heading": "Inductive reasoning is useful for proposing ideas or hypotheses"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u1-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Who founded the Institute of Criminalistics in Lyon?",
+  "choices": [
+   "Karl Landsteiner",
+   "Alec Jeffreys",
+   "Mathieu Orfila",
+   "Edmond Locard"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-forensic-introduction-evidence-origins-types-and-admissibility.md",
+   "heading": "he founded and directed the Institute of Criminalistics located at the University of Lyon"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What does the first responder at a crime scene do?",
+  "choices": [
+   "Searches for others and checks whether medical help is needed",
+   "Photographs the scene and sketches a diagram of it",
+   "Collects and packages every item of physical evidence",
+   "Interviews the lab analyst about the final report"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch03-forensic-introduction-crime-scene-investigation.md",
+   "heading": "The first responder (the police officer making entry) searches the house"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the first thing the CSI team usually does?",
+  "choices": [
+   "Collect and bag every item of physical evidence found",
+   "A preliminary scene survey or walk-through",
+   "Release the scene back to the owner of the property",
+   "Interview the suspect at the police station"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch03-forensic-introduction-crime-scene-investigation.md",
+   "heading": "the first thing the CSI or crime scene investigation team will do is a preliminary scene survey"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the most time-consuming activity at the scene?",
+  "choices": [
+   "Interviewing",
+   "Search",
+   "Documentation",
+   "Packaging"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch03-forensic-introduction-crime-scene-investigation.md",
+   "heading": "Documentation is the most time-consuming activity at the scene"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What has digital imaging replaced in crime scene documentation?",
+  "choices": [
+   "Hand-drawn sketches of every crime scene",
+   "Written notes taken by the first responder",
+   "Video recordings made by the medical examiner",
+   "Traditional film cameras"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch03-forensic-introduction-crime-scene-investigation.md",
+   "heading": "the advent of digital imaging, which has replaced traditional film cameras"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "How must object locations be specified in a sketch?",
+  "choices": [
+   "Relative to a point of reference such as a wall",
+   "By the weight of the item and its estimated value",
+   "By the color of the item and the type of surface",
+   "By the name of the officer who found the item"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch03-forensic-introduction-crime-scene-investigation.md",
+   "heading": "Locations of objects and features must be specified relative to a point of reference"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What does laser scanning generate?",
+  "choices": [
+   "A written report of every witness statement",
+   "A three-dimensional (3D) map of the scene",
+   "A DNA profile of the item at the scene",
+   "A fingerprint chart of everyone at the scene"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch03-forensic-introduction-crime-scene-investigation.md",
+   "heading": "generates a three-dimensional (3D) map of the scene"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "When does chain of custody begin?",
+  "choices": [
+   "When the evidence is presented in the courtroom",
+   "When the lab receives the evidence for analysis",
+   "When evidence is collected and documented",
+   "When the evidence is destroyed after the trial"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch03-forensic-introduction-crime-scene-investigation.md",
+   "heading": "this is the birth of the item as evidence and marks the beginning of chain of custody"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What can crime scene reconstruction do?",
+  "choices": [
+   "Identify the killer by matching any shoe prints found",
+   "Replace the need for any laboratory analysis",
+   "Prove guilt without any witness statement at all",
+   "Compare stories to evidence and evaluate versions of events"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch03-forensic-introduction-crime-scene-investigation.md",
+   "heading": "Crime scene reconstruction can be used to compare stories to evidence"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What is trace evidence?",
+  "choices": [
+   "Small materials transferred between people or objects",
+   "Photographs of the scene taken from above",
+   "Large weapons recovered from the scene by police",
+   "Written confessions and witness statements taken"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "these transferred materials constitute what is called trace evidence"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What does Locard's principle say?",
+  "choices": [
+   "Transfer happens only inside a controlled lab room",
+   "Whenever two people come into contact, a physical transfer occurs",
+   "Only blood can move from one person to another",
+   "Evidence never moves from one object to another"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "Whenever two people come into contact with each other, a physical transfer occurs"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What is circumstantial evidence?",
+  "choices": [
+   "Evidence that directly proves a fact without inference",
+   "Evidence that comes only from an eyewitness to the act",
+   "Indirect evidence that implies but does not directly prove a fact",
+   "Evidence that is excluded from any court proceeding"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "Circumstantial evidence** is indirect evidence"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Whose responsibility is securing the scene?",
+  "choices": [
+   "The medical examiner arriving at the scene",
+   "The laboratory director who will analyze the items",
+   "The district attorney who will file the charges",
+   "The first-responding police officer"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "Securing the scene is the responsibility of the first-responding police officer"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "What should a sketch label?",
+  "choices": [
+   "North, and a scale of distance",
+   "The evidence weight",
+   "The time of trial",
+   "The suspect's name"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "On the sketch, north should be labeled and a scale of distance should be provided"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Which search patterns may be used?",
+  "choices": [
+   "Only a zigzag pattern across the main room",
+   "Spiral, grid, linear or quadrant",
+   "Only a single straight line from door to door",
+   "Random walking, circles only, or diagonal sweeps only"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "a spiral, grid, linear, or quadrant pattern should be walked"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "What must be attached to an evidence container?",
+  "choices": [
+   "A photograph of the scene and the suspect's name",
+   "A copy of the search warrant and the lab invoice",
+   "An evidence log and a chain-of-custody document",
+   "A written statement from the first responding officer"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "An evidence log and a chain of custody document must be attached"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "How should a wet object be packaged?",
+  "choices": [
+   "Wrapped in foil and placed in a cold freezer",
+   "In a plastic bag, sealed tightly to keep it moist",
+   "In a glass jar filled with water to cover it",
+   "In a paper container, sealed, to air dry"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "If a wet object to be packaged is large, it should be placed in a paper container"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q017",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Why obtain control samples from the victim?",
+  "choices": [
+   "For purposes of exclusion",
+   "To convict faster",
+   "To confuse the lab",
+   "To save space"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "Control samples must also be obtained from the victim for the purpose of exclusion"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u2-q018",
+  "event_id": "forensic-science",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Is a vacuum the method of choice for evidence collection?",
+  "choices": [
+   "Yes, it is the first choice for every scene",
+   "No, it is sometimes used but not the method of choice",
+   "No, it is banned and may never be used at a scene",
+   "Yes, but only when collecting blood stains"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch02-chapter-2-crime-scene-investigation-and-evidence-collection.md",
+   "heading": "A vacuum cleaner with a clean bag is sometimes used to collect evidence but is not the method of choice"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What is a questioned death?",
+  "choices": [
+   "One that occurs in old age from natural causes",
+   "One that occurs in a hospital with a known cause",
+   "One whose circumstances and cause are not clear and need more investigation",
+   "One that is certified by the family's doctor only"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch05-forensic-introduction-medicolegal-investigation-of-death.md",
+   "heading": "A questioned death is one in which the circumstances and cause are not clear"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What two pieces of information are on a death certificate?",
+  "choices": [
+   "Date and weather",
+   "Age and height",
+   "Name and address",
+   "Cause and manner of death"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch05-forensic-introduction-medicolegal-investigation-of-death.md",
+   "heading": "to determine the cause and manner of death, which are two different pieces of information"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What is the cause of death?",
+  "choices": [
+   "The disease or injury that started the lethal chain of events",
+   "The estimated time and date the person died",
+   "The legal classification of how the person died",
+   "The place where the person was pronounced dead"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch05-forensic-introduction-medicolegal-investigation-of-death.md",
+   "heading": "The cause of death is the disease or injury that initiated the lethal chain of events"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What are the four manners of death?",
+  "choices": [
+   "Heart, lung, brain, liver",
+   "Natural, accidental, suicidal and homicidal",
+   "Legal, illegal, civil, criminal",
+   "Fast, slow, sudden, late"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-chapter-11-death-meaning-manner-mechanism-cause-and-time.md",
+   "heading": "natural death, accidental death, suicidal death, and homicidal death"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What does NASH stand for?",
+  "choices": [
+   "Neglect, assault, suicide, homicide and hanging",
+   "New, aged, sudden, hurt and house",
+   "Natural, accidental, suicide, homicide (and undetermined)",
+   "Nurse, autopsy, scene, history and hospital"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "natural, accidental, suicide, homicide (NASH), or undetermined"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What is the mechanism of death?",
+  "choices": [
+   "The place where the death was officially pronounced",
+   "The weapon or object that was used to cause the death",
+   "The legal classification of the death for the certificate",
+   "How the cause leads to death, e.g. exsanguination"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-chapter-11-death-meaning-manner-mechanism-cause-and-time.md",
+   "heading": "the mechanism of death might be loss of blood, exsanguination"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What is rigor mortis?",
+  "choices": [
+   "Stiffening of muscles after death",
+   "Decay of tissues by bacteria after burial",
+   "Cooling of the body after the heart stops",
+   "Settling of blood after circulation stops"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch05-forensic-introduction-medicolegal-investigation-of-death.md",
+   "heading": "Rigor mortis is the stiffening of the muscles that occurs following death"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What is livor mortis?",
+  "choices": [
+   "Drying of the eyes and skin after death",
+   "Discoloration from settling of red blood cells after circulation stops",
+   "Cooling of the whole body toward the room temperature",
+   "Stiffening of the muscles after the heart stops"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch05-forensic-introduction-medicolegal-investigation-of-death.md",
+   "heading": "Livor mortis is the discoloration of the body that occurs from the settling of red blood cells"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What is algor mortis?",
+  "choices": [
+   "Stiffening of the muscles after death (death stiffness)",
+   "Discoloration of skin after death (death color)",
+   "Temperature loss in a corpse (death heat)",
+   "Drying of the eyes and the mouth (death thirst)"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-chapter-11-death-meaning-manner-mechanism-cause-and-time.md",
+   "heading": "Algor mortis** means, roughly, death heat"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What can the location of livor mortis reveal?",
+  "choices": [
+   "The weight of the person who died",
+   "The name and age of the person who died",
+   "The cause of death and the weapon that was used",
+   "The position of the body in the first hours after death"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-chapter-11-death-meaning-manner-mechanism-cause-and-time.md",
+   "heading": "The location of livor mortis can reveal the position of the body"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What is dual lividity?",
+  "choices": [
+   "Lividity in two positions because the body was moved before it became permanent",
+   "A double wound made by a single object",
+   "Rigor that appears on two days in a row",
+   "Two bodies found together at one crime scene"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-chapter-11-death-meaning-manner-mechanism-cause-and-time.md",
+   "heading": "Dual lividity could occur if the body was kept in one position"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Does a cooler temperature speed or slow rigor?",
+  "choices": [
+   "Have no effect at all (rigor follows its own clock)",
+   "Slow (the cooler the body, the slower the onset)",
+   "Speed it up (the cooler the body, the faster the onset)",
+   "Stop it permanently (a cold body never stiffens)"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-chapter-11-death-meaning-manner-mechanism-cause-and-time.md",
+   "heading": "The cooler the body, the slower the onset of rigor"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Can a precise time of death be determined from rigor mortis?",
+  "choices": [
+   "Yes, to the hour",
+   "Yes, to the minute",
+   "No, it can only be estimated",
+   "Always exactly"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-chapter-11-death-meaning-manner-mechanism-cause-and-time.md",
+   "heading": "a precise time of death cannot be determined, it can only be estimated"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Who has final responsibility for the cause-of-death call?",
+  "choices": [
+   "Usually the police chief in charge of the case",
+   "Usually the jury that hears the case",
+   "Usually the prosecutor who will file the charge",
+   "Usually the forensic pathologist"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch05-forensic-introduction-medicolegal-investigation-of-death.md",
+   "heading": "Usually the final responsibility for making the call rests with the forensic pathologist"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "What is fixation of tissue?",
+  "choices": [
+   "A chemical process that hardens proteins and prevents decomposition",
+   "A way of cutting tissue into thin slides",
+   "A way of weighing organs during the autopsy",
+   "A way of cooling tissue to preserve it for months"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch05-forensic-introduction-medicolegal-investigation-of-death.md",
+   "heading": "Fixation is a chemical process that causes proteins to harden"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Which office has existed in England since before the 10th century?",
+  "choices": [
+   "The district attorney",
+   "The coroner",
+   "The CSI",
+   "The medical examiner"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch05-forensic-introduction-medicolegal-investigation-of-death.md",
+   "heading": "The office of the coroner has existed in England since before the 10th century"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q017",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Is the coroner required to have specialized training in early England?",
+  "choices": [
+   "Yes, a medical degree",
+   "Yes, law degree",
+   "No, none was required",
+   "Yes, a lab degree"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch05-forensic-introduction-medicolegal-investigation-of-death.md",
+   "heading": "no specialized training was required"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u3-q018",
+  "event_id": "forensic-science",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Why did waiting mortuaries exist in the 17th century?",
+  "choices": [
+   "To train new doctors in the care of the dead",
+   "To store evidence until the trial could begin",
+   "To sell coffins to the families of the deceased",
+   "To avoid burying people who were not dead"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-chapter-11-death-meaning-manner-mechanism-cause-and-time.md",
+   "heading": "waiting mortuaries” 9 were established in the 17th century"
+  },
+  "objective_id": "o-scene",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What does xenobiotic mean?",
+  "choices": [
+   "A substance foreign to the body",
+   "A cell that helps the body to heal bones",
+   "A vitamin that the body cannot make on its own",
+   "A natural hormone made by the body in stress"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "The word xenobiotic refers to substances that are foreign to the body"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Can any substance be poisonous?",
+  "choices": [
+   "No, only drugs and metals can be poisonous",
+   "Yes, if enough is ingested",
+   "No, only man-made chemicals can be poisonous",
+   "Yes, but only when injected into a vein"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "any substance can be poisonous if enough is ingested"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which opioids are of significant concern for extreme toxicity?",
+  "choices": [
+   "Caffeine and nicotine",
+   "Aspirin and ibuprofen",
+   "Fentanyl and carfentanil",
+   "Codeine only"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "fentanyl and carfentanil are of significant concern because of their extreme toxicity"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What does injection avoid, rapidly dispersing the drug?",
+  "choices": [
+   "The bloodstream",
+   "The heart",
+   "The kidney",
+   "First-pass metabolism"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "it avoids first-pass metabolism"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which specimen is most important in postmortem toxicology?",
+  "choices": [
+   "Blood",
+   "Nail",
+   "Saliva",
+   "Hair"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "blood is the most important specimen in postmortem toxicology"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which fluid from the eye can be valuable for postmortem toxicology?",
+  "choices": [
+   "Aqueous only",
+   "Vitreous humor",
+   "Blood",
+   "Tears"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "gelatinous fluid found in the eyeball"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Why is immunoassay used for screening?",
+  "choices": [
+   "It is able to identify every compound present",
+   "It needs complex preparation of each sample",
+   "It is simple, fast, needs little preparation and is easily automated",
+   "It is slow, exact and needs a large sample"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "Immunoassay is an ideal screening method for forensic toxicologists"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What does chromatography mean?",
+  "choices": [
+   "\"Blood finding\"",
+   "\"Heat measuring\"",
+   "\"Mass weighing\"",
+   "\"Color writing\""
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "The word chromatography means “color writing”"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What is done after screening tests?",
+  "choices": [
+   "Instruments determine which compounds are present and how much",
+   "The case is closed and the sample is discarded",
+   "The sample is sent for a second screening again",
+   "Fingerprints are taken from the sample container"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "chemical instrumentation is used to determine what compounds are present"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What can an adult versus an infant dose show about toxicity?",
+  "choices": [
+   "Infants tolerate larger doses than adults do",
+   "The same dose can harm an infant but not an adult",
+   "The same dose is harmless to both an adult and an infant",
+   "The same dose is always more harmful to an adult"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "A typical adult could take 14 tablets and end up with a stomach ache, while an infant"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What does urine data help estimate?",
+  "choices": [
+   "The identity and the sex of the person who died",
+   "The cause and the manner of death for the case",
+   "The initial dose and what was taken",
+   "The time of death and the position of the body"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "the data can be important in estimating the initial dose and what was taken"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which cause of death has risen sharply in 10 years?",
+  "choices": [
+   "Lightning",
+   "Falls",
+   "Drowning",
+   "Drug overdoses"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch06-forensic-introduction-postmortem-toxicology.md",
+   "heading": "Death caused by drug overdoses has increased dramatically"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "What do toxicologists study?",
+  "choices": [
+   "Cause-and-effect between exposure to a substance and its toxic effects",
+   "Bone structure and the age of human remains",
+   "Handwriting and questioned document analysis",
+   "Fibers, hairs and other small trace evidence"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "Forensic toxicology helps determine the cause-and-effect relationships"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "What did Paracelsus say differentiates poison from remedy?",
+  "choices": [
+   "The color",
+   "The dose",
+   "The price",
+   "The source"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "The right dose differentiates a poison and a remedy"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Who was an early reported victim of hemlock poisoning?",
+  "choices": [
+   "Napoleon",
+   "Caesar",
+   "Socrates",
+   "Nero"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "Socrates was one of the earliest reported victims of poisoning"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "What share of homicides result from poisoning?",
+  "choices": [
+   "About ten percent of all homicides in the country",
+   "Most of all homicides in the country",
+   "About half of all homicides in the country",
+   "Less than one-half of 1 percent"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "Less than one-half of 1 percent of all homicides result from poisoning"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q017",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Which two physicians popularized early toxicology methods?",
+  "choices": [
+   "Mathieu Orfila and Robert Christison",
+   "Mathieu Orfila and Karl Landsteiner of France",
+   "Alec Jeffreys and Kary Mullis of England",
+   "Edmond Locard and Karl Landsteiner of Europe"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "Mathieu Orfila (1787–1853) and Robert Christison (1797–1882)"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u4-q018",
+  "event_id": "forensic-science",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "Why can a drug be only indirectly toxic?",
+  "choices": [
+   "Because the metabolite is quickly removed unchanged",
+   "Because its metabolite is the harmful substance",
+   "Because the parent drug is a food and not a poison",
+   "Because the substance has no effect on the body"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "many substances are only indirectly toxic because the substance that the drug is converted"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What do controlled substance schedules specify?",
+  "choices": [
+   "Only the price and the place the drug is sold",
+   "Only the color and the packaging of the drug",
+   "Penalties and how the drug can be obtained",
+   "Only the weight and the shape of the tablets"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "Each schedule also specifies penalties and how the drug can be obtained"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which agency listed all fentanyl analogs as Schedule I in 2017?",
+  "choices": [
+   "The FDA",
+   "The CDC",
+   "The FBI",
+   "The DEA"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "the DEA was authorized to list all fentanyl analogs as Schedule I"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What distinguishes opiates?",
+  "choices": [
+   "Profound euphoria and pain relief",
+   "Stimulation of the heart rate and breathing rate",
+   "Hallucinations and a loss of the sense of time",
+   "Suppression of the immune system and appetite"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "Opiates constitute a large class of drugs distinguished by their ability to cause profound euphoria"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does amphetamine do to heart rate, blood pressure and respiration?",
+  "choices": [
+   "Stops them",
+   "Elevates them",
+   "No effect",
+   "Lowers them"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "amphetamine and its analogs, such as methamphetamine, cause elevations of heart rate"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What term covers psychoactive compounds from the cannabis plant?",
+  "choices": [
+   "Depressants",
+   "Alkaloids",
+   "Cannabinoids",
+   "Opiates"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "the collective term cannabinoids is often applied to them"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What are NPSs?",
+  "choices": [
+   "Non-prescription supplements",
+   "Narcotic pain syrups",
+   "New police statutes",
+   "Novel psychoactive substances"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "Novel psychoactive substances (NPSs) are compounds that have emerged"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What are synthetic cannabinoids marketed as?",
+  "choices": [
+   "Safe and legal alternatives to marijuana",
+   "Fertilizers and plant foods for house plants",
+   "Prescription painkillers made by drug companies",
+   "Vitamin and herbal supplements sold in stores"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "marketed as safe and legal alternatives to marijuana"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "How is a clandestine lab site treated?",
+  "choices": [
+   "As a legal pharmacy that has lost its license",
+   "As a hazardous materials incident",
+   "As an ordinary crime scene with no special risks",
+   "As a fire scene with no chemical hazards present"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "the site of a clandestine lab is a hazardous materials incident"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What can presumptive tests do?",
+  "choices": [
+   "Identify a drug with certainty for use at trial",
+   "Measure the exact dose the person had taken",
+   "Give an idea of what might be present but never identify alone",
+   "Replace the need for any laboratory confirmation"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "These simple tests are designed to give the analyst an idea of what might be present"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "How is an unknown mass spectrum identified?",
+  "choices": [
+   "By eye alone, without using a computer",
+   "By weighing the powder on a precise balance",
+   "By taste and smell by trained laboratory staff",
+   "By a computer search matching known toxins"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "the unknown mass spectrum is matched with spectra of known toxins"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What can methanol in homemade drinks cause?",
+  "choices": [
+   "Blindness or death",
+   "Stronger bones",
+   "Nothing",
+   "Better sleep"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch11-forensic-introduction-drugs-and-poisons.md",
+   "heading": "can cause blindness or death"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "How many classes of controlled substances are listed?",
+  "choices": [
+   "Eight (including fibers, glass and paint)",
+   "Five (hallucinogens, narcotics, stimulants, anabolic steroids, depressants)",
+   "Three (stimulants, depressants and narcotics only)",
+   "Ten (including alcohol and caffeine)"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "There are five classes of controlled substances"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Which class increases GABA activity?",
+  "choices": [
+   "Stimulants",
+   "Hallucinogens",
+   "Depressants",
+   "Anabolic steroids"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "increasing the activity of a neurotransmitter called GABA"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Where was LSD originally found?",
+  "choices": [
+   "In a cactus that grows in the desert regions",
+   "In the cap of a common type of garden mushroom",
+   "In sea water collected near a coral reef",
+   "In a fungus that grows on rye and other grains"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "LSD was originally found in 1938 in a fungus that grows on rye"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "What was anabolic steroid originally used to treat?",
+  "choices": [
+   "Hypogonadism",
+   "Asthma",
+   "Diabetes",
+   "Fever"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "originally used to treat hypogonadism"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "What is the most poisonous biological substance known?",
+  "choices": [
+   "Ricin",
+   "Botulism toxin",
+   "Snake venom",
+   "Tetanus toxin"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "Botulism_ is the most poisonous biological substance known to humans"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q017",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "What is tetanus called?",
+  "choices": [
+   "Mad cow",
+   "Black lung",
+   "Lockjaw",
+   "Red tide"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "Tetanus is sometimes called “lockjaw”"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u5-q018",
+  "event_id": "forensic-science",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "What is grain alcohol?",
+  "choices": [
+   "Glycol",
+   "Isopropanol",
+   "Methanol",
+   "Ethanol"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-chapter-9-drug-identification-and-toxicology.md",
+   "heading": "Ethanol, the alcohol found in many beverages, is called grain alcohol"
+  },
+  "objective_id": "o-tox",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is osteology?",
+  "choices": [
+   "The study of bones",
+   "The study of blood",
+   "The study of teeth",
+   "The study of skin"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "osteology (study of bones)"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is odontology?",
+  "choices": [
+   "The study of hair",
+   "The study of teeth",
+   "The study of bones",
+   "The study of insects"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "odontology (study of teeth)"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is taphonomy?",
+  "choices": [
+   "The study of drugs",
+   "The study of crime scenes",
+   "Postmortem changes to remains",
+   "The study of fingerprints"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "postmortem changes (taphonomy)"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is the taphonomic context?",
+  "choices": [
+   "The autopsy room where the body is examined",
+   "The courtroom where remains are described",
+   "The laboratory setting where bones are cleaned",
+   "The immediate environment where the body is found"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "called the taphonomic context"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is a biological profile?",
+  "choices": [
+   "A crucial step to identify unknown remains",
+   "A birth certificate stored in the family records",
+   "A criminal record kept by the police agency",
+   "A medical record kept in the person's own file"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "A crucial step for identifying unknown remains is a biological profile"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "When does bone density peak?",
+  "choices": [
+   "In the 60s",
+   "In the 20s",
+   "In childhood",
+   "At birth"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "bone density reaches a peak in the 20s"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is sexual dimorphism?",
+  "choices": [
+   "A method used to date bones by their chemistry",
+   "A bone disease that weakens the skeleton",
+   "Differences in size and shape between the sexes",
+   "A type of tooth found in adult skulls only"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "Sexual dimorphism is the term for the differences in size and shape between the sexes"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Who has legal authority for cause and manner of death?",
+  "choices": [
+   "The jury that hears the case in court",
+   "The crime scene investigator who found the remains",
+   "The forensic anthropologist who examined the bones",
+   "The medical examiner or coroner"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "The legal authority to determine cause and manner of death rests with the medical examiner or coroner"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Where are most forensic anthropologists employed?",
+  "choices": [
+   "At universities",
+   "At police labs",
+   "At hospitals",
+   "At banks"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "most are associated with universities"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What must be done before excavation work begins?",
+  "choices": [
+   "The site is flooded to float the remains out",
+   "The area is gridded, photographed and documented",
+   "The grave is filled in to protect the scene",
+   "The bones are removed and sent straight to the lab"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "the area must be photographed and documented before any work begins"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What is estimated using formulas from reference populations?",
+  "choices": [
+   "Time of day",
+   "Blood type",
+   "Stature",
+   "Cause of death"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-forensic-introduction-forensic-anthropology.md",
+   "heading": "This is done by using formulas developed for reference populations of known stature"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What cells form bone?",
+  "choices": [
+   "Osteoclasts only",
+   "Platelets",
+   "Neurons",
+   "Osteoblasts"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch13-chapter-13-forensic-anthropology-what-we-learn-from-bones.md",
+   "heading": "Bones originate from living cells called **osteoblasts"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What process turns cartilage into bone?",
+  "choices": [
+   "Ossification",
+   "Calcification of hair",
+   "Fixation",
+   "Ablation"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch13-chapter-13-forensic-anthropology-what-we-learn-from-bones.md",
+   "heading": "This process is called **ossification"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What are osteocytes?",
+  "choices": [
+   "Muscle cells attached to the surface of bone",
+   "Newly trapped osteoblasts forming the bone framework",
+   "Cells that dissolve bone material in the body",
+   "Blood cells that carry oxygen to the bone"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch13-chapter-13-forensic-anthropology-what-we-learn-from-bones.md",
+   "heading": "Newly trapped osteoblasts, called **osteocytes"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What do osteoclasts do?",
+  "choices": [
+   "Build bone",
+   "Carry oxygen",
+   "Dissolve bone",
+   "Make blood"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch13-chapter-13-forensic-anthropology-what-we-learn-from-bones.md",
+   "heading": "Osteoclasts,** the second type of bone cell, are specialized to dissolve bone"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What is osteoporosis?",
+  "choices": [
+   "A skin disease that spreads onto the bones",
+   "Excess growth of bone that causes thick bones",
+   "A cancer of the bone marrow cells",
+   "Loss of calcium making bones porous and likely to break"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch13-chapter-13-forensic-anthropology-what-we-learn-from-bones.md",
+   "heading": "People with osteoporosis are at risk of breaking bones"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q017",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What is the easiest bone region for sex determination?",
+  "choices": [
+   "The pelvis",
+   "The rib",
+   "The toe",
+   "The finger"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch13-chapter-13-forensic-anthropology-what-we-learn-from-bones.md",
+   "heading": "One of the easiest methods of determining the sex of a skeleton is to examine the pelvis"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q018",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Why is the male skull attachment area thicker?",
+  "choices": [
+   "Bone is denser",
+   "Male neck muscles are larger",
+   "Female muscles are larger",
+   "None"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch13-chapter-13-forensic-anthropology-what-we-learn-from-bones.md",
+   "heading": "Because the muscles in a man’s neck are larger"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q019",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "How many bones are babies born with and adults have?",
+  "choices": [
+   "About 100 at birth and 206 in adults",
+   "About 300 at birth and 300 in adults",
+   "More than 450 at birth, 206 in adults",
+   "206 at birth and more than 450 in adults"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch13-chapter-13-forensic-anthropology-what-we-learn-from-bones.md",
+   "heading": "we are born with more than 450 bones that later join together to form 206 bones"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u6-q020",
+  "event_id": "forensic-science",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What does fusion of a long bone head to its shaft indicate?",
+  "choices": [
+   "Sex",
+   "Cause of death",
+   "Race",
+   "Age"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch13-chapter-13-forensic-anthropology-what-we-learn-from-bones.md",
+   "heading": "has totally fused to its shaft, it is another indication of age"
+  },
+  "objective_id": "o-anth",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is entomology?",
+  "choices": [
+   "The study of insects",
+   "The study of blood",
+   "The study of bones",
+   "The study of poisons"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "entomology (the study of insects)"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "After about how long are medical changes of little value for estimating PMI?",
+  "choices": [
+   "1 hour",
+   "24 to 48 hours",
+   "1 week",
+   "1 month"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "about 24—48 hours after death, most of these biological changes are over"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which insects are usually first attracted to remains?",
+  "choices": [
+   "Moths attracted to light near the scene",
+   "Ants that carry food back to the colony",
+   "True flies (Diptera) in the blow fly family",
+   "Beetles in the family Coleoptera"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "The first insects that are usually attracted to remains are “true flies,” or Diptera in the blow fly family"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Blow fly maggots feed on what?",
+  "choices": [
+   "Nectar from flowers growing near the body",
+   "Plants and roots found in the soil",
+   "Living skin and the hair of the host",
+   "Dead animal tissue exclusively"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "as maggots or larvae they need to feed exclusively on a dead animal"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Where do blow flies lay eggs first if wounds are present?",
+  "choices": [
+   "At or near the wound",
+   "On the feet",
+   "In the hair",
+   "In the shoes"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "usually lay their eggs close to a wound"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Where do insects colonize first when there are no wounds?",
+  "choices": [
+   "The legs",
+   "The natural orifices",
+   "The back",
+   "The hands"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "if no wounds are present, then the orifices will usually be colonized first"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What are the blow fly larval stages?",
+  "choices": [
+   "Only a single instar before the adult fly",
+   "Pupa, egg and adult with no maggot stage",
+   "First, second and third instars, then a puparial stage",
+   "Egg, adult and larva with no other stage"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "first, second, and third instars, or stages, of maggots"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Why is insect development temperature dependent?",
+  "choices": [
+   "Insects are fast",
+   "Insects are plants",
+   "Insects are warm blooded",
+   "Insects are cold blooded"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "Insects are cold blooded, so their development is temperature dependent"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What do first-instar maggots feed on?",
+  "choices": [
+   "Liquid protein",
+   "Hair",
+   "Dry bone",
+   "Cloth"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "first-instar or first-stage maggots, which feed on liquid protein"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What do second-instar larvae do to the first-instar cuticle?",
+  "choices": [
+   "Bury it",
+   "Molt, shedding it",
+   "Keep it",
+   "Eat it"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "molt to the second instar, shedding the first-instar larval cuticle"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What happens to the third instar after intense feeding?",
+  "choices": [
+   "It stays still in the same place until the adult fly emerges",
+   "It turns back into an egg inside the body",
+   "It enters a nonfeeding wandering stage and leaves the body",
+   "It dies and is eaten by the later-arriving beetles"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "the third instar enters a nonfeeding or wandering stage and leaves the body"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What is left behind when an adult fly emerges?",
+  "choices": [
+   "An egg",
+   "A wing",
+   "A cocoon of silk",
+   "A hard, dark puparial case"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "leaving behind the hard, dark puparial case as evidence"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Why are newly emerged flies forensically significant?",
+  "choices": [
+   "They show a full blow fly life cycle was completed on the body",
+   "They are rare and cannot be identified by species",
+   "They are large flies that prefer the daytime",
+   "They show the body was moved from another scene"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "indicate that an entire blow fly life cycle has been completed on the body"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What does forensic entomology estimate?",
+  "choices": [
+   "The cause of death shown by the insects",
+   "Minimum elapsed time since death (time of insect tenure)",
+   "The exact time of death to the minute",
+   "The manner of death for the death certificate"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "forensic entomology will only estimate a minimum elapsed time since death"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What is succession?",
+  "choices": [
+   "A single insect species found on the remains",
+   "A drug test used on the insect specimens",
+   "The evolving group of insects that colonize a body",
+   "A DNA type found in the insect gut"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "Succession here refers to the evolving group of insects that colonize a body"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What does Diptera refer to?",
+  "choices": [
+   "Beetles",
+   "Spiders",
+   "Ants",
+   "Flies"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "The term Diptera refers to flies, while Coleoptera refers to beetles"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q017",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What does Coleoptera refer to?",
+  "choices": [
+   "Beetles",
+   "Bees",
+   "Mites",
+   "Flies"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "Coleoptera refers to beetles"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q018",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What is entomotoxicology?",
+  "choices": [
+   "The study of insect bites on living victims",
+   "Using insects as specimens to find drugs and metabolites",
+   "The naming of insects by their appearance only",
+   "The raising of insects for use in a lab"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "DRUGS AND INSECTS: ENTOMOTOXICOLOGY"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q019",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Can drug amounts in insects estimate the victim's intoxication?",
+  "choices": [
+   "Only for alcohol",
+   "Yes, exactly",
+   "No, not reliably",
+   "Only for beetles"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "cannot be used to reliably estimate intoxication or cause of death"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q020",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What does insect crop material provide?",
+  "choices": [
+   "A fingerprint left by the insects on the skin",
+   "A drug dose that can be used to find overdose",
+   "A bullet fragment taken from the wound",
+   "An excellent source of the host's DNA"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "The material inside this crop is an excellent source of the host DNA"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u7-q021",
+  "event_id": "forensic-science",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which sign of colonization appears first in a moved body case?",
+  "choices": [
+   "Blow fly eggs in the wound, eyes and nostrils",
+   "Ants moving along the ground near the body",
+   "Mold growing on the surface of the clothing",
+   "Beetles in the family Coleoptera on the skin"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-forensic-introduction-forensic-entomology.md",
+   "heading": "the only sign of colonization will be blow fly eggs in the wound, the corners of the eye, and in the nostrils"
+  },
+  "objective_id": "o-ent",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which sciences underlie bloodstain pattern analysis?",
+  "choices": [
+   "Botany and zoology",
+   "Physics and geometry",
+   "Chemistry and biology",
+   "Law and ethics"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "The basic sciences behind bloodstain pattern analysis (BPA) are physics and geometry"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What shapes a falling blood drop?",
+  "choices": [
+   "Wind only, which makes the drop long",
+   "Gravity only, which makes the drop flat",
+   "Surface tension, making it roughly spherical",
+   "Temperature only, which makes the drop round"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "Surface tension plays a significant role in determining the shape of a blood drop in air"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which end of an elongated bloodstain points in the direction of travel?",
+  "choices": [
+   "The center",
+   "The edge",
+   "The wide end",
+   "The narrow end"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "The narrow end of an elongated bloodstain usually points in the direction of travel"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What does the ellipse of a stain estimate?",
+  "choices": [
+   "The angle of impact",
+   "The weapon",
+   "The age of the stain",
+   "The blood type"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "The dimensions of the ellipse can be used to estimate the angle of impact"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What must be identified before analysis of stains?",
+  "choices": [
+   "A weapon with traces of blood on the handle",
+   "A group of stains as spatter; an isolated drop is not a pattern",
+   "A single isolated drop with an elliptical shape",
+   "The name of the suspect who left the stain"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "an isolated drop does not constitute a pattern"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is back spatter?",
+  "choices": [
+   "Blood that has dried with only the edges remaining",
+   "Blood falling straight down at a 90 degree angle",
+   "Blood and tissue ejected backward at the point of bullet impact",
+   "A transfer from a bloody object moved across a surface"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "(back spatter)"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What does a nearly circular drop show?",
+  "choices": [
+   "A shallow angle of impact of about ten degrees",
+   "A stain that was dragged across a wall",
+   "A cast-off pattern thrown from a swung weapon",
+   "An impact angle close to 90 degrees"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "The drops are roughly circular, so the angle of impact was close to 90°"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What are castoff patterns?",
+  "choices": [
+   "Patterns often seen with impact spatter that help show positions",
+   "Patterns made only by a firearm at close range",
+   "Patterns made only by blood that dripped to the floor",
+   "Patterns made only by fire and heat damage"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "Castoff patterns are often seen in conjunction with impact spatters"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What is a wipe pattern?",
+  "choices": [
+   "A drop that falls straight down from a low height",
+   "A transfer pattern from a bloody object dragged across a surface",
+   "A pool that forms under a body that did not move",
+   "A spray that is thrown from a gunshot wound"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "A wipe pattern is another type of transfer pattern"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What is a skeletonized stain?",
+  "choices": [
+   "A stain with a thick center and a thin edge",
+   "A stain that spread out from a gunshot",
+   "A stain whose center was removed, leaving only the periphery",
+   "A stain with no outer edge left at all"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "Another type of skeletonized bloodstain occurs when the center of a partially dried bloodstain is altered"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What may heat and fire do to existing stains?",
+  "choices": [
+   "Nothing",
+   "Make them brighter",
+   "Preserve them",
+   "Fade, darken or destroy them"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch04-forensic-introduction-bloodstain-patterns.md",
+   "heading": "Heat and fire may also cause existing bloodstains to fade, darken, or be destroyed"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What binds oxygen in red blood cells?",
+  "choices": [
+   "Hemoglobin, an iron-containing protein",
+   "Platelets, which help the blood to clot",
+   "Plasma, the liquid part of the blood",
+   "White cells, which fight infection in the body"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "The hemoglobin in red blood cells is an iron-containing protein"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Who found that blood from different people did not always mix?",
+  "choices": [
+   "Alec Jeffreys",
+   "Karl Landsteiner in 1900",
+   "Kary Mullis",
+   "Edmond Locard"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "In 1900, Karl Landsteiner found that blood from one person did not always freely mix"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "What is agglutination?",
+  "choices": [
+   "Drying of a blood stain on a surface",
+   "Division of red blood cells into two cells",
+   "Clumping of red blood cells from an antibody reaction",
+   "Dissolving of a blood clot by an enzyme"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "causes agglutination, or clumping, of the cells"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "What protein is the Rh factor?",
+  "choices": [
+   "A hormone made by the thyroid gland",
+   "A platelet that helps blood clot",
+   "A white cell that fights infection",
+   "A protein on red blood cells"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "a protein called Rh factor on their red blood cells"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "How are secondary small droplets from a blood drop called?",
+  "choices": [
+   "Satellites",
+   "Wipes",
+   "Skeletons",
+   "Stipples"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "will form small secondary droplets known as **satellites"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q017",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "What does a circular drop with equal width and length indicate?",
+  "choices": [
+   "The blood was thrown from a swung weapon",
+   "The blood fell straight down at 90 degrees",
+   "The blood came from a gunshot at close range",
+   "The blood moved in a straight line to the left"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "A circular drop of blood (width and length are equal) indicates that the blood fell straight down"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q018",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "What does an ELISA test use?",
+  "choices": [
+   "A magnet",
+   "A flame",
+   "An antibody-protein reaction",
+   "A microscope only"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "involves an antibody–protein reaction"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u8-q019",
+  "event_id": "forensic-science",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "What does blood cohesion do to a droplet?",
+  "choices": [
+   "Colors the blood a darker red",
+   "Breaks most of the blood into a fine mist",
+   "Dries the blood faster than normal",
+   "Keeps most of the blood as one drop"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "because of cohesion, most of the blood tends to remain as one drop"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Why is it impractical to test every stain for DNA?",
+  "choices": [
+   "Because of the time, cost and complexity",
+   "Because DNA does not exist in any blood stain",
+   "Because DNA evidence is illegal in most courts",
+   "Because stains are always too small to test"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "impractical to test every stain that appears to be blood"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "How is blood usually identified?",
+  "choices": [
+   "By the smell and color of the stain alone",
+   "A presumptive test, often followed by a confirmatory test",
+   "DNA typing only, with no screening test",
+   "By the weight of the stain and its size"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "The identification of blood usually employs a presumptive test"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Are field presumptive tests specific for blood?",
+  "choices": [
+   "Yes, each one is specific for human blood",
+   "Only when a second test is also positive",
+   "No, they are not specific",
+   "Yes, but only when the stain is fresh"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "Field tests, also called presumptive or screening tests, are not specific for blood"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does a blue-white to yellow-green glow indicate?",
+  "choices": [
+   "Fungus",
+   "Water",
+   "The presence of semen",
+   "The presence of blood"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "A resultant blue-white to yellow-green glow will indicate the presence of blood"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is the principal cellular component of semen?",
+  "choices": [
+   "Spermatozoa (sperm cells)",
+   "Platelets",
+   "Red blood cells",
+   "Saliva"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "The principal cellular component of semen is the spermatozoa"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What proves a stain contains semen unambiguously?",
+  "choices": [
+   "A positive presumptive test on the stain",
+   "Microscopic identification of sperm cells",
+   "The color and the smell of the stain itself",
+   "The weight and the size of the stain"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "Microscopic identification of sperm cells provides unambiguous proof"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What does the PSA (p30) test detect?",
+  "choices": [
+   "An enzyme found in saliva and used to detect it",
+   "A hormone found in urine and used to detect it",
+   "A prostate-specific antigen found in semen",
+   "A protein found in blood used to type it"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "prostate-specific antigen (PSA, p30) test"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What is the Christmas tree stain used for?",
+  "choices": [
+   "Dating the age of a stain by its color",
+   "Making a fingerprint visible on paper",
+   "Dyeing blood cells for a blood typing test",
+   "Highlighting sperm cells under a microscope"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "Christmas tree stain"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What can alternate light sources do?",
+  "choices": [
+   "Reveal fluorescing stains using filters and goggles",
+   "Remove stains from the surface of fabric",
+   "Create DNA from a stain that has none",
+   "Make a stain glow in a way that proves guilt"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "An ALS system typically has a light source and goggles"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "How can amylase be detected?",
+  "choices": [
+   "By smell, since amylase has a strong odor",
+   "By its effect on starch-dye which becomes soluble and colored",
+   "By viewing the sample under an ordinary microscope",
+   "By weighing the sample on a precise scale"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "When starch is cleaved from the dye by amylase, the dye molecule becomes soluble"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What is laser dissection, used with fluorescent staining of sperm cells?",
+  "choices": [
+   "Removing stains from a surface for cleaning",
+   "Scanning a scene to build a 3D map",
+   "Locating a cell under a microscope and cutting it from the sample",
+   "Heating a sample until a stain appears"
+  ],
+  "correct_index": 2,
+  "explanation": "The text describes the cell being located under a microscope and then cut from the sample.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "laser dissection"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "How old is DNA typing in forensic science (per the text)?",
+  "choices": [
+   "About 5 years, since the late 2010s",
+   "About 100 years, since the early 1900s",
+   "About 300 years, since the early 1700s",
+   "Not much more than 30 years"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch09-forensic-introduction-biological-evidence.md",
+   "heading": "DNA is a relative newcomer to forensic science, not much more than 30 years old"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What are the ABO blood types?",
+  "choices": [
+   "A, B, AB and O",
+   "1, 2, 3",
+   "X, Y, Z",
+   "Red, white, blue"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "ABO blood types"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What does an agglutination result tell about blood typing?",
+  "choices": [
+   "The sample is old and has started to decay",
+   "The sample contains the corresponding protein",
+   "The sample is diluted with a large amount of water",
+   "The sample is dry and cannot be tested"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "If the patient’s blood clumps or agglutinates, that means that the person’s blood contains protein A"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What happens if mismatched blood is transfused?",
+  "choices": [
+   "The recipient heals faster after the transfusion",
+   "Nothing happens, because all blood types mix freely",
+   "Foreign antigens alert the immune system",
+   "The recipient gains a stronger immune response"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "foreign type B antigens alert the immune system to the presence of an invader"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u9-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What carries oxygen in blood?",
+  "choices": [
+   "Platelets with clotting protein",
+   "White cells with antibodies",
+   "Plasma with salt and water",
+   "Red blood cells with hemoglobin"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch08-chapter-8-blood-and-blood-spatter.md",
+   "heading": "Red blood cells contain hemoglobin, the ironbearing protein that carries oxygen"
+  },
+  "objective_id": "o-blood",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What are the two forensic types of DNA?",
+  "choices": [
+   "Nuclear DNA and mitochondrial DNA",
+   "Nuclear DNA and plasma DNA",
+   "Hair DNA and skin DNA",
+   "Cell DNA and RNA"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "nuclear DNA (found in the nucleus) and mitochondrial DNA (mtDNA; found in the mitochondria)"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which base pairs with C?",
+  "choices": [
+   "T",
+   "G",
+   "A",
+   "U"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "C pairs with G"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What percent of chromosomal DNA is noncoding?",
+  "choices": [
+   "50%",
+   "10%",
+   "90% or more",
+   "0%"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "90% or more of the DNA in chromosomes is noncoding DNA"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "How many loci are used in routine STR typing in the US (per this text)?",
+  "choices": [
+   "100",
+   "3",
+   "50",
+   "13"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "most forensic DNA typing methods focus on 13 locations"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What is the first analysis step for a clothing sample?",
+  "choices": [
+   "Extraction of the DNA",
+   "Separation",
+   "Amplification",
+   "Comparison"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "the extraction of the DNA from the sample"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Who invented PCR and won the 1993 Nobel Prize in Chemistry?",
+  "choices": [
+   "Edmond Locard",
+   "Kary Mullis",
+   "Alec Jeffreys",
+   "Karl Landsteiner"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "Mullis was awarded the 1993 Nobel Prize in Chemistry"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What does the capillary hold in electrophoresis?",
+  "choices": [
+   "Plain water with no other chemicals added",
+   "A gas that carries the DNA through the tube",
+   "A buffer with a polymer mixture",
+   "A solid gel that stops the DNA from moving"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "The capillary (or in some instruments, capillaries) is a small tube filled with a buffer solution"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What does RFU stand for in a DNA trace?",
+  "choices": [
+   "The rate of fragment uptake in the sample",
+   "The number of repeats found at a locus",
+   "The random fragment unit of the sample",
+   "The intensity of the fluorescent signal"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "The label at left, RFU, refers to the intensity of the fluorescent signal"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What does homozygous mean at a location?",
+  "choices": [
+   "Both parents gave the same number of repeats",
+   "The parents had different numbers of repeats",
+   "The parents had no repeats at that location",
+   "The sample has no DNA at that location"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "you would be a type 4 and described as homozygous"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "How many profiles did the national DNA database hold at its inception?",
+  "choices": [
+   "About 13 million profiles",
+   "About 120,000 profiles",
+   "None",
+   "About 5 profiles"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch10-forensic-introduction-dna-typing.md",
+   "heading": "At its inception, it held about 120,000 profiles"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What is DNA fingerprinting also called?",
+  "choices": [
+   "DNA printing",
+   "DNA cloning",
+   "DNA profiling",
+   "DNA mapping"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "also known as DNA profiling"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What shape is DNA?",
+  "choices": [
+   "A sphere",
+   "A cube",
+   "A single strand",
+   "A double helix"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "DNA is known as a double helix"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "How much nuclear DNA does a person get from each parent?",
+  "choices": [
+   "Half",
+   "All from father",
+   "One third",
+   "All from mother"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "half of an individual’s nuclear genetic information comes from the mother"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What are genes?",
+  "choices": [
+   "Proteins that carry oxygen in blood cells",
+   "DNA sequences with instructions for inherited traits",
+   "Fats that store energy in the body",
+   "Organelles found inside a cell's cytoplasm"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "Genes** are DNA sequences that have instructions"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "What is the genome?",
+  "choices": [
+   "A protein chain in the cell nucleus",
+   "A single gene on one chromosome",
+   "The total amount of DNA in a cell",
+   "A pair of chromosomes in a cell"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "The human _genome,_ which is the total amount of DNA in a cell"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q016",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Who first saw DNA polymorphisms between individuals?",
+  "choices": [
+   "Gregor Mendel at the Abbey in Brno",
+   "Kary Mullis at the University of California",
+   "Francis Crick at the University of Cambridge",
+   "Alec Jeffreys at the University of Leicester"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "Alec Jeffreys at the University of Leicester observed that DNA from different individuals"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q017",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "What is an STR?",
+  "choices": [
+   "A short sequence of DNA, usually 2 to 5 base pairs, in noncoding DNA",
+   "A long gene that codes for a full protein",
+   "A protein chain of 50 amino acids or more",
+   "A hormone made by the pituitary gland"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "A **short tandem repeat (STR)** is a short sequence of DNA"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q018",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "What does VNTR stand for?",
+  "choices": [
+   "Very new tandem result",
+   "Variable number of tandem repeats",
+   "Vital number of tandem results",
+   "Variable nucleotide test result"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "variable number of tandem repeats (VNTR)"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q019",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "What damages DNA evidence by encouraging mold?",
+  "choices": [
+   "Darkness",
+   "Cold",
+   "Moisture",
+   "Paper bags"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "Moisture can damage DNA evidence"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u10-q020",
+  "event_id": "forensic-science",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "What did the Andrew case show about blood typing versus DNA?",
+  "choices": [
+   "DNA typing failed to prove any relationship",
+   "Blood typing was perfect and DNA was never needed",
+   "DNA was not used in the case at all",
+   "Blood typing proved relation but not that he was her son"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch07-chapter-7-dna-fingerprinting.md",
+   "heading": "could only be used to prove that Andrew was related to Christiana"
+  },
+  "objective_id": "o-dna",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What is the most important issue facing many defendants?",
+  "choices": [
+   "Competency to stand trial",
+   "Bail",
+   "Sentencing",
+   "Jury selection"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "The issue of competency to stand trial is perhaps the most important one"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What must a competent defendant be free of?",
+  "choices": [
+   "All stress from the arrest and the charges",
+   "Mental illness impacting ability to know what is happening in the case",
+   "Any fear of the judge and the jury",
+   "Any record of past crimes or arrests"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "the defendant must be free of mental illness that impacts his or her ability to know"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Where is an incompetent defendant usually hospitalized?",
+  "choices": [
+   "The defendant's own home with a guard",
+   "A state prison with other offenders",
+   "A forensic psychiatric hospital",
+   "A school for juvenile offenders"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "usually at a forensic psychiatric hospital"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What may offenders do to avoid criminal responsibility?",
+  "choices": [
+   "Plea to all",
+   "Confess",
+   "Hide",
+   "Feign mental illness"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "Criminal offenders might feign mental illness to avoid criminal responsibility"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What are the McNaughten rules?",
+  "choices": [
+   "Early rules for determining if a person is mentally ill, from England in 1843",
+   "Rules of evidence used in federal courts",
+   "Rules on the admissibility of DNA evidence",
+   "Rules for selecting a jury in a trial"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "Most states follow the McNaughten rules, which were promulgated in England in 1843"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Who shot President Reagan in 1981?",
+  "choices": [
+   "Sirhan Sirhan",
+   "John Hinckley Jr.",
+   "Lee Harvey Oswald",
+   "James Brady"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "On March 30, 1981, John Hinckley Jr. shot and wounded President Ronald Reagan"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What verdict did Hinckley receive?",
+  "choices": [
+   "Dismissed because of a lack of evidence",
+   "A mistrial because of a hung jury",
+   "Not guilty by reason of insanity",
+   "Guilty of attempted murder of the president"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "Hinckley was found not guilty by reason of insanity"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "Which year was pivotal for the insanity defense?",
+  "choices": [
+   "2005",
+   "1943",
+   "1990",
+   "1982"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "The year 1982 was pivotal for the insanity defense"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What is the insanity plea?",
+  "choices": [
+   "A plea invoking mental illness as the driver of criminal behavior",
+   "A plea that admits guilt in exchange for less time",
+   "A civil claim between two private individuals",
+   "A plea bargain agreed with the prosecutor"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "Insanity plea: A plea in judicial proceedings"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What is the term for a conscious, deliberate attempt to minimize or deny symptoms of a mental disorder?",
+  "choices": [
+   "Malingering",
+   "Dissimulation",
+   "Incompetence",
+   "Deception"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "dissimulation, a conscious and deliberate attempt to minimize or deny symptoms of a mental disorder"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "What is a conscious attempt to fake a mental illness called?",
+  "choices": [
+   "Remorse, which means to feel sorry",
+   "Dissimulation, which means to hide the illness",
+   "Malingering (also simulation)",
+   "Competence, which means to understand a trial"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "Simulation: See malingering"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "What is a psychological autopsy?",
+  "choices": [
+   "A drug screen of blood to find an overdose",
+   "A DNA test of the body to find the killer",
+   "A dissection of the body to find the cause of death",
+   "An assessment to determine the presence or absence of suicidal intent"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "a key goal of a psychological autopsy is to determine the presence or absence of suicidal intent"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "What is the role of behavioral scientists in sentencing?",
+  "choices": [
+   "Assess mental state and risk to the community",
+   "Choose the verdict and the sentence for the offender",
+   "Collect blood and hair samples from the offender",
+   "Take fingerprints from the offender"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "assess the mental state of an individual as part of determining risk to the community"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Who decides the manner of death as NASH or undetermined?",
+  "choices": [
+   "The police officer who found the person at the scene",
+   "The medical examiner or coroner",
+   "The jury that hears the case in court",
+   "The psychologist who studied the person's mental state"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "The medical examiner or coroner has the responsibility of determining the manner of death"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u11-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Why might a family member move a body after a suicide?",
+  "choices": [
+   "To help the police to find the cause of death",
+   "To make the body ready for the funeral home",
+   "To dress or clean the body of a loved one before calling help",
+   "To hide a crime and destroy the DNA evidence"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "A family member may move, dress, or clean a body of a loved one who committed suicide"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q001",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What is crime scene staging?",
+  "choices": [
+   "A trial exhibit shown to the jury in court",
+   "Cleaning a scene after it has been processed",
+   "A drawing made of the scene by an artist",
+   "Acts that conceal evidence or change the perceived manner of death"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "crime scene staging, which involves acts that are committed to conceal evidence"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q002",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What is the key to identifying a staged scene?",
+  "choices": [
+   "Look for elements that are internally inconsistent",
+   "Look only for fingerprints on the objects",
+   "Look only for blood patterns on the walls",
+   "Check the weather and the time of day"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "look for elements that are internally inconsistent"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q003",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What is modus operandi (MO)?",
+  "choices": [
+   "A rule used by the court in a trial",
+   "Acts necessary to commit a crime, which may change over time",
+   "A type of physical evidence found at the scene",
+   "Acts not needed for the crime but shown by the offender"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "The MO encompasses the acts that are necessary to committing a crime"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q004",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What is a signature?",
+  "choices": [
+   "A fingerprint left on an object at the scene",
+   "A DNA type from a swab of the weapon",
+   "Acts at the scene not essential to the crime, showing personality and motive",
+   "The acts necessary to commit the crime"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "A signature is a related concept"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q005",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Is posing a body part of the MO or the signature?",
+  "choices": [
+   "Neither",
+   "Staging",
+   "The MO",
+   "The signature"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "this is an element of a signature and not the MO"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q006",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "If two thieves use different methods, are their MOs the same?",
+  "choices": [
+   "No, the MOs differ even if the crime is the same",
+   "Yes, because both thieves chose parked cars",
+   "Yes, since a theft is always done the same way",
+   "Only if the same offender committed both thefts"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "the MOs are different even though the crime (car theft) is the same"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q007",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "What is linkage analysis?",
+  "choices": [
+   "Matching DNA profiles from different crime scenes",
+   "Determining the likelihood that separate crimes were committed by one offender",
+   "Matching fingerprints from different crime scenes",
+   "Testing drugs found in different crime scenes"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "the likelihood that separate crimes are linked to a single offender (linkage analysis)"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q008",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "When did the FBI set up a database of unsolved homicides?",
+  "choices": [
+   "1960",
+   "1923",
+   "1985",
+   "2010"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "In 1985, the Federal Bureau of Investigation (FBI) established a database of unsolved homicides"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q009",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "What is victimology?",
+  "choices": [
+   "A legal defense used by the offender",
+   "A study of the weapons used in the crimes",
+   "A study of the killer's own past life",
+   "An evaluation of victim characteristics to understand risk"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "Victimology: An evaluation of the characteristics of victims of crime"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q010",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Is profiling based on gut instinct alone?",
+  "choices": [
+   "No, it uses data",
+   "Only in court",
+   "Only in TV",
+   "Yes, always"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "do so based more on gut instinct and intuition than data"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q011",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "How does an offender create multiple crime scenes?",
+  "choices": [
+   "By calling the police to report the crime",
+   "By moving the body to another site",
+   "By leaving the body where the crime occurred",
+   "By cleaning the scene before they leave"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "By moving the body to another site, the offender creates multiple crime scenes"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q012",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "What part of mass shooters kill themselves?",
+  "choices": [
+   "About 90 percent",
+   "None",
+   "Almost 40 percent",
+   "About 1 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "almost 40% of mass shooters kill themselves"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q013",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "What is suicide by cop?",
+  "choices": [
+   "A police officer who ends his own life",
+   "A term used in court for a death sentence",
+   "A term for a weapons violation by police",
+   "A person provokes police into killing them"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "a situation called ‘suicide by cop.’"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q014",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "Is mental illness the sole cause for mass shooters?",
+  "choices": [
+   "No, a contributing factor rather than the sole cause",
+   "It is always present in these cases",
+   "It is never present in these cases",
+   "Yes, it is the cause of every mass shooting"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "a contributing factor to the crime rather than the sole cause"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ },
+ {
+  "id": "fs-u12-q015",
+  "event_id": "forensic-science",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "What does a behavioral scientist do once a person is charged?",
+  "choices": [
+   "Close the case and send the file to the court",
+   "Assess and assist the justice system",
+   "Confiscate the evidence for the police to keep",
+   "Choose the jurors for the trial of the person"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/forensic-science/sources/markdown/ch21-forensic-introduction-behavioral-science.md",
+   "heading": "behavioral scientists can be called in to assist"
+  },
+  "objective_id": "o-psy",
+  "support": "source"
+ }
+]
