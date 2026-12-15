@@ -1,0 +1,58 @@
+[
+ {
+  "id": "fs01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Textbooks are `copyrighted`. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "fs02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "The two textbooks are unlabelled and not confirmed to be the official references (Bertino, Bell). Test-question content may differ from these books; check against the named references.",
+  "affects": "all"
+ },
+ {
+  "id": "fs03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Thin: about 16-21 facts per unit from key passages of 100+ page chapters. Numeric tables, timelines (rigor, algor, insect stages) and drug classes are mostly absent.",
+  "affects": "all"
+ },
+ {
+  "id": "fs04",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Some distractors were hand-written quickly and a few are loosely worded; some answers were shortened to a phrase. Review before use in competition.",
+  "affects": "all"
+ },
+ {
+  "id": "fs05",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Round Two (case study analysis: time of death range, cause, manner) is not covered with practice cases.",
+  "affects": "all"
+ },
+ {
+  "id": "fs06",
+  "category": "accuracy",
+  "severity": "low",
+  "status": "open",
+  "issue": "OCR in some chapters scrambles figure text; facts were taken from clean prose, but a few entries (such as the DNA database size) rely on a sentence whose subject is implied.",
+  "affects": "all"
+ },
+ {
+  "id": "fs07",
+  "category": "content",
+  "severity": "low",
+  "status": "open",
+  "issue": "The official content is graphic in nature (per HOSA); advisor and parent approval is advised before student use.",
+  "affects": "all"
+ }
+]
