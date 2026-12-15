@@ -1,0 +1,58 @@
+[
+ {
+  "id": "pa01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "CMDT is `copyrighted` and card text is near-verbatim from its Essentials of Diagnosis lists. Confirm rights or paraphrase.",
+  "affects": "all"
+ },
+ {
+  "id": "pa02",
+  "category": "level",
+  "severity": "high",
+  "status": "open",
+  "issue": "CMDT is a physician-level text; HOSA's sample questions are basic MedlinePlus-style items. These cards may be harder and more clinical than the real Round One test. MedlinePlus is not in the repo.",
+  "affects": "all"
+ },
+ {
+  "id": "pa03",
+  "category": "accuracy",
+  "severity": "high",
+  "status": "open",
+  "issue": "Medical content: the Essentials lists are short and some items depend on other lists (e.g. similar diseases). Some distractors may overlap with the correct condition. A clinician should review before competition use.",
+  "affects": "all"
+ },
+ {
+  "id": "pa04",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Only diagnosis features were covered. Treatment, drug names and doses, normal values and Round Two case practice are missing.",
+  "affects": "all"
+ },
+ {
+  "id": "pa05",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Disease names were taken from converted headings and cleaned automatically; a few names may be fragments or merged headings.",
+  "affects": "all"
+ },
+ {
+  "id": "pa06",
+  "category": "distractors",
+  "severity": "low",
+  "status": "open",
+  "issue": "Answer-length skew is flagged on 24 questions (mostly hand-written assessment facts); distractors are other disorders of the same topic.",
+  "affects": "all"
+ },
+ {
+  "id": "pa07",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Patient assessment and diagnosis (26% of the test) rest on 22 hand-written facts plus about 45 diagnosis entries; this area is thinner than the weight suggests.",
+  "affects": "all"
+ }
+]
