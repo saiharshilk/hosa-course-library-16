@@ -48,7 +48,10 @@ jobs:
           cache: npm
 
       - name: Export the courses to JSON
-        run: node --disable-warning=ExperimentalWarning library/backend/src/export.ts library public/courses
+        # The library checkout is removed afterwards so the Next.js type check doesn't pick up its backend code.
+        run: |
+          node --disable-warning=ExperimentalWarning library/backend/src/export.ts library public/courses
+          rm -rf library
 
       - run: npm ci
 
