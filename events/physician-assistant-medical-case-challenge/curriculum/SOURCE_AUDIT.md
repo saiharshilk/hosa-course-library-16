@@ -19,7 +19,7 @@
 | Patient assessment | ch01-ch03, ch50 (hand-written facts) |
 | Diagnosis | ch23, ch42, extra entries from ch35-ch41 |
 
-**Method:** CMDT gives an "Essentials of Diagnosis" list for each disorder. Each list became a card ("key diagnostic features of X") and a question ("which condition has these features?"). Distractors are other disorders from the same topic. Patient assessment items (22) were hand-written from ch01-ch03 and ch50.
+**Method:** CMDT gives an "Essentials of Diagnosis" list for each disorder. Each list became a card (when a disorder has numbered subsections, the subsection name is used, e.g. Migraine, Crohn Disease) ("key diagnostic features of X") and a question ("which condition has these features?"). Distractors are other disorders from the same topic. Patient assessment items (22) were hand-written from ch01-ch03 and ch50.
 
 **Not used:** CMDT ch05 (palliative care), ch13 (hypertension), ch33 (lipids), ch43 (poisoning), ch47, ch49, ch51-ch54, which have no "Essentials of Diagnosis" lists or are outside the test plan.
 

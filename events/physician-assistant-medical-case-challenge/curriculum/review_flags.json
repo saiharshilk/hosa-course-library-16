@@ -35,8 +35,8 @@
   "id": "pa05",
   "category": "accuracy",
   "severity": "medium",
-  "status": "open",
-  "issue": "Disease names were taken from converted headings and cleaned automatically; a few names may be fragments or merged headings.",
+  "status": "resolved",
+  "issue": "Review pass: found that CMDT nests many disorders as numbered subsections under a marked heading (e.g. Migraine under Headache, Trigeminal Neuralgia under Facial Pain), so the first build labelled about 60 lists with the parent name. Rebuilt with the subsection names: 343 distinct conditions instead of about 290. Removed generic or fragment headings and duplicate-looking pairs (acute hepatitis A and B share the same first bullets; upper GI hemorrhage vs bleeding). Names were cleaned automatically; a few may still read oddly.",
   "affects": "all"
  },
  {
@@ -44,7 +44,7 @@
   "category": "distractors",
   "severity": "low",
   "status": "open",
-  "issue": "Answer-length skew is flagged on 24 questions (mostly hand-written assessment facts); distractors are other disorders of the same topic.",
+  "issue": "Answer-length skew is flagged on 25 questions (mostly hand-written assessment facts and a few arthritis items); distractors are other disorders of the same topic.",
   "affects": "all"
  },
  {
@@ -52,7 +52,7 @@
   "category": "coverage",
   "severity": "medium",
   "status": "open",
-  "issue": "Patient assessment and diagnosis (26% of the test) rest on 22 hand-written facts plus about 45 diagnosis entries; this area is thinner than the weight suggests.",
+  "issue": "Patient assessment (12%) rests on 22 hand-written facts and Diagnosis (14%) on about 40 entries from rheumatology, environmental emergencies and extra infectious diseases; these two areas are thinner than their weight suggests.",
   "affects": "all"
  }
 ]
