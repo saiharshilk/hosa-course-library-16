@@ -99,6 +99,10 @@ export function Overview() {
             <Link href={`/app/skills/${first.id}`} className={BTN.sun}>
               Start with {first.code}
             </Link>
+          ) : progress?.next ? (
+            <Link href="/app/course" className={BTN.sun}>
+              Start the course
+            </Link>
           ) : (
             <Link href="/app/test" className={BTN.sun}>
               Start a practice test
@@ -141,16 +145,18 @@ export function Overview() {
           <div className="grid items-center gap-x-8 gap-y-4 p-5 md:grid-cols-[1fr_auto] md:p-6">
             <div>
               <p className="display text-[24px] leading-tight md:text-[28px]" style={{ fontWeight: 700 }}>
-                {first ? `${first.code} ${first.name}` : "A ten-question quick test"}
+                {first ? `${first.code} ${first.name}` : progress?.next ? `Week ${progress.next.week}, day ${progress.next.day} of your course` : "A ten-question quick test"}
               </p>
               <p className="mt-1.5 max-w-[60ch] text-[15.5px] text-ink/75">
                 {first
                   ? `The shortest way in: ${first.minutes ?? 5} minutes on the clock, ${first.steps.length} steps on the sheet, ${first.totalPoints} points. Tick each step as you perform it.`
-                  : "No clock, and the reason shows after each answer."}
+                  : progress?.next
+                    ? `A short lesson, new flashcards and a quiz, about ${progress.next.minutes} minutes. ${progress.total} days in all.`
+                    : "No clock, and the reason shows after each answer."}
               </p>
             </div>
-            <Link href={first ? `/app/skills/${first.id}` : "/app/test"} className={BTN.primary}>
-              Open the rating sheet
+            <Link href={first ? `/app/skills/${first.id}` : progress?.next ? "/app/course" : "/app/test"} className={BTN.primary}>
+              {first ? "Open the rating sheet" : progress?.next ? "Open the course" : "Start a quick test"}
             </Link>
           </div>
         )}

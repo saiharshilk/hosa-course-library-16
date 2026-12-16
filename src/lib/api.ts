@@ -40,6 +40,8 @@ export interface CourseDay {
   quiz?: Question[];
   questions?: Question[];
   missed?: number;
+  /** review days: true when nothing was due and these cards are reviewed early */
+  early?: boolean;
   mock?: { id: string; title: string; minutes: number };
 }
 export interface CourseProgress { finished: number; total: number; days: DaySummary[]; next: CourseDay | null }
@@ -171,4 +173,21 @@ export function useCourseProgress(slug: string) {
   }, [slug, tick]);
   const ready = state && state.slug === slug;
   return { status: !ready ? "loading" : state.p ? "ready" : "none", progress: ready ? state.p : null, reload: () => setTick((t) => t + 1) } as const;
+}
+
+/** All of the event's course cards, or null while loading or when there is no course. */
+export function useCourseCards(slug: string): Card[] | null {
+  const [state, setState] = useState<{ slug: string; cards: Card[] | null } | null>(null);
+  useEffect(() => {
+    if (!slug) return;
+    let live = true;
+    content<Card[]>(`/events/${slug}/cards`).then(
+      (cards) => live && setState({ slug, cards }),
+      () => live && setState({ slug, cards: null }),
+    );
+    return () => {
+      live = false;
+    };
+  }, [slug]);
+  return state && state.slug === slug ? state.cards : null;
 }

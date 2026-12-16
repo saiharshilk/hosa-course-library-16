@@ -43,7 +43,7 @@ export interface HosaEvent {
   awardThreshold: string;
   testTopics: string[];
   skills: Skill[];
-  /** true when no guideline file was converted yet */
+  /** true when the event's guidelines and rating sheets aren't in the app yet (its course may still be ready) */
   placeholder?: boolean;
 }
 
@@ -52,9 +52,9 @@ const placeholder = (slug: string, name: string): HosaEvent => ({
   name,
   category: "Health Science",
   teamSize: "Check the guidelines",
-  summary: "The guideline file for this event hasn't been converted yet. Checklists will appear once it is.", // TODO(content)
-  roundOne: { questions: 50, minutes: 60, notes: "Placeholder. Check the official guidelines." },
-  roundTwo: { notes: "Placeholder. Check the official guidelines." },
+  summary: "Its course, written practice and drills are ready. The event's guidelines and rating sheets aren't in the app yet, so there are no skills to practise.", // TODO(content)
+  roundOne: { questions: 50, minutes: 60, notes: "Assumed 50 questions in 60 minutes. Check the official guidelines." },
+  roundTwo: { notes: "Not in the app yet. Check the official guidelines." },
   awardThreshold: "Check the official guidelines",
   testTopics: [],
   skills: [],
@@ -66,6 +66,7 @@ export const EVENTS: HosaEvent[] = [
   clinicalLab,
   cpr,
   emt,
+  placeholder("forensic-science", "Forensic Science"),
   genetics,
   placeholder("life-support-skills", "Life Support Skills"),
   medicalAssisting,
@@ -74,6 +75,7 @@ export const EVENTS: HosaEvent[] = [
   personalCare,
   phlebotomy,
   physicalTherapy,
+  placeholder("physician-assistant-medical-case-challenge", "Physician Assistant: Medical Case Challenge"),
   respiratoryTherapy,
   sportsMedicine,
   surgicalTech,

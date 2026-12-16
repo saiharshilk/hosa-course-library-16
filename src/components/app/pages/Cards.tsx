@@ -11,6 +11,9 @@ import { shuffle } from "@/lib/mock/questions";
 import type { Term } from "@/lib/mock/types";
 import { Segmented, Tabs } from "./shared";
 import { FormPanel } from "../parts";
+import { api, useCourse, useCourseCards, type Card } from "@/lib/api";
+import { CardFace } from "./Course";
+import { useEvent } from "./studyShared";
 
 type Kind = Term["kind"] | "all";
 const KINDS: { id: Kind; name: string }[] = [
@@ -24,7 +27,11 @@ const KINDS: { id: Kind; name: string }[] = [
 const KIND_LABEL: Record<Term["kind"], string> = { prefix: "Prefix", suffix: "Suffix", root: "Root", word: "Word", abbreviation: "Abbreviation" };
 
 export function Cards() {
-  const [tab, setTab] = useState<"terms" | "steps">("terms");
+  const { event } = useEvent();
+  const course = useCourse(event?.slug ?? "");
+  const hasCourse = course.status === "ready";
+  const [picked, setTab] = useState<"course" | "terms" | "steps" | null>(null);
+  const tab = picked ?? (hasCourse ? "course" : "terms");
   const sheets = EVENTS.reduce((a, e) => a + e.skills.filter((s) => s.steps.length >= 5).length, 0);
   const count = (k: Term["kind"]) => TERMS.filter((t) => t.kind === k).length;
   return (
@@ -32,17 +39,19 @@ export function Cards() {
       room="nook"
       tone="linen"
       title="Flashcards"
-      intro="Terms to flip through, and skill steps to put back in order. Practice content only, not official test items."
+      intro={`${hasCourse ? "Your course's cards, general terms" : "Terms"} to flip through, and skill steps to put back in order. Practice content only, not official test items.`}
       figures={[
+        ...(hasCourse ? [{ label: "Course cards", value: course.info!.counts.cards }] : []),
         { label: "Terms", value: TERMS.length },
         { label: "Word parts", value: count("prefix") + count("suffix") + count("root") },
-        { label: "Abbreviations", value: count("abbreviation") },
+        ...(hasCourse ? [] : [{ label: "Abbreviations", value: count("abbreviation") }]),
         { label: "Sheets to order", value: sheets, accent: "sun" },
       ]}
     >
       <Tabs
         label="Flashcard type"
         tabs={[
+          ...(hasCourse ? [{ id: "course" as const, name: `${event!.name} course` }] : []),
           { id: "terms", name: "Terms" },
           { id: "steps", name: "Skill steps" },
         ]}
@@ -50,9 +59,83 @@ export function Cards() {
         onPick={setTab}
       />
       <div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
-        {tab === "terms" ? <TermDeck /> : <StepOrder />}
+        {tab === "course" && hasCourse ? (
+          <CourseDeck key={event!.slug} slug={event!.slug} units={course.info!.units} />
+        ) : tab === "steps" ? (
+          <StepOrder />
+        ) : (
+          <TermDeck />
+        )}
       </div>
     </AppShell>
+  );
+}
+
+/** The event's own course cards, by unit. Grading feeds the course's review schedule. */
+function CourseDeck({ slug, units }: { slug: string; units: { id: string; title: string }[] }) {
+  const all = useCourseCards(slug);
+  const [unit, setUnit] = useState("all");
+  const [run, setRun] = useState<{ queue: Card[]; i: number; missed: Card[]; shown: boolean } | null>(null);
+  if (!all) return <p className="mt-6 text-[15px] text-ink/75">Loading the cards.</p>;
+  const pool = all.filter((c) => unit === "all" || c.unit === unit);
+  const start = (cards: Card[]) => setRun({ queue: shuffle(cards), i: 0, missed: [], shown: false });
+
+  if (run && run.i >= run.queue.length) {
+    return (
+      <div className="mt-6">
+        <p className="num text-[17px]">
+          You knew {run.queue.length - run.missed.length} of {run.queue.length}.
+        </p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          {run.missed.length > 0 && (
+            <button type="button" className={BTN.primary} onClick={() => start(run.missed)}>
+              Go again with the {run.missed.length} you missed
+            </button>
+          )}
+          <button type="button" className={run.missed.length ? BTN.secondary : BTN.primary} onClick={() => setRun(null)}>
+            Pick another deck
+          </button>
+        </div>
+      </div>
+    );
+  }
+  if (run) {
+    const c = run.queue[run.i];
+    const grade = (ok: boolean) => {
+      api.review(slug, c.id, ok ? "good" : "again").catch(() => {});
+      setRun({ ...run, i: run.i + 1, shown: false, missed: ok ? run.missed : [...run.missed, c] });
+    };
+    return (
+      <div className="mt-6 max-w-[720px]">
+        <CardFace card={c} shown={run.shown} onShow={() => setRun({ ...run, shown: true })} n={run.i + 1} of={run.queue.length} />
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          {run.shown && (
+            <>
+              <button type="button" className={BTN.secondary} onClick={() => grade(false)}>Missed it</button>
+              <button type="button" className={BTN.primary} onClick={() => grade(true)} autoFocus>Got it</button>
+            </>
+          )}
+          <button type="button" className={BTN.quiet} onClick={() => setRun(null)}>Stop</button>
+        </div>
+      </div>
+    );
+  }
+  return (
+    <div className="mt-6 max-w-[720px]">
+      <label className="block text-[14px] text-muted" htmlFor="deck-unit">Unit</label>
+      <select id="deck-unit" value={unit} onChange={(e) => setUnit(e.target.value)} className="mt-1 h-10 w-full rounded-[6px] border border-line bg-surface px-3 text-[15px]">
+        <option value="all">All units ({all.length} cards)</option>
+        {units.map((u) => (
+          <option key={u.id} value={u.id}>
+            {u.title} ({all.filter((c) => c.unit === u.id).length})
+          </option>
+        ))}
+      </select>
+      <p className="mt-3 text-[14.5px] text-ink/75">Cards you grade here also join your course&apos;s review schedule.</p>
+      <button type="button" className={`${BTN.primary} mt-4`} disabled={pool.length === 0} onClick={() => start(pool)}>
+        Study {pool.length} cards
+      </button>
+    </div>
   );
 }
 

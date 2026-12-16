@@ -82,7 +82,7 @@ function Detail({ ev }: { ev: HosaEvent }) {
     <div className={`${CARD} p-3.5`}>
       <div className="flex flex-wrap items-center gap-2">
         <h3 className="display text-[18px]">{ev.name}</h3>
-        {ev.placeholder && <Sticker color="#fbe38a" tilt={2} className="!text-[12px]">not converted yet</Sticker>}
+        {ev.placeholder && <Sticker color="#fbe38a" tilt={2} className="!text-[12px]">no rating sheets yet</Sticker>}
       </div>
       <p className="mt-1 text-[12.5px] font-semibold text-muted">
         {ev.category} · Team size: {ev.teamSize}

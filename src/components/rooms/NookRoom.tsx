@@ -182,7 +182,7 @@ function Steps({ onBack, say }: { onBack: () => void; say: Say }) {
     return (
       <div>
         <SheetHead title="Steps board" onBack={onBack} />
-        <p className="text-[14px] font-semibold">No skill checklists are converted yet, so there are no steps to order.</p>
+        <p className="text-[14px] font-semibold">This event&apos;s rating sheets aren&apos;t in the app yet, so there are no steps to order.</p>
       </div>
     );
   }
