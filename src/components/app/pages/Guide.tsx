@@ -47,8 +47,8 @@ export function Guide() {
         <div className="min-w-0 space-y-10">
           {ev.placeholder && (
             <div className={`${CARD} p-5`}>
-              <h2 className="display text-[22px]">Not converted yet</h2>
-              <p className="mt-2 text-[15px] text-ink/75">The guideline file for this event has not been converted, so the details below are placeholders. Open the official guidelines for the real rules.</p>
+              <h2 className="display text-[22px]">Guidelines not in the app yet</h2>
+              <p className="mt-2 text-[15px] text-ink/75">This event&apos;s guidelines and rating sheets aren&apos;t in the app yet, so the format below is a placeholder. Open the official guidelines for the real rules. Its course, written practice and drills are ready.</p>
             </div>
           )}
 
@@ -146,7 +146,7 @@ export function Guide() {
                   <span className="text-[15px] font-medium">{e.name}</span>
                   <span className="block text-[13px] text-muted">
                     {e.category}
-                    {e.placeholder ? ", not converted yet" : `, ${e.skills.length} skill${e.skills.length === 1 ? "" : "s"}`}
+                    {e.placeholder ? ", no rating sheets yet" : `, ${e.skills.length} skill${e.skills.length === 1 ? "" : "s"}`}
                   </span>
                 </div>
                 {on ? (

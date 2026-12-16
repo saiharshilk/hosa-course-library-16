@@ -13,6 +13,7 @@ const KEY = "hosa.course.v1";
 const DAY = 86_400_000;
 const BOX_DAYS = [1, 2, 4, 8, 16, 32];
 const WEAK_SET = 20;
+const EARLY_SET = 30;
 
 function load(slug: string): Progress {
   try {
@@ -85,8 +86,11 @@ export async function resolveDay(slug: string, c: Content, p: PlanDay, now = Dat
     return { ...base, unit: { id: u.id, title: u.title, level: u.level }, lesson: u.lesson, cards: pick(c.cards, p.cardIds), quiz: pick(c.questions, p.questionIds) };
   }
   if (p.kind === "review") {
-    const due = Object.entries(s.cards).filter(([, v]) => v.due <= now).sort((a, b) => a[1].due - b[1].due).map(([id]) => id);
-    return { ...base, cards: pick(c.cards, due) };
+    const learned = Object.entries(s.cards).sort((a, b) => a[1].due - b[1].due);
+    const due = learned.filter(([, v]) => v.due <= now).map(([id]) => id);
+    if (due.length) return { ...base, early: false, cards: pick(c.cards, due) };
+    // Ahead of the calendar: nothing is due yet, so review the learned cards early.
+    return { ...base, early: true, cards: pick(c.cards, learned.slice(0, EARLY_SET).map(([id]) => id)) };
   }
   if (p.kind === "mock-test") {
     const m = await c.mock(p.mock!);

@@ -22,7 +22,7 @@ export function EventList() {
                 <span className="flex items-center gap-2.5">
                   <span className={`h-[7px] w-[7px] shrink-0 rounded-full ${ready ? "bg-teal" : "border border-ink/30"}`} aria-hidden />
                   <span>{e.name}</span>
-                  {!ready && <span className="whitespace-nowrap text-[12px] font-normal text-muted">not converted yet</span>}
+                  {!ready && <span className="whitespace-nowrap text-[12px] font-normal text-muted">course only</span>}
                 </span>
               </th>
               <td className="num hidden whitespace-nowrap py-[4px] pr-3 text-ink/75 sm:table-cell">

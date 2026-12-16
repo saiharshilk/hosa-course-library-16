@@ -49,6 +49,7 @@ function CourseFor({ event, progress, reload }: { event: HosaEvent; progress: Co
       <DayRun
         event={event}
         at={open}
+        firstOfUnit={firstOfUnit(days, open)}
         preloaded={next && next.week === open.week && next.day === open.day ? next : null}
         onLeave={(done) => {
           setOpen(null);
@@ -115,7 +116,15 @@ function CourseFor({ event, progress, reload }: { event: HosaEvent; progress: Co
 
 type Step = "read" | "cards" | "quiz" | "finish";
 
-function DayRun({ event, at, preloaded, onLeave }: { event: HosaEvent; at: { week: number; day: number }; preloaded: CourseDay | null; onLeave: (done: boolean) => void }) {
+/** For a lesson day that isn't its unit's first, the unit's first lesson day; else null. */
+function firstOfUnit(days: CourseProgress["days"], at: { week: number; day: number }) {
+  const me = days.find((d) => d.week === at.week && d.day === at.day);
+  if (!me || me.kind !== "lesson") return null;
+  const first = days.find((d) => d.kind === "lesson" && d.unit === me.unit)!;
+  return first === me ? null : { week: first.week, day: first.day };
+}
+
+function DayRun({ event, at, firstOfUnit, preloaded, onLeave }: { event: HosaEvent; at: { week: number; day: number }; firstOfUnit: { week: number; day: number } | null; preloaded: CourseDay | null; onLeave: (done: boolean) => void }) {
   const [day, setDay] = useState<CourseDay | null>(preloaded);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -140,8 +149,15 @@ function DayRun({ event, at, preloaded, onLeave }: { event: HosaEvent; at: { wee
   if (day.kind === "mock-test") return <MockDay event={event} day={day} onFinish={finish} onLeave={() => onLeave(false)} />;
   return (
     <AppShell title={`${title}: ${day.unit?.title ?? KIND[day.kind]}`} intro={`${KIND[day.kind]}, about ${day.minutes} minutes`} actions={back}>
-      {day.kind === "lesson" && <LessonDay event={event} day={day} onFinish={finish} />}
-      {day.kind === "review" && <ReviewDay event={event} cards={day.cards ?? []} onFinish={finish} />}
+      {day.kind === "lesson" && <LessonDay event={event} day={day} firstOfUnit={firstOfUnit} onFinish={finish} />}
+      {day.kind === "review" && (
+        <>
+          {day.early && (day.cards ?? []).length > 0 && (
+            <p className="mb-6 max-w-[62ch] text-[15px] text-ink/80">You&apos;re ahead of the calendar, so nothing is due yet. These are the cards you&apos;ve learned so far, the soonest due first.</p>
+          )}
+          <ReviewDay event={event} cards={day.cards ?? []} onFinish={finish} />
+        </>
+      )}
       {day.kind === "weak-area-review" && (
         <>
           <p className="mb-6 max-w-[62ch] text-[15px] text-ink/80">
@@ -154,12 +170,13 @@ function DayRun({ event, at, preloaded, onLeave }: { event: HosaEvent; at: { wee
   );
 }
 
-function LessonDay({ event, day, onFinish }: { event: HosaEvent; day: CourseDay; onFinish: () => void }) {
+function LessonDay({ event, day, firstOfUnit, onFinish }: { event: HosaEvent; day: CourseDay; firstOfUnit: { week: number; day: number } | null; onFinish: () => void }) {
   const [step, setStep] = useState<Step>("read");
+  const [reread, setReread] = useState(false);
   const cards = day.cards ?? [];
   const quiz = day.quiz ?? [];
   const steps: { id: Step; name: string }[] = [
-    { id: "read", name: "Read" },
+    { id: "read", name: firstOfUnit ? "Recap" : "Read" },
     { id: "cards", name: `${cards.length} new cards` },
     { id: "quiz", name: `Quiz of ${quiz.length}` },
   ];
@@ -173,7 +190,27 @@ function LessonDay({ event, day, onFinish }: { event: HosaEvent; day: CourseDay;
           </li>
         ))}
       </ol>
-      {step === "read" && (
+      {step === "read" && firstOfUnit && (
+        <>
+          <p className="max-w-[62ch] text-[16px] text-ink/85">
+            You started this unit on week {firstOfUnit.week}, day {firstOfUnit.day}. Today adds {cards.length} new cards and a quiz of {quiz.length} on the same lesson.
+          </p>
+          <div className="mt-5 flex flex-wrap gap-2">
+            <button type="button" className={BTN.primary} onClick={() => setStep("cards")}>
+              Go to today&apos;s cards
+            </button>
+            <button type="button" className={BTN.secondary} onClick={() => setReread(!reread)} aria-expanded={reread}>
+              {reread ? "Hide the lesson" : "Read the lesson again"}
+            </button>
+          </div>
+          {reread && (
+            <div className="mt-8">
+              <Markdown text={day.lesson ?? ""} />
+            </div>
+          )}
+        </>
+      )}
+      {step === "read" && !firstOfUnit && (
         <>
           <Markdown text={day.lesson ?? ""} />
           <button type="button" className={`${BTN.primary} mt-8`} onClick={() => setStep("cards")}>
@@ -222,7 +259,7 @@ function CardRun({ cards, doneLabel, onDone }: { cards: Card[]; doneLabel: strin
   );
 }
 
-function CardFace({ card, shown, onShow, n, of }: { card: Card; shown: boolean; onShow: () => void; n: number; of: number }) {
+export function CardFace({ card, shown, onShow, n, of }: { card: Card; shown: boolean; onShow: () => void; n: number; of: number }) {
   return (
     <div className={`${CARD} p-5 md:p-6`}>
       <p className="num text-[13px] text-muted">
@@ -247,7 +284,7 @@ function ReviewDay({ event, cards, onFinish }: { event: HosaEvent; cards: Card[]
   if (i >= cards.length) {
     return (
       <div>
-        <p className="text-[15px] text-ink/80">{cards.length ? `All ${cards.length} due cards reviewed.` : "Nothing is due today. Cards from your lessons come back here as they fall due."}</p>
+        <p className="text-[15px] text-ink/80">{cards.length ? `All ${cards.length} due cards reviewed.` : "You haven't learned any cards yet. Finish a lesson day first, and its cards come back here."}</p>
         <button type="button" className={`${BTN.primary} mt-4`} onClick={onFinish}>
           Finish the day
         </button>

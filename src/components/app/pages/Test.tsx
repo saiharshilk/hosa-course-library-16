@@ -91,7 +91,7 @@ function TestFor({ event }: { event: HosaEvent }) {
             )}
             {event.placeholder && (
               <p className="mb-8 rounded-[10px] border border-line border-l-[3px] border-l-sun bg-surface px-4 py-3 text-[15px] text-ink/80">
-                The format for {event.name} is not converted yet, so the full test uses a placeholder 50 questions in 60 minutes.
+                The official test format for {event.name} isn&apos;t in the app yet, so the full test uses 50 questions in 60 minutes. Check the event guidelines for the real format.
               </p>
             )}
 

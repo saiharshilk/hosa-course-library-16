@@ -41,7 +41,7 @@ export const KIND_LABEL: Record<Attempt["kind"], string> = {
 export function PlaceholderNote({ event }: { event: HosaEvent }) {
   return (
     <div className="rounded-[10px] border border-line border-l-[3px] border-l-amber bg-surface px-4 py-3 text-[14.5px] text-ink/80">
-      The rating sheets for {event.name} are not converted yet, so there are no skills to practise here. Read the{" "}
+      The rating sheets for {event.name} aren&apos;t in the app yet, so there are no skills to practise here. Its course, written test and drills are ready. Read the{" "}
       <Link href="/app/guide" className="text-teal underline underline-offset-2">
         event guide
       </Link>{" "}

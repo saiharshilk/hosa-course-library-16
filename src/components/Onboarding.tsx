@@ -144,7 +144,7 @@ export function Onboarding() {
                         <span className={`block text-[15px] ${on ? "font-medium text-teal-deep" : ""}`}>{e.name}</span>
                         <span className="block text-[13px] text-muted">
                           {e.category}
-                          {e.placeholder ? ", not converted yet" : ""}
+                          {e.placeholder ? ", course only, no rating sheets yet" : ""}
                         </span>
                       </span>
                       {on && (

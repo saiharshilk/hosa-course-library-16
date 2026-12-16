@@ -49,7 +49,7 @@ function EventSwitch() {
           {EVENTS.map((e) => (
             <option key={e.slug} value={e.slug}>
               {e.name}
-              {e.placeholder ? " (not converted yet)" : ""}
+              {e.placeholder ? " (no rating sheets yet)" : ""}
             </option>
           ))}
         </select>
