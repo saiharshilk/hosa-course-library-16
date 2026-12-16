@@ -72,7 +72,7 @@ Progress (`:uid` is the browser's id)
 Each course is a 12-week plan of 60 days. `GET .../course` lists every day with `done` and gives `next`, the first unfinished day, with everything needed to do it:
 
 - `lesson`: `unit`, `lesson` (Markdown), `cards` (the day's new cards), `quiz` (`Question[]`).
-- `review`: `cards` due for review.
+- `review`: `cards` due for review. When nothing is due yet (the learner is ahead of the calendar), `early` is true and `cards` holds up to 30 learned cards, soonest due first.
 - `weak-area-review`: `questions`, the missed list first, then questions from units already studied, up to 20. `missed` says how many came from the missed list.
 - `mock-test`: `mock` (`{ id, title, minutes }`) and `questions`.
 

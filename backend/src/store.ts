@@ -40,6 +40,7 @@ export function openStore(path: string) {
     putCard: db.prepare("INSERT INTO cards (uid, event, card, box, due) VALUES (?, ?, ?, ?, ?) ON CONFLICT (uid, card) DO UPDATE SET box = excluded.box, due = excluded.due"),
     introCard: db.prepare("INSERT OR IGNORE INTO cards (uid, event, card, box, due) VALUES (?, ?, ?, 0, ?)"),
     due: db.prepare("SELECT card FROM cards WHERE uid = ? AND event = ? AND due <= ? ORDER BY due"),
+    soonest: db.prepare("SELECT card FROM cards WHERE uid = ? AND event = ? ORDER BY due LIMIT ?"),
     finishDay: db.prepare("INSERT OR IGNORE INTO days (uid, event, week, day, at) VALUES (?, ?, ?, ?, ?)"),
     days: db.prepare("SELECT week, day FROM days WHERE uid = ? AND event = ? ORDER BY week, day"),
   };
@@ -93,6 +94,10 @@ export function openStore(path: string) {
     },
     dueCards(uid: string, event: string, now = Date.now()): string[] {
       return (q.due.all(uid, event, now) as { card: string }[]).map((r) => r.card);
+    },
+    /** Learned cards, soonest due first: for reviewing early when nothing is due yet. */
+    soonestCards(uid: string, event: string, limit: number): string[] {
+      return (q.soonest.all(uid, event, limit) as { card: string }[]).map((r) => r.card);
     },
 
     /** Marks a plan day done and puts its new cards into box 0, due tomorrow. Repeats are no-ops. */

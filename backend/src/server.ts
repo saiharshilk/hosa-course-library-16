@@ -9,6 +9,8 @@ const GRADES = ["again", "good", "easy"];
 const UID = /^[A-Za-z0-9_-]{8,64}$/;
 /** Weak-area days serve the missed list topped up to this many questions. */
 const WEAK_SET = 20;
+/** A review day with nothing due (the learner is ahead of the calendar) reviews this many learned cards early. */
+const EARLY_SET = 30;
 
 class HttpError extends Error {
   status: number;
@@ -76,7 +78,11 @@ export function createApp(courses: Map<string, Course>, store: Store, opts: { co
       const unit = c.units.find((u) => u.id === d.unit)!;
       return { ...base, unit: { id: unit.id, title: unit.title, level: unit.level }, lesson: lessonMarkdown(c, unit), cards: cs(c, d.cardIds), quiz: qs(c, d.questionIds) };
     }
-    if (d.kind === "review") return { ...base, cards: cs(c, store.dueCards(uid, c.slug)) };
+    if (d.kind === "review") {
+      const due = store.dueCards(uid, c.slug);
+      if (due.length) return { ...base, early: false, cards: cs(c, due) };
+      return { ...base, early: true, cards: cs(c, store.soonestCards(uid, c.slug, EARLY_SET)) };
+    }
     if (d.kind === "mock-test") {
       const m = c.mocks.find((x) => x.id === d.mock)!;
       return { ...base, mock: { id: m.id, title: m.title, minutes: m.minutes }, questions: qs(c, m.questionIds) };

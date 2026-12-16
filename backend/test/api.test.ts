@@ -127,6 +127,10 @@ test("working through the course plan", async () => {
 
   // The day's cards are due tomorrow, not today.
   assert.equal((await get(`${p}/review`)).body.length, 0);
+  // A review day with nothing due yet reviews the learned cards early instead of showing nothing.
+  const reviewDay = (await get(`${p}/days/1/5`)).body;
+  assert.equal(reviewDay.early, true);
+  assert.equal(reviewDay.cards.length, start.next.cards.length);
   const due = store.dueCards(uid, "genetics", Date.now() + 86_400_000 + 1000);
   assert.deepEqual(due.sort(), start.next.cards.map((c: { id: string }) => c.id).sort());
 
