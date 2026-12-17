@@ -9,8 +9,7 @@ import { BTN, Choice, SheetHead, Sticker } from "@/components/ui";
 import { bandOf } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import { saveAttempt } from "@/lib/progress";
-import { questionsFor, shuffle } from "@/lib/mock/questions";
-import { TOPICS, type Question } from "@/lib/mock/types";
+import { shuffle, type Question } from "@/lib/practice";
 import { api, useCourse } from "@/lib/api";
 
 const KEY = "hosa.missed";
@@ -91,7 +90,7 @@ type Say = (s: string | null) => void;
 function Bed({ event, leave, say, onAnswer }: { event?: string; leave: () => void; say: Say; onAnswer: (q: Question, ok: boolean) => void }) {
   const course = useCourse(event ?? "");
   const fromCourse = course.status === "ready";
-  const topics = fromCourse ? course.info!.topics : TOPICS;
+  const topics = fromCourse ? course.info!.topics : [];
   const [topic, setTopic] = useState<string | null>(null);
   const [qs, setQs] = useState<Question[]>([]);
   const [i, setI] = useState(0);
@@ -99,7 +98,7 @@ function Bed({ event, leave, say, onAnswer }: { event?: string; leave: () => voi
 
   const pick = (t: string) => {
     setTopic(t);
-    setQs(shuffle(fromCourse ? course.questions.filter((q) => q.topic === t) : questionsFor(t, event)).slice(0, 10));
+    setQs(shuffle(course.questions.filter((q) => q.topic === t)).slice(0, 10));
     setI(0);
     setRight(0);
     say(null);
@@ -110,6 +109,7 @@ function Bed({ event, leave, say, onAnswer }: { event?: string; leave: () => voi
     return (
       <div>
         <SheetHead title="Patient bed" sub="Pick a topic for a ten-question drill" onBack={leave} />
+        {!fromCourse && <p className="text-[14.5px] font-semibold">{course.status === "loading" ? "Loading the question bank." : "The question bank couldn't be loaded. Check your connection and reload the page."}</p>}
         <div className="grid gap-2 sm:grid-cols-2">
           {topics.map((t) => (
             <button key={t.id} type="button" onClick={() => pick(t.id)} className="rounded-[8px] border border-line bg-white px-3 py-2 text-left text-[14.5px] font-semibold">
@@ -117,7 +117,7 @@ function Bed({ event, leave, say, onAnswer }: { event?: string; leave: () => voi
             </button>
           ))}
         </div>
-        <p className="mt-3 text-[12.5px] font-semibold text-muted">Practice items written for this app, not official HOSA test questions.</p>
+        <p className="mt-3 text-[12.5px] font-semibold text-muted">Questions from your event&apos;s course, not official HOSA test items.</p>
       </div>
     );
   }

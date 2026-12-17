@@ -5,8 +5,7 @@ import { AppShell } from "../AppShell";
 import { BTN, CARD, Choice, ScoreBar } from "@/components/ui";
 import type { HosaEvent } from "@/lib/hosa-config";
 import { PASS_SHARE } from "@/lib/hosa-config";
-import { questionsFor as mockQuestionsFor, shuffle } from "@/lib/mock/questions";
-import { TOPICS, type Question } from "@/lib/mock/types";
+import { shuffle, type Question } from "@/lib/practice";
 import { bests, loadAttempts, saveAttempt } from "@/lib/progress";
 import { Loading, PRACTICE_NOTE, pct, useEvent } from "./studyShared";
 import { FormPanel, Meter, SectionLabel, ago } from "../parts";
@@ -32,12 +31,19 @@ export function Drills() {
   const course = useCourse(event?.slug ?? "");
   if (!event || course.status === "loading") return <AppShell title="Topic drills" room="ward"><Loading /></AppShell>;
   const fromCourse = course.status === "ready";
-  const topics = fromCourse ? course.info!.topics : TOPICS;
-  const questionsFor = (topic: string, slug: string) => (fromCourse ? course.questions.filter((q) => q.topic === topic) : mockQuestionsFor(topic, slug));
+  if (!fromCourse) {
+    return (
+      <AppShell title="Topic drills" room="ward">
+        <p className="text-[15px] text-ink/80">The question bank for {event.name} couldn&apos;t be loaded. Check your connection and reload the page.</p>
+      </AppShell>
+    );
+  }
+  const topics = course.info!.topics;
+  const questionsFor = (topic: string) => course.questions.filter((q) => q.topic === topic);
   return <DrillsFor key={event.slug} event={event} TOPICS={topics} questionsFor={questionsFor} fromCourse={fromCourse} />;
 }
 
-function DrillsFor({ event, TOPICS, questionsFor, fromCourse }: { event: HosaEvent; TOPICS: { id: string; name: string }[]; questionsFor: (topic: string, slug: string) => Question[]; fromCourse: boolean }) {
+function DrillsFor({ event, TOPICS, questionsFor, fromCourse }: { event: HosaEvent; TOPICS: { id: string; name: string }[]; questionsFor: (topic: string, slug?: string) => Question[]; fromCourse: boolean }) {
   const [run, setRun] = useState<Run | null>(null);
   const [missed, setMissed] = useState<Question[]>([]);
   const [best, setBest] = useState(() => new Map(bests("drill", event.slug).map((a) => [a.label, a])));

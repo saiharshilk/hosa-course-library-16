@@ -5,7 +5,7 @@ import { AppShell } from "../AppShell";
 import { BTN, CARD, Choice } from "@/components/ui";
 import type { HosaEvent } from "@/lib/hosa-config";
 import { api, MODE, useCourse, useCourseProgress, type Card, type CourseDay, type CourseProgress, type DayKind } from "@/lib/api";
-import type { Question } from "@/lib/mock/types";
+import type { Question } from "@/lib/practice";
 import { saveAttempt } from "@/lib/progress";
 import { Loading, PRACTICE_NOTE, useEvent } from "./studyShared";
 import { FormPanel } from "../parts";
@@ -109,7 +109,7 @@ function CourseFor({ event, progress, reload }: { event: HosaEvent; progress: Co
           ))}
         </ol>
       </FormPanel>
-      <p className="mt-6 text-[13.5px] text-muted">{PRACTICE_NOTE} Built from the course library&apos;s sources; some items are still flagged for review.</p>
+      <p className="mt-6 text-[13.5px] text-muted">{PRACTICE_NOTE} Some items are still flagged for review.</p>
     </AppShell>
   );
 }

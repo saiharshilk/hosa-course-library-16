@@ -3,22 +3,14 @@
 import { useMemo, useState } from "react";
 import { motion } from "motion/react";
 import { WalkShell } from "./WalkShell";
-import { BTN, Flashcard, SheetHead, Sticker } from "@/components/ui";
+import { BTN, SheetHead, Sticker } from "@/components/ui";
 import { EVENTS, eventBySlug, type Skill } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import { saveAttempt } from "@/lib/progress";
-import { TERMS } from "@/lib/mock/terms";
-import type { Term } from "@/lib/mock/types";
+import { useCourseCards, type Card } from "@/lib/api";
+import { CardFace } from "@/components/app/pages/Course";
 import type { Reaction } from "./types";
 
-const KINDS: { id: Term["kind"] | "all"; name: string }[] = [
-  { id: "all", name: "All" },
-  { id: "prefix", name: "Prefixes" },
-  { id: "suffix", name: "Suffixes" },
-  { id: "root", name: "Roots" },
-  { id: "word", name: "Words" },
-  { id: "abbreviation", name: "Abbreviations" },
-];
 
 const shuffle = <T,>(a: T[]) => {
   const b = [...a];
@@ -60,63 +52,70 @@ export function NookRoom() {
 
 type Say = (t: React.ReactNode, r?: "yes" | "no") => void;
 
-function Terms({ onBack, say }: { onBack: () => void; say: Say }) {
-  const [kind, setKind] = useState<Term["kind"] | "all">("all");
-  const [queue, setQueue] = useState<Term[]>(() => [...TERMS]);
-  const [total, setTotal] = useState(TERMS.length);
-  const [known, setKnown] = useState(0);
-  const [round, setRound] = useState(0);
+const TYPE_NAME: Record<string, string> = { term: "Terms", fact: "Facts", calc: "Calculations", abbreviation: "Abbreviations", wordpart: "Word parts" };
 
-  const pick = (k: Term["kind"] | "all") => {
-    const list = shuffle(TERMS.filter((t) => k === "all" || t.kind === k));
+/** The event's course cards. "Again" sends a card to the back of the deck. */
+function Terms({ onBack, say }: { onBack: () => void; say: Say }) {
+  const { profile } = useProfile();
+  const cards = useCourseCards(profile?.event ?? "");
+  const [kind, setKind] = useState("all");
+  const [deck, setDeck] = useState<{ queue: Card[]; total: number; known: number; shown: boolean } | null>(null);
+  const types = cards ? [...new Set(cards.map((c) => c.type))] : [];
+
+  const pick = (k: string) => {
+    const list = shuffle((cards ?? []).filter((c) => k === "all" || c.type === k));
     setKind(k);
-    setQueue(list);
-    setTotal(list.length);
-    setKnown(0);
-    setRound((r) => r + 1);
+    setDeck({ queue: list, total: list.length, known: 0, shown: false });
   };
   const next = (got: boolean) => {
-    const [cur, ...rest] = queue;
-    if (got) {
-      setKnown((k) => k + 1);
-      setQueue(rest);
-      if (!rest.length) say("That's the whole deck. Pick another filter or run it again.", "yes");
-    } else {
-      setQueue([...rest, cur]);
-      say("Again cards come back at the end.", "no");
-    }
-    setRound((r) => r + 1);
+    if (!deck) return;
+    const [cur, ...rest] = deck.queue;
+    if (got && !rest.length) say("That's the whole deck. Pick another filter or run it again.", "yes");
+    if (!got) say("Again cards come back at the end.", "no");
+    setDeck({ ...deck, queue: got ? rest : [...rest, cur], known: deck.known + (got ? 1 : 0), shown: false });
   };
-  const card = queue[0];
 
+  if (!cards) {
+    return (
+      <div>
+        <SheetHead title="Term board" onBack={onBack} />
+        <p className="text-[14.5px] font-semibold">Loading your course&apos;s cards.</p>
+      </div>
+    );
+  }
+  const card = deck?.queue[0];
   return (
     <div>
-      <SheetHead title="Term board" sub="Placeholder practice terms, not an official list." onBack={onBack} />
+      <SheetHead title="Term board" sub="Cards from your event's course." onBack={onBack} />
       <div className="mb-3 flex flex-wrap gap-1.5">
-        {KINDS.map((k) => (
-          <button key={k.id} type="button" className={chip(kind === k.id)} onClick={() => pick(k.id)}>
-            {k.name}
+        {["all", ...types].map((k) => (
+          <button key={k} type="button" className={chip(kind === k && !!deck)} onClick={() => pick(k)}>
+            {k === "all" ? `All (${cards.length})` : `${TYPE_NAME[k] ?? k} (${cards.filter((c) => c.type === k).length})`}
           </button>
         ))}
       </div>
-      {card ? (
+      {!deck ? (
+        <p className="text-[14.5px] font-semibold">Pick a deck to start.</p>
+      ) : card ? (
         <>
           <p className="mb-2 text-[13px] font-semibold text-ink/60">
-            {known} of {total} got it. {queue.length} left.
+            {deck.known} of {deck.total} got it. {deck.queue.length} left.
           </p>
-          <Flashcard key={`${card.term}-${round}`} front={card.term} back={<span>{card.meaning}<span className="mt-2 block text-[12px] font-semibold uppercase text-muted">{card.kind}</span></span>} color="#c9bff0" />
-          <div className="mt-3 flex justify-center gap-3">
-            <button type="button" className={BTN.secondary} onClick={() => next(false)}>
-              Again
-            </button>
-            <button type="button" className={BTN.primary} onClick={() => next(true)}>
-              Got it
-            </button>
-          </div>
+          <CardFace card={card} shown={deck.shown} onShow={() => setDeck({ ...deck, shown: true })} n={deck.known + 1} of={deck.total} />
+          {deck.shown && (
+            <div className="mt-3 flex justify-center gap-3">
+              <button type="button" className={BTN.secondary} onClick={() => next(false)}>
+                Again
+              </button>
+              <button type="button" className={BTN.primary} onClick={() => next(true)}>
+                Got it
+              </button>
+            </div>
+          )}
         </>
       ) : (
         <div className="py-6 text-center">
-          <Sticker color="#a6e3d3">{total ? "Deck cleared" : "No cards here yet"}</Sticker>
+          <Sticker color="#a6e3d3">Deck cleared</Sticker>
           <div className="mt-4">
             <button type="button" className={BTN.primary} onClick={() => pick(kind)}>
               Go again

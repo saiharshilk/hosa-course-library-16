@@ -20,7 +20,7 @@ The real courses come from the course library branch (`backend/`, see its README
       cd <library>/backend && npm start
       NEXT_PUBLIC_API_URL=http://localhost:3200/api npm run dev
 
-With neither, the app runs on the mock data below.
+With neither, pages say the course couldn't be loaded. The app has no invented practice content.
 
 ## GitHub Pages
 
@@ -43,22 +43,22 @@ See `ROOMS.md`. Skills Lab, Exam Hall, Rounds Ward, Terminology Buzzer, Flashcar
 ## Where the data comes from
 
 - `data/events/*.json`: event facts and skill rating sheets (steps, points, time limits) extracted from each event's 2026-2027 guidelines in the course library. Verify against the official PDFs before relying on them.
-- Life Support Skills, Nursing Assisting and Veterinary Science have no converted guideline yet, so they show as placeholders.
+- Forensic Science, Life Support Skills, Nursing Assisting, Physician Assistant: Medical Case Challenge and Veterinary Science have courses but no guidelines or rating sheets in the app yet, so they have no skills and an assumed 50-question, 60-minute test format.
 - `src/lib/hosa-config.ts`: events, levels, the 70% Round Two mark, score bands.
 
 ## What comes from the course library
 
 - `/app/course`: the event's 12-week plan. Each day is a lesson (reading, new flashcards, a short quiz), a flashcard review, a weak-area review or a timed mock test. Finished days, card reviews and missed questions are saved by the API, or in the browser in static mode.
-- The written test, topic drills (and the Ward room's bed) use the course question bank and the event's own test topics.
+- The written test, topic drills, the Exam Hall and the Ward room's bed use the course question bank and the event's own test topics.
+- Flashcards and the Flashcard Nook use the course's cards. The Terminology Buzzer uses the course's term cards when it has at least 20, otherwise its questions.
+- The landing page's sample question is a real Genetics course question.
+- Equipment (the kit game, the equipment list and the Supply Room) uses only the equipment named on rating sheets.
 - Profile and scores are kept in localStorage. In server mode they are also copied to the API under an anonymous id made in the browser (`hosa.uid.v1`). There are no accounts yet.
 - Static mode keeps course progress (finished days, card boxes, answers) in localStorage (`hosa.course.v1`), so it lives on one device.
 - Client: `src/lib/api.ts` (both modes), `src/lib/localCourse.ts` (static-mode progress).
 
-## What is still mocked
+## Known gaps
 
-- `src/lib/mock/questions.ts`: 90 placeholder practice questions (not official test items), used only when the API is down or has no course for the event.
-- `src/lib/mock/terms.ts`: 120 medical terms for flashcards and the buzzer.
-- `src/lib/mock/equipment.ts`: 45 equipment items for the supply room.
 - Equipment lists per skill are partial (most guidelines keep them in an appendix that wasn't converted).
 - The partner bean is a local stand-in, not synced.
 - The missed-question list on the drills page is kept separately from the course's own missed list that weak-area days use.

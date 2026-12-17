@@ -1,6 +1,6 @@
 "use client";
 
-import type { Question } from "./mock/types";
+import type { Question } from "./practice";
 import type { Card, CourseDay, CourseProgress, DayKind } from "./api";
 
 /* Static mode (GitHub Pages): course files come from /courses/*.json and progress stays in this browser.

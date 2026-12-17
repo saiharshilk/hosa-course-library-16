@@ -6,8 +6,8 @@ import { eventBySlug, type HosaEvent } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import { loadAttempts, type Attempt } from "@/lib/progress";
 
-/** Practice items are placeholders written for this app. */
-export const PRACTICE_NOTE = "Practice questions written for this app, not official HOSA test items.";
+/** Every practice item comes from the event's course, built from its textbooks and guidelines. */
+export const PRACTICE_NOTE = "Questions from your event's course, built from its textbooks and guidelines. Not official HOSA test items.";
 
 /** The signed-in event, or null until the profile has loaded. */
 export function useEvent(): { event: HosaEvent | null } {

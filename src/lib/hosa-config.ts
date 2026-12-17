@@ -102,3 +102,10 @@ export const BANDS = [
   { min: 0, label: "Keep practising", color: "#cc4436" },
 ];
 export const bandOf = (share: number) => BANDS.find((b) => share >= b.min)!;
+
+/** Every piece of equipment named on a rating sheet, once each (case-insensitive). */
+export const EQUIPMENT_NAMES: string[] = (() => {
+  const seen = new Map<string, string>();
+  for (const e of EVENTS) for (const s of e.skills) for (const n of s.equipment) if (!seen.has(n.trim().toLowerCase())) seen.set(n.trim().toLowerCase(), n.trim());
+  return [...seen.values()];
+})();

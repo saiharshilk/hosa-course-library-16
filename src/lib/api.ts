@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import type { Question } from "./mock/types";
+import type { Question } from "./practice";
 import { courseProgress, local, resolveDay, type Content, type PlanDay } from "./localCourse";
 
 /* Course data for the pages, in one of two modes:
@@ -9,7 +9,7 @@ import { courseProgress, local, resolveDay, type Content, type PlanDay } from ".
      course API in backend/ on the course-library branch.
    - static: no API URL (GitHub Pages). Content comes from JSON files exported into public/courses/ at build time
      (backend: npm run export), and progress stays in this browser (src/lib/localCourse.ts).
-   When neither has a course for the event, pages fall back to the mock data. */
+   There is no invented fallback content: when the course can't be loaded, pages say so. */
 
 export const API_URL = process.env.NEXT_PUBLIC_API_URL ?? "";
 export const MODE: "server" | "static" = API_URL ? "server" : "static";

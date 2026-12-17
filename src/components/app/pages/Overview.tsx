@@ -5,7 +5,6 @@ import { AppShell } from "../AppShell";
 import { BTN } from "@/components/ui";
 import { PASS_SHARE, type HosaEvent } from "@/lib/hosa-config";
 import type { Attempt } from "@/lib/progress";
-import { TOPICS } from "@/lib/mock/types";
 import { useCourse, useCourseProgress } from "@/lib/api";
 import { FormPanel, Meter, SectionLabel, TopicWeights, ago } from "../parts";
 import { Odometer } from "../Odometer";
@@ -67,7 +66,7 @@ export function Overview() {
     .sort((a, b) => share(a.b!) - share(b.b!))[0];
   const untried = event.skills.find((s) => !bestFor(s));
   const drillBest = bestMap(attempts.filter((a) => a.kind === "drill"));
-  const topics = course.info?.topics ?? TOPICS;
+  const topics = course.info?.topics ?? [];
   const topic = topics.map((t) => ({ t, b: drillBest.get(t.name) })).sort((a, b) => (a.b ? share(a.b) : -1) - (b.b ? share(b.b) : -1))[0];
   const next: { title: string; meta: string; href: string; critical?: boolean }[] = [];
   if (progress?.next) next.push({ title: `Continue your course: week ${progress.next.week}, day ${progress.next.day}`, meta: `${progress.finished} of ${progress.total} days done. Today: ${DAY_KIND[progress.next.kind]}, about ${progress.next.minutes} minutes`, href: "/app/course" });

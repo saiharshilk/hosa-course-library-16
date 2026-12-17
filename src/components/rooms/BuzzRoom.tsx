@@ -2,16 +2,34 @@
 
 const stamp = () => Date.now();
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { WalkShell } from "./WalkShell";
 import type { Reaction } from "./types";
 import { BTN, SheetHead, Sticker } from "@/components/ui";
 import { bandOf } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import { saveAttempt } from "@/lib/progress";
-import { shuffle } from "@/lib/mock/questions";
-import { TERMS } from "@/lib/mock/terms";
-import type { Term } from "@/lib/mock/types";
+import { shuffle, type Question } from "@/lib/practice";
+import { useCourse, useCourseCards, type Card } from "@/lib/api";
+
+/** One round: the host reads `meaning`, and `term` is the right one of `choices`. */
+interface Term { term: string; meaning: string; choices: string[] }
+
+const TERM_FRONT = /^(?:what (?:is|are|does) (?:an? |the )?|define |what do(?:es)? (?:the )?(?:abbreviation |term )?)(.+?)(?: mean| stand for)?\?$/i;
+/** Below this many term cards, a course's buzzer uses its questions instead. */
+const MIN_TERMS = 20;
+
+/** Clues from the event's course: its term cards (meaning, then pick the term) when it has enough, else its questions. */
+function buildClues(cards: Card[], questions: Question[]): { termMode: boolean; clues: Term[] } {
+  const terms = cards
+    .filter((c) => c.type === "term" || c.type === "abbreviation" || c.type === "wordpart")
+    .map((c) => ({ term: TERM_FRONT.exec(c.front.trim())?.[1] ?? "", meaning: c.back }))
+    .filter((t) => t.term && t.term.length <= 60);
+  if (terms.length >= MIN_TERMS) {
+    return { termMode: true, clues: terms.map((t) => ({ ...t, choices: [t.term, ...shuffle(terms.filter((o) => o.term !== t.term)).slice(0, 3).map((o) => o.term)] })) };
+  }
+  return { termMode: false, clues: questions.map((q) => ({ term: q.options[q.answer], meaning: q.q, choices: [...q.options] })) };
+}
 
 const ROUNDS = 10;
 const MS_PER_CHAR = 38;
@@ -30,6 +48,10 @@ interface BotPlan {
 
 export function BuzzRoom() {
   const { profile } = useProfile();
+  const course = useCourse(profile?.event ?? "");
+  const cards = useCourseCards(profile?.event ?? "");
+  const ready = course.status === "ready";
+  const { termMode, clues } = useMemo(() => (ready && cards ? buildClues(cards, course.questions) : { termMode: false, clues: [] }), [ready, cards, course.questions]);
   const [spot, setSpot] = useState<string | null>(null);
   const [phase, setPhase] = useState<Phase>("idle");
   const [deck, setDeck] = useState<Term[]>([]);
@@ -47,12 +69,7 @@ export function BuzzRoom() {
   const term = deck[round];
   const meaning = term?.meaning ?? "";
 
-  const makeOptions = (t: Term) => {
-    const others = TERMS.filter((x) => x.term !== t.term);
-    const sameKind = shuffle(others.filter((x) => x.kind === t.kind));
-    const rest = shuffle(others.filter((x) => x.kind !== t.kind));
-    return shuffle([t.term, ...[...sameKind, ...rest].slice(0, 3).map((x) => x.term)]);
-  };
+  const makeOptions = (t: Term) => shuffle(t.choices);
 
   const startRound = (d: Term[], r: number) => {
     const t = d[r];
@@ -72,7 +89,7 @@ export function BuzzRoom() {
   };
 
   const begin = () => {
-    const d = shuffle(TERMS).slice(0, ROUNDS);
+    const d = shuffle(clues).slice(0, ROUNDS);
     if (d.length === 0) return;
     setDeck(d);
     setScores(ZERO);
@@ -163,10 +180,10 @@ export function BuzzRoom() {
   const says = (() => {
     if (phase === "read") return meaning.slice(0, chars) || "...";
     if (phase === "botbuzz") return note;
-    if (phase === "pick") return "Which term is it?";
+    if (phase === "pick") return termMode ? "Which term is it?" : "Which answer is it?";
     if (phase === "reveal") return note;
     if (phase === "done") return `That is ${scores.you} of ${deck.length}. Well played.`;
-    return spot === "podium" ? "Ten terms. Buzz when you know it. Ready when you are." : "Step up to the podium when you are ready.";
+    return spot === "podium" ? `Ten ${termMode ? "terms" : "questions"}. Buzz when you know it. Ready when you are.` : "Step up to the podium when you are ready.";
   })();
 
   const reset = () => {
@@ -190,12 +207,18 @@ export function BuzzRoom() {
     >
       {(_, leave) => (
         <div>
-          <SheetHead title="Buzzer podium" sub={phase === "idle" || phase === "done" ? "Medical terms, prefixes, suffixes and abbreviations" : `Round ${round + 1} of ${deck.length}`} onBack={leave} />
+          <SheetHead title="Buzzer podium" sub={phase === "idle" || phase === "done" ? (termMode ? "Key terms from your event's course" : "Questions from your event's course") : `Round ${round + 1} of ${deck.length}`} onBack={leave} />
           <Board scores={scores} />
           {phase === "idle" && (
             <div className="mt-3">
-              <p className="text-[14px] font-semibold">The host reads a meaning. Buzz first, then pick the term from four. Bot Mo and Bot Ana will try to beat you. Practice terms written for this app.</p>
-              <button type="button" className={`${BTN.primary} mt-3`} onClick={begin} disabled={TERMS.length === 0}>
+              <p className="text-[14px] font-semibold">
+                {clues.length === 0
+                  ? course.status === "none" ? "Your course couldn't be loaded. Check your connection and reload the page." : "Loading your course."
+                  : termMode
+                    ? "The host reads a meaning. Buzz first, then pick the term from four. Bot Mo and Bot Ana will try to beat you."
+                    : "The host reads a question. Buzz first, then pick the answer from four. Bot Mo and Bot Ana will try to beat you."}
+              </p>
+              <button type="button" className={`${BTN.primary} mt-3`} onClick={begin} disabled={clues.length === 0}>
                 Start the game
               </button>
             </div>

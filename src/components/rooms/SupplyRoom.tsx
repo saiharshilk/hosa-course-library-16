@@ -2,25 +2,13 @@
 
 import { useMemo, useState } from "react";
 import { WalkShell } from "./WalkShell";
-import { BTN, Flashcard, SheetHead, Sticker, Timer } from "@/components/ui";
-import { EVENTS, eventBySlug, type Skill } from "@/lib/hosa-config";
+import { BTN, SheetHead, Sticker, Timer } from "@/components/ui";
+import { EQUIPMENT_NAMES, EVENTS, eventBySlug, type Skill } from "@/lib/hosa-config";
+import { CardFace } from "@/components/app/pages/Course";
 import { useProfile } from "@/lib/profile";
 import { saveAttempt } from "@/lib/progress";
-import { EQUIPMENT } from "@/lib/mock/equipment";
-import type { Equipment } from "@/lib/mock/types";
 import type { Reaction } from "./types";
 
-const SHELVES: { id: Equipment["shelf"] | "all"; name: string }[] = [
-  { id: "all", name: "All" },
-  { id: "ppe", name: "PPE" },
-  { id: "vitals", name: "Vitals" },
-  { id: "wound", name: "Wound care" },
-  { id: "airway", name: "Airway" },
-  { id: "lab", name: "Lab" },
-  { id: "mobility", name: "Mobility" },
-  { id: "linen", name: "Linen" },
-  { id: "misc", name: "Other" },
-];
 
 const shuffle = <T,>(a: T[]) => {
   const b = [...a];
@@ -53,7 +41,7 @@ export function SupplyRoom() {
       talking={talking}
       reaction={reaction}
       hint="Shelves: pick every item a skill needs in 60 seconds. Crash cart: equipment flashcards."
-      onArrive={(id) => say(id === "shelves" ? "Pick a skill, then grab what it needs and nothing else." : "Crash cart. Name it, then flip to check what it's for.")}
+      onArrive={(id) => say(id === "shelves" ? "Pick a skill, then grab what it needs and nothing else." : "Crash cart. Name what the skill needs, then flip to check.")}
       onLeave={() => say("Stock check done. See you next shift.")}
     >
       {(at, leave) => (at === "shelves" ? <Shelves onBack={leave} say={say} /> : <Cart onBack={leave} say={say} />)}
@@ -81,7 +69,7 @@ function Shelves({ onBack, say }: { onBack: () => void; say: Say }) {
   const start = (s: { skill: Skill; event: string }) => {
     const need = s.skill.equipment;
     const needSet = new Set(need.map(norm));
-    const pool = EQUIPMENT.map((e) => e.name).filter((n) => !needSet.has(norm(n)));
+    const pool = EQUIPMENT_NAMES.filter((n) => !needSet.has(norm(n)));
     const extra = shuffle(pool).slice(0, Math.min(Math.max(4, need.length), 8));
     setSkill(s);
     setItems(shuffle([...need, ...extra]));
@@ -186,36 +174,49 @@ function Shelves({ onBack, say }: { onBack: () => void; say: Say }) {
   );
 }
 
+/** Equipment flashcards from the rating sheets: a skill on the front, the equipment it needs on the back. */
 function Cart({ onBack, say }: { onBack: () => void; say: Say }) {
-  const [shelf, setShelf] = useState<Equipment["shelf"] | "all">("all");
-  const [deck, setDeck] = useState<Equipment[]>(() => [...EQUIPMENT]);
+  const { profile } = useProfile();
+  const own = profile?.event;
+  const all = EVENTS.flatMap((e) =>
+    e.skills
+      .filter((s) => s.equipment.length > 0)
+      .map((s) => ({ id: `${e.slug}-${s.id}`, event: e.slug, front: `${s.code} ${s.name} (${e.name})`, back: s.equipment.join(", "), type: "equipment", topic: "", unit: "", level: 0 })),
+  );
+  const ownHas = all.some((c) => c.event === own);
+  const [mine, setMine] = useState(ownHas);
+  const [deck, setDeck] = useState(() => shuffle(all.filter((c) => !ownHas || c.event === own)));
   const [i, setI] = useState(0);
-  const pick = (s: Equipment["shelf"] | "all") => {
-    setShelf(s);
-    setDeck(shuffle(EQUIPMENT.filter((e) => s === "all" || e.shelf === s)));
+  const [shown, setShown] = useState(false);
+  const pick = (onlyMine: boolean) => {
+    setMine(onlyMine);
+    setDeck(shuffle(all.filter((c) => !onlyMine || c.event === own)));
     setI(0);
+    setShown(false);
   };
   const card = deck[i];
   const step = (d: number) => {
     setI((x) => (x + d + deck.length) % deck.length);
-    if (d > 0) say("Next item.");
+    setShown(false);
+    if (d > 0) say("Next skill.");
   };
   return (
     <div>
-      <SheetHead title="Crash cart" sub="Placeholder equipment cards, not an official list." onBack={onBack} />
+      <SheetHead title="Crash cart" sub="What each skill needs, from its rating sheet." onBack={onBack} />
       <div className="mb-3 flex flex-wrap gap-1.5">
-        {SHELVES.map((s) => (
-          <button key={s.id} type="button" className={chip(shelf === s.id)} onClick={() => pick(s.id)}>
-            {s.name}
+        {ownHas && (
+          <button type="button" className={chip(mine)} onClick={() => pick(true)}>
+            Your event
           </button>
-        ))}
+        )}
+        <button type="button" className={chip(!mine)} onClick={() => pick(false)}>
+          All events
+        </button>
       </div>
+      {!ownHas && own && <p className="mb-2 text-[13px] font-semibold text-ink/60">Your event&apos;s rating sheets don&apos;t list equipment, so these are other events&apos; skills.</p>}
       {card ? (
         <>
-          <p className="mb-2 text-[13px] font-semibold text-ink/60">
-            Card {i + 1} of {deck.length}
-          </p>
-          <Flashcard key={`${card.id}-${i}`} front={card.name} back={card.what} color="#a6e3d3" />
+          <CardFace card={card} shown={shown} onShow={() => setShown(true)} n={i + 1} of={deck.length} />
           <div className="mt-3 flex justify-center gap-3">
             <button type="button" className={BTN.secondary} onClick={() => step(-1)}>
               Back
@@ -226,7 +227,7 @@ function Cart({ onBack, say }: { onBack: () => void; say: Say }) {
           </div>
         </>
       ) : (
-        <p className="text-[14px] font-semibold">Nothing on this shelf yet.</p>
+        <p className="text-[14px] font-semibold">No rating sheet lists equipment yet.</p>
       )}
     </div>
   );

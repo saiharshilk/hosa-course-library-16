@@ -2,14 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView, useReducedMotion } from "motion/react";
-import { QUESTIONS } from "@/lib/mock/questions";
-import { TOPICS } from "@/lib/mock/types";
+import { useCourse } from "@/lib/api";
 
 /* A Round One practice item that answers itself once you scroll to it: the choice is marked,
-   then the reason appears. Practice content written for the app, not an official test item. */
+   then the reason appears. It is a real question from the Genetics course, not an official test item. */
 
-const Q = QUESTIONS.find((q) => q.id === "vs-06") ?? QUESTIONS[0];
-const TOPIC = TOPICS.find((t) => t.id === Q.topic)?.name ?? "Health science";
+const SAMPLE = { event: "genetics", name: "Genetics", id: "gen-u1-q001" };
 const L = ["A", "B", "C", "D"];
 
 export function QuestionCard() {
@@ -17,17 +15,23 @@ export function QuestionCard() {
   const inView = useInView(ref, { amount: 0.6, once: true });
   const reduce = useReducedMotion();
   const [picked, setPicked] = useState<number | null>(null);
+  const course = useCourse(SAMPLE.event);
+  const Q = course.questions.find((q) => q.id === SAMPLE.id) ?? course.questions[0];
+  const topic = course.info?.topics.find((t) => t.id === Q?.topic)?.name;
   useEffect(() => {
-    if (!inView) return;
+    if (!inView || !Q) return;
     const t = setTimeout(() => setPicked(Q.answer), reduce ? 0 : 1100);
     return () => clearTimeout(t);
-  }, [inView, reduce]);
+  }, [inView, reduce, Q]);
   const done = picked !== null;
 
+  if (!Q) return <div ref={ref} className="min-h-[360px] border-t border-ink/10" aria-hidden />;
   return (
     <div ref={ref} className="border-t border-ink/10">
       <div className="flex flex-wrap items-baseline justify-between gap-x-4 px-5 pb-1 pt-4 text-[13px] text-muted">
-        <span>Practice question, {TOPIC.toLowerCase()}</span>
+        <span>
+          From the {SAMPLE.name} course{topic ? `, ${topic.toLowerCase()}` : ""}
+        </span>
         <span>Not an official test item</span>
       </div>
       <p className="px-5 pb-4 pt-1 text-[17px] font-medium leading-snug text-ink">{Q.q}</p>
