@@ -17,3 +17,22 @@
 ## Drive inventory (02-world-health-and-disparities-google-drive)
 
 - drive-01-health-disparities-in-the-united-states-social-class-race-barr-do.pdf — downloaded
+
+## Health Disparities in the United States (Do) chapters
+
+| Chapter | PDF pages | Pages |
+| --- | --- | ---: |
+| [ch00-preface-and-contents.md](sources/markdown/ch00-preface-and-contents.md) | 9–22 | 14 |
+| [ch01-introduction-to-the-social-roots-of-health-disparities.md](sources/markdown/ch01-introduction-to-the-social-roots-of-health-disparities.md) | 23–34 | 12 |
+| [ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md](sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md) | 35–60 | 26 |
+| [ch03-the-relationship-between-socioeconomic-status-and-health.md](sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md) | 61–85 | 25 |
+| [ch04-understanding-how-low-social-status-leads-to-poor-health.md](sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md) | 86–124 | 39 |
+| [ch05-race-ethnicity-and-health.md](sources/markdown/ch05-race-ethnicity-and-health.md) | 125–152 | 28 |
+| [ch06-race-ethnicity-socioeconomic-status-and-health.md](sources/markdown/ch06-race-ethnicity-socioeconomic-status-and-health.md) | 153–189 | 37 |
+| [ch07-children-s-health-disparities.md](sources/markdown/ch07-children-s-health-disparities.md) | 190–217 | 28 |
+| [ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md](sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md) | 218–251 | 34 |
+| [ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md](sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md) | 252–282 | 31 |
+| [ch10-when-if-ever-is-it-appropriate-to-use-a-patient-s-race-ethnicity.md](sources/markdown/ch10-when-if-ever-is-it-appropriate-to-use-a-patient-s-race-ethnicity.md) | 283–300 | 18 |
+| [ch11-what-should-we-do-to-reduce-health-disparities.md](sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md) | 301–330 | 30 |
+| [ch99-references.md](sources/markdown/ch99-references.md) | 331–368 | 38 |
+| [ch99-index.md](sources/markdown/ch99-index.md) | 369–380 | 12 |
