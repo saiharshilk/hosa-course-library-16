@@ -1,0 +1,50 @@
+[
+ {
+  "id": "bd01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Both books are `copyrighted`. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "bd02",
+  "category": "weights",
+  "severity": "high",
+  "status": "open",
+  "issue": "No official test plan; equal weights assumed across six topics.",
+  "affects": "all"
+ },
+ {
+  "id": "bd03",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "Three web references named by HOSA (Lancet framework article, Residency Advisor, GESDA) are not in the repo, and HOSA's sample question on macro/meso/micro allocation levels cannot be answered from these cards.",
+  "affects": "all"
+ },
+ {
+  "id": "bd04",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Thin: about 15 facts per unit from 20 to 70 KB chapters. The 2026-2027 debate topic (allocating resources by likelihood of long-term survival) is touched only through the rationing, QALY and aggregation chapters; no pro/con arguments.",
+  "affects": "all"
+ },
+ {
+  "id": "bd05",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Levy's findings are described as in her book (own studies); some stems paraphrase partial sentences. Several distractors were hand-written quickly and are loosely worded.",
+  "affects": "all"
+ },
+ {
+  "id": "bd06",
+  "category": "accuracy",
+  "severity": "low",
+  "status": "open",
+  "issue": "The text is OCR from a converted PDF; a few passages (e.g. the DALY definition) are cut off, so the DALY 'ideal' wording is inferred from the surrounding text.",
+  "affects": "all"
+ }
+]
