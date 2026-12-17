@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { useReducedMotion } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { EVENTS } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import { NOT_AFFILIATED } from "@/components/ui";

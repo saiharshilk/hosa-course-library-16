@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { useInView, useReducedMotion } from "motion/react";
+import { useInView } from "motion/react";
+import { useReducedMotion } from "@/lib/useReducedMotion";
 import { EVENTS, PASS_SHARE } from "@/lib/hosa-config";
 import { ScoreBar } from "@/components/ui";
 import { Tick } from "./parts";
