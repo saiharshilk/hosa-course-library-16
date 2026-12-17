@@ -2,7 +2,7 @@
 
 const stamp = () => Date.now();
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { WalkShell } from "./WalkShell";
 import type { Reaction } from "./types";
@@ -10,15 +10,16 @@ import { BTN, CARD, Choice, Sticker, SheetHead, Timer } from "@/components/ui";
 import { bandOf, eventBySlug } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import { bests, saveAttempt } from "@/lib/progress";
-import { QUESTIONS, shuffle } from "@/lib/mock/questions";
-import type { Question } from "@/lib/mock/types";
+import { shuffle, type Question } from "@/lib/practice";
+import { useCourse } from "@/lib/api";
 
-const NOTE = "These are placeholder practice items, not official HOSA test questions.";
+const NOTE = "Questions from your event's course, not official HOSA test items.";
 
 export function ExamRoom() {
   const { profile } = useProfile();
   const event = eventBySlug(profile?.event ?? "cpr-first-aid");
-  const pool = useMemo(() => QUESTIONS.filter((q) => !q.event || q.event === event.slug), [event.slug]);
+  const course = useCourse(event.slug);
+  const pool = course.questions;
   const [spot, setSpot] = useState<string | null>(null);
   const [line, setLine] = useState<string | null>(null);
   const [reaction, setReaction] = useState<Reaction>(null);
@@ -59,6 +60,13 @@ export function ExamRoom() {
       }}
     >
       {(at, leave) => {
+        if (at !== "proctor" && pool.length === 0)
+          return (
+            <div>
+              <SheetHead title="Exam desk" onBack={leave} />
+              <p className="text-[14.5px] font-semibold">{course.status === "loading" ? "Loading the question bank." : "The question bank couldn't be loaded. Check your connection and reload the page."}</p>
+            </div>
+          );
         if (at === "quick") return <Quick pool={pool} event={event.slug} leave={leave} say={setLine} react={react} />;
         if (at === "full")
           return <Full pool={pool} event={event.slug} name={event.name} format={format} formatLabel={formatLabel} noTest={noTest} leave={leave} say={setLine} react={react} />;

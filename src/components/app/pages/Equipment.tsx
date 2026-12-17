@@ -3,26 +3,13 @@
 import { useMemo, useState } from "react";
 import { AppShell } from "../AppShell";
 import { BTN, CARD, Timer } from "@/components/ui";
-import { EVENTS, eventBySlug, type Skill } from "@/lib/hosa-config";
+import { EQUIPMENT_NAMES, EVENTS, eventBySlug, type Skill } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import { saveAttempt } from "@/lib/progress";
-import { EQUIPMENT } from "@/lib/mock/equipment";
-import { shuffle } from "@/lib/mock/questions";
-import type { Equipment as Item } from "@/lib/mock/types";
+import { shuffle } from "@/lib/practice";
 import { norm, Tabs } from "./shared";
 import { FormPanel } from "../parts";
 import { Odometer } from "../Odometer";
-
-const SHELVES: { id: Item["shelf"]; name: string }[] = [
-  { id: "ppe", name: "Personal protective equipment" },
-  { id: "vitals", name: "Vital signs" },
-  { id: "wound", name: "Wound care" },
-  { id: "airway", name: "Airway" },
-  { id: "lab", name: "Laboratory" },
-  { id: "mobility", name: "Mobility" },
-  { id: "linen", name: "Linen" },
-  { id: "misc", name: "Other" },
-];
 
 export function Equipment() {
   const [tab, setTab] = useState<"gather" | "ref">("gather");
@@ -31,11 +18,10 @@ export function Equipment() {
       room="supply"
       tone="linen"
       title="Equipment"
-      intro="Know what a skill needs before you start the clock. Practice lists written for this app, not official inventories."
+      intro="Know what a skill needs before you start the clock. Every item comes from the equipment lists on the skills' rating sheets."
       figures={[
-        { label: "Items", value: EQUIPMENT.length },
-        { label: "Shelves", value: SHELVES.filter((s) => EQUIPMENT.some((e) => e.shelf === s.id)).length },
-        { label: "Kits", value: EVENTS.reduce((a, e) => a + e.skills.filter((s) => s.equipment.length > 0).length, 0) },
+        { label: "Items", value: EQUIPMENT_NAMES.length },
+        { label: "Skills with lists", value: EVENTS.reduce((a, e) => a + e.skills.filter((s) => s.equipment.length > 0).length, 0) },
         { label: "Clock", value: 60, unit: "s", accent: "sun" },
       ]}
     >
@@ -43,7 +29,7 @@ export function Equipment() {
         label="Equipment practice"
         tabs={[
           { id: "gather", name: "Gather for a skill" },
-          { id: "ref", name: "Equipment reference" },
+          { id: "ref", name: "Equipment by skill" },
         ]}
         value={tab}
         onPick={setTab}
@@ -78,7 +64,7 @@ function Gather() {
   const start = (x: Pick) => {
     const need = x.skill.equipment;
     const needSet = new Set(need.map(norm));
-    const pool = EQUIPMENT.map((e) => e.name).filter((n) => !needSet.has(norm(n)));
+    const pool = EQUIPMENT_NAMES.filter((n) => !needSet.has(norm(n)));
     const extra = shuffle(pool).slice(0, Math.min(Math.max(4, need.length), 8));
     setCur(x);
     setItems(shuffle([...need, ...extra]));
@@ -252,35 +238,41 @@ function ResultList({ title, items, tone }: { title: string; items: string[]; to
   );
 }
 
+/** Each skill's equipment as its rating sheet lists it, the profile's event first. */
 function Reference() {
+  const { profile } = useProfile();
   const [q, setQ] = useState("");
-  const hits = EQUIPMENT.filter((e) => !q.trim() || norm(e.name + " " + e.what).includes(norm(q)));
+  const own = profile?.event;
+  const events = [...EVENTS].sort((a, b) => Number(b.slug === own) - Number(a.slug === own));
+  const rows = events.flatMap((e) =>
+    e.skills
+      .filter((s) => s.equipment.length > 0)
+      .map((s) => ({ e, s, items: s.equipment.filter((n) => !q.trim() || norm(`${n} ${s.name} ${e.name}`).includes(norm(q))) }))
+      .filter((r) => r.items.length > 0),
+  );
+  const ownHas = !!own && events.some((e) => e.slug === own && e.skills.some((s) => s.equipment.length > 0));
   return (
     <div className="max-w-[720px]">
       <label className="grid max-w-sm gap-1 text-[13px] text-muted">
         Search equipment
-        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name or use" className="h-10 rounded-[6px] border border-line bg-surface px-3 text-[15px] text-ink placeholder:text-muted/70" />
+        <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Item, skill or event" className="h-10 rounded-[6px] border border-line bg-surface px-3 text-[15px] text-ink placeholder:text-muted/70" />
       </label>
-      {hits.length === 0 ? (
-        <p className="mt-6 text-[15px] text-ink/75">Nothing matches &ldquo;{q}&rdquo;. Try a shorter word, such as &ldquo;cuff&rdquo; or &ldquo;sterile&rdquo;.</p>
+      {own && !ownHas && <p className="mt-4 text-[14px] text-muted">The rating sheets for {eventBySlug(own).name} don&apos;t list equipment, so other events&apos; skills are shown.</p>}
+      {rows.length === 0 ? (
+        <p className="mt-6 text-[15px] text-ink/75">Nothing matches &ldquo;{q}&rdquo;. Try a shorter word.</p>
       ) : (
-        SHELVES.map((s) => {
-          const rows = hits.filter((e) => e.shelf === s.id);
-          if (!rows.length) return null;
-          return (
-            <section key={s.id} className="mt-8">
-              <h2 className="display border-b border-line pb-2 text-[22px]">{s.name}</h2>
-              <dl className="divide-y divide-line">
-                {rows.map((e) => (
-                  <div key={e.id} className="grid gap-x-6 gap-y-0.5 py-2.5 sm:grid-cols-[200px_1fr]">
-                    <dt className="text-[15px] font-medium">{e.name}</dt>
-                    <dd className="text-[14.5px] text-ink/80">{e.what}</dd>
-                  </div>
-                ))}
-              </dl>
-            </section>
-          );
-        })
+        rows.map(({ e, s, items }) => (
+          <section key={`${e.slug}-${s.id}`} className="mt-8">
+            <h2 className="display border-b border-line pb-2 text-[20px]">
+              {s.code} {s.name} <span className="text-[14px] font-normal text-muted">{e.name}</span>
+            </h2>
+            <ul className="mt-2 grid gap-x-6 gap-y-1 text-[14.5px] text-ink/85 sm:grid-cols-2">
+              {items.map((n) => (
+                <li key={n}>{n}</li>
+              ))}
+            </ul>
+          </section>
+        ))
       )}
     </div>
   );

@@ -1,12 +1,11 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import { AppShell } from "../AppShell";
 import { BTN, CARD, Choice, ScoreBar, Timer } from "@/components/ui";
 import { PASS_SHARE, type HosaEvent } from "@/lib/hosa-config";
-import { QUESTIONS, shuffle } from "@/lib/mock/questions";
-import type { Question } from "@/lib/mock/types";
+import { shuffle, type Question } from "@/lib/practice";
 import { saveAttempt } from "@/lib/progress";
 import { api, useCourse } from "@/lib/api";
 import { Loading, PRACTICE_NOTE, pct, useAttempts, useEvent } from "./studyShared";
@@ -29,8 +28,7 @@ function TestFor({ event }: { event: HosaEvent }) {
   const [phase, setPhase] = useState<Phase>({ kind: "setup" });
   const attempts = useAttempts();
   const course = useCourse(event.slug);
-  const mockPool = useMemo(() => QUESTIONS.filter((q) => !q.event || q.event === event.slug), [event.slug]);
-  const pool = course.status === "ready" ? course.questions : course.status === "none" ? mockPool : [];
+  const pool = course.status === "ready" ? course.questions : [];
   const fromCourse = course.status === "ready";
 
   const noTest = !event.placeholder && event.roundOne.questions === null;
@@ -80,7 +78,7 @@ function TestFor({ event }: { event: HosaEvent }) {
         }
       >
         {pool.length === 0 ? (
-          <p className="text-[15px] text-ink/80">{course.status === "loading" ? "Loading the question bank." : "No practice questions are loaded yet."}</p>
+          <p className="text-[15px] text-ink/80">{course.status === "loading" ? "Loading the question bank." : `The question bank for ${event.name} couldn't be loaded. Check your connection and reload the page.`}</p>
         ) : (
           <>
             {noTest && (

@@ -1,70 +1,51 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useMemo, useState } from "react";
 import { AppShell } from "../AppShell";
-import { BTN, CARD, Flashcard, ScoreBar } from "@/components/ui";
+import { BTN, CARD, ScoreBar } from "@/components/ui";
 import { EVENTS, eventBySlug, type Skill } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import { saveAttempt } from "@/lib/progress";
-import { TERMS } from "@/lib/mock/terms";
-import { shuffle } from "@/lib/mock/questions";
-import type { Term } from "@/lib/mock/types";
-import { Segmented, Tabs } from "./shared";
-import { FormPanel } from "../parts";
+import { shuffle } from "@/lib/practice";
+import { Tabs } from "./shared";
 import { api, useCourse, useCourseCards, type Card } from "@/lib/api";
 import { CardFace } from "./Course";
 import { useEvent } from "./studyShared";
-
-type Kind = Term["kind"] | "all";
-const KINDS: { id: Kind; name: string }[] = [
-  { id: "all", name: "All" },
-  { id: "prefix", name: "Prefixes" },
-  { id: "suffix", name: "Suffixes" },
-  { id: "root", name: "Roots" },
-  { id: "word", name: "Words" },
-  { id: "abbreviation", name: "Abbreviations" },
-];
-const KIND_LABEL: Record<Term["kind"], string> = { prefix: "Prefix", suffix: "Suffix", root: "Root", word: "Word", abbreviation: "Abbreviation" };
 
 export function Cards() {
   const { event } = useEvent();
   const course = useCourse(event?.slug ?? "");
   const hasCourse = course.status === "ready";
-  const [picked, setTab] = useState<"course" | "terms" | "steps" | null>(null);
-  const tab = picked ?? (hasCourse ? "course" : "terms");
+  const [tab, setTab] = useState<"course" | "steps">("course");
   const sheets = EVENTS.reduce((a, e) => a + e.skills.filter((s) => s.steps.length >= 5).length, 0);
-  const count = (k: Term["kind"]) => TERMS.filter((t) => t.kind === k).length;
   return (
     <AppShell
       room="nook"
       tone="linen"
       title="Flashcards"
-      intro={`${hasCourse ? "Your course's cards, general terms" : "Terms"} to flip through, and skill steps to put back in order. Practice content only, not official test items.`}
+      intro="Your course's cards to flip through, and skill steps from the rating sheets to put back in order. Practice content, not official test items."
       figures={[
-        ...(hasCourse ? [{ label: "Course cards", value: course.info!.counts.cards }] : []),
-        { label: "Terms", value: TERMS.length },
-        { label: "Word parts", value: count("prefix") + count("suffix") + count("root") },
-        ...(hasCourse ? [] : [{ label: "Abbreviations", value: count("abbreviation") }]),
+        { label: "Course cards", value: course.info?.counts.cards ?? "..." },
+        { label: "Units", value: course.info?.units.length ?? "..." },
         { label: "Sheets to order", value: sheets, accent: "sun" },
       ]}
     >
       <Tabs
         label="Flashcard type"
         tabs={[
-          ...(hasCourse ? [{ id: "course" as const, name: `${event!.name} course` }] : []),
-          { id: "terms", name: "Terms" },
+          { id: "course", name: event ? `${event.name} course` : "Course cards" },
           { id: "steps", name: "Skill steps" },
         ]}
         value={tab}
         onPick={setTab}
       />
       <div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`}>
-        {tab === "course" && hasCourse ? (
-          <CourseDeck key={event!.slug} slug={event!.slug} units={course.info!.units} />
-        ) : tab === "steps" ? (
+        {tab === "steps" ? (
           <StepOrder />
+        ) : hasCourse ? (
+          <CourseDeck key={event!.slug} slug={event!.slug} units={course.info!.units} />
         ) : (
-          <TermDeck />
+          <p className="mt-6 text-[15px] text-ink/75">{course.status === "none" ? "Your course couldn't be loaded. Check your connection and reload the page." : "Loading your course's cards."}</p>
         )}
       </div>
     </AppShell>
@@ -139,142 +120,13 @@ function CourseDeck({ slug, units }: { slug: string; units: { id: string; title:
   );
 }
 
-function TermDeck() {
-  const [kind, setKind] = useState<Kind>("all");
-  const [queue, setQueue] = useState<Term[]>(() => TERMS);
-  const [total, setTotal] = useState(TERMS.length);
-  const [known, setKnown] = useState(0);
-  const [round, setRound] = useState(0);
-  const deck = useRef<HTMLDivElement>(null);
-
-  // Start shuffled after mount so server and client markup agree.
-  useEffect(() => {
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- one-time shuffle after mount
-    setQueue(shuffle(TERMS));
-  }, []);
-
-  const build = (k: Kind) => {
-    const list = shuffle(TERMS.filter((t) => k === "all" || t.kind === k));
-    setKind(k);
-    setQueue(list);
-    setTotal(list.length);
-    setKnown(0);
-    setRound((r) => r + 1);
-  };
-  const answer = (got: boolean) => {
-    const [cur, ...rest] = queue;
-    if (!cur) return;
-    if (got) {
-      setKnown((k) => k + 1);
-      setQueue(rest);
-    } else {
-      setQueue([...rest, cur]);
-    }
-    setRound((r) => r + 1);
-    deck.current?.focus();
-  };
-
-  const card = queue[0];
-  const answerRef = useRef(answer);
-  useEffect(() => {
-    answerRef.current = answer;
-  });
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => {
-      const t = e.target as HTMLElement | null;
-      if (t && (t.closest("input,select,textarea,button,a,[role=tab]") || t.isContentEditable)) return;
-      if (e.metaKey || e.ctrlKey || e.altKey) return;
-      if (e.key === " ") {
-        e.preventDefault();
-        deck.current?.querySelector<HTMLButtonElement>("button[aria-label]")?.click();
-      } else if (e.key === "1") answerRef.current(true);
-      else if (e.key === "2") answerRef.current(false);
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, []);
-
-  return (
-    <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_280px]">
-    <div className="min-w-0 max-w-[680px]">
-      <Segmented label="Filter by kind" options={KINDS} value={kind} onPick={build} />
-      <p className="num mt-5 text-[14px] text-muted" aria-live="polite">
-        {card ? `${known} of ${total}` : `${known} of ${total}`}
-        <span className="ml-2">{card ? `${queue.length} left in the deck` : ""}</span>
-      </p>
-      <div className="mt-2 h-1 rounded-full bg-line" aria-hidden>
-        <div className="h-full rounded-full bg-teal transition-[width]" style={{ width: `${total ? (known / total) * 100 : 0}%` }} />
-      </div>
-      <div ref={deck} tabIndex={-1} className="mt-5 outline-none">
-        {card ? (
-          <>
-            <Flashcard
-              key={`${card.term}-${round}`}
-              front={card.term}
-              back={
-                <span>
-                  {card.meaning}
-                  <span className="mt-3 block text-[13px] text-muted">{KIND_LABEL[card.kind]}</span>
-                </span>
-              }
-            />
-            <div className="mt-4 flex flex-wrap items-center gap-3">
-              <button type="button" className={BTN.primary} onClick={() => answer(true)}>
-                Knew it
-              </button>
-              <button type="button" className={BTN.secondary} onClick={() => answer(false)}>
-                Review again
-              </button>
-              <span className="text-[13px] text-muted">Keys: Space flips, 1 knew it, 2 review again.</span>
-            </div>
-          </>
-        ) : (
-          <div className={`${CARD} p-6`}>
-            <h2 className="display text-[26px]">{total ? "Deck cleared" : "No cards for this filter"}</h2>
-            <p className="mt-2 text-[15px] text-ink/75">{total ? `You knew all ${total} cards. Run it again, or switch the filter.` : "Pick another kind above."}</p>
-            <button type="button" className={`${BTN.primary} mt-4`} onClick={() => build(kind)}>
-              Run the deck again
-            </button>
-          </div>
-        )}
-      </div>
-    </div>
-      <FormPanel tab="This round" tone="ink" className="self-start">
-        <dl className="grid grid-cols-2 divide-x divide-line border-b border-line">
-          <div className="px-4 py-3">
-            <dt className="text-[12.5px] text-muted">Knew</dt>
-            <dd className="display num text-[30px] text-field" style={{ fontWeight: 700 }}>{known}</dd>
-          </div>
-          <div className="px-4 py-3">
-            <dt className="text-[12.5px] text-muted">Left</dt>
-            <dd className="display num text-[30px]" style={{ fontWeight: 700 }}>{queue.length}</dd>
-          </div>
-        </dl>
-        <ul className="divide-y divide-line text-[14.5px]">
-          {KINDS.filter((k) => k.id !== "all").map((k) => {
-            const n = TERMS.filter((t) => t.kind === k.id).length;
-            const on = kind === k.id;
-            return (
-              <li key={k.id}>
-                <button type="button" onClick={() => build(k.id)} aria-pressed={on} className={`flex w-full items-baseline justify-between px-4 py-2.5 text-left transition-colors hover:bg-paper ${on ? "font-medium text-field" : ""}`}>
-                  {k.name}
-                  <span className="num text-[13px] text-muted">{n}</span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      </FormPanel>
-    </div>
-  );
-}
-
 const randInt = (n: number) => Math.floor(Math.random() * n);
 
 interface Piece {
   idx: number;
   text: string;
 }
+
 
 function StepOrder() {
   const { profile } = useProfile();

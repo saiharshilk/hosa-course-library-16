@@ -6,7 +6,6 @@ import { BTN } from "@/components/ui";
 import { eventBySlug, PASS_SHARE } from "@/lib/hosa-config";
 import { useProfile } from "@/lib/profile";
 import type { Attempt } from "@/lib/progress";
-import { TOPICS } from "@/lib/mock/types";
 import { useCourse } from "@/lib/api";
 import { useAttempts } from "./shared";
 import { FormPanel, Meter, ScoreLine, SectionLabel } from "../parts";
@@ -53,7 +52,7 @@ export function Progress() {
     const hit = [...drillBest.entries()].find(([l]) => l.toLowerCase() === t.name.toLowerCase() || l.toLowerCase() === t.id);
     return hit ? share(hit[1]) : -1;
   };
-  const weakTopics = (course.info?.topics ?? TOPICS).map((t) => ({ t, v: topicScore(t) }))
+  const weakTopics = (course.info?.topics ?? []).map((t) => ({ t, v: topicScore(t) }))
     .filter((x) => x.v < PASS_SHARE)
     .sort((a, b) => a.v - b.v)
     .slice(0, 3);
