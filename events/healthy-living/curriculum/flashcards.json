@@ -1,0 +1,3783 @@
+[
+ {
+  "id": "hl-u1-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What defines a food allergy?",
+  "back": "An immune system response to a food",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "food allergies are defined by an immune response, not just any specific negative reaction by the body"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What share of US adults believe they have a food allergy?",
+  "back": "Almost 20 percent",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "almost 20% of adults believe they have a food allergy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What share of US adults have a food allergy in a recent study?",
+  "back": "Nearly 11 percent",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "nearly 11% of adults in the United States have a food allergy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Which protein controls the immediate, aggressive allergic response?",
+  "back": "Immunoglobulin E (IgE)",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "immunoglobulin E (IgE)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What can a true IgE allergy response cause?",
+  "back": "Hives, itchy throat and anaphylaxis",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "hives, itchy throats, and even anaphylaxis and death"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What does sensitivity of a test mean?",
+  "back": "Its ability to correctly identify those who have the condition",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "Sensitivity refers to the ability of a given test to positively diagnose something that is there"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What does specificity of a test mean?",
+  "back": "Its ability to correctly identify those without the condition",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "Specificity is the opposite, it refers to the ability of a given test to correctly diagnose someone without the disease as negative"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "If a test has 95% sensitivity, how many people with the condition does it identify out of 100?",
+  "back": "95",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "If a test reports a 95% sensitivity, that means the test would accurately identify people with a diagnosis 95 times out of 100"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Are IgG-based food tests considered tests for food allergies by the medical community?",
+  "back": "No, they mostly show prior exposure to a food",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "not even considered a test for food allergies by the medical community"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "Is an adult-onset food allergy likely to resolve itself?",
+  "back": "No, it is rare for it to resolve",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-03-nutrition-1.md",
+   "heading": "If an allergy is adult-onset, it is rare that food-allergies resolve themselves"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "About how much more protein per day do vegans eat than meat eaters, on average?",
+  "back": "They eat less: about 64 g versus 90 g",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-04-nutrition-2.md",
+   "heading": "individuals who follow a vegan diet consume ~64 grams of protein per day, compared to meat eaters who consume ~90 grams per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 2,
+  "front": "What is the RDA for protein for non-exercising adults?",
+  "back": "0.8 g/kg per day",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-04-nutrition-2.md",
+   "heading": "The recommended daily allowance (RDA) for non-exercising adults is 0.8 g/kg per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "What share of adults does the RDA meet the needs of?",
+  "back": "97.5 percent",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-04-nutrition-2.md",
+   "heading": "which is estimated to meet the needs of 97.5% of healthy adult men and women"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "What are the building blocks of proteins?",
+  "back": "Amino acids",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-04-nutrition-2.md",
+   "heading": "All proteins are made up of individual building blocks called amino acids"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "What protein range per day is suggested for resistance-training athletes?",
+  "back": "About 1.6 to 2.0 g/kg",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-04-nutrition-2.md",
+   "heading": "Resistance training athletes, such as body builders, powerlifters, and weightlifters have a protein requirement of ~1.6 to 2.0 g/kg per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "What do endurance athletes aim for in protein per day?",
+  "back": "About 1.2 to 1.4 g/kg",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-04-nutrition-2.md",
+   "heading": "endurance athletes should aim to consume ~1.2 to 1.4 g/kg per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u1-c017",
+  "event_id": "healthy-living",
+  "unit_id": "u1",
+  "level": 3,
+  "front": "How much protein per 100 g do soybeans contain compared with eggs?",
+  "back": "36 g versus 12 g",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-04-nutrition-2.md",
+   "heading": "soybeans have 36 grams of protein per 100 grams, which compares with 12 grams of protein to 100 grams for eggs"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "In what decade did Bob Hoffman's Hi-Proteen Fudge appear as an early protein bar?",
+  "back": "The mid-1950s",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "One of the first protein/energy bars to be produced was in the mid1950s, with Bob Hoffman’s Hi-Proteen Fudge"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "How much protein does a protein bar contain?",
+  "back": "10 g or more",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "Protein bars contain 10 g or more of protein"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What is typical of energy bars?",
+  "back": "Higher in carbohydrates (over 30 g)",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "Energy bars tend to be higher in carbohydrates (> 30 g)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "How many calories do meal replacement bars range from?",
+  "back": "280 to 380 calories",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "Meal replacement bars range from 280 to 380 calories"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What carbohydrate amount do keto bars contain?",
+  "back": "Less than 9 g per serving",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "These bars are high in fat and contain limited carbohydrate (< 9 g per serving)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What should limit added sugar for most adults per U.S. dietary guidelines?",
+  "back": "Less than 10 percent of calories",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "most adults should limit added sugar to less than 10% of total calories"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What is the U.S. guideline limit for saturated fat?",
+  "back": "Less than 10 percent of daily calories",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "limiting saturated fat to less than 10% of daily calories"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "What is the biggest advantage of bars?",
+  "back": "Convenience",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "the biggest advantage of bars, and perhaps why they are so popular is convenience"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "How much protein is suggested in a pre- or post-workout bar?",
+  "back": "15 to 20 g",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "a whey or plant-based protein bar with 15 to 20 g protein is a better choice"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Which sources are noted as probiotics?",
+  "back": "Yogurt, kefir, kimchi and sauerkraut",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-05-nutrition-3.md",
+   "heading": "fermented products such as yogurt and kefir, as well as kimchi and sauerkraut, are excellent sources of probiotics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "How many kcals per gram do fats provide?",
+  "back": "9",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-06-nutrition-4.md",
+   "heading": "providing 9 kcals per gram, compared to 4 kcals per gram for protein and carbohydrates"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "How many kcals per gram do protein and carbohydrate provide?",
+  "back": "4",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-06-nutrition-4.md",
+   "heading": "4 kcals per gram for protein and carbohydrates"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 2,
+  "front": "Why is butter solid at room temperature?",
+  "back": "It has high saturated fat",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-06-nutrition-4.md",
+   "heading": "foods with high saturated fat content, like butter, are solid at room temperature"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "What is the primary storage form of fat in the body?",
+  "back": "Triglycerides",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-06-nutrition-4.md",
+   "heading": "These are the primary storage form of fat in the human body"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "What is the best-known role of phospholipids?",
+  "back": "Forming cell membranes",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-06-nutrition-4.md",
+   "heading": "function of phospholipids is their role in our cell"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "How much cholesterol does the body produce daily?",
+  "back": "Around 1,000 mg",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-06-nutrition-4.md",
+   "heading": "they produce around 1,000 mg of cholesterol per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c017",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "What was the old limit of daily cholesterol in the Dietary Guidelines?",
+  "back": "300 mg per day",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-06-nutrition-4.md",
+   "heading": "Dietary Guidelines for Americans recommended that cholesterol intake be limited to no more than 300 milligrams per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c018",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "With what efficiency is dietary fat stored?",
+  "back": "About 96 percent",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-06-nutrition-4.md",
+   "heading": "Dietary fat is stored with about 96% efficiency"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u2-c019",
+  "event_id": "healthy-living",
+  "unit_id": "u2",
+  "level": 3,
+  "front": "What BMI range is normal?",
+  "back": "18.5 to 25",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-06-nutrition-4.md",
+   "heading": "a BMI in the normal range (18.5 to 25)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Which act first required food labels in 1906?",
+  "back": "The Pure Food and Drug Act",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "Food labels were actually required as far back as 1906 when congress passed the Pure Food and Drug Act of 1906"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Which 1990 act changed food labels?",
+  "back": "The Nutrition Labeling and Education Act",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "the Nutrition Labeling and Education Act of 1990"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "When did the FDA change labels to their current form?",
+  "back": "2016",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "most recently was changed into its current form by the FDA in 2016"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What daily value of total fat is on the label for a 2,000 kcal diet?",
+  "back": "78 grams",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "The daily value for total fat is 78 grams a day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What is the daily value for saturated fat for 2,000 kcal?",
+  "back": "20 grams",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "the daily value for saturated fats is 20 grams per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What is the FDA cholesterol daily value?",
+  "back": "300 mg",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "The FDA has set the daily intake for cholesterol at 300 mg"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "What is the FDA sodium guideline for a 2,000 kcal diet?",
+  "back": "2,300 mg per day",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "The FDA guidelines for sodium intake is 2,300 mg per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What is the FDA total carbohydrate daily value now?",
+  "back": "275 grams",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "The FDA has set the total carbohydrate intake at 275 grams per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How much fiber does the FDA recommend per day for 2,000 kcal?",
+  "back": "28 grams",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "now recommends 28 grams of fiber per day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How many grams of fiber per 1,000 kcal is recommended?",
+  "back": "About 14",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "adults should consume ~14 grams of fiber per 1,000 kcals"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "Can a label report trans fat as 0?",
+  "back": "Yes, if less than 0.5 g per serving",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "manufacturers can report trans fat content as 0 if it contains <0.5 grams per serving"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "How are 'natural' sugars calculated on a label?",
+  "back": "Total sugars minus added sugars",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "The sugars that are found in the food “naturally” are the total sugars minus the added sugars"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 2,
+  "front": "What are label daily values based on?",
+  "back": "A 2,000 kcal per day diet",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "all of the daily values are based on a 2,000 kcal per day diet"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "What is the only vitamin or mineral in the main section of the label?",
+  "back": "Sodium",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-07-nutrition-5.md",
+   "heading": "Sodium is the only vitamin or mineral listed in the main section of the food label"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "What is the primary focus of Mindful Eating?",
+  "back": "Awareness of experiences, behaviors and emotions while eating",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-08-nutrition-6.md",
+   "heading": "practicing awareness is the intentional act of paying attention to your experiences, behaviors, and emotions while you are eating"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "Does Mindful Eating prescribe which foods to eat?",
+  "back": "No, it has no strict rules about foods",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-08-nutrition-6.md",
+   "heading": "Mindful Eating does not have strict rules around foods"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c017",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "Which four principles are key to Mindful Eating?",
+  "back": "Awareness, sensory engagement, conscious decision-making and judgment",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-08-nutrition-6.md",
+   "heading": "awareness, sensory engagement, conscious decision-making, and judgment"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c018",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "What is palatability?",
+  "back": "How much we enjoy and are rewarded by a food",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-08-nutrition-6.md",
+   "heading": "Palatability is defined by how much we enjoy and how much reward we get from food"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u3-c019",
+  "event_id": "healthy-living",
+  "unit_id": "u3",
+  "level": 3,
+  "front": "How much weight did mindful eating alone lose in one comparison?",
+  "back": "About 3.3 percent",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-08-nutrition-6.md",
+   "heading": "Those who engaged in Mindful Eating alone lost ~3.3% of their body weight"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What unit measures total energy in food?",
+  "back": "Kilocalorie",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-09-nutrition-8.md",
+   "heading": "a unit known as a kilocalorie, or “calorie”"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is the basal metabolic rate (BMR)?",
+  "back": "The calories the body needs at complete rest",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-09-nutrition-8.md",
+   "heading": "Your basal metabolic rate (sometimes called your resting metabolic rate) is essentially the calories your body requires to function at complete rest"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What is the target below TDEE for weight loss?",
+  "back": "About 300 to 1,000 calories per day",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-09-nutrition-8.md",
+   "heading": "set your calorie target somewhere around 300 to 1,000 calories per day below your TDEE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What surplus above TDEE is best for muscle gain?",
+  "back": "About 300 kcal per day",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-09-nutrition-8.md",
+   "heading": "most people who are looking to gain muscle should aim for ~300 kcals per day above their TDEE"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What does PAL stand for in this guide?",
+  "back": "Physical activity level",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-09-nutrition-8.md",
+   "heading": "a PAL of 1.4 to 1.99"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "What PAL range fits most sedentary or moderately active people?",
+  "back": "1.4 to 1.99",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-09-nutrition-8.md",
+   "heading": "Most individuals fall into the sedentary or moderately activity lifestyle and get a PAL of 1.4 to 1.99"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "How many parts does the calorie counting framework have?",
+  "back": "Two: expenditure and goal",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-09-nutrition-8.md",
+   "heading": "Creating your own calorie counting framework has two parts"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "How many foods do most people eat 90 percent of the time?",
+  "back": "About 40 to 50",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-09-nutrition-8.md",
+   "heading": "you likely consume the same 40 to 50 foods 90% of the time"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "How much of daily choices can our subconscious run?",
+  "back": "As much as 95 percent",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-10-nutrition-9.md",
+   "heading": "Our subconscious can run the show for as much as 95% of the choices we make each day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What three elements form a habit in The Power of Habit?",
+  "back": "Cue, routine and reward",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-10-nutrition-9.md",
+   "heading": "three elements that can be consistently found in any habit that we have – cue, routine, and reward"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 2,
+  "front": "What did Atomic Habits add to the habit model?",
+  "back": "Craving",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-10-nutrition-9.md",
+   "heading": "habit formation includes one additional element, craving"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "How long do cravings usually last before fading?",
+  "back": "About 15 to 20 minutes",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-10-nutrition-9.md",
+   "heading": "it takes about 15-20 minutes before cravings will go away"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What confidence level should a chosen routine have?",
+  "back": "About 90 percent certain you can do it",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-10-nutrition-9.md",
+   "heading": "You want her to choose a routine that she is 90% certain she can make happen"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What is the 'fast brain'?",
+  "back": "The part that decides quickly from experience, emotion or impulse",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-10-nutrition-9.md",
+   "heading": "The fast brain is the one that steps in and quickly decides what to do based on experience or emotion or impulsivity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What is the 'slow brain'?",
+  "back": "The part that can plan how to handle a stressful situation",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-10-nutrition-9.md",
+   "heading": "The slow brain is the one that can plan for how you might handle that stressful situation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u4-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u4",
+  "level": 3,
+  "front": "What size habit is more likely to stick?",
+  "back": "Tiny habits that fit your current self-image",
+  "tags": [
+   "o-nut",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-nut",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-10-nutrition-9.md",
+   "heading": "When we select tiny habits, while still staying in alignment with our current self-image, we're much more likely to stick with the change"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Which muscles extend the knee to stand up from a squat?",
+  "back": "The quadriceps (together with the glutes)",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "these muscles extend your knee and help you to stand up from a squat"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What should a well-performed squat have in hip and ankle flexion?",
+  "back": "Equal hip and ankle flexion",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "a well-performed squat should include equal hip and ankle flexion"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What does a neutral spine prevent?",
+  "back": "Lumbar (low back) strain",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "Maintaining a relatively neutral spine throughout the squat is crucial for preventing lumbar (low back) strain"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "In the deadlift, over which toes should the knees track?",
+  "back": "The 2nd and 3rd toes",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "ensure that your knees track in line with your feet, specifically over your 2nd and 3rd toes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "What is the most common deadlift grip?",
+  "back": "Overhand, with both palms facing the body",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "The overhand grip is the most common"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "How long should static stretches be held after foam rolling?",
+  "back": "30 seconds",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "holding each stretch for 30 seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "How many reps are suggested per set for these lifts?",
+  "back": "8 to 10",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "Perform 8-10 repetitions of the exercise"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "How often should novices train the lifts?",
+  "back": "1 to 2 times per week",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "For novices, performing these exercises 1-2 times per week allows ample recovery"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What weekly addition is a common progression?",
+  "back": "Add 5 to 10 lbs. each week until a plateau",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "A common approach is to add 5-10 lbs. to the squat or deadlift every week until a plateau is reached"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "What is 'rate of progression'?",
+  "back": "The speed at which a program increases intensity, frequency or volume",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-11-physical-activity-1.md",
+   "heading": "Rate of Progression – The process and speed from which exercise programs increase in intensity, frequency, or volume"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 2,
+  "front": "About how many young people aged 6 to 18 play organized sports?",
+  "back": "60 million",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-12-physical-activity-2.md",
+   "heading": "A staggering 60 million young enthusiasts aged 6 to 18 passionately pursue organized sports"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What share of young athletes reach elite status?",
+  "back": "Less than 1 percent",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-12-physical-activity-2.md",
+   "heading": "less than 1% of young athletes 6 to 17 years of age achieve elite status"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What are the three criteria of early sport specialization (ESS)?",
+  "back": "Year-round training (8+ months), one primary sport only, and prepubescent children (7th grade or 12 or younger)",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-12-physical-activity-2.md",
+   "heading": "The definition of ESS is rooted in three criteria"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "How many days a week away from organized sports are recommended?",
+  "back": "A minimum of two",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-12-physical-activity-2.md",
+   "heading": "a minimum of two days a week away from organized sports and activity is recommended"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "What is a major factor linked to overuse injuries?",
+  "back": "ESS and overtraining",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-12-physical-activity-2.md",
+   "heading": "ESS and overtraining are the main factors associated with overuse injuries"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u5-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u5",
+  "level": 3,
+  "front": "At what ages does puberty-related growth occur for girls?",
+  "back": "Between 10 and 15",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-12-physical-activity-2.md",
+   "heading": "puberty-related growth occurs between 10 to 15 years for girls and 12 to 17 years for boys"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is the largest gluteal muscle?",
+  "back": "The gluteus maximus",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-13-physical-activity-3.md",
+   "heading": "The gluteus maximus is the largest and should be one of the strongest muscles in the human body"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What movement does the gluteus medius perform?",
+  "back": "Abduction (pulling the leg away from the body)",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-13-physical-activity-3.md",
+   "heading": "The gluteus medius lies under the maximus and is the primary muscle to pull the leg away from the body (abduction)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What does the overhead squat assessment (OHSA) assess?",
+  "back": "Posture, core stability, coordination and strength",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-13-physical-activity-3.md",
+   "heading": "the overhead squat assessment (OHSA) is a proven test to assess posture, core stability, and overall coordination and strength"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which is Phase 1 of the training model?",
+  "back": "Stabilization Endurance",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-13-physical-activity-3.md",
+   "heading": "Phase 1 – Stabilization Endurance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which phase develops muscle hypertrophy?",
+  "back": "Phase 3, Muscular Development",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-13-physical-activity-3.md",
+   "heading": "Phase 3 – Muscular Development – increases intensity and volume to promote muscle development (hypertrophy)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which phase introduces rapid movements for force production?",
+  "back": "Phase 5, Power",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-13-physical-activity-3.md",
+   "heading": "Phase 5 – Power"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What does flexibility training do?",
+  "back": "Increases joint range of motion",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-13-physical-activity-3.md",
+   "heading": "Flexibility training increases joint ROM"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "Where should flexibility training be included?",
+  "back": "In the warm-up and cool-down",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-13-physical-activity-3.md",
+   "heading": "Flexibility training should be included as part of the warm-up and cool-down"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What does BWT stand for?",
+  "back": "Body weight training",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-14-physical-activity-4.md",
+   "heading": "BWT is a self-defining term that means performing exercises that use body weight as the primary form of resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "What did the ACSM list BWT as?",
+  "back": "A top three fitness trend",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-14-physical-activity-4.md",
+   "heading": "listed as a top three fitness trend by the American College of Sports Medicine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 2,
+  "front": "How much body weight does a traditional pushup lift?",
+  "back": "Up to 75 percent",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-14-physical-activity-4.md",
+   "heading": "a traditional pushup is up to 75% body weight"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "How much body weight does a bodyweight squat lift?",
+  "back": "100 percent",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-14-physical-activity-4.md",
+   "heading": "BWT exercises such as squats, pullups, or lunges are 100% bodyweight"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "How much could adding 5 lbs. of muscle raise daily calorie burn?",
+  "back": "About 50 calories",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-14-physical-activity-4.md",
+   "heading": "adding 5 lbs. of muscle could increase daily calorie burn by 50"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "How is cardiorespiratory fitness defined?",
+  "back": "The ability of the circulatory and respiratory systems to supply oxygen during activity",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-14-physical-activity-4.md",
+   "heading": "cardiorespiratory fitness is defined simply as the ability of the circulatory and respiratory systems to provide the body with sufficient oxygen during activity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "What can soreness lasting beyond 1-2 days signal?",
+  "back": "Overtraining",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-14-physical-activity-4.md",
+   "heading": "if the soreness extends beyond 1-2 days or unusual fatigue is experienced, it can be a sign of overtraining"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u6-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u6",
+  "level": 3,
+  "front": "How many days per week does the guide suggest for beginners?",
+  "back": "Three",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-14-physical-activity-4.md",
+   "heading": "If you are new to exercise or not consistent, the recommendation is to stick with three days"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "How long should static hamstring stretches be held, per Bandy's studies?",
+  "back": "30 seconds",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-15-physical-activity-5.md",
+   "heading": "static hamstring stretches need to be held for 30 seconds and performed 5 times a week for 6 weeks"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What duration per muscle is generally recommended for static stretching?",
+  "back": "30 to 60 seconds",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-15-physical-activity-5.md",
+   "heading": "the recommended duration for each muscle to be stretched is 30 to 60 seconds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "How soon can ROM improve with stretching 3-5 days per week?",
+  "back": "Within 2 to 6 weeks",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-15-physical-activity-5.md",
+   "heading": "ROM can be improved within 2-6 weeks if performed 3 to 5 days per week"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What injury risk reduction did Behm report from static stretching?",
+  "back": "54 percent for muscle and tendon injuries",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-15-physical-activity-5.md",
+   "heading": "reported a 54% injury risk reduction of muscle and tendon injuries with static stretching"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is the elastic limit?",
+  "back": "The minimum stress that causes permanent strain",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-15-physical-activity-5.md",
+   "heading": "The elastic limit is the minimum amount of stress placed on tissue to elicit permanent strain"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "How long should static stretches be to avoid performance impairments?",
+  "back": "Less than 60 seconds per muscle",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-15-physical-activity-5.md",
+   "heading": "static stretching should be performed for less than 60 seconds per muscle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What injury follows stretching beyond the elastic limit?",
+  "back": "Strains and sprains",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-15-physical-activity-5.md",
+   "heading": "contribute to strains (muscle and tendon injury) and sprains (ligament injury)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What equipment does the home gym guide recommend as helpful?",
+  "back": "Dumbbells, adjustable weights and stability pieces",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-16-physical-activity-6.md",
+   "heading": "Dumbbells - one set is great, but three sets (light, medium, and heavy) are better"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is a benefit of home workouts?",
+  "back": "Saving time and commute costs",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-16-physical-activity-6.md",
+   "heading": "Home workouts mean saving time"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "How much does a case of 24 water bottles weigh?",
+  "back": "Roughly 28 pounds",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-16-physical-activity-6.md",
+   "heading": "A case of 24 individual water bottles weighs roughly twenty-eight pounds"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What is the main goal of exercise for young children?",
+  "back": "To move",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-17-physical-activity-7.md",
+   "heading": "The main goal for children, when it comes to exercise, is for them to move"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 2,
+  "front": "What do infant reflexes develop into?",
+  "back": "Rudimentary then fundamental motor skills, then sports skills",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-17-physical-activity-7.md",
+   "heading": "Infant reflexes and reactions can progress into rudimentary motor skills, which develop into fundamental motor skills before becoming sports skills"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "How should children land safely from a jump?",
+  "back": "With knees behind the toes",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-17-physical-activity-7.md",
+   "heading": "Landing safely with knees being behind the toes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What share of students accumulate 60 minutes of activity daily (CDC 2015)?",
+  "back": "Only 27 percent",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-18-physical-activity-8.md",
+   "heading": "Only 27% of students accumulate 60-minutes of physical activity daily"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "What share of K-12 schools require daily physical education?",
+  "back": "Only 3.7 percent",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-18-physical-activity-8.md",
+   "heading": "only 3.7% of K-12 schools require daily physical education"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "When did the second Physical Activity Guidelines for Americans appear?",
+  "back": "2018",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-18-physical-activity-8.md",
+   "heading": "The second Physical Activity Guidelines for Americans was released in 2018"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u7-c017",
+  "event_id": "healthy-living",
+  "unit_id": "u7",
+  "level": 3,
+  "front": "How long is training in one sport considered specialization?",
+  "back": "8 months or more",
+  "tags": [
+   "o-pa",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-pa",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-18-physical-activity-8.md",
+   "heading": "Training and participating in events for one specific sport for 8-months or more is considered specialization"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What share of the body's glucose does the brain consume?",
+  "back": "About 20 percent",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "the brain consumes approximately 20% of the body’s glucose"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What share of body mass is the brain?",
+  "back": "About 2 percent",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "only accounts for approximately 2% of body mass"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which fuel does the brain prefer?",
+  "back": "Carbohydrates, as glucose",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "the brain prefers to use carbohydrates, specifically in the form of glucose"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is executive function?",
+  "back": "A person's ability to make decisions and plan",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "executive function, which refers to a person’s ability to make decisions, develop"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What is metabolism?",
+  "back": "The chemical reactions inside our cells",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "Metabolism refers to the chemical reactions that take place inside our cells"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What does the MIND diet stand for?",
+  "back": "Mediterranean-DASH Intervention for Neurodegenerative Delay",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "The Mediterranean-DASH Diet Intervention for Neurodegenerative Delay (MIND diet)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What does DASH stand for?",
+  "back": "Dietary Approaches to Stop Hypertension",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "Dietary Approaches to Stop Hypertension (DASH diet)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Which foods were linked to reduced depression and anxiety in a Mediterranean diet study?",
+  "back": "Non-refined grains and vegetables",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "eating non-refined grains and vegetables was associated with reduced severity of depression and anxiety"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Which fish is cited with calming brain chemicals?",
+  "back": "Salmon",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "salmon has several nutrients that are associated with certain brain chemicals that are considered calming"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "Which fatty acids were linked to reduced memory performance?",
+  "back": "Saturated fatty acids",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "consumption of saturated fatty acids was associated with reduced memory performance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 2,
+  "front": "What does meal planning reduce?",
+  "back": "Impulsive food decisions",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "meal planning and food preparation can reduce impulsive decisions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What is the western diet, as described?",
+  "back": "The typical pattern of foods in developed countries",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "the western diet is not a recommendation, but rather describes the typical pattern of foods consumed in developed countries such as the United States"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "Who should supervise macronutrient intake outside general guidelines?",
+  "back": "A qualified professional such as a registered dietitian",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "should be done under the supervision of a qualified health professional, such as a Registered Dietician"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "Why is food intake a focus for mental health research?",
+  "back": "It is a modifiable variable to improve health outcomes",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "food intake is considered a modifiable variable to improve health outcomes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What do diets that support heart health appear related to?",
+  "back": "Better mental health",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "dietary recommendations that support heart health appear to also be related to mental health"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u8-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u8",
+  "level": 3,
+  "front": "What do many foods linked to relaxation affect?",
+  "back": "Certain brain chemicals or inflammation",
+  "tags": [
+   "o-mh",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mh",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-19-mental-health-1.md",
+   "heading": "Many foods linked to relaxation have an effect on certain brain chemicals, or provide an anti-inflammatory response"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What are habits?",
+  "back": "Routine things we do, often without thinking",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-20-wellness-through-the-lifespan-1.md",
+   "heading": "Habits are the routine things we do, often without thinking"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What does 'adjacent possible' refer to?",
+  "back": "Positive actions you can take right now",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-20-wellness-through-the-lifespan-1.md",
+   "heading": "Adjacent possible refers to the positive actions you can take right now, in their current state"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is a mindset?",
+  "back": "A set of beliefs about how the world works and our role in it",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-20-wellness-through-the-lifespan-1.md",
+   "heading": "Mindset is the set of beliefs each of us has about how the world works and our role in that world"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What are the two types of mindset contrasted?",
+  "back": "Growth and fixed",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-20-wellness-through-the-lifespan-1.md",
+   "heading": "the difference between a growth and a fixed mindset"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What does reframing do?",
+  "back": "Examines unhelpful thoughts and finds alternative viewpoints",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-20-wellness-through-the-lifespan-1.md",
+   "heading": "Reframing works by helping you examine these unhelpful thoughts, practice finding alternative viewpoints"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Who can legally call themselves a coach?",
+  "back": "Anyone, regardless of training",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-20-wellness-through-the-lifespan-1.md",
+   "heading": "anyone can legally call themselves a coach, regardless of their training, education, or certification"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "On what scale do you rate confidence in a change?",
+  "back": "1 to 10",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-20-wellness-through-the-lifespan-1.md",
+   "heading": "On a scale of 1 – 10, ask yourself how confident you are that you’ll succeed with that change"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What does 'Ready' mean in choosing a change?",
+  "back": "Choosing something to change right now or within the next few days",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-20-wellness-through-the-lifespan-1.md",
+   "heading": "Ready means choosing something to change right now or within the next few days"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What disease risk begins to rise when?",
+  "back": "Risk begins in the 40s and grows after 65",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-21-wellness-through-the-lifespan-2.md",
+   "heading": "While disease risk begins to increase quite substantially after you reach the age of 65, the initial increase in risk begins in your 40s"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "About what share of cardiovascular risk does BMI explain in adults, by some estimates?",
+  "back": "60 to 70 percent",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-21-wellness-through-the-lifespan-2.md",
+   "heading": "BMI explains 60 to 70% of the risk for developing cardiovascular disease in adults"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What BMI is the risk threshold for adults over 40?",
+  "back": "About 28 to 30",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-21-wellness-through-the-lifespan-2.md",
+   "heading": "disease risk increases for most chronic diseases when BMI goes above ~28 to 30"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 2,
+  "front": "What fiber intake helps lower cholesterol and triglycerides?",
+  "back": "About 14 g per 1,000 kcal",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-21-wellness-through-the-lifespan-2.md",
+   "heading": "Consuming dietary fiber at ~14 g per 1,000 kCals will help lower total cholesterol and triglycerides"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What alcohol limit is recommended?",
+  "back": "Fewer than 2 drinks per day for men and 1 for women",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-21-wellness-through-the-lifespan-2.md",
+   "heading": "<2 drinks per day for men and <1 drink per day for women"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What share of US adults are likely vitamin D deficient?",
+  "back": "About 20 percent",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-21-wellness-through-the-lifespan-2.md",
+   "heading": "around one out of every five adults in the United States (~20%) are likely to be deficient in vitamin D"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "How is vitamin D deficiency defined?",
+  "back": "Blood levels below 20 ng/mL (50 nmol/L)",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-21-wellness-through-the-lifespan-2.md",
+   "heading": "Vitamin D deficiency is defined as someone having blood levels of vitamin D below 20 ng/mL"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What minimum protein intake is suggested over age 40?",
+  "back": "At least 1.2 g/kg per day",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-21-wellness-through-the-lifespan-2.md",
+   "heading": "you should be consuming at least 1.2 g/kg per day if you are over the age of 40"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u9-c017",
+  "event_id": "healthy-living",
+  "unit_id": "u9",
+  "level": 3,
+  "front": "What protein serving size maximizes the anabolic effect?",
+  "back": "About 30 grams",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-21-wellness-through-the-lifespan-2.md",
+   "heading": "Aim for ~30 grams per protein serving to maximize the anabolic effect of protein"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Who proposed six dimensions of wellness in 1976?",
+  "back": "Bill Hettler",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "Bill Hettler (1976) argues that six dimensions contribute to overall wellness"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What are the six dimensions of wellness?",
+  "back": "Occupational, physical, social, intellectual, spiritual, emotional",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "occupational, physical, social, intellectual, spiritual, and emotional"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What did the CDC call one of the best things for your health?",
+  "back": "Regular physical activity",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "regular physical activity is one of the best things someone can do for their health"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What does social connection mean?",
+  "back": "How people connect emotionally, physically and behaviorally",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "Social connection is an umbrella term because it describes how individuals can connect with others emotionally, physically, and behaviorally"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What does 'quality' of social connection mean?",
+  "back": "How positive or negative interactions are",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "Quality: to what extent everyday interactions and relationships are positive or negative"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "What did Seligman call positive relationships?",
+  "back": "Critical building blocks of wellbeing",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "Positive relationships have also been referred to as one of the critical building blocks of our wellbeing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "What essentials are social connections compared to?",
+  "back": "Food, water and air",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "Social connection and everyday interactions are vital in the same way food, water, and air are essential"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "Who proposed 'positivity resonance'?",
+  "back": "Barbara Fredrickson",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "Barbara Fredrickson’s (2014) positivity resonance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How many hotel attendants did Crum and Langer study?",
+  "back": "84",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "the physiological health of 84 hotel attendants was measured over four weeks"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How long was the Crum and Langer study?",
+  "back": "Four weeks",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "over four weeks"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 2,
+  "front": "How many opportunities a day to connect are sought in week three?",
+  "back": "At least three",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "find at least three opportunities to connect with others"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What can exercising with a friend do?",
+  "back": "Increase motivation and consistency",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "exercising with a friend can help you feel more motivated to exercise, try something different, and be more consistent"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "How long is the wellness plan in this guide?",
+  "back": "30 days",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "This guide will walk you through information explaining how to cultivate greater wellness over the next 30 days"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What does the 30-day plan mix?",
+  "back": "Reflection and goal-setting for movement and connection",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "This 30-day plan is a mixture of reflection and goalsetting exercises for movement and connection"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "What do connections help us build?",
+  "back": "Resiliency, and buffer us from stressors",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "Connections can help us build resiliency"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u10-c016",
+  "event_id": "healthy-living",
+  "unit_id": "u10",
+  "level": 3,
+  "front": "On what scale do the statements get rated?",
+  "back": "1 to 7",
+  "tags": [
+   "o-well",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-well",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-22-wellness-through-the-lifespan-3.md",
+   "heading": "rate how true the following statements are for you on a scale of 1-7"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is the main reason for obesity, per the guide?",
+  "back": "Taking in more calories than the body expends",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-25-disease-prevention-2.md",
+   "heading": "the main reason is too many calories being consumed compared with the amount of energy that the body expends"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What deficit is needed to lose 1 pound of body fat?",
+  "back": "3,500 calories",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-25-disease-prevention-2.md",
+   "heading": "It still takes a deficit of 3,500 calories to lose 1 pound of body fat"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Why might a weight loss plateau occur?",
+  "back": "The body's calorie needs fall as weight is lost",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-25-disease-prevention-2.md",
+   "heading": "as a person experiences a change in body composition and loses weight, that person’s daily caloric need may decrease"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "How many daily steps are suggested to break a plateau?",
+  "back": "At least 10,000",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-25-disease-prevention-2.md",
+   "heading": "increase daily steps to at least 10,000 steps/day"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Are clients more likely to underreport or overreport calorie intake?",
+  "back": "Underreport",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-25-disease-prevention-2.md",
+   "heading": "an individual is more likely to underreport calorie intake"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What helps reduce calorie intake at meals?",
+  "back": "Drinking more water around a meal",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-25-disease-prevention-2.md",
+   "heading": "increasing water intake, especially around a meal, can reduce overall caloric intake"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is self-monitoring evidence for weight loss?",
+  "back": "It is clearly supported",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-25-disease-prevention-2.md",
+   "heading": "evidence clearly supports the strategy of self-monitoring for weight loss"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What does sarcopenia affect?",
+  "back": "Muscle mass and function in older age",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-26-disease-prevention-3.md",
+   "heading": "Older adults, 60 years and older, are considered to be the most at risk for sarcopenia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What share of older adults have sarcopenia worldwide?",
+  "back": "10 to 27 percent",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-26-disease-prevention-3.md",
+   "heading": "the worldwide prevalence of sarcopenia among older adults to be between 10% to 27%"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 2,
+  "front": "What is the EWGSOP2 algorithm?",
+  "back": "A four-step algorithm to diagnose sarcopenia (find, assess, confirm, severity)",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-26-disease-prevention-3.md",
+   "heading": "The EWGSOP2 definition is the most recognized guideline, which uses a four-step algorithm"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What resistance load is recommended to stimulate growth?",
+  "back": "65 percent or more of 1RM",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-26-disease-prevention-3.md",
+   "heading": "An RE load of 65% or greater of the one repetition maximum (1RM) is recommended"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What does SAID stand for?",
+  "back": "Specific adaptations to imposed demands",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-26-disease-prevention-3.md",
+   "heading": "SAID principle (specific adaptations to imposed demands)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What aerobic minimum is recommended weekly for older adults?",
+  "back": "150 minutes of moderate or 75 of vigorous",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-26-disease-prevention-3.md",
+   "heading": "At least 150 minutes a week of moderate-intensity, 75 minutes a week of vigorous-intensity aerobic physical activity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "What is VO2max?",
+  "back": "The maximum oxygen an individual can use during intense exercise",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-26-disease-prevention-3.md",
+   "heading": "VO2max is the maximum amount of oxygen an individual can use during intense exercise"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u11-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u11",
+  "level": 3,
+  "front": "How much protein per meal do older adults need relative to younger adults?",
+  "back": "0.6 g/kg versus 0.4 g/kg",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-26-disease-prevention-3.md",
+   "heading": "older adults require 0.6 g/kg in a single meal to elicit the same muscle protein synthesis as 0.4 g/kg for younger adults"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c001",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What roughly share of US adults have insulin resistance?",
+  "back": "About 40 percent",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "Insulin resistance affects roughly 40% of all adults in the United States"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c002",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What happens first, insulin resistance or high blood sugar?",
+  "back": "Insulin resistance rises long before blood sugar",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "insulin resistance actually increases long before you see your blood sugar go up"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c003",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Which cells produce insulin?",
+  "back": "Pancreatic beta cells",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "They are the only cells in your body that can produce insulin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c004",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What reduction in diabetes did lifestyle weight loss achieve?",
+  "back": "58 percent",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "weight loss from lifestyle actually led to a 58% reduction in the incidence of developing diabetes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c005",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is the primary tool for improving insulin resistance?",
+  "back": "Weight loss",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "weight loss is the primary tool for improving insulin resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c006",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "How much weight loss can put type 2 diabetes in remission for ~60 percent?",
+  "back": "About 20 to 30 pounds",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "almost 60 percent of people with type II diabetes are able to put their disease into remission with ~20 to 30 pounds of weight loss"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c007",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What modest weight loss improves insulin sensitivity?",
+  "back": "5 to 10 percent of body weight",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "Even modest weight loss of ~5 to 10% of your current body weight leads to substantial improvements"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c008",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What daily calorie reduction is suggested as a target?",
+  "back": "About 200 to 500 calories",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "reduce those calories by ~200 to 500 calories per day as a target for weight loss"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c009",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "What activity does the ADA recommend weekly?",
+  "back": "At least 150 minutes moderate to vigorous",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "The American Diabetes Association recommends at least 150 minutes per week of moderate to vigorous physical activity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c010",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 2,
+  "front": "Is insulin resistance linked to NAFLD?",
+  "back": "Yes, it is one of the largest risk factors",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "Insulin resistance is one of the largest contributing risk factors for NAFLD"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c011",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "Can people with low BMI develop insulin resistance?",
+  "back": "Yes, some can",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "some people can have a lower BMI and lower body fat and will develop insulin resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c012",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "Does higher protein help insulin resistance?",
+  "back": "It can, since it promotes satiety",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "higher protein intake can actually help improve insulin resistance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c013",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What BMI should prompt consulting a physician about insulin resistance?",
+  "back": "Over 25",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "If you suspect you have insulin resistance or have a BMI over 25, consider consulting a physician"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c014",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "What is the main cause of insulin release?",
+  "back": "Eating food, especially carbohydrates and proteins, or rising blood sugar",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "eating food (especially carbohydrates and proteins) or increases in blood sugar are the primary mechanisms that cause insulin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hl-u12-c015",
+  "event_id": "healthy-living",
+  "unit_id": "u12",
+  "level": 3,
+  "front": "Does diet pattern matter for weight loss in this guide?",
+  "back": "Almost any pattern you find useful can work",
+  "tags": [
+   "o-dp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dp",
+  "source": {
+   "file": "events/healthy-living/sources/markdown/ch01-27-disease-prevention-4.md",
+   "heading": "you can follow almost any dietary pattern you find useful for losing and maintaining weight loss"
+  },
+  "support": "source"
+ }
+]
