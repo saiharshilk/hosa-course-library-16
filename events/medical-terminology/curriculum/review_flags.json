@@ -96,5 +96,35 @@
         "heading": "Final Scoring"
       }
     ]
+  },
+  {
+    "id": "flag-license-guidelines",
+    "issue": "The HOSA guideline file is listed as unverified in manifest.csv. The Open RN text is CC BY 4.0 (check attribution requirements before publishing).",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/hosa-event-guidelines.md",
+        "heading": "Written Test Plan"
+      }
+    ]
+  },
+  {
+    "id": "flag-mock-c-generated",
+    "issue": "Review pass on mock C: fixed two glossary stems that ran into the next glossary entry, three answer choices with missing spaces in the source (Ventral cavity, Dorsal cavity, Frontal plane), a spelling note on chondr, and two word-part questions whose wrong answers overlapped the right one (intro-, -trophic). Remaining caveat: word-part questions only ask for the meaning of a root, prefix or suffix; synonymous meanings elsewhere in the lists may still cause close calls.",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+        "heading": "1.3 Common Prefixes"
+      }
+    ]
+  },
+  {
+    "id": "flag-word-part-depth",
+    "issue": "Word parts are 45% of the test but only 15 practice questions and about 110 cards cover them, plus 23 per mock. Add questions that build and decode whole terms (e.g. hepat/itis) before relying on this for competition.",
+    "sources": [
+      {
+        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+        "heading": "1.2 Components and Categories of Medical Terms"
+      }
+    ]
   }
 ]
