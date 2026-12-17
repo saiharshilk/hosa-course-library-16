@@ -40,3 +40,11 @@
 | [ch16-end-of-life-issues.md](sources/markdown/ch16-end-of-life-issues.md) | 255–276 | 22 |
 | [ch99-appendix-i-codes-of-ethics.md](sources/markdown/ch99-appendix-i-codes-of-ethics.md) | 280–282 | 3 |
 | [ch99-appendix-ii-sample-documents-for-choices-about-health-care-life-and-de.md](sources/markdown/ch99-appendix-ii-sample-documents-for-choices-about-health-care-life-and-de.md) | 283–295 | 13 |
+
+## Healthcare Law and Ethics, 7th ed. (Fremgen; chapters 1-2 and the start of 3) chapters
+
+| Chapter | PDF pages | Pages |
+| --- | --- | ---: |
+| [ch01-fremgen-introduction-to-healthcare-law-ethics-and-bioethics.md](sources/markdown/ch01-fremgen-introduction-to-healthcare-law-ethics-and-bioethics.md) | 14–37 | 24 |
+| [ch02-fremgen-the-legal-system.md](sources/markdown/ch02-fremgen-the-legal-system.md) | 38–60 | 23 |
+| [ch03-fremgen-essentials-of-the-legal-system-for-healthcare-professionals.md](sources/markdown/ch03-fremgen-essentials-of-the-legal-system-for-healthcare-professionals.md) | 61–74 | 14 |
