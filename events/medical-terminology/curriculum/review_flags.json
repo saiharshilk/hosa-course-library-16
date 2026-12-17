@@ -109,7 +109,7 @@
   },
   {
     "id": "flag-mock-c-generated",
-    "issue": "Mock test C was generated from the Open RN word-part lists and glossaries. Word-part questions ask only for the meaning of a root, prefix or suffix. Review for synonymous meanings and for hyphenated forms such as '-poiesis, -poietic'.",
+    "issue": "Review pass on mock C: fixed two glossary stems that ran into the next glossary entry, three answer choices with missing spaces in the source (Ventral cavity, Dorsal cavity, Frontal plane), a spelling note on chondr, and two word-part questions whose wrong answers overlapped the right one (intro-, -trophic). Remaining caveat: word-part questions only ask for the meaning of a root, prefix or suffix; synonymous meanings elsewhere in the lists may still cause close calls.",
     "sources": [
       {
         "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
