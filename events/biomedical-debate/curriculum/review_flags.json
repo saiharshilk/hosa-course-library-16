@@ -35,16 +35,16 @@
   "id": "bd05",
   "category": "accuracy",
   "severity": "medium",
-  "status": "open",
-  "issue": "Levy's findings are described as in her book (own studies); some stems paraphrase partial sentences. Several distractors were hand-written quickly and are loosely worded.",
+  "status": "partly-resolved",
+  "issue": "Levy's findings are described as in her book (own studies); some stems paraphrase partial sentences. Several distractors were hand-written quickly and are loosely worded. Review pass: re-checked eight of the riskiest stems against the text; all matched. The distractors are still quick one-liners.",
   "affects": "all"
  },
  {
   "id": "bd06",
   "category": "accuracy",
   "severity": "low",
-  "status": "open",
-  "issue": "The text is OCR from a converted PDF; a few passages (e.g. the DALY definition) are cut off, so the DALY 'ideal' wording is inferred from the surrounding text.",
+  "status": "resolved",
+  "issue": "Review pass: the DALY definition is complete in the text ('the gap between actual health and some ideal level of health'), and the time trade-off, ten-country replication, Facebook hate-speech and Oregon items were checked against the chapters. The earlier worry was wrong.",
   "affects": "all"
  }
 ]
