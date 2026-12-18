@@ -1,0 +1,6 @@
+# Blueprint: Nutrition
+Official test plan (HOSA Nutrition guidelines 2026-2027): Carbohydrates, Fats and Proteins 15%; Vitamins and Minerals 15%; Water (Fluid and Electrolyte Balance) 10%; Nutrition through the Life Span 15%; Digestion, Absorption and Metabolism 10%; Cultural Patterns and Food Habits 5%; Food-Related Illnesses, Intolerances and Allergies 10%; Medical Nutrition Therapy 20% (diabetes, renal disease, clients with special needs, cardiovascular disease, gastrointestinal disease, cancer).
+Round One is 50 questions in 60 minutes.
+Units (12): u1-u2 macronutrients; u3-u4 vitamins and minerals; u5 water; u6-u7 life span; u8 digestion; u9 diet planning and food habits; u10 foodborne illness and allergies; u11-u12 medical nutrition therapy.
+Mocks: 50 questions each: Carbohydrates, Fats and Proteins 8, Vitamins and Minerals 8, Water (Fluid and Electrolyte Balance) 5, Nutrition through the Life Span 7, Digestion, Absorption and Metabolism 5, Cultural Patterns and Food Habits 2, Food-Related Illnesses, Intolerances and Allergies 5, Medical Nutrition Therapy 10 (no reuse across the 3 mocks).
+Plan: 40 content days (4 lesson days plus 1 review day per week for 10 weeks), then 2 weeks of mocks and weak-area review.

@@ -1,0 +1,47 @@
+{
+ "event_id": "nutrition",
+ "derived": false,
+ "authority": "HOSA Nutrition Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-cfp",
+   "title": "Carbohydrates, Fats and Proteins",
+   "weight_percent": 15
+  },
+  {
+   "id": "o-vm",
+   "title": "Vitamins and Minerals",
+   "weight_percent": 15
+  },
+  {
+   "id": "o-water",
+   "title": "Water (Fluid and Electrolyte Balance)",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-life",
+   "title": "Nutrition through the Life Span",
+   "weight_percent": 15
+  },
+  {
+   "id": "o-dam",
+   "title": "Digestion, Absorption and Metabolism",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-cult",
+   "title": "Cultural Patterns and Food Habits",
+   "weight_percent": 5
+  },
+  {
+   "id": "o-ill",
+   "title": "Food-Related Illnesses, Intolerances and Allergies",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-mnt",
+   "title": "Medical Nutrition Therapy",
+   "weight_percent": 20
+  }
+ ]
+}
