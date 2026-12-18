@@ -35,8 +35,8 @@
   "id": "ph05",
   "category": "source-error",
   "severity": "low",
-  "status": "open",
-  "issue": "Roach ch. 7 names the discoverer of penicillin as 'Sir Arthur Fleming'; the discoverer is Sir Alexander Fleming. No item asks for the name; the year 1928 is used.",
+  "status": "noted",
+  "issue": "Roach ch. 7 names the discoverer of penicillin as 'Sir Arthur Fleming'; the discoverer is Sir Alexander Fleming. No item asks for the name; the year 1928 is used. Verified in the source text.",
   "affects": "u7"
  },
  {
@@ -60,7 +60,15 @@
   "category": "calc",
   "severity": "low",
   "status": "open",
-  "issue": "The calculation items (kg to lb, Dramamine) are taken from the text or the guidelines sample question; more worked dosage problems are needed for the 10% dosage topic.",
+  "issue": "The calculation items (kg to lb, Dramamine) are taken from the text or the guidelines sample question; more worked dosage problems are needed for the 10% dosage topic. Dramamine item checked: 25 mg / (5 mg per 4 mL) = 20 mL.",
   "affects": "u10"
+ },
+ {
+  "id": "ph09",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Spot-checked angioedema, penicillin allergy, kg/lb, grain/mg and LDL-target items against the chapter text; one stem about allergy history was reworded to name penicillins as the source does.",
+  "affects": "u1,u7,u10"
  }
 ]

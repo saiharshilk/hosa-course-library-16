@@ -2417,7 +2417,7 @@
   "event_id": "pharmacology",
   "unit_id": "u7",
   "level": 2,
-  "front": "What should be asked of patients before giving an antibiotic class with allergy risk?",
+  "front": "What should all patients be carefully questioned about before a penicillin is given?",
   "back": "Their allergy histories",
   "tags": [
    "o-drugs",
@@ -2427,7 +2427,7 @@
   "objective_id": "o-drugs",
   "source": {
    "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
-   "heading": "All patients should be carefully questioned about their allergy histories before they are administered any drug of this class"
+   "heading": "Penicillin allergies can be fatal. All patients should be carefully questioned about their allergy histories"
   },
   "support": "source"
  },
