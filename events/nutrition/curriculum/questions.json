@@ -1,0 +1,5231 @@
+[
+ {
+  "id": "nu-u1-q001",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? a component of fat; derived from a water-soluble carbohydrate.",
+  "choices": [
+   "glycerol",
+   "germ",
+   "endosperm",
+   "visible fats"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "glycerol"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q002",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? embryo or tiny life center of each kernel of grain.",
+  "choices": [
+   "islets of langerhans",
+   "germ",
+   "endosperm",
+   "hydrogenation"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "germ"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q003",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? one of three fatty acids needed by the body; cannot be synthesized by the body.",
+  "choices": [
+   "lecithin",
+   "visible fats",
+   "linolenic acid",
+   "fructose"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "linolenic acid"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q004",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? unusually high levels of cholesterol in blood; also known as high serum cholesterol.",
+  "choices": [
+   "polysaccharides",
+   "triglycerides",
+   "lecithin",
+   "hypercholesterolemia"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "hypercholesterolemia"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q005",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? fats whose carbon atoms contain only limited amounts of hydrogen.",
+  "choices": [
+   "polyunsaturated fats",
+   "fatty acids",
+   "germ",
+   "galactose"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "polyunsaturated fats"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q006",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? polysaccharide found in grains and vegetables.",
+  "choices": [
+   "maltose",
+   "starch",
+   "chylomicrons",
+   "endosperm"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "starch"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q007",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? the liquid part of milk that separates from the curd (solid part) during the making of hard cheese.",
+  "choices": [
+   "hemicellulose",
+   "polyunsaturated fats",
+   "whey",
+   "polysaccharides"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "whey"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q008",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? fats that are neither saturated nor polyunsaturated and are thought to play little part in atherosclerosis.",
+  "choices": [
+   "glycerol",
+   "hemicellulose",
+   "polyunsaturated fats",
+   "monounsaturated fats"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "monounsaturated fats"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q009",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? glucose as stored in the liver and muscles.",
+  "choices": [
+   "glycogen",
+   "polysaccharides",
+   "disaccharides",
+   "cellulose"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "glycogen"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q010",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? dietary fiber found in the woody parts of vegetables.",
+  "choices": [
+   "fructose",
+   "lignins",
+   "islets of langerhans",
+   "cellulose"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "lignins"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q011",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? the largest lipoprotein; transport lipids after digestion into the body.",
+  "choices": [
+   "cellulose",
+   "fructose",
+   "chylomicrons",
+   "hypercholesterolemia"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "chylomicrons"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q012",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? the inner part of the kernel of grain; contains the carbohydrate.",
+  "choices": [
+   "disaccharides",
+   "maltose",
+   "germ",
+   "endosperm"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "endosperm"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q013",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? the simple sugar (monosaccharide) found in fruit and honey.",
+  "choices": [
+   "fructose",
+   "germ",
+   "linoleic acid",
+   "galactose"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "fructose"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q014",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is defined as follows? fatty substance found in plant and animal foods; a natural emulsifier that helps transport fats in the bloodstream; used commercially to make food products smooth.",
+  "choices": [
+   "triglycerides",
+   "lecithin",
+   "fatty acids",
+   "glycerol"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "lecithin"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q015",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How many calories does one gram of carbohydrate provide?",
+  "choices": [
+   "7",
+   "9",
+   "4",
+   "2"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "One gram of carbohydrate provides 4 calories"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q016",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How many calories does each gram of fat contain?",
+  "choices": [
+   "4",
+   "7",
+   "2",
+   "9"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "each gram of fat contains 9 calories"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q017",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Why are polysaccharides called complex carbohydrates?",
+  "choices": [
+   "They are compounds of many monosaccharides (simple sugars)",
+   "They are compounds made from amino acids and nitrogen",
+   "They are compounds of fatty acids and glycerol only",
+   "They are broken down only inside the stomach by acid"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "Polysaccharides are commonly called complex carbohydrates because they are compounds of many monosaccharides"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q018",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What are disaccharides?",
+  "choices": [
+   "Groups of amino acids",
+   "Pairs of simple sugars",
+   "A single simple sugar",
+   "Chains of many simple sugars"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "Disaccharides are pairs of the three sugars just discussed"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q019",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What describes carbohydrates in terms of cost and abundance?",
+  "choices": [
+   "The most expensive nutrient",
+   "The rarest nutrient",
+   "The least expensive and most abundant nutrient",
+   "The only nutrient that supplies energy"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "Carbohydrates are the least expensive and most abundant nutrient"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q020",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which fat-soluble vitamins do fats carry?",
+  "choices": [
+   "A, B and C",
+   "C, D and K only",
+   "B and C",
+   "A, D, E and K"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "act as carriers for fat-soluble vitamins A, D, E, and K"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q021",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What are the two families of essential fatty acids?",
+  "choices": [
+   "Omega-3 and omega-6",
+   "Cis and trans",
+   "Saturated and unsaturated",
+   "Omega-1 and omega-2"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "There are two families of EFAs: omega-3 and omega-6"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q022",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does saturated fat from animal foods tend to raise?",
+  "choices": [
+   "Serum iron",
+   "Serum cholesterol",
+   "Serum calcium",
+   "Serum potassium"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "the saturated fat consumed from animal foods raises serum cholesterol"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q023",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What do trans fats increase the risk of?",
+  "choices": [
+   "Anemia and scurvy",
+   "Osteoporosis and rickets",
+   "Heart disease and stroke",
+   "Goiter and beriberi"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "Eating trans fats can increase your risk of developing heart disease and stroke"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q024",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "When do monounsaturated fats lower LDL?",
+  "choices": [
+   "When eaten with no other food",
+   "When they are added on top of saturated fats",
+   "When eaten at night",
+   "When they replace saturated fats in the diet"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "monounsatu- rated fats lower the amount of low-density lipoprotein (LDL) (“bad cholesterol”) in the blood, but only when they replace saturated fats"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-q025",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is an important function of carbohydrates besides energy?",
+  "choices": [
+   "Providing fiber in the diet",
+   "Providing nitrogen to the body",
+   "Building bone",
+   "Carrying fat-soluble vitamins"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "Providing fiber in the diet is another important function of carbohydrates"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q001",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? nitrogen intake exceeds outgo.",
+  "choices": [
+   "bioavailable",
+   "positive nitrogen balance",
+   "polypeptides",
+   "amino acids"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "positive nitrogen balance"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q002",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? proteins that do not contain all of the nine essential amino acids.",
+  "choices": [
+   "nitrogen",
+   "bioavailable",
+   "incomplete proteins",
+   "nitrogen balance"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "incomplete proteins"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q003",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? proteins that contain all nine essential amino acids.",
+  "choices": [
+   "nitrogen balance",
+   "carboxypeptidase",
+   "positive nitrogen balance",
+   "complete proteins"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "complete proteins"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q004",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? when nitrogen intake equals nitrogen excreted.",
+  "choices": [
+   "nitrogen balance",
+   "kwashiorkor",
+   "complementary proteins",
+   "amino acids"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "nitrogen balance"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q005",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? more nitrogen lost than taken in.",
+  "choices": [
+   "bioavailable",
+   "negative nitrogen balance",
+   "proteins",
+   "complementary proteins"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "negative nitrogen balance"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q006",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? the only one of six essential nutrients containing nitrogen.",
+  "choices": [
+   "nitrogen balance",
+   "bioavailable",
+   "proteins",
+   "amino acids"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "proteins"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q007",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? deficiency disease caused by extreme lack of protein.",
+  "choices": [
+   "proteins",
+   "negative nitrogen balance",
+   "polypeptides",
+   "kwashiorkor"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "kwashiorkor"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q008",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? ability of a nutrient to be readily absorbed and used by the body.",
+  "choices": [
+   "bioavailable",
+   "complete proteins",
+   "polypeptides",
+   "incomplete proteins"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "bioavailable"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q009",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? incomplete proteins that when combined provide all nine essential amino acids.",
+  "choices": [
+   "negative nitrogen balance",
+   "complementary proteins",
+   "polypeptides",
+   "bioavailable"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "complementary proteins"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q010",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? chemical element found in protein; essential for life.",
+  "choices": [
+   "proteins",
+   "complete proteins",
+   "nitrogen",
+   "incomplete proteins"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "nitrogen"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q011",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? pancreatic enzyme necessary for protein digestion.",
+  "choices": [
+   "complementary proteins",
+   "kwashiorkor",
+   "nitrogen",
+   "carboxypeptidase"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "carboxypeptidase"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q012",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? 10 or more amino acids bonded together.",
+  "choices": [
+   "polypeptides",
+   "nitrogen",
+   "positive nitrogen balance",
+   "nitrogen balance"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "polypeptides"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q013",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? nitrogen-containing chemical compounds of which protein is composed.",
+  "choices": [
+   "negative nitrogen balance",
+   "amino acids",
+   "bioavailable",
+   "proteins"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "amino acids"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q014",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is defined as follows? severe wasting caused by lack of protein and all nutrients or faulty absorption; PEM.",
+  "choices": [
+   "kwashiorkor",
+   "complete proteins",
+   "marasmus",
+   "carboxypeptidase"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "marasmus"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q015",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which is the only nutrient group that contains nitrogen?",
+  "choices": [
+   "Fats",
+   "Vitamins",
+   "Carbohydrates",
+   "Proteins"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "they are the only nutrient group that contains nitrogen, and some contain sulfur"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q016",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "How are plant proteins described?",
+  "choices": [
+   "Incomplete proteins of lower biologic quality",
+   "Proteins with no amino acids",
+   "Proteins that contain cholesterol",
+   "Complete proteins of higher biologic quality"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "Proteins found in plant foods are incomplete proteins and are of a lower biologic quality than those found in animal foods"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q017",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What do most complete proteins also contain?",
+  "choices": [
+   "Dietary fiber and starch",
+   "Saturated fats and cholesterol",
+   "Vitamin C and folate",
+   "Fluoride and iodine"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "most of the complete proteins also contain saturated fats and cholesterol"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q018",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is marasmus?",
+  "choices": [
+   "A type of food allergy that affects the skin and lungs",
+   "A condition caused by too much vitamin A in the body",
+   "A condition from severe malnutrition lacking energy, protein, vitamins and minerals",
+   "A condition caused by too much protein in the diet"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "Marasmus, a condition resulting from severe malnutrition"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-q019",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "How can two incomplete protein foods, such as grains and dairy, work together?",
+  "choices": [
+   "They provide no protein",
+   "They provide only fat",
+   "They cancel each other",
+   "Together they may provide all the essential amino acids"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "Two different foods (e.g., grains and dairy products) alone may not provide all the essential amino acids"
+  },
+  "objective_id": "o-cfp",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q001",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? the destruction of red blood cells.",
+  "choices": [
+   "hemolysis",
+   "cobalamin",
+   "vitamin supplements",
+   "hypervitaminosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "hemolysis"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q002",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? spinal cord or spinal fluid bulge through the back.",
+  "choices": [
+   "free radicals",
+   "spina bifida",
+   "megadoses",
+   "cobalamin"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "spina bifida"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q003",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? protein substance that holds body cells together.",
+  "choices": [
+   "scurvy",
+   "vitamins",
+   "collagen",
+   "free radicals"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "collagen"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q004",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? plant pigments, some of which yield vitamin A.",
+  "choices": [
+   "prohormone",
+   "intrinsic factor",
+   "free radicals",
+   "carotenoids"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "carotenoids"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q005",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? substance preventing damage from oxygen.",
+  "choices": [
+   "antioxidant",
+   "intrinsic factor",
+   "carotenoids",
+   "pellagra"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "antioxidant"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q006",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? deficiency disease caused by the lack of niacin.",
+  "choices": [
+   "free radicals",
+   "pellagra",
+   "precursor",
+   "hypervitaminosis"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "pellagra"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q007",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? condition caused by excessive ingestion of one or more vitamins.",
+  "choices": [
+   "scurvy",
+   "collagen",
+   "hypervitaminosis",
+   "pellagra"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "hypervitaminosis"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q008",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? severe, chronic anemia caused by the deficiency of vitamin B12; usually due to the body’s inability to absorb B12.",
+  "choices": [
+   "megadoses",
+   "precursor",
+   "vitamins",
+   "pernicious anemia"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "pernicious anemia"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q009",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? lipoprotein essential for the protection of nerves.",
+  "choices": [
+   "myelin",
+   "biotin",
+   "megadoses",
+   "precursor"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "myelin"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q010",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? organic substances necessary for life although they do not, independently, provide energy.",
+  "choices": [
+   "biotin",
+   "vitamins",
+   "xerophthalmia",
+   "collagen"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "vitamins"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q011",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? substance that precedes the hormone and from which the body can synthesize the hormone.",
+  "choices": [
+   "biotin",
+   "vitamins",
+   "prohormone",
+   "spina bifida"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "prohormone"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q012",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is defined as follows? a deficiency disease caused by the lack of vitamin Cc.",
+  "choices": [
+   "free radicals",
+   "myelin",
+   "precursor",
+   "scurvy"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "scurvy"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q013",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "How quickly do fat-soluble vitamin deficiencies appear compared with water-soluble ones?",
+  "choices": [
+   "More slowly",
+   "At the same rate",
+   "They never appear",
+   "More quickly"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "deficiencies of fat-soluble vitamins are slower to appear than are those caused by a lack of water-soluble vitamins"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q014",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which diseases can cause fat-soluble vitamin deficiencies through malabsorption?",
+  "choices": [
+   "Asthma, arthritis and gout",
+   "Cystic fibrosis, celiac disease and Crohn’s disease",
+   "Goiter, rickets and beriberi",
+   "Diabetes, anemia and scurvy"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "deficiencies of fat-soluble vitamins occur in clients with chronic malabsorption diseases such as cystic fibrosis, celiac disease, and Crohn’s disease"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q015",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What are signs of vitamin A deficiency?",
+  "choices": [
+   "Numb hands, sore feet and weakness of the muscles",
+   "Bowed legs, soft bones and delayed growth in children",
+   "Night blindness, dry rough skin and more infections",
+   "Bleeding gums, loose teeth and slow healing of wounds"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "Deficiency Signs of a deficiency of vitamin A include night blindness; dry, rough skin; and increased susceptibility to infections"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q016",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which systems does beriberi affect?",
+  "choices": [
+   "Respiratory and urinary systems",
+   "Endocrine and reproductive systems",
+   "Skeletal and muscular systems",
+   "Nervous, cardiovascular and gastrointestinal systems"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "Beriberi is a disease that affects the nervous, cardiovascular, and"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q017",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Niacin is essential for the prevention of which disease?",
+  "choices": [
+   "Pellagra",
+   "Rickets",
+   "Beriberi",
+   "Scurvy"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "niacin is essential for the prevention of pellagra"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q018",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which mineral does vitamin B12 contain?",
+  "choices": [
+   "Zinc",
+   "Cobalt",
+   "Iodine",
+   "Iron"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "(cobalamin) is a compound that contains the mineral cobalt"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q019",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which foods are especially rich in vitamin K?",
+  "choices": [
+   "Citrus fruits, such as oranges and lemons",
+   "Whole grains, such as oats and wheat",
+   "Leafy green vegetables, such as spinach",
+   "Dairy products, such as milk and cheese"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "especially leafy green vegetables such as spinach and in animal tissue"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q020",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What does low vitamin E in the blood make red blood cells vulnerable to?",
+  "choices": [
+   "A lower-than-normal rate of blood clotting",
+   "A rise in the level of blood sugar",
+   "Excess absorption of iron from the diet",
+   "A higher-than-normal rate of hemolysis"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "the red blood cells become vulnerable to a"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-q021",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which nutrients are added to enriched breads and cereals?",
+  "choices": [
+   "Thiamine, niacin, riboflavin, folate and iron",
+   "Calcium and zinc only",
+   "Vitamin A, D, E and K",
+   "Vitamin C and iodine only"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "enriched breads and cereals to which thiamine, niacin, riboflavin, folate, and the mineral iron have been added"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q001",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is defined as follows? foods to which nutrients, usually B vitamins and iron, have been added to improve their nutritional value.",
+  "choices": [
+   "alkaline",
+   "enriched foods",
+   "nonheme iron",
+   "myoglobin"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "enriched foods"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q002",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is defined as follows? base; capable of neutralizing acids.",
+  "choices": [
+   "hypokalemia",
+   "myoglobin",
+   "alkaline",
+   "keshan disease"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "alkaline"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q003",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is defined as follows? salt that has the mineral iodine added for the prevention of goiter.",
+  "choices": [
+   "keshan disease",
+   "hypokalemia",
+   "nonheme iron",
+   "iodized salt"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "iodized salt"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q004",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is defined as follows? condition causing abnormalities in the heart muscle.",
+  "choices": [
+   "keshan disease",
+   "iodized salt",
+   "myoglobin",
+   "hypokalemia"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "keshan disease"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q005",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is defined as follows? iron from animal-derived foods that is not part of the hemoglobin molecule; and all iron from plant-derived foods.",
+  "choices": [
+   "hypokalemia",
+   "nonheme iron",
+   "iodized salt",
+   "myoglobin"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "nonheme iron"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q006",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is defined as follows? protein compound in muscle that provides oxygen to cells.",
+  "choices": [
+   "iodized salt",
+   "keshan disease",
+   "myoglobin",
+   "hypokalemia"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "myoglobin"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q007",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is defined as follows? low level of potassium in the blood.",
+  "choices": [
+   "alkaline",
+   "iodized salt",
+   "keshan disease",
+   "hypokalemia"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "hypokalemia"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q008",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which mineral does the human body contain more of than any other?",
+  "choices": [
+   "Calcium",
+   "Iron",
+   "Sodium",
+   "Zinc"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "The human body contains more calcium (Ca) than any other mineral"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q009",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Iodine is a component of which hormones?",
+  "choices": [
+   "The adrenal hormones cortisol and adrenaline",
+   "The thyroid hormones thyroxine and triiodothyronine",
+   "The sex hormones estrogen and testosterone",
+   "The pancreatic hormones insulin and glucagon"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "Iodine (I) is a component of the thyroid hormones, thyroxine"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q010",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Zinc is a cofactor for how many enzymes?",
+  "choices": [
+   "About 1,000,000",
+   "About 50",
+   "More than 300",
+   "About 10"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "Zinc (Zn) is a cofactor for more than 300 enzymes"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q011",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What does fluoride increase?",
+  "choices": [
+   "Bone marrow growth",
+   "Iron absorption",
+   "Resistance to infection",
+   "Resistance to dental caries"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "Fluoride (F) increases one’s resistance to dental caries"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q012",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Where does potassium maintain fluid, compared with sodium?",
+  "choices": [
+   "Potassium inside the cell and sodium outside the cell",
+   "Both outside the cell",
+   "Potassium outside the cell and sodium inside the cell",
+   "Both inside the cell"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "Potassium maintains the fluid level within the cell, and sodium maintains the fluid level outside the cell"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q013",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What can iron deficiency become?",
+  "choices": [
+   "Goiter",
+   "Iron deficiency anemia",
+   "Pernicious anemia",
+   "Sickle cell anemia"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "What begins as iron deficiency can become iron deficiency anemia"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q014",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which long-term deficiency may contribute to osteoporosis?",
+  "choices": [
+   "Iodine",
+   "Sodium",
+   "Calcium",
+   "Zinc"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "it is thought that long-term calcium deficiency is a contributing factor"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q015",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "In what amounts are trace minerals needed?",
+  "choices": [
+   "Only during pregnancy",
+   "More than 100 mg a day",
+   "Exactly 1 g a day",
+   "Smaller than 100 mg a day"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "the trace minerals are needed in amounts smaller than 100 mg a day"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q016",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What is calcium a component of, together with phosphorus?",
+  "choices": [
+   "Bones and teeth, giving them strength and hardness",
+   "Red blood cells, giving them color and oxygen",
+   "Thyroid hormones, giving them rapid action",
+   "Nerve coverings, giving them speed of signals"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "Calcium, in combination with phosphorus, is a component of bones and teeth, giving them strength and hardness"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q017",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What does hemoglobin allow red blood cells to do?",
+  "choices": [
+   "Fight infections that enter the blood through a wound",
+   "Combine with oxygen in the lungs and carry it to tissues",
+   "Digest fats in the small intestine for absorption",
+   "Clot the blood when a blood vessel has been cut"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "Hemoglobin allows red blood cells to combine with oxygen in the lungs and carry it to body tissues"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-q018",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What does selenium act as in the body?",
+  "choices": [
+   "A component of the thyroid hormones and hormone action",
+   "A component of bone and teeth and their hardness",
+   "A component of an enzyme that acts as an antioxidant",
+   "A component of bile used in the digestion of fats"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "Selenium is a component of an enzyme that acts as an antioxidant"
+  },
+  "objective_id": "o-vm",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q001",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is defined as follows? major constituent of all living cells; composed of hydrogen and oxygen.",
+  "choices": [
+   "milliequivalents",
+   "vascular osmotic pressure",
+   "cellular edema",
+   "water"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "water"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q002",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is defined as follows? concentrations of electrolytes in a solution.",
+  "choices": [
+   "milliequivalents",
+   "dehydrated",
+   "cellular edema",
+   "buffer systems"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "milliequivalents"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q003",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is defined as follows? protective systems regulating amounts of hydrogen ions in body fluids 447 448 Glossary.",
+  "choices": [
+   "ph",
+   "buffer systems",
+   "dehydrated",
+   "cellular edema"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "buffer systems"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q004",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is defined as follows? high concentration of electrolytes in the blood; low blood volume or blood pressure.",
+  "choices": [
+   "ph",
+   "buffer systems",
+   "vascular osmotic pressure",
+   "dehydrated"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "vascular osmotic pressure"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q005",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is defined as follows? swelling of body cells caused by inadequate amount of sodium in extracellular fluid.",
+  "choices": [
+   "milliequivalents",
+   "water",
+   "dehydrated",
+   "cellular edema"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "cellular edema"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q006",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is defined as follows? symbol for the degree of acidity or alkalinity of a solution.",
+  "choices": [
+   "ph",
+   "cellular edema",
+   "vascular osmotic pressure",
+   "milliequivalents"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "ph"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q007",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is defined as follows? having lost large amounts of water.",
+  "choices": [
+   "ph",
+   "dehydrated",
+   "cellular edema",
+   "milliequivalents"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "dehydrated"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q008",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What share of normal adult body weight is water?",
+  "choices": [
+   "30 to 40 percent",
+   "80 to 90 percent",
+   "50 to 60 percent",
+   "10 to 20 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "constitutes 50-60% of normal adult body weight"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q009",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is the total estimated daily fluid intake for an adult?",
+  "choices": [
+   "5,000 mL",
+   "500 mL",
+   "1,000 mL",
+   "2,400 mL"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "Total 2,400 mL"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q010",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which electrolytes maintain the balance between intracellular and extracellular fluids?",
+  "choices": [
+   "Sodium, chloride and potassium",
+   "Magnesium, sulfur and cobalt",
+   "Iodine, fluoride and copper",
+   "Calcium, iron and zinc"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "The electrolytes sodium, chloride, and potassium are the solutes that maintain the balance between intracellular and extracellular fluids"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q011",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What brain structure regulates appetite and thirst?",
+  "choices": [
+   "The thalamus",
+   "The hypothalamus",
+   "The pituitary gland",
+   "The cerebellum"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "The cells of the hypothalamus (regulates appetite and thirst)"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q012",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which conditions increase the body’s water requirement?",
+  "choices": [
+   "A low-sodium diet, a long sleep and quiet reading",
+   "Old age, cold weather, bed rest and a low-protein diet",
+   "Youth, fever, diarrhea, unusual perspiration and hyperthyroidism",
+   "Hypothyroidism, cool rooms and a very low calorie diet"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "Youth, fever, diarrhea, unusual perspiration, and hyperthyroidism increase the requirement"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q013",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is dehydration?",
+  "choices": [
+   "Too much sodium in the diet",
+   "A lack of vitamin C",
+   "Too much water in the body",
+   "Inadequate water in the body"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "When the amount of water in the body is inadequate, dehydration can occur"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q014",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Into which two basic divisions is body water divided?",
+  "choices": [
+   "Intracellular and extracellular",
+   "Internal and external",
+   "Plasma and lymph only",
+   "Arterial and venous"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "Body water is divided into two basic eee intracellular ag extracellular"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q015",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does ADH cause the kidneys to do?",
+  "choices": [
+   "Store sodium",
+   "Reabsorb water rather than excrete it",
+   "Excrete more water",
+   "Make more red blood cells"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "The ADH causes the kidneys to reabsorb water rather than excrete it"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q016",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does aldosterone trigger the kidneys to do?",
+  "choices": [
+   "Excrete more sodium",
+   "Store potassium",
+   "Increase the amount of sodium reabsorbed",
+   "Make more urine"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "the adrenal glands secrete aldosterone, which triggers the kidneys to increase the amount of sodium reabsorbed"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q017",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What can occur and be life threatening when someone has overhydrated?",
+  "choices": [
+   "Scurvy",
+   "Rickets",
+   "Dehydration",
+   "Water intoxication"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "Water intoxication can occur and be life threatening when someone has overhydrated"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u5-q018",
+  "event_id": "nutrition",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What happens when sodium in the ECF is reduced?",
+  "choices": [
+   "Water flows from the ECF into the cells, causing cellular edema",
+   "Water stops moving between the cells and the ECF",
+   "Water flows out of the cells and into the ECF fluid",
+   "The cells shrink while the blood sodium level rises"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch09-water.md",
+   "heading": "When the sodium in the ECF is reduced, water flows from the ECF into the cells, causing cellular edema"
+  },
+  "objective_id": "o-water",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q001",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? feeding infants as they desire.",
+  "choices": [
+   "transferase",
+   "on demand",
+   "inborn errors of metabolism",
+   "fibrosis"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "on demand"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q002",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? doctors who care for mothers during pregnancy and delivery.",
+  "choices": [
+   "spontaneous abortion",
+   "on demand",
+   "obstetricians",
+   "immunity"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "obstetricians"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q003",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? abnormal craving for nonfood substance.",
+  "choices": [
+   "amniocentesis",
+   "fetal malformations",
+   "placenta",
+   "pica"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "pica"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q004",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? congenital disabilities preventing normal metabolism.",
+  "choices": [
+   "inborn errors of metabolism",
+   "obstetricians",
+   "spontaneous abortion",
+   "morning sickness"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "inborn errors of metabolism"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q005",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? early morning nausea common pregnancies to some.",
+  "choices": [
+   "immunity",
+   "morning sickness",
+   "inborn errors of metabolism",
+   "weaning"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "morning sickness"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q006",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? relating to both psychological and social development.",
+  "choices": [
+   "amniotic fluid",
+   "weaning",
+   "psychosocial development",
+   "trimester"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "psychosocial development"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q007",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? nausea so severe as to be life-threatening.",
+  "choices": [
+   "morning sickness",
+   "weaning",
+   "spontaneous abortion",
+   "hyperemesis gravidarum"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "hyperemesis gravidarum"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q008",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? development of tough, stringy tissue.",
+  "choices": [
+   "fibrosis",
+   "immunity",
+   "spontaneous abortion",
+   "fetal malformations"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "fibrosis"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q009",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? a liver enzyme necessary for the metabolism of galactose.",
+  "choices": [
+   "lactation",
+   "transferase",
+   "morning sickness",
+   "psychosocial development"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "transferase"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q010",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? organ in the uterus that links blood supplies of mother and infant.",
+  "choices": [
+   "sterile",
+   "hyperemesis gravidarum",
+   "placenta",
+   "amniocentesis"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "placenta"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q011",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? training an infant to drink from the cup instead of the nipple.",
+  "choices": [
+   "morning sickness",
+   "spontaneous abortion",
+   "pica",
+   "weaning"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "weaning"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q012",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is defined as follows? 3-month period; commonly used to denote periods of pregnancy.",
+  "choices": [
+   "trimester",
+   "amniocentesis",
+   "on demand",
+   "inborn errors of metabolism"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "trimester"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q013",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "When should a woman begin taking a folic acid supplement relative to conception?",
+  "choices": [
+   "Only at delivery",
+   "At least one month before conception",
+   "During lactation only",
+   "After the first trimester"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "taking a folic acid supplement at least one month prior to conception"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q014",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "How many additional calories does a pregnant adult need in the second trimester, on average?",
+  "choices": [
+   "450",
+   "1,000",
+   "340",
+   "0"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "340 additional calories during the second trimester"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q015",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "How many additional calories does a pregnant adult need in the third trimester, on average?",
+  "choices": [
+   "340",
+   "1,200",
+   "0",
+   "450"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "450 additional calories for the third trimester"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q016",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "How many additional calories are needed in the first trimester, on average?",
+  "choices": [
+   "None",
+   "450",
+   "340",
+   "600"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "no additional calories during the first trimester"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q017",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What are gestational weight gain guidelines based on?",
+  "choices": [
+   "The mother’s age",
+   "Prepregnancy body mass index",
+   "The baby’s sex",
+   "The number of earlier children"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "the revised gestational weight gain guidelines are based on prepregnancy body mass index"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q018",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is the basis of the infant’s diet?",
+  "choices": [
+   "Cow’s milk",
+   "Solid foods",
+   "Breast milk or formula",
+   "Juice"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "The basis of the infant’s diet is breast milk or formula"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q019",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "How much iron supply is an infant born with?",
+  "choices": [
+   "A two-year supply",
+   "None",
+   "A one-week supply",
+   "A three- to six-month supply"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "An infant is born with a three- to six-month supply of iron"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-q020",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "By what age does a baby double its birth weight?",
+  "choices": [
+   "6 months",
+   "1 month",
+   "24 months",
+   "12 months"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "A baby doubles its birth weight by 6 months of age and triples it within the first year"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q001",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? psychologically induced lack of appetite.",
+  "choices": [
+   "bulimia",
+   "anorexia nervosa",
+   "calorie requirements",
+   "geriatrics"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
+   "heading": "anorexia nervosa"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q002",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? the stoppage of the monthly menstrual flow.",
+  "choices": [
+   "anorexia nervosa",
+   "peers",
+   "amenorrhea",
+   "menses"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
+   "heading": "amenorrhea"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q003",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? person between the ages of 13 and 20 years.",
+  "choices": [
+   "geriatrics",
+   "physiological",
+   "bulimia",
+   "adolescent"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
+   "heading": "adolescent"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q004",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? hormone secreted by the ovaries.",
+  "choices": [
+   "estrogen",
+   "calorie requirements",
+   "energy imbalance",
+   "geriatrics"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "estrogen"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q005",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? condition in which bones become brittle because there have been insufficient mineral deposits, especially calcium.",
+  "choices": [
+   "estrogen",
+   "osteoporosis",
+   "anorexia nervosa",
+   "growth spurt"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "osteoporosis"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q006",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? number of calories required daily to meet energy needs.",
+  "choices": [
+   "physiological",
+   "osteoporosis",
+   "calorie requirements",
+   "energy imbalance"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "calorie requirements"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q007",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? another term for menstruation.",
+  "choices": [
+   "osteoporosis",
+   "amenorrhea",
+   "peers",
+   "menses"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
+   "heading": "menses"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q008",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? disease of the mouth and gums.",
+  "choices": [
+   "periodontal disease",
+   "fermentation",
+   "anorexia nervosa",
+   "energy imbalance"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "periodontal disease"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q009",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? eating either too much or too little for the amount of energy expended.",
+  "choices": [
+   "arthritis",
+   "energy imbalance",
+   "physiological",
+   "periodontal disease"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "energy imbalance"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q010",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? chronic disease involving the joints.",
+  "choices": [
+   "bulimia",
+   "estrogen",
+   "arthritis",
+   "amenorrhea"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "arthritis"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q011",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? the branch of medicine involved with diseases of the elderly 450 Glossary.",
+  "choices": [
+   "peers",
+   "energy imbalance",
+   "bulimia",
+   "geriatrics"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "geriatrics"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q012",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is defined as follows? significant rapid gain in size near the onset of adolescence.",
+  "choices": [
+   "growth spurt",
+   "osteoporosis",
+   "food faddists",
+   "arthritis"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
+   "heading": "growth spurt"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q013",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Why is adequate calcium critical in childhood and adolescence?",
+  "choices": [
+   "For improving vision",
+   "For the development of peak bone mass",
+   "For growing hair",
+   "For learning to walk"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
+   "heading": "Consumption of adequate calcium in the formative years is critical for the development of peak bone mass"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q014",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What may children who eat meals with their family have, according to studies?",
+  "choices": [
+   "Lower calcium intake",
+   "Poorer school performance",
+   "Healthier bodies and better school performance",
+   "More risk-taking behavior"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
+   "heading": "together with"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q015",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which conditions may begin during young to middle adulthood?",
+  "choices": [
+   "Scurvy",
+   "Beriberi",
+   "Rickets",
+   "Osteoporosis"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "During young to middle adulthood, the beginnings of osteoporosis may also be evident"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-q016",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What do people today want to limit and increase in their diets?",
+  "choices": [
+   "Limit fats, cholesterol, sugar, salt and calories; increase fiber",
+   "Limit fiber and water; increase fats and sugars",
+   "Limit fruits and vegetables; increase sugar and fat",
+   "Limit protein and iron; increase salt and cholesterol"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "to limit fats, cholesterol, sugar, salt, and calories and increase fiber"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q001",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? the creation of new compounds during metabolism.",
+  "choices": [
+   "pylorus",
+   "anabolism",
+   "pepsin",
+   "gastrin"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "anabolism"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q002",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? hormone released by the stomach.",
+  "choices": [
+   "mechanical digestion",
+   "pylorus",
+   "gastrin",
+   "capillaries"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "gastrin"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q003",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? a substance that causes another substance to react.",
+  "choices": [
+   "jejunum",
+   "energy requirement",
+   "kcal",
+   "catalyst"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "catalyst"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q004",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? chemical changes in foods during digestion caused by hydrolysis.",
+  "choices": [
+   "chemical digestion",
+   "lacteals",
+   "lean body mass",
+   "catalyst"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "chemical digestion"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q005",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? the enzyme secreted by the pancreas that is essential for the digestion of starch.",
+  "choices": [
+   "pepsin",
+   "pancreatic amylase",
+   "anabolism",
+   "enzymes"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "pancreatic amylase"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q006",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? enzymes secreted by the pancreas that are essential for the digestion of proteins.",
+  "choices": [
+   "ileum",
+   "aerobic metabolism",
+   "pancreatic proteases",
+   "mechanical digestion"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "pancreatic proteases"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q007",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? the digestive secretions of the stomach.",
+  "choices": [
+   "energy requirement",
+   "krebs cycle",
+   "pylorus",
+   "gastric juices"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "gastric juices"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q008",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? the food mass as it has been mixed with gastric juices.",
+  "choices": [
+   "chyme",
+   "lactase",
+   "enzymes",
+   "pylorus"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "chyme"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q009",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? rhythmical movement of the intestinal tract; moves the chyme along.",
+  "choices": [
+   "lactase",
+   "peristalsis",
+   "digestion",
+   "secretin"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "peristalsis"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q010",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? reduces fats without the use of oxygen.",
+  "choices": [
+   "energy requirement",
+   "krebs cycle",
+   "anaerobic metabolism",
+   "catabolism"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "anaerobic metabolism"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q011",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? enzyme secreted by small intestine for the digestion of lactose.",
+  "choices": [
+   "ileum",
+   "chemical digestion",
+   "pancreatic amylase",
+   "lactase"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "lactase"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q012",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? organic substances that cause changes in other substances.",
+  "choices": [
+   "enzymes",
+   "pancreatic amylase",
+   "pancreatic proteases",
+   "lymphatic system"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "enzymes"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q013",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? enzymes secreted by the small intestine that are essential for the digestion of proteins.",
+  "choices": [
+   "pepsin",
+   "peptidases",
+   "gastrin",
+   "digestion"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "peptidases"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q014",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? the middle section comprising about two-fifths of the small intestine.",
+  "choices": [
+   "mechanical digestion",
+   "secretin",
+   "jejunum",
+   "pancreatic amylase"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "jejunum"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q015",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? the breakdown of compounds during metabolism.",
+  "choices": [
+   "chyme",
+   "chemical digestion",
+   "ileum",
+   "catabolism"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "catabolism"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q016",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? last part of the small intestine.",
+  "choices": [
+   "ileum",
+   "chyme",
+   "peristalsis",
+   "energy requirement"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "ileum"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q017",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? the use of food by the body after digestion which results in energy.",
+  "choices": [
+   "capillaries",
+   "metabolism",
+   "secretin",
+   "ileum"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "metabolism"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q018",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? enzyme secreted by the small intestine to aid in digestion of sucrose.",
+  "choices": [
+   "anaerobic metabolism",
+   "lacteals",
+   "sucrase",
+   "enzymes"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "sucrase"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q019",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? transports fat-soluble substances from the small intestine to the vascular system.",
+  "choices": [
+   "lactase",
+   "jejunum",
+   "pancreatic amylase",
+   "lymphatic system"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "lymphatic system"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q020",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? number of calories required by the body each day.",
+  "choices": [
+   "energy requirement",
+   "catalyst",
+   "gastric juices",
+   "capillaries"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "energy requirement"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q021",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? a series of enzymatic reactions that serve as the main source of cellular energy.",
+  "choices": [
+   "sucrase",
+   "krebs cycle",
+   "chemical digestion",
+   "pancreatic amylase"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "krebs cycle"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q022",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? enzyme secreted by the small intestine essential for the digestion of maltose.",
+  "choices": [
+   "mechanical digestion",
+   "peristalsis",
+   "maltase",
+   "chyme"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "maltase"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q023",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? breakdown of food in the body in preparation for absorption.",
+  "choices": [
+   "catabolism",
+   "anabolism",
+   "catalyst",
+   "digestion"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "digestion"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-q024",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is defined as follows? the muscle at the base of the esophagus that prevents gastric reflux from moving into the esophagus.",
+  "choices": [
+   "cardiac sphincter",
+   "krebs cycle",
+   "digestion",
+   "secretin"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "cardiac sphincter"
+  },
+  "objective_id": "o-dam",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q001",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? the food traditions or customs of a group of people.",
+  "choices": [
+   "daily values",
+   "foodways",
+   "cumulative effects",
+   "dietary laws"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "foodways"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q002",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? represent percentage per serving of each nutritional item listed on new food labels based on daily intake of 2,000 calories.",
+  "choices": [
+   "dietary-social history",
+   "wellness",
+   "daily values",
+   "lacto-ovo vegetarians"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "daily values"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q003",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? listing the types, amounts, and preparation of all foods eaten in the past 24 hours.",
+  "choices": [
+   "nutrient density",
+   "dietary-social history",
+   "daily values",
+   "24-hour recall"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "24-hour recall"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q004",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? evaluations of food habits, including client’s ability to buy and prepare foods Glossary.",
+  "choices": [
+   "dietary-social history",
+   "lacto-vegetarians",
+   "health disparities",
+   "nutrient density"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "dietary-social history"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q005",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? vegetarians who eat dairy products.",
+  "choices": [
+   "fusion",
+   "lacto-vegetarians",
+   "biochemical tests",
+   "dietary guidelines for americans"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "lacto-vegetarians"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q006",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? condition resulting from inadequate amount of iron in the diet, reducing the amount of oxygen carried by the blood to the cells Glossary.",
+  "choices": [
+   "caliper",
+   "descriptors",
+   "iron-deficiency anemia",
+   "miso"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "iron-deficiency anemia"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q007",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? disease caused by the lack of a specific nutrient.",
+  "choices": [
+   "dietary-social history",
+   "health disparities",
+   "foodways",
+   "deficiency diseases"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "deficiency diseases"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q008",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? naturally occurring water-soluble plant pigments that act as antioxidants.",
+  "choices": [
+   "flavonoids",
+   "health disparities",
+   "fusion",
+   "anthropometric measurements"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "flavonoids"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q009",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? involving biology and chemistry.",
+  "choices": [
+   "lacto-vegetarians",
+   "biochemical tests",
+   "daily values",
+   "osteomalacia"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "biochemical tests"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q010",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? written record of all food and drink ingested in a specified period.",
+  "choices": [
+   "masa harina",
+   "flavonoids",
+   "food diary",
+   "nutrient density"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "food diary"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q011",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? vegetarians who avoid all animal foods.",
+  "choices": [
+   "24-hour recall",
+   "anthropometric measurements",
+   "dietary-social history",
+   "vegans"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "vegans"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q012",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? a state of physical, mental, and social well-being.",
+  "choices": [
+   "wellness",
+   "deficiency diseases",
+   "descriptors",
+   "nutrient density"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "wellness"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q013",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? mechanical device used to measure percentage of body fat by skinfold measurement.",
+  "choices": [
+   "cumulative effects",
+   "caliper",
+   "lacto-vegetarians",
+   "nutrition assessment"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "caliper"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q014",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is defined as follows? a style of cooking that combines ingredients and techniques from different cultures or countries.",
+  "choices": [
+   "flavonoids",
+   "wellness",
+   "fusion",
+   "caliper"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "fusion"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q015",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which organization released MyPlate?",
+  "choices": [
+   "The WHO, in 2015",
+   "The CDC, in 2000",
+   "The FDA, in 1990",
+   "The USDA, in 2010"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "MyPlate, which was released initially in 2010 by the USDA"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q016",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What do DRIs and RDAs help consumers do?",
+  "choices": [
+   "Plan balanced diets",
+   "Choose a doctor",
+   "Measure body fat",
+   "Count steps"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "Dietary Reference Intakes (DRIs) and the Recommended Dietary Allowances (RDAs) would provide enough information to plan balanced diets"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q017",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does the updated food label make more prominent?",
+  "choices": [
+   "The brand name only",
+   "Serving sizes, calories and percent daily value",
+   "The ingredient list only",
+   "Vitamins and minerals only"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "serving sizes, calories, and percent daily value are more clearly prominent"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-q018",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What kind of fats should consumers choose from food labels?",
+  "choices": [
+   "High in trans fats and low in polyunsaturated fats",
+   "Any fat at all, since all fats are the same in the body",
+   "Lower in saturated fats and high in polyunsaturated and monounsaturated fats",
+   "High in saturated fats and low in unsaturated fats"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "Reading food labels to choose packaged foods lower in saturated fats and high in polyunsaturated and monounsaturated fats"
+  },
+  "objective_id": "o-cult",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q001",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? adverse physical reactions to specific substances.",
+  "choices": [
+   "desensitized",
+   "hypersensitivity",
+   "neurotoxins",
+   "allergic reactions"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "allergic reactions"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q002",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? abnormally strong sensitivity to certain substance(s).",
+  "choices": [
+   "hypersensitivity",
+   "dysentery",
+   "elimination diet",
+   "anaphylaxis"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "hypersensitivity"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q003",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? solid waste from the large intestine.",
+  "choices": [
+   "enterotoxins",
+   "feces",
+   "urticaria",
+   "hypersensitivity"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "feces"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q004",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? hives; common allergic reaction.",
+  "choices": [
+   "elimination diet",
+   "allergic reactions",
+   "urticaria",
+   "hypersensitivity"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "urticaria"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q005",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? serious allergic reaction that involves one or more body systems.",
+  "choices": [
+   "elimination diet",
+   "urticaria",
+   "feces",
+   "anaphylaxis"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "anaphylaxis"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q006",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? sensitivity to specific substance(s).",
+  "choices": [
+   "allergy",
+   "skin tests",
+   "allergic reactions",
+   "elimination diet"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "allergy"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q007",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? having gradually reduced the body’s sensitivity (allergic reaction) to specific items.",
+  "choices": [
+   "dysentery",
+   "desensitized",
+   "allergic reactions",
+   "allergy"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "desensitized"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q008",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? toxins affecting mucous membranes.",
+  "choices": [
+   "anaphylaxis",
+   "skin tests",
+   "enterotoxins",
+   "desensitized"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "enterotoxins"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q009",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? allergy tests using potential allergens on scratches on the skin.",
+  "choices": [
+   "desensitized",
+   "elimination diet",
+   "allergy",
+   "skin tests"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "skin tests"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q010",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? toxins affecting the nervous system.",
+  "choices": [
+   "neurotoxins",
+   "hypersensitivity",
+   "dysentery",
+   "enterotoxins"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "neurotoxins"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q011",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? limited diet in which only certain foods are allowed; intended to find the food allergen causing reaction.",
+  "choices": [
+   "neurotoxins",
+   "elimination diet",
+   "urticaria",
+   "feces"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "elimination diet"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q012",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which term is defined as follows? disease caused by microorganism; characterized by diarrhea.",
+  "choices": [
+   "hypersensitivity",
+   "allergy",
+   "dysentery",
+   "desensitized"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "dysentery"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q013",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "At what internal temperature should cooked food be held hot?",
+  "choices": [
+   "120°F",
+   "100°F",
+   "90°F",
+   "140°F or above"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "it should be held hot, at an internal temperature of 140°F or above"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q014",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "How can cross-contamination of seafood be prevented?",
+  "choices": [
+   "By separating cooked seafood and other foods from raw seafood and its juices",
+   "By washing raw seafood with soap and then rinsing it with water",
+   "By freezing all of the foods until they are ready to eat",
+   "By storing raw and cooked seafood together in the same dish"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "Prevent cross-contamination by separating cooked seafood and other foods from raw seafood and its juices"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q015",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which foods can carry Salmonella?",
+  "choices": [
+   "Bottled water",
+   "Raw or undercooked eggs, poultry and meat",
+   "Dry cereal",
+   "Canned vegetables"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "Raw or undercooked eggs, poultry, and meat; unpasteurized milk and juice"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-q016",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What is a very important step to prevent shigellosis?",
+  "choices": [
+   "Eating only raw food",
+   "Drinking more milk",
+   "Hand washing",
+   "Skipping meals"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "Hand washing is a very important step to prevent shigellosis"
+  },
+  "objective_id": "o-ill",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q001",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? diabetes occurring after age 40; onset is gradual, and production of insulin gradually diminishes; can usually be controlled by diet and exercise.",
+  "choices": [
+   "hypertension",
+   "insulin",
+   "endogenous insulin",
+   "type 2 diabetes"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "type 2 diabetes"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q002",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? high blood pressure resulting from an unknown cause.",
+  "choices": [
+   "primary hypertension",
+   "pre-diabetes",
+   "insulin reaction",
+   "angina pectoris"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "primary hypertension"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q003",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? high blood pressure with unknown cause; also called primary hypertension.",
+  "choices": [
+   "cardiomyopathy",
+   "essential hypertension",
+   "insulin",
+   "type 2 diabetes"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "essential hypertension"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q004",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? pain in the heart muscle due to inadequate blood supply.",
+  "choices": [
+   "essential hypertension",
+   "arteriosclerosis",
+   "angina pectoris",
+   "insulin reaction"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "angina pectoris"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q005",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? reduced blood flow causing inadequate supply of nutrients and oxygen to, and wastes from, tissues.",
+  "choices": [
+   "cardiomyopathy",
+   "compensated heart disease",
+   "exchange lists",
+   "ischemia"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "ischemia"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q006",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? dead tissue resulting from blocked artery.",
+  "choices": [
+   "infarct",
+   "hyperlipidemia",
+   "a1c",
+   "arteriosclerosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "infarct"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q007",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? pertaining to the heart and entire circulatory system.",
+  "choices": [
+   "type 1 diabetes",
+   "cardiovascular",
+   "infarct",
+   "hyperlipidemia"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "cardiovascular"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q008",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? a condition in which blood glucose is higher than normal but not high enough for a diabetes diagnosis.",
+  "choices": [
+   "angina pectoris",
+   "exogenous insulin",
+   "pre-diabetes",
+   "hypertension"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "pre-diabetes"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q009",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? hypoglycemia leading to insulin coma caused by too much insulin or too little food.",
+  "choices": [
+   "infarct",
+   "hypertension",
+   "acanthosis nigricans",
+   "insulin reaction"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "insulin reaction"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q010",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? insulin produced within the body.",
+  "choices": [
+   "endogenous insulin",
+   "infarct",
+   "atherosclerosis",
+   "pre-diabetes"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "endogenous insulin"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q011",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? a blood test to determine how well blood glucose has been controlled for the last 3 months.",
+  "choices": [
+   "retinopathy",
+   "a1c",
+   "primary hypertension",
+   "cardiovascular"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "a1c"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q012",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? insulin produced outside the body.",
+  "choices": [
+   "arteriosclerosis",
+   "vascular disease",
+   "exogenous insulin",
+   "a1c"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "exogenous insulin"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q013",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? excessive amounts of fats in the blood.",
+  "choices": [
+   "type 2 diabetes",
+   "type 1 diabetes",
+   "primary hypertension",
+   "hyperlipidemia"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "hyperlipidemia"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q014",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which term is defined as follows? lists of foods with interchangeable nutrient and kilocalorie contents; used in specific forms of diet therapy.",
+  "choices": [
+   "exchange lists",
+   "arteriosclerosis",
+   "atherosclerosis",
+   "type 1 diabetes"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "exchange lists"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q015",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Who is type 1 diabetes usually diagnosed in?",
+  "choices": [
+   "Infants only",
+   "Children and young adults",
+   "Older adults only",
+   "Pregnant women only"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "Type 1 diabetes is usually diagnosed in children and young adults"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q016",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What is pre-diabetes?",
+  "choices": [
+   "A complication of kidney disease",
+   "A form of type 1 diabetes",
+   "A precursor to type 2 diabetes",
+   "A type of food allergy"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "A precursor to one of the types of diabetes (type 2) may occur, which is called pre-diabetes"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q017",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What should a client with type 1 diabetes carry to prevent hypoglycemia from a missed meal?",
+  "choices": [
+   "A bar of dark chocolate and a cup of black coffee",
+   "A bottle of water to dilute the blood sugar",
+   "A bag of salt to bring up the blood sugar level",
+   "A few crackers and some cheese or peanut butter"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "carry a few crackers and some cheese or peanut butter to prevent hypoglycemia"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q018",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What does carbohydrate counting teach a client?",
+  "choices": [
+   "How to control blood sugar with food",
+   "How to measure blood pressure",
+   "How to count calories burned",
+   "How to cook with less oil"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "Carbohydrate counting is the newer method for teaching a client with diabetes how to control blood sugar with food"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q019",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What characterizes diabetes disorders?",
+  "choices": [
+   "Edema from too much salt",
+   "Hyperglycemia from absent or misused insulin",
+   "Anemia from lack of iron",
+   "Hypoglycemia from too much protein"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "Due to the absence or misuse of insulin, these disorders are characterized by hyperglycemia"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q020",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What should be limited as part of a heart-healthy diet?",
+  "choices": [
+   "Whole grains",
+   "Fiber and water",
+   "Sodium and added sugars",
+   "Fruits and vegetables"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "Sodium and added sugars should be limited as part of a heart-healthy diet"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q021",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What do saturated and trans fats do to serum cholesterol?",
+  "choices": [
+   "They have no effect",
+   "They decrease it",
+   "They remove it",
+   "They increase it"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "Foods containing saturated fats and trans fats increase serum cholesterol, whereas unsaturated fats tend to reduce it"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q022",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What does LDL carry?",
+  "choices": [
+   "Most of the cholesterol to the cells",
+   "Fat-soluble vitamins to the skin",
+   "Cholesterol from cells to the liver",
+   "Glucose to the brain"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "Low-density lipoprotein (LDL) carries most of the cholesterol to the cells"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q023",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What are atherosclerotic plaques?",
+  "choices": [
+   "Fat deposits that collect under the skin of the abdomen",
+   "Deposits of cholesterol and fats that thicken and weaken artery walls",
+   "Blood clots that form in the veins of the legs and feet",
+   "Stones that form in the gallbladder and block bile flow"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "Atherosclerotic plaques are deposits of cholesterol, fats, and other substances"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-q024",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "Which style of eating uses a higher share of fat calories as olive oil?",
+  "choices": [
+   "The vegan style",
+   "The DASH diet",
+   "The Mediterranean style",
+   "The Omni Heart plan"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "the Mediterranean style of eating in which a higher percent of fat calories are consumed in the form of olive oil"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q001",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? ulcer occurring in the duodenum.",
+  "choices": [
+   "gastrostomy",
+   "diverticulitis",
+   "endometrium",
+   "duodenal ulcer"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "duodenal ulcer"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q002",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? opening created by the surgeon directly into the stomach for enteral nutrition.",
+  "choices": [
+   "gastrostomy",
+   "parenteral nutrition",
+   "chronic kidney disease",
+   "creatinine"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "gastrostomy"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q003",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? inflammatory disease of kidney.",
+  "choices": [
+   "celiac disease",
+   "nephritis",
+   "modular formulas",
+   "cachexia"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "nephritis"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q004",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? a chronic progressive disorder that causes inflammation, ulcers, and thickening of intestinal walls, sometimes causing obstruction.",
+  "choices": [
+   "nutritional status",
+   "ileostomy",
+   "crohn’s disease",
+   "hydrolyzed formulas"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "crohn’s disease"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q005",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? removal of waste products from the blood by injecting the flushing solution into the abdomen and using the client’s peritoneum as the semipermeable membrane.",
+  "choices": [
+   "ascites",
+   "glomerulonephritis",
+   "esophagitis",
+   "peritoneal dialysis"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "peritoneal dialysis"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q006",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? the tube leading from the nose to the stomach for tube feeding.",
+  "choices": [
+   "nasogastric (ng) tube",
+   "hiatal hernia",
+   "colostomy",
+   "nephrons"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "nasogastric (ng) tube"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q007",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? condition wherein part of the stomach protrudes through the diaphragm into the chest cavity.",
+  "choices": [
+   "esophagitis",
+   "hiatal hernia",
+   "modular formulas",
+   "purines"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "hiatal hernia"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q008",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? doctor specializing in the study of cancer.",
+  "choices": [
+   "ascites",
+   "enteral nutrition",
+   "oncologist",
+   "nasogastric (ng) tube"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch19-diet-and-cancer.md",
+   "heading": "oncologist"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q009",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? contain products of digestion of proteins, carbohydrates, and fats; also called elemental formulas; used for clients who have difficulty digesting food.",
+  "choices": [
+   "short bowel syndrome",
+   "chronic kidney disease",
+   "metastasize",
+   "hydrolyzed formulas"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "hydrolyzed formulas"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q010",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? abnormal collection of fluid in the abdomen.",
+  "choices": [
+   "ascites",
+   "nasogastric (ng) tube",
+   "neoplasia",
+   "polycystic kidney disease"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "ascites"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q011",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? gastrointestinal discomfort of vague origin.",
+  "choices": [
+   "metastasize",
+   "dyspepsia",
+   "nutritional status",
+   "chemotherapy"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "dyspepsia"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q012",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? cleansing the blood of wastes by circulating the blood through a machine that contains tubing of semipermeable membranes.",
+  "choices": [
+   "glomerulonephritis",
+   "crohn’s disease",
+   "hemodialysis",
+   "ureters"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "hemodialysis"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q013",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? intestinal disorder characterized by little pockets forming in the sides of the intestines; pockets are called diverticula.",
+  "choices": [
+   "chronic kidney disease",
+   "metastasize",
+   "crohn’s disease",
+   "diverticulosis"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "diverticulosis"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q014",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? yellow cast of the skin and eyes.",
+  "choices": [
+   "jaundice",
+   "diverticulosis",
+   "hepatitis",
+   "kaposi’s sarcoma"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "jaundice"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q015",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? mechanical filtration of the blood; used when the kidneys are no longer able to perform normally.",
+  "choices": [
+   "creatinine",
+   "dialysis",
+   "ulcerative colitis",
+   "celiac disease"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "dialysis"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q016",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? opening from ileum to abdomen surface.",
+  "choices": [
+   "hiatal hernia",
+   "peritoneal dialysis",
+   "ileostomy",
+   "uremia"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "ileostomy"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q017",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? spread of cancer cells from one organ to another.",
+  "choices": [
+   "colostomy",
+   "phytochemicals",
+   "esophagitis",
+   "metastasize"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch19-diet-and-cancer.md",
+   "heading": "metastasize"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q018",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? unit of the kidney containing a glomerulus.",
+  "choices": [
+   "nephrons",
+   "ulcerative colitis",
+   "colostomy",
+   "parenteral nutrition"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "nephrons"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q019",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? tubes leading from the kidneys to the bladder.",
+  "choices": [
+   "duodenal ulcer",
+   "ureters",
+   "celiac disease",
+   "neoplasm"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "ureters"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q020",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which term is defined as follows? chief nitrogenous waste product of protein metabolism.",
+  "choices": [
+   "parenteral nutrition",
+   "ureters",
+   "urea",
+   "peripheral vein"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "urea"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q021",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What is typically restricted for a client with chronic renal failure?",
+  "choices": [
+   "Water and fiber, and possibly vitamin C and iron",
+   "Carbohydrate and fat, and possibly calcium and zinc",
+   "Vitamin C and iron, and possibly folate and niacin",
+   "Protein and sodium, and possibly potassium and phosphorus"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "one with chronic renal failure will have protein and sodium, and possibly potassium and phosphorus, restricted"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q022",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "How many nephrons does each kidney contain, approximately?",
+  "choices": [
+   "1 million",
+   "100",
+   "10,000",
+   "50 million"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "Each kidney contains approximately 1 million working parts called nephrons"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q023",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What can severe renal failure result in unless treated?",
+  "choices": [
+   "A full cure after several weeks of bed rest at home",
+   "Death, unless dialysis is begun or a kidney transplant is done",
+   "A loss of hearing that is due to the high blood pressure",
+   "A gain in weight that goes away without any treatment"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "Severe renal failure can result in death unless dialysis is begun or a kidney transplant is performed"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q024",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Where do peptic ulcers occur?",
+  "choices": [
+   "In the mouth and the throat, just above the esophagus",
+   "In the colon and the rectum, at the end of the gut",
+   "In the stomach (gastric) or the duodenum (duodenal)",
+   "In the esophagus only, just above the stomach"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "Peptic ulcers may occur in the stomach (gastric ulcer) or the duodenum (duodenal ulcer)"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q025",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What are examples of inflammatory bowel disease?",
+  "choices": [
+   "Hepatitis and cirrhosis",
+   "Gallstones and pancreatitis",
+   "Gastritis and GERD",
+   "Ulcerative colitis and Crohn’s disease"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "Two examples are ulcerative colitis and Crohn’s disease"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q026",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which diet problem is thought to cause some bowel conditions?",
+  "choices": [
+   "A diet lacking sufficient fiber",
+   "A diet too high in calcium",
+   "A diet too high in vitamins",
+   "A diet too high in water"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "This condition is thought to be caused by a diet lacking sufficient fiber"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q027",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What taste change may cancer clients have after chemotherapy?",
+  "choices": [
+   "Loss of all taste",
+   "A metallic taste when eating protein foods",
+   "A sweet taste with all foods",
+   "A salty taste with fruit"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch19-diet-and-cancer.md",
+   "heading": "Cancer clients, after chemotherapy, may experience a metallic taste when eating protein foods"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q028",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "Which foods provide phytochemicals?",
+  "choices": [
+   "White sugar, candy and other sweets that are very refined",
+   "Butter, cream and other high-fat dairy products from cows",
+   "Whole grains, legumes, nuts, seeds and colorful fruits and vegetables",
+   "Processed meats such as bacon, ham and hot dogs"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch19-diet-and-cancer.md",
+   "heading": "Consuming whole grains, legumes (starchy beans), nuts, seeds, and a variety of colorful fruits and vegetables"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q029",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What may a client with dysphagia need?",
+  "choices": [
+   "Only dry crackers eaten with no liquids at all",
+   "Only raw foods that are hard and crunchy to chew",
+   "Whole nuts and seeds eaten with every meal each day",
+   "Pureed foods with thin or thickened liquids"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "the client may need pureed foods with either thin or thickened (to a nectar or honey consistency) liquids"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-q030",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What may be necessary if a client cannot take food?",
+  "choices": [
+   "Parenteral or enteral feeding",
+   "A vitamin only",
+   "Increased salt",
+   "A fast"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "If the client cannot take food then, parenteral or enteral feeding may be necessary"
+  },
+  "objective_id": "o-mnt",
+  "support": "source"
+ }
+]
