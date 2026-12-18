@@ -4,27 +4,8 @@
   "event_id": "nutrition",
   "unit_id": "u1",
   "level": 1,
-  "front": "Define: glycerol",
-  "back": "a component of fat; derived from a water-soluble carbohydrate.",
-  "tags": [
-   "o-cfp",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cfp",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
-   "heading": "glycerol"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u1-c002",
-  "event_id": "nutrition",
-  "unit_id": "u1",
-  "level": 1,
-  "front": "Define: germ",
-  "back": "embryo or tiny life center of each kernel of grain.",
+  "front": "Define: endosperm",
+  "back": "the inner part of the kernel of grain; contains the carbohydrate.",
   "tags": [
    "o-cfp",
    "fact"
@@ -33,17 +14,17 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
-   "heading": "germ"
+   "heading": "endosperm"
   },
   "support": "source"
  },
  {
-  "id": "nu-u1-c003",
+  "id": "nu-u1-c002",
   "event_id": "nutrition",
   "unit_id": "u1",
   "level": 1,
-  "front": "Define: linolenic acid",
-  "back": "one of three fatty acids needed by the body; cannot be synthesized by the body.",
+  "front": "Define: triglycerides",
+  "back": "combinations of fatty acids and glycerol.",
   "tags": [
    "o-cfp",
    "fact"
@@ -52,12 +33,50 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
-   "heading": "linolenic acid"
+   "heading": "triglycerides"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-c003",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Define: lactose",
+  "back": "the sugar in milk; a disaccharide.",
+  "tags": [
+   "o-cfp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cfp",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "lactose"
   },
   "support": "source"
  },
  {
   "id": "nu-u1-c004",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Define: lignins",
+  "back": "dietary fiber found in the woody parts of vegetables.",
+  "tags": [
+   "o-cfp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cfp",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "lignins"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-c005",
   "event_id": "nutrition",
   "unit_id": "u1",
   "level": 1,
@@ -76,12 +95,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u1-c005",
+  "id": "nu-u1-c006",
   "event_id": "nutrition",
   "unit_id": "u1",
   "level": 1,
-  "front": "Define: polyunsaturated fats",
-  "back": "fats whose carbon atoms contain only limited amounts of hydrogen.",
+  "front": "Define: hydrogenation",
+  "back": "the combining of fat with hydrogen, thereby making it a saturated fat and solid at room temperature.",
   "tags": [
    "o-cfp",
    "fact"
@@ -90,26 +109,7 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
-   "heading": "polyunsaturated fats"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u1-c006",
-  "event_id": "nutrition",
-  "unit_id": "u1",
-  "level": 1,
-  "front": "Define: starch",
-  "back": "polysaccharide found in grains and vegetables.",
-  "tags": [
-   "o-cfp",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cfp",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
-   "heading": "starch"
+   "heading": "hydrogenation"
   },
   "support": "source"
  },
@@ -118,27 +118,8 @@
   "event_id": "nutrition",
   "unit_id": "u1",
   "level": 1,
-  "front": "Define: whey",
-  "back": "the liquid part of milk that separates from the curd (solid part) during the making of hard cheese.",
-  "tags": [
-   "o-cfp",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cfp",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
-   "heading": "whey"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u1-c008",
-  "event_id": "nutrition",
-  "unit_id": "u1",
-  "level": 1,
-  "front": "Define: monounsaturated fats",
-  "back": "fats that are neither saturated nor polyunsaturated and are thought to play little part in atherosclerosis.",
+  "front": "Define: chylomicrons",
+  "back": "the largest lipoprotein; transport lipids after digestion into the body.",
   "tags": [
    "o-cfp",
    "fact"
@@ -147,7 +128,26 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
-   "heading": "monounsaturated fats"
+   "heading": "chylomicrons"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-c008",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Define: polysaccharides",
+  "back": "complex carbohydrates containing combinations of monosaccharides; examples include starch, dextrin, cellulose, and glycogen.",
+  "tags": [
+   "o-cfp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cfp",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "polysaccharides"
   },
   "support": "source"
  },
@@ -175,8 +175,8 @@
   "event_id": "nutrition",
   "unit_id": "u1",
   "level": 1,
-  "front": "Define: lignins",
-  "back": "dietary fiber found in the woody parts of vegetables.",
+  "front": "Define: monosaccharides",
+  "back": "simplest carbohydrates; sugars that cannot be further reduced by hydrolysis; examples are glucose, fructose, and galactose.",
   "tags": [
    "o-cfp",
    "fact"
@@ -185,69 +185,12 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
-   "heading": "lignins"
+   "heading": "monosaccharides"
   },
   "support": "source"
  },
  {
   "id": "nu-u1-c011",
-  "event_id": "nutrition",
-  "unit_id": "u1",
-  "level": 1,
-  "front": "Define: chylomicrons",
-  "back": "the largest lipoprotein; transport lipids after digestion into the body.",
-  "tags": [
-   "o-cfp",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cfp",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
-   "heading": "chylomicrons"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u1-c012",
-  "event_id": "nutrition",
-  "unit_id": "u1",
-  "level": 1,
-  "front": "Define: endosperm",
-  "back": "the inner part of the kernel of grain; contains the carbohydrate.",
-  "tags": [
-   "o-cfp",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cfp",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
-   "heading": "endosperm"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u1-c013",
-  "event_id": "nutrition",
-  "unit_id": "u1",
-  "level": 1,
-  "front": "Define: fructose",
-  "back": "the simple sugar (monosaccharide) found in fruit and honey.",
-  "tags": [
-   "o-cfp",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cfp",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
-   "heading": "fructose"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u1-c014",
   "event_id": "nutrition",
   "unit_id": "u1",
   "level": 1,
@@ -262,6 +205,63 @@
   "source": {
    "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
    "heading": "lecithin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-c012",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Define: glycerol",
+  "back": "a component of fat; derived from a water-soluble carbohydrate.",
+  "tags": [
+   "o-cfp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cfp",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "glycerol"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-c013",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Define: linolenic acid",
+  "back": "one of three fatty acids needed by the body; cannot be synthesized by the body.",
+  "tags": [
+   "o-cfp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cfp",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch05-lipids-fats.md",
+   "heading": "linolenic acid"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u1-c014",
+  "event_id": "nutrition",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Define: germ",
+  "back": "embryo or tiny life center of each kernel of grain.",
+  "tags": [
+   "o-cfp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cfp",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch04-carbohydrates.md",
+   "heading": "germ"
   },
   "support": "source"
  },
@@ -498,8 +498,8 @@
   "event_id": "nutrition",
   "unit_id": "u2",
   "level": 1,
-  "front": "Define: incomplete proteins",
-  "back": "proteins that do not contain all of the nine essential amino acids.",
+  "front": "Define: polypeptides",
+  "back": "10 or more amino acids bonded together.",
   "tags": [
    "o-cfp",
    "fact"
@@ -508,7 +508,7 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch06-proteins.md",
-   "heading": "incomplete proteins"
+   "heading": "polypeptides"
   },
   "support": "source"
  },
@@ -517,8 +517,8 @@
   "event_id": "nutrition",
   "unit_id": "u2",
   "level": 1,
-  "front": "Define: complete proteins",
-  "back": "proteins that contain all nine essential amino acids.",
+  "front": "Define: complementary proteins",
+  "back": "incomplete proteins that when combined provide all nine essential amino acids.",
   "tags": [
    "o-cfp",
    "fact"
@@ -527,7 +527,7 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch06-proteins.md",
-   "heading": "complete proteins"
+   "heading": "complementary proteins"
   },
   "support": "source"
  },
@@ -536,8 +536,8 @@
   "event_id": "nutrition",
   "unit_id": "u2",
   "level": 1,
-  "front": "Define: nitrogen balance",
-  "back": "when nitrogen intake equals nitrogen excreted.",
+  "front": "Define: proteins",
+  "back": "the only one of six essential nutrients containing nitrogen.",
   "tags": [
    "o-cfp",
    "fact"
@@ -546,7 +546,7 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch06-proteins.md",
-   "heading": "nitrogen balance"
+   "heading": "proteins"
   },
   "support": "source"
  },
@@ -574,44 +574,6 @@
   "event_id": "nutrition",
   "unit_id": "u2",
   "level": 1,
-  "front": "Define: proteins",
-  "back": "the only one of six essential nutrients containing nitrogen.",
-  "tags": [
-   "o-cfp",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cfp",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
-   "heading": "proteins"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u2-c007",
-  "event_id": "nutrition",
-  "unit_id": "u2",
-  "level": 1,
-  "front": "Define: kwashiorkor",
-  "back": "deficiency disease caused by extreme lack of protein.",
-  "tags": [
-   "o-cfp",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cfp",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
-   "heading": "kwashiorkor"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u2-c008",
-  "event_id": "nutrition",
-  "unit_id": "u2",
-  "level": 1,
   "front": "Define: bioavailable",
   "back": "ability of a nutrient to be readily absorbed and used by the body.",
   "tags": [
@@ -627,12 +589,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u2-c009",
+  "id": "nu-u2-c007",
   "event_id": "nutrition",
   "unit_id": "u2",
   "level": 1,
-  "front": "Define: complementary proteins",
-  "back": "incomplete proteins that when combined provide all nine essential amino acids.",
+  "front": "Define: complete proteins",
+  "back": "proteins that contain all nine essential amino acids.",
   "tags": [
    "o-cfp",
    "fact"
@@ -641,31 +603,12 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch06-proteins.md",
-   "heading": "complementary proteins"
+   "heading": "complete proteins"
   },
   "support": "source"
  },
  {
-  "id": "nu-u2-c010",
-  "event_id": "nutrition",
-  "unit_id": "u2",
-  "level": 1,
-  "front": "Define: nitrogen",
-  "back": "chemical element found in protein; essential for life.",
-  "tags": [
-   "o-cfp",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cfp",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
-   "heading": "nitrogen"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u2-c011",
+  "id": "nu-u2-c008",
   "event_id": "nutrition",
   "unit_id": "u2",
   "level": 1,
@@ -684,12 +627,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u2-c012",
+  "id": "nu-u2-c009",
   "event_id": "nutrition",
   "unit_id": "u2",
   "level": 1,
-  "front": "Define: polypeptides",
-  "back": "10 or more amino acids bonded together.",
+  "front": "Define: nitrogen balance",
+  "back": "when nitrogen intake equals nitrogen excreted.",
   "tags": [
    "o-cfp",
    "fact"
@@ -698,12 +641,31 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch06-proteins.md",
-   "heading": "polypeptides"
+   "heading": "nitrogen balance"
   },
   "support": "source"
  },
  {
-  "id": "nu-u2-c013",
+  "id": "nu-u2-c010",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: marasmus",
+  "back": "severe wasting caused by lack of protein and all nutrients or faulty absorption; PEM.",
+  "tags": [
+   "o-cfp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cfp",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "marasmus"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-c011",
   "event_id": "nutrition",
   "unit_id": "u2",
   "level": 1,
@@ -722,12 +684,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u2-c014",
+  "id": "nu-u2-c012",
   "event_id": "nutrition",
   "unit_id": "u2",
   "level": 1,
-  "front": "Define: marasmus",
-  "back": "severe wasting caused by lack of protein and all nutrients or faulty absorption; PEM.",
+  "front": "Define: nitrogen",
+  "back": "chemical element found in protein; essential for life.",
   "tags": [
    "o-cfp",
    "fact"
@@ -736,7 +698,45 @@
   "objective_id": "o-cfp",
   "source": {
    "file": "events/nutrition/sources/markdown/ch06-proteins.md",
-   "heading": "marasmus"
+   "heading": "nitrogen"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-c013",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: kwashiorkor",
+  "back": "deficiency disease caused by extreme lack of protein.",
+  "tags": [
+   "o-cfp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cfp",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "kwashiorkor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u2-c014",
+  "event_id": "nutrition",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: incomplete proteins",
+  "back": "proteins that do not contain all of the nine essential amino acids.",
+  "tags": [
+   "o-cfp",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cfp",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch06-proteins.md",
+   "heading": "incomplete proteins"
   },
   "support": "source"
  },
@@ -840,8 +840,8 @@
   "event_id": "nutrition",
   "unit_id": "u3",
   "level": 1,
-  "front": "Define: hemolysis",
-  "back": "the destruction of red blood cells.",
+  "front": "Define: vitamins",
+  "back": "organic substances necessary for life although they do not, independently, provide energy.",
   "tags": [
    "o-vm",
    "fact"
@@ -850,31 +850,12 @@
   "objective_id": "o-vm",
   "source": {
    "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
-   "heading": "hemolysis"
+   "heading": "vitamins"
   },
   "support": "source"
  },
  {
   "id": "nu-u3-c002",
-  "event_id": "nutrition",
-  "unit_id": "u3",
-  "level": 1,
-  "front": "Define: spina bifida",
-  "back": "spinal cord or spinal fluid bulge through the back.",
-  "tags": [
-   "o-vm",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-vm",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
-   "heading": "spina bifida"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u3-c003",
   "event_id": "nutrition",
   "unit_id": "u3",
   "level": 1,
@@ -893,26 +874,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u3-c004",
-  "event_id": "nutrition",
-  "unit_id": "u3",
-  "level": 1,
-  "front": "Define: carotenoids",
-  "back": "plant pigments, some of which yield vitamin A.",
-  "tags": [
-   "o-vm",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-vm",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
-   "heading": "carotenoids"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u3-c005",
+  "id": "nu-u3-c003",
   "event_id": "nutrition",
   "unit_id": "u3",
   "level": 1,
@@ -931,26 +893,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u3-c006",
-  "event_id": "nutrition",
-  "unit_id": "u3",
-  "level": 1,
-  "front": "Define: pellagra",
-  "back": "deficiency disease caused by the lack of niacin.",
-  "tags": [
-   "o-vm",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-vm",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
-   "heading": "pellagra"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u3-c007",
+  "id": "nu-u3-c004",
   "event_id": "nutrition",
   "unit_id": "u3",
   "level": 1,
@@ -969,64 +912,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u3-c008",
-  "event_id": "nutrition",
-  "unit_id": "u3",
-  "level": 1,
-  "front": "Define: pernicious anemia",
-  "back": "severe, chronic anemia caused by the deficiency of vitamin B12; usually due to the body’s inability to absorb B12.",
-  "tags": [
-   "o-vm",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-vm",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
-   "heading": "pernicious anemia"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u3-c009",
-  "event_id": "nutrition",
-  "unit_id": "u3",
-  "level": 1,
-  "front": "Define: myelin",
-  "back": "lipoprotein essential for the protection of nerves.",
-  "tags": [
-   "o-vm",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-vm",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
-   "heading": "myelin"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u3-c010",
-  "event_id": "nutrition",
-  "unit_id": "u3",
-  "level": 1,
-  "front": "Define: vitamins",
-  "back": "organic substances necessary for life although they do not, independently, provide energy.",
-  "tags": [
-   "o-vm",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-vm",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
-   "heading": "vitamins"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u3-c011",
+  "id": "nu-u3-c005",
   "event_id": "nutrition",
   "unit_id": "u3",
   "level": 1,
@@ -1045,7 +931,45 @@
   "support": "source"
  },
  {
-  "id": "nu-u3-c012",
+  "id": "nu-u3-c006",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: pernicious anemia",
+  "back": "severe, chronic anemia caused by the deficiency of vitamin B12; usually due to the body’s inability to absorb B12.",
+  "tags": [
+   "o-vm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vm",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "pernicious anemia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-c007",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: hemolysis",
+  "back": "the destruction of red blood cells.",
+  "tags": [
+   "o-vm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vm",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "hemolysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-c008",
   "event_id": "nutrition",
   "unit_id": "u3",
   "level": 1,
@@ -1060,6 +984,82 @@
   "source": {
    "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
    "heading": "scurvy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-c009",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: free radicals",
+  "back": "atoms or groups of atoms with an odd (unpaired) number of electrons; can be formed when oxygen interacts with certain molecules.",
+  "tags": [
+   "o-vm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vm",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "free radicals"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-c010",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: myelin",
+  "back": "lipoprotein essential for the protection of nerves.",
+  "tags": [
+   "o-vm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vm",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "myelin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-c011",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: intrinsic factor",
+  "back": "secretion of stomach mucosa essential for B12 absorption.",
+  "tags": [
+   "o-vm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vm",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "intrinsic factor"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u3-c012",
+  "event_id": "nutrition",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: megaloblastic anemia",
+  "back": "anemia in which the red blood cells are unusually large and are not completely mature.",
+  "tags": [
+   "o-vm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vm",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch07-vitamins.md",
+   "heading": "megaloblastic anemia"
   },
   "support": "source"
  },
@@ -1239,25 +1239,6 @@
   "event_id": "nutrition",
   "unit_id": "u4",
   "level": 1,
-  "front": "Define: enriched foods",
-  "back": "foods to which nutrients, usually B vitamins and iron, have been added to improve their nutritional value.",
-  "tags": [
-   "o-vm",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-vm",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
-   "heading": "enriched foods"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u4-c002",
-  "event_id": "nutrition",
-  "unit_id": "u4",
-  "level": 1,
   "front": "Define: alkaline",
   "back": "base; capable of neutralizing acids.",
   "tags": [
@@ -1273,26 +1254,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u4-c003",
-  "event_id": "nutrition",
-  "unit_id": "u4",
-  "level": 1,
-  "front": "Define: iodized salt",
-  "back": "salt that has the mineral iodine added for the prevention of goiter.",
-  "tags": [
-   "o-vm",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-vm",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
-   "heading": "iodized salt"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u4-c004",
+  "id": "nu-u4-c002",
   "event_id": "nutrition",
   "unit_id": "u4",
   "level": 1,
@@ -1311,7 +1273,64 @@
   "support": "source"
  },
  {
+  "id": "nu-u4-c003",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: enriched foods",
+  "back": "foods to which nutrients, usually B vitamins and iron, have been added to improve their nutritional value.",
+  "tags": [
+   "o-vm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vm",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "enriched foods"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-c004",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: iodized salt",
+  "back": "salt that has the mineral iodine added for the prevention of goiter.",
+  "tags": [
+   "o-vm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vm",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "iodized salt"
+  },
+  "support": "source"
+ },
+ {
   "id": "nu-u4-c005",
+  "event_id": "nutrition",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: hypokalemia",
+  "back": "low level of potassium in the blood.",
+  "tags": [
+   "o-vm",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-vm",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
+   "heading": "hypokalemia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u4-c006",
   "event_id": "nutrition",
   "unit_id": "u4",
   "level": 1,
@@ -1330,7 +1349,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u4-c006",
+  "id": "nu-u4-c007",
   "event_id": "nutrition",
   "unit_id": "u4",
   "level": 1,
@@ -1345,25 +1364,6 @@
   "source": {
    "file": "events/nutrition/sources/markdown/ch08-minerals.md",
    "heading": "myoglobin"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u4-c007",
-  "event_id": "nutrition",
-  "unit_id": "u4",
-  "level": 1,
-  "front": "Define: hypokalemia",
-  "back": "low level of potassium in the blood.",
-  "tags": [
-   "o-vm",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-vm",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch08-minerals.md",
-   "heading": "hypokalemia"
   },
   "support": "source"
  },
@@ -1620,7 +1620,7 @@
   "unit_id": "u5",
   "level": 1,
   "front": "Define: buffer systems",
-  "back": "protective systems regulating amounts of hydrogen ions in body fluids 447 448 Glossary.",
+  "back": "protective systems regulating amounts of hydrogen ions in body fluids.",
   "tags": [
    "o-water",
    "fact"
@@ -1923,44 +1923,6 @@
   "event_id": "nutrition",
   "unit_id": "u6",
   "level": 1,
-  "front": "Define: on demand",
-  "back": "feeding infants as they desire.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
-   "heading": "on demand"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u6-c002",
-  "event_id": "nutrition",
-  "unit_id": "u6",
-  "level": 1,
-  "front": "Define: obstetricians",
-  "back": "doctors who care for mothers during pregnancy and delivery.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
-   "heading": "obstetricians"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u6-c003",
-  "event_id": "nutrition",
-  "unit_id": "u6",
-  "level": 1,
   "front": "Define: pica",
   "back": "abnormal craving for nonfood substance.",
   "tags": [
@@ -1976,26 +1938,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u6-c004",
-  "event_id": "nutrition",
-  "unit_id": "u6",
-  "level": 1,
-  "front": "Define: inborn errors of metabolism",
-  "back": "congenital disabilities preventing normal metabolism.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
-   "heading": "inborn errors of metabolism"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u6-c005",
+  "id": "nu-u6-c002",
   "event_id": "nutrition",
   "unit_id": "u6",
   "level": 1,
@@ -2014,26 +1957,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u6-c006",
-  "event_id": "nutrition",
-  "unit_id": "u6",
-  "level": 1,
-  "front": "Define: psychosocial development",
-  "back": "relating to both psychological and social development.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
-   "heading": "psychosocial development"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u6-c007",
+  "id": "nu-u6-c003",
   "event_id": "nutrition",
   "unit_id": "u6",
   "level": 1,
@@ -2052,7 +1976,102 @@
   "support": "source"
  },
  {
+  "id": "nu-u6-c004",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: on demand",
+  "back": "feeding infants as they desire.",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "on demand"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-c005",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: obstetricians",
+  "back": "doctors who care for mothers during pregnancy and delivery.",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
+   "heading": "obstetricians"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-c006",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: inborn errors of metabolism",
+  "back": "congenital disabilities preventing normal metabolism.",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "inborn errors of metabolism"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-c007",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: lofenalac",
+  "back": "commercial infant formula with 95% of phenylalanine removed ..",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "lofenalac"
+  },
+  "support": "source"
+ },
+ {
   "id": "nu-u6-c008",
+  "event_id": "nutrition",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: psychosocial development",
+  "back": "relating to both psychological and social development.",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
+   "heading": "psychosocial development"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u6-c009",
   "event_id": "nutrition",
   "unit_id": "u6",
   "level": 1,
@@ -2071,12 +2090,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u6-c009",
+  "id": "nu-u6-c010",
   "event_id": "nutrition",
   "unit_id": "u6",
   "level": 1,
-  "front": "Define: transferase",
-  "back": "a liver enzyme necessary for the metabolism of galactose.",
+  "front": "Define: sterile",
+  "back": "free of infectious organisms.",
   "tags": [
    "o-life",
    "fact"
@@ -2085,12 +2104,12 @@
   "objective_id": "o-life",
   "source": {
    "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
-   "heading": "transferase"
+   "heading": "sterile"
   },
   "support": "source"
  },
  {
-  "id": "nu-u6-c010",
+  "id": "nu-u6-c011",
   "event_id": "nutrition",
   "unit_id": "u6",
   "level": 1,
@@ -2109,12 +2128,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u6-c011",
+  "id": "nu-u6-c012",
   "event_id": "nutrition",
   "unit_id": "u6",
   "level": 1,
-  "front": "Define: weaning",
-  "back": "training an infant to drink from the cup instead of the nipple.",
+  "front": "Define: transferase",
+  "back": "a liver enzyme necessary for the metabolism of galactose.",
   "tags": [
    "o-life",
    "fact"
@@ -2123,26 +2142,7 @@
   "objective_id": "o-life",
   "source": {
    "file": "events/nutrition/sources/markdown/ch11-nutrition-during-infancy.md",
-   "heading": "weaning"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u6-c012",
-  "event_id": "nutrition",
-  "unit_id": "u6",
-  "level": 1,
-  "front": "Define: trimester",
-  "back": "3-month period; commonly used to denote periods of pregnancy.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch10-nutrition-during-pregnancy-and-lactation.md",
-   "heading": "trimester"
+   "heading": "transferase"
   },
   "support": "source"
  },
@@ -2303,8 +2303,8 @@
   "event_id": "nutrition",
   "unit_id": "u7",
   "level": 1,
-  "front": "Define: anorexia nervosa",
-  "back": "psychologically induced lack of appetite.",
+  "front": "Define: physiological",
+  "back": "relating to bodily functions.",
   "tags": [
    "o-life",
    "fact"
@@ -2312,8 +2312,8 @@
   "type": "fact",
   "objective_id": "o-life",
   "source": {
-   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
-   "heading": "anorexia nervosa"
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "physiological"
   },
   "support": "source"
  },
@@ -2322,8 +2322,8 @@
   "event_id": "nutrition",
   "unit_id": "u7",
   "level": 1,
-  "front": "Define: amenorrhea",
-  "back": "the stoppage of the monthly menstrual flow.",
+  "front": "Define: bulimia",
+  "back": "condition in which client alternately binges and purges.",
   "tags": [
    "o-life",
    "fact"
@@ -2332,107 +2332,12 @@
   "objective_id": "o-life",
   "source": {
    "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
-   "heading": "amenorrhea"
+   "heading": "bulimia"
   },
   "support": "source"
  },
  {
   "id": "nu-u7-c003",
-  "event_id": "nutrition",
-  "unit_id": "u7",
-  "level": 1,
-  "front": "Define: adolescent",
-  "back": "person between the ages of 13 and 20 years.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
-   "heading": "adolescent"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u7-c004",
-  "event_id": "nutrition",
-  "unit_id": "u7",
-  "level": 1,
-  "front": "Define: estrogen",
-  "back": "hormone secreted by the ovaries.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
-   "heading": "estrogen"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u7-c005",
-  "event_id": "nutrition",
-  "unit_id": "u7",
-  "level": 1,
-  "front": "Define: osteoporosis",
-  "back": "condition in which bones become brittle because there have been insufficient mineral deposits, especially calcium.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
-   "heading": "osteoporosis"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u7-c006",
-  "event_id": "nutrition",
-  "unit_id": "u7",
-  "level": 1,
-  "front": "Define: calorie requirements",
-  "back": "number of calories required daily to meet energy needs.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
-   "heading": "calorie requirements"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u7-c007",
-  "event_id": "nutrition",
-  "unit_id": "u7",
-  "level": 1,
-  "front": "Define: menses",
-  "back": "another term for menstruation.",
-  "tags": [
-   "o-life",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-life",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
-   "heading": "menses"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u7-c008",
   "event_id": "nutrition",
   "unit_id": "u7",
   "level": 1,
@@ -2451,7 +2356,26 @@
   "support": "source"
  },
  {
-  "id": "nu-u7-c009",
+  "id": "nu-u7-c004",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Define: food faddists",
+  "back": "people who have certain beliefs about particular foods or diets.",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "food faddists"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-c005",
   "event_id": "nutrition",
   "unit_id": "u7",
   "level": 1,
@@ -2470,12 +2394,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u7-c010",
+  "id": "nu-u7-c006",
   "event_id": "nutrition",
   "unit_id": "u7",
   "level": 1,
-  "front": "Define: arthritis",
-  "back": "chronic disease involving the joints.",
+  "front": "Define: amenorrhea",
+  "back": "the stoppage of the monthly menstrual flow.",
   "tags": [
    "o-life",
    "fact"
@@ -2483,18 +2407,37 @@
   "type": "fact",
   "objective_id": "o-life",
   "source": {
-   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
-   "heading": "arthritis"
+   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
+   "heading": "amenorrhea"
   },
   "support": "source"
  },
  {
-  "id": "nu-u7-c011",
+  "id": "nu-u7-c007",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Define: peers",
+  "back": "people who are approximately one’s own age.",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
+   "heading": "peers"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-c008",
   "event_id": "nutrition",
   "unit_id": "u7",
   "level": 1,
   "front": "Define: geriatrics",
-  "back": "the branch of medicine involved with diseases of the elderly 450 Glossary.",
+  "back": "the branch of medicine involved with diseases of the elderly.",
   "tags": [
    "o-life",
    "fact"
@@ -2508,12 +2451,50 @@
   "support": "source"
  },
  {
-  "id": "nu-u7-c012",
+  "id": "nu-u7-c009",
   "event_id": "nutrition",
   "unit_id": "u7",
   "level": 1,
-  "front": "Define: growth spurt",
-  "back": "significant rapid gain in size near the onset of adolescence.",
+  "front": "Define: dentition",
+  "back": "arrangement, type, and number of teeth.",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "dentition"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-c010",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Define: osteoporosis",
+  "back": "condition in which bones become brittle because there have been insufficient mineral deposits, especially calcium.",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "osteoporosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-c011",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Define: anorexia nervosa",
+  "back": "psychologically induced lack of appetite.",
   "tags": [
    "o-life",
    "fact"
@@ -2522,7 +2503,26 @@
   "objective_id": "o-life",
   "source": {
    "file": "events/nutrition/sources/markdown/ch12-nutrition-during-childhood-and-adolescence.md",
-   "heading": "growth spurt"
+   "heading": "anorexia nervosa"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u7-c012",
+  "event_id": "nutrition",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Define: estrogen",
+  "back": "hormone secreted by the ovaries.",
+  "tags": [
+   "o-life",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-life",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch13-nutrition-during-adulthood.md",
+   "heading": "estrogen"
   },
   "support": "source"
  },
@@ -2626,25 +2626,6 @@
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
-  "front": "Define: gastrin",
-  "back": "hormone released by the stomach.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "gastrin"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c003",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
   "front": "Define: catalyst",
   "back": "a substance that causes another substance to react.",
   "tags": [
@@ -2660,12 +2641,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u8-c004",
+  "id": "nu-u8-c003",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
-  "front": "Define: chemical digestion",
-  "back": "chemical changes in foods during digestion caused by hydrolysis.",
+  "front": "Define: pepsin",
+  "back": "an enzyme secreted by the stomach that is essential for the digestion of proteins.",
   "tags": [
    "o-dam",
    "fact"
@@ -2674,7 +2655,26 @@
   "objective_id": "o-dam",
   "source": {
    "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "chemical digestion"
+   "heading": "pepsin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-c004",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: maltase",
+  "back": "enzyme secreted by the small intestine essential for the digestion of maltose.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "maltase"
   },
   "support": "source"
  },
@@ -2702,8 +2702,8 @@
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
-  "front": "Define: pancreatic proteases",
-  "back": "enzymes secreted by the pancreas that are essential for the digestion of proteins.",
+  "front": "Define: gastrin",
+  "back": "hormone released by the stomach.",
   "tags": [
    "o-dam",
    "fact"
@@ -2712,183 +2712,12 @@
   "objective_id": "o-dam",
   "source": {
    "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "pancreatic proteases"
+   "heading": "gastrin"
   },
   "support": "source"
  },
  {
   "id": "nu-u8-c007",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
-  "front": "Define: gastric juices",
-  "back": "the digestive secretions of the stomach.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "gastric juices"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c008",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
-  "front": "Define: chyme",
-  "back": "the food mass as it has been mixed with gastric juices.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "chyme"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c009",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
-  "front": "Define: peristalsis",
-  "back": "rhythmical movement of the intestinal tract; moves the chyme along.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "peristalsis"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c010",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
-  "front": "Define: anaerobic metabolism",
-  "back": "reduces fats without the use of oxygen.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "anaerobic metabolism"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c011",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
-  "front": "Define: lactase",
-  "back": "enzyme secreted by small intestine for the digestion of lactose.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "lactase"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c012",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
-  "front": "Define: enzymes",
-  "back": "organic substances that cause changes in other substances.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "enzymes"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c013",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
-  "front": "Define: peptidases",
-  "back": "enzymes secreted by the small intestine that are essential for the digestion of proteins.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "peptidases"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c014",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
-  "front": "Define: jejunum",
-  "back": "the middle section comprising about two-fifths of the small intestine.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "jejunum"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c015",
-  "event_id": "nutrition",
-  "unit_id": "u8",
-  "level": 1,
-  "front": "Define: catabolism",
-  "back": "the breakdown of compounds during metabolism.",
-  "tags": [
-   "o-dam",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-dam",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "catabolism"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u8-c016",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
@@ -2907,12 +2736,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u8-c017",
+  "id": "nu-u8-c008",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
-  "front": "Define: metabolism",
-  "back": "the use of food by the body after digestion which results in energy.",
+  "front": "Define: gastric juices",
+  "back": "the digestive secretions of the stomach.",
   "tags": [
    "o-dam",
    "fact"
@@ -2921,17 +2750,17 @@
   "objective_id": "o-dam",
   "source": {
    "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "metabolism"
+   "heading": "gastric juices"
   },
   "support": "source"
  },
  {
-  "id": "nu-u8-c018",
+  "id": "nu-u8-c009",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
-  "front": "Define: sucrase",
-  "back": "enzyme secreted by the small intestine to aid in digestion of sucrose.",
+  "front": "Define: anaerobic metabolism",
+  "back": "reduces fats without the use of oxygen.",
   "tags": [
    "o-dam",
    "fact"
@@ -2940,12 +2769,69 @@
   "objective_id": "o-dam",
   "source": {
    "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "sucrase"
+   "heading": "anaerobic metabolism"
   },
   "support": "source"
  },
  {
-  "id": "nu-u8-c019",
+  "id": "nu-u8-c010",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: pancreatic proteases",
+  "back": "enzymes secreted by the pancreas that are essential for the digestion of proteins.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "pancreatic proteases"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-c011",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: catabolism",
+  "back": "the breakdown of compounds during metabolism.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "catabolism"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-c012",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: chemical digestion",
+  "back": "chemical changes in foods during digestion caused by hydrolysis.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "chemical digestion"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-c013",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
@@ -2964,7 +2850,64 @@
   "support": "source"
  },
  {
-  "id": "nu-u8-c020",
+  "id": "nu-u8-c014",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: chyme",
+  "back": "the food mass as it has been mixed with gastric juices.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "chyme"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-c015",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: enzymes",
+  "back": "organic substances that cause changes in other substances.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "enzymes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-c016",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: secretin",
+  "back": "the hormone that causes the pancreas to release sodium bicarbonate to neutralize acidity of the chyme.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "secretin"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-c017",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
@@ -2983,7 +2926,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u8-c021",
+  "id": "nu-u8-c018",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
@@ -3002,12 +2945,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u8-c022",
+  "id": "nu-u8-c019",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
-  "front": "Define: maltase",
-  "back": "enzyme secreted by the small intestine essential for the digestion of maltose.",
+  "front": "Define: metabolism",
+  "back": "the use of food by the body after digestion which results in energy.",
   "tags": [
    "o-dam",
    "fact"
@@ -3016,17 +2959,17 @@
   "objective_id": "o-dam",
   "source": {
    "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "maltase"
+   "heading": "metabolism"
   },
   "support": "source"
  },
  {
-  "id": "nu-u8-c023",
+  "id": "nu-u8-c020",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
-  "front": "Define: digestion",
-  "back": "breakdown of food in the body in preparation for absorption.",
+  "front": "Define: pylorus",
+  "back": "the end of the stomach nearest to the intestine.",
   "tags": [
    "o-dam",
    "fact"
@@ -3035,12 +2978,12 @@
   "objective_id": "o-dam",
   "source": {
    "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
-   "heading": "digestion"
+   "heading": "pylorus"
   },
   "support": "source"
  },
  {
-  "id": "nu-u8-c024",
+  "id": "nu-u8-c021",
   "event_id": "nutrition",
   "unit_id": "u8",
   "level": 1,
@@ -3059,121 +3002,64 @@
   "support": "source"
  },
  {
+  "id": "nu-u8-c022",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: aerobic metabolism",
+  "back": "combining nutrients with oxygen within the cell; also called oxidation.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "aerobic metabolism"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-c023",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: capillaries",
+  "back": "tiny blood vessels connecting veins and arteries.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "capillaries"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u8-c024",
+  "event_id": "nutrition",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: mechanical digestion",
+  "back": "the part of digestion that requires certain mechanical movement such as chewing, swallowing, and peristalsis.",
+  "tags": [
+   "o-dam",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-dam",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch03-digestion-absorption-and-metabolism.md",
+   "heading": "mechanical digestion"
+  },
+  "support": "source"
+ },
+ {
   "id": "nu-u9-c001",
-  "event_id": "nutrition",
-  "unit_id": "u9",
-  "level": 1,
-  "front": "Define: foodways",
-  "back": "the food traditions or customs of a group of people.",
-  "tags": [
-   "o-cult",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cult",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
-   "heading": "foodways"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u9-c002",
-  "event_id": "nutrition",
-  "unit_id": "u9",
-  "level": 1,
-  "front": "Define: daily values",
-  "back": "represent percentage per serving of each nutritional item listed on new food labels based on daily intake of 2,000 calories.",
-  "tags": [
-   "o-cult",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cult",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
-   "heading": "daily values"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u9-c003",
-  "event_id": "nutrition",
-  "unit_id": "u9",
-  "level": 1,
-  "front": "Define: 24-hour recall",
-  "back": "listing the types, amounts, and preparation of all foods eaten in the past 24 hours.",
-  "tags": [
-   "o-cult",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cult",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
-   "heading": "24-hour recall"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u9-c004",
-  "event_id": "nutrition",
-  "unit_id": "u9",
-  "level": 1,
-  "front": "Define: dietary-social history",
-  "back": "evaluations of food habits, including client’s ability to buy and prepare foods Glossary.",
-  "tags": [
-   "o-cult",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cult",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
-   "heading": "dietary-social history"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u9-c005",
-  "event_id": "nutrition",
-  "unit_id": "u9",
-  "level": 1,
-  "front": "Define: lacto-vegetarians",
-  "back": "vegetarians who eat dairy products.",
-  "tags": [
-   "o-cult",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cult",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
-   "heading": "lacto-vegetarians"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u9-c006",
-  "event_id": "nutrition",
-  "unit_id": "u9",
-  "level": 1,
-  "front": "Define: iron-deficiency anemia",
-  "back": "condition resulting from inadequate amount of iron in the diet, reducing the amount of oxygen carried by the blood to the cells Glossary.",
-  "tags": [
-   "o-cult",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cult",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
-   "heading": "iron-deficiency anemia"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u9-c007",
   "event_id": "nutrition",
   "unit_id": "u9",
   "level": 1,
@@ -3192,12 +3078,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u9-c008",
+  "id": "nu-u9-c002",
   "event_id": "nutrition",
   "unit_id": "u9",
   "level": 1,
-  "front": "Define: flavonoids",
-  "back": "naturally occurring water-soluble plant pigments that act as antioxidants.",
+  "front": "Define: descriptors",
+  "back": "terms used to describe something.",
   "tags": [
    "o-cult",
    "fact"
@@ -3206,17 +3092,17 @@
   "objective_id": "o-cult",
   "source": {
    "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
-   "heading": "flavonoids"
+   "heading": "descriptors"
   },
   "support": "source"
  },
  {
-  "id": "nu-u9-c009",
+  "id": "nu-u9-c003",
   "event_id": "nutrition",
   "unit_id": "u9",
   "level": 1,
-  "front": "Define: biochemical tests",
-  "back": "involving biology and chemistry.",
+  "front": "Define: dietary guidelines for americans",
+  "back": "national healthy eating guidelines for disease prevention and optimal health.",
   "tags": [
    "o-cult",
    "fact"
@@ -3224,13 +3110,32 @@
   "type": "fact",
   "objective_id": "o-cult",
   "source": {
-   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
-   "heading": "biochemical tests"
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "dietary guidelines for americans"
   },
   "support": "source"
  },
  {
-  "id": "nu-u9-c010",
+  "id": "nu-u9-c004",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Define: lacto-vegetarians",
+  "back": "vegetarians who eat dairy products.",
+  "tags": [
+   "o-cult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cult",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "lacto-vegetarians"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-c005",
   "event_id": "nutrition",
   "unit_id": "u9",
   "level": 1,
@@ -3249,31 +3154,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u9-c011",
+  "id": "nu-u9-c006",
   "event_id": "nutrition",
   "unit_id": "u9",
   "level": 1,
-  "front": "Define: vegans",
-  "back": "vegetarians who avoid all animal foods.",
-  "tags": [
-   "o-cult",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-cult",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
-   "heading": "vegans"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u9-c012",
-  "event_id": "nutrition",
-  "unit_id": "u9",
-  "level": 1,
-  "front": "Define: wellness",
-  "back": "a state of physical, mental, and social well-being.",
+  "front": "Define: 24-hour recall",
+  "back": "listing the types, amounts, and preparation of all foods eaten in the past 24 hours.",
   "tags": [
    "o-cult",
    "fact"
@@ -3282,12 +3168,12 @@
   "objective_id": "o-cult",
   "source": {
    "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
-   "heading": "wellness"
+   "heading": "24-hour recall"
   },
   "support": "source"
  },
  {
-  "id": "nu-u9-c013",
+  "id": "nu-u9-c007",
   "event_id": "nutrition",
   "unit_id": "u9",
   "level": 1,
@@ -3306,7 +3192,26 @@
   "support": "source"
  },
  {
-  "id": "nu-u9-c014",
+  "id": "nu-u9-c008",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Define: cumulative effects",
+  "back": "results of something done repeatedly over many years.",
+  "tags": [
+   "o-cult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cult",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "cumulative effects"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-c009",
   "event_id": "nutrition",
   "unit_id": "u9",
   "level": 1,
@@ -3321,6 +3226,101 @@
   "source": {
    "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
    "heading": "fusion"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-c010",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Define: vegans",
+  "back": "vegetarians who avoid all animal foods.",
+  "tags": [
+   "o-cult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cult",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "vegans"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-c011",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Define: nutrition assessment",
+  "back": "evaluation of nutritional status.",
+  "tags": [
+   "o-cult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cult",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "nutrition assessment"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-c012",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Define: dietary laws",
+  "back": "rules to be followed in meal planning in some religions.",
+  "tags": [
+   "o-cult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cult",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "dietary laws"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-c013",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Define: foodways",
+  "back": "the food traditions or customs of a group of people.",
+  "tags": [
+   "o-cult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cult",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch02-planning-a-healthy-diet.md",
+   "heading": "foodways"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u9-c014",
+  "event_id": "nutrition",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Define: essential nutrients",
+  "back": "nutrients found only in food.",
+  "tags": [
+   "o-cult",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-cult",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch01-the-relationship-of-nutrition-and-health.md",
+   "heading": "essential nutrients"
   },
   "support": "source"
  },
@@ -3424,8 +3424,8 @@
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
-  "front": "Define: hypersensitivity",
-  "back": "abnormally strong sensitivity to certain substance(s).",
+  "front": "Define: elimination diet",
+  "back": "limited diet in which only certain foods are allowed; intended to find the food allergen causing reaction.",
   "tags": [
    "o-ill",
    "fact"
@@ -3434,7 +3434,7 @@
   "objective_id": "o-ill",
   "source": {
    "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
-   "heading": "hypersensitivity"
+   "heading": "elimination diet"
   },
   "support": "source"
  },
@@ -3443,8 +3443,8 @@
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
-  "front": "Define: feces",
-  "back": "solid waste from the large intestine.",
+  "front": "Define: skin tests",
+  "back": "allergy tests using potential allergens on scratches on the skin.",
   "tags": [
    "o-ill",
    "fact"
@@ -3453,12 +3453,31 @@
   "objective_id": "o-ill",
   "source": {
    "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
-   "heading": "feces"
+   "heading": "skin tests"
   },
   "support": "source"
  },
  {
   "id": "nu-u10-c004",
+  "event_id": "nutrition",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: dysentery",
+  "back": "disease caused by microorganism; characterized by diarrhea.",
+  "tags": [
+   "o-ill",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ill",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
+   "heading": "dysentery"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u10-c005",
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
@@ -3473,25 +3492,6 @@
   "source": {
    "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
    "heading": "urticaria"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u10-c005",
-  "event_id": "nutrition",
-  "unit_id": "u10",
-  "level": 1,
-  "front": "Define: anaphylaxis",
-  "back": "serious allergic reaction that involves one or more body systems.",
-  "tags": [
-   "o-ill",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-ill",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
-   "heading": "anaphylaxis"
   },
   "support": "source"
  },
@@ -3519,8 +3519,8 @@
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
-  "front": "Define: desensitized",
-  "back": "having gradually reduced the body’s sensitivity (allergic reaction) to specific items.",
+  "front": "Define: neurotoxins",
+  "back": "toxins affecting the nervous system.",
   "tags": [
    "o-ill",
    "fact"
@@ -3529,7 +3529,7 @@
   "objective_id": "o-ill",
   "source": {
    "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
-   "heading": "desensitized"
+   "heading": "neurotoxins"
   },
   "support": "source"
  },
@@ -3557,8 +3557,8 @@
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
-  "front": "Define: skin tests",
-  "back": "allergy tests using potential allergens on scratches on the skin.",
+  "front": "Define: anaphylaxis",
+  "back": "serious allergic reaction that involves one or more body systems.",
   "tags": [
    "o-ill",
    "fact"
@@ -3567,7 +3567,7 @@
   "objective_id": "o-ill",
   "source": {
    "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
-   "heading": "skin tests"
+   "heading": "anaphylaxis"
   },
   "support": "source"
  },
@@ -3576,8 +3576,8 @@
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
-  "front": "Define: neurotoxins",
-  "back": "toxins affecting the nervous system.",
+  "front": "Define: desensitized",
+  "back": "having gradually reduced the body’s sensitivity (allergic reaction) to specific items.",
   "tags": [
    "o-ill",
    "fact"
@@ -3586,7 +3586,7 @@
   "objective_id": "o-ill",
   "source": {
    "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
-   "heading": "neurotoxins"
+   "heading": "desensitized"
   },
   "support": "source"
  },
@@ -3595,8 +3595,8 @@
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
-  "front": "Define: elimination diet",
-  "back": "limited diet in which only certain foods are allowed; intended to find the food allergen causing reaction.",
+  "front": "Define: hypersensitivity",
+  "back": "abnormally strong sensitivity to certain substance(s).",
   "tags": [
    "o-ill",
    "fact"
@@ -3605,31 +3605,12 @@
   "objective_id": "o-ill",
   "source": {
    "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
-   "heading": "elimination diet"
+   "heading": "hypersensitivity"
   },
   "support": "source"
  },
  {
   "id": "nu-u10-c012",
-  "event_id": "nutrition",
-  "unit_id": "u10",
-  "level": 1,
-  "front": "Define: dysentery",
-  "back": "disease caused by microorganism; characterized by diarrhea.",
-  "tags": [
-   "o-ill",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-ill",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch20-foodborne-illness-allergies-and-intolerances.md",
-   "heading": "dysentery"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u10-c013",
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
@@ -3648,7 +3629,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u10-c014",
+  "id": "nu-u10-c013",
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
@@ -3667,7 +3648,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u10-c015",
+  "id": "nu-u10-c014",
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
@@ -3686,7 +3667,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u10-c016",
+  "id": "nu-u10-c015",
   "event_id": "nutrition",
   "unit_id": "u10",
   "level": 1,
@@ -3709,8 +3690,8 @@
   "event_id": "nutrition",
   "unit_id": "u11",
   "level": 1,
-  "front": "Define: type 2 diabetes",
-  "back": "diabetes occurring after age 40; onset is gradual, and production of insulin gradually diminishes; can usually be controlled by diet and exercise.",
+  "front": "Define: acanthosis nigricans",
+  "back": "dark velvety discoloration in body folds and créasés often found in people with obesity-related insulin resistance.",
   "tags": [
    "o-mnt",
    "fact"
@@ -3719,7 +3700,7 @@
   "objective_id": "o-mnt",
   "source": {
    "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
-   "heading": "type 2 diabetes"
+   "heading": "acanthosis nigricans"
   },
   "support": "source"
  },
@@ -3728,8 +3709,8 @@
   "event_id": "nutrition",
   "unit_id": "u11",
   "level": 1,
-  "front": "Define: primary hypertension",
-  "back": "high blood pressure resulting from an unknown cause.",
+  "front": "Define: decompensated heart disease",
+  "back": "heart disease in which the heart cannot maintain circulation to all body parts.",
   "tags": [
    "o-mnt",
    "fact"
@@ -3738,7 +3719,7 @@
   "objective_id": "o-mnt",
   "source": {
    "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
-   "heading": "primary hypertension"
+   "heading": "decompensated heart disease"
   },
   "support": "source"
  },
@@ -3747,8 +3728,8 @@
   "event_id": "nutrition",
   "unit_id": "u11",
   "level": 1,
-  "front": "Define: essential hypertension",
-  "back": "high blood pressure with unknown cause; also called primary hypertension.",
+  "front": "Define: vascular disease",
+  "back": "disease of the blood vessels.",
   "tags": [
    "o-mnt",
    "fact"
@@ -3757,88 +3738,12 @@
   "objective_id": "o-mnt",
   "source": {
    "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
-   "heading": "essential hypertension"
+   "heading": "vascular disease"
   },
   "support": "source"
  },
  {
   "id": "nu-u11-c004",
-  "event_id": "nutrition",
-  "unit_id": "u11",
-  "level": 1,
-  "front": "Define: angina pectoris",
-  "back": "pain in the heart muscle due to inadequate blood supply.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
-   "heading": "angina pectoris"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u11-c005",
-  "event_id": "nutrition",
-  "unit_id": "u11",
-  "level": 1,
-  "front": "Define: ischemia",
-  "back": "reduced blood flow causing inadequate supply of nutrients and oxygen to, and wastes from, tissues.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
-   "heading": "ischemia"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u11-c006",
-  "event_id": "nutrition",
-  "unit_id": "u11",
-  "level": 1,
-  "front": "Define: infarct",
-  "back": "dead tissue resulting from blocked artery.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
-   "heading": "infarct"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u11-c007",
-  "event_id": "nutrition",
-  "unit_id": "u11",
-  "level": 1,
-  "front": "Define: cardiovascular",
-  "back": "pertaining to the heart and entire circulatory system.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
-   "heading": "cardiovascular"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u11-c008",
   "event_id": "nutrition",
   "unit_id": "u11",
   "level": 1,
@@ -3857,45 +3762,83 @@
   "support": "source"
  },
  {
+  "id": "nu-u11-c005",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: secondary hypertension",
+  "back": "high blood pressure caused by another condition such as kidney disease.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "secondary hypertension"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-c006",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: type 1 diabetes",
+  "back": "diabetes occurring suddenly between the ages of 1 and 40; clients secrete little, if any, insulin and require insulin injections and a carefully controlled diet.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "type 1 diabetes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-c007",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: infarct",
+  "back": "dead tissue resulting from blocked artery.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "infarct"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-c008",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: circulation",
+  "back": "the body process whereby the blood is moved throughout the body.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "circulation"
+  },
+  "support": "source"
+ },
+ {
   "id": "nu-u11-c009",
-  "event_id": "nutrition",
-  "unit_id": "u11",
-  "level": 1,
-  "front": "Define: insulin reaction",
-  "back": "hypoglycemia leading to insulin coma caused by too much insulin or too little food.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
-   "heading": "insulin reaction"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u11-c010",
-  "event_id": "nutrition",
-  "unit_id": "u11",
-  "level": 1,
-  "front": "Define: endogenous insulin",
-  "back": "insulin produced within the body.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
-   "heading": "endogenous insulin"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u11-c011",
   "event_id": "nutrition",
   "unit_id": "u11",
   "level": 1,
@@ -3914,12 +3857,31 @@
   "support": "source"
  },
  {
-  "id": "nu-u11-c012",
+  "id": "nu-u11-c010",
   "event_id": "nutrition",
   "unit_id": "u11",
   "level": 1,
-  "front": "Define: exogenous insulin",
-  "back": "insulin produced outside the body.",
+  "front": "Define: ischemia",
+  "back": "reduced blood flow causing inadequate supply of nutrients and oxygen to, and wastes from, tissues.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch16-diet-and-cardiovascular-disease.md",
+   "heading": "ischemia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-c011",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: endogenous insulin",
+  "back": "insulin produced within the body.",
   "tags": [
    "o-mnt",
    "fact"
@@ -3928,12 +3890,12 @@
   "objective_id": "o-mnt",
   "source": {
    "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
-   "heading": "exogenous insulin"
+   "heading": "endogenous insulin"
   },
   "support": "source"
  },
  {
-  "id": "nu-u11-c013",
+  "id": "nu-u11-c012",
   "event_id": "nutrition",
   "unit_id": "u11",
   "level": 1,
@@ -3952,12 +3914,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u11-c014",
+  "id": "nu-u11-c013",
   "event_id": "nutrition",
   "unit_id": "u11",
   "level": 1,
-  "front": "Define: exchange lists",
-  "back": "lists of foods with interchangeable nutrient and kilocalorie contents; used in specific forms of diet therapy.",
+  "front": "Define: retinopathy",
+  "back": "damage to small blood vessels in the eyes.",
   "tags": [
    "o-mnt",
    "fact"
@@ -3966,7 +3928,26 @@
   "objective_id": "o-mnt",
   "source": {
    "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
-   "heading": "exchange lists"
+   "heading": "retinopathy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u11-c014",
+  "event_id": "nutrition",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: exogenous insulin",
+  "back": "insulin produced outside the body.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch15-diet-pre-diabetes-and-diabetes.md",
+   "heading": "exogenous insulin"
   },
   "support": "source"
  },
@@ -4165,8 +4146,8 @@
   "event_id": "nutrition",
   "unit_id": "u12",
   "level": 1,
-  "front": "Define: duodenal ulcer",
-  "back": "ulcer occurring in the duodenum.",
+  "front": "Define: parenteral nutrition",
+  "back": "nutrition provided via a vein.",
   "tags": [
    "o-mnt",
    "fact"
@@ -4174,298 +4155,13 @@
   "type": "fact",
   "objective_id": "o-mnt",
   "source": {
-   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
-   "heading": "duodenal ulcer"
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "parenteral nutrition"
   },
   "support": "source"
  },
  {
   "id": "nu-u12-c002",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: gastrostomy",
-  "back": "opening created by the surgeon directly into the stomach for enteral nutrition.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
-   "heading": "gastrostomy"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c003",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: nephritis",
-  "back": "inflammatory disease of kidney.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
-   "heading": "nephritis"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c004",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: crohn’s disease",
-  "back": "a chronic progressive disorder that causes inflammation, ulcers, and thickening of intestinal walls, sometimes causing obstruction.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
-   "heading": "crohn’s disease"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c005",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: peritoneal dialysis",
-  "back": "removal of waste products from the blood by injecting the flushing solution into the abdomen and using the client’s peritoneum as the semipermeable membrane.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
-   "heading": "peritoneal dialysis"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c006",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: nasogastric (ng) tube",
-  "back": "the tube leading from the nose to the stomach for tube feeding.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
-   "heading": "nasogastric (ng) tube"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c007",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: hiatal hernia",
-  "back": "condition wherein part of the stomach protrudes through the diaphragm into the chest cavity.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
-   "heading": "hiatal hernia"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c008",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: oncologist",
-  "back": "doctor specializing in the study of cancer.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch19-diet-and-cancer.md",
-   "heading": "oncologist"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c009",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: hydrolyzed formulas",
-  "back": "contain products of digestion of proteins, carbohydrates, and fats; also called elemental formulas; used for clients who have difficulty digesting food.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
-   "heading": "hydrolyzed formulas"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c010",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: ascites",
-  "back": "abnormal collection of fluid in the abdomen.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
-   "heading": "ascites"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c011",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: dyspepsia",
-  "back": "gastrointestinal discomfort of vague origin.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
-   "heading": "dyspepsia"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c012",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: hemodialysis",
-  "back": "cleansing the blood of wastes by circulating the blood through a machine that contains tubing of semipermeable membranes.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
-   "heading": "hemodialysis"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c013",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: diverticulosis",
-  "back": "intestinal disorder characterized by little pockets forming in the sides of the intestines; pockets are called diverticula.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
-   "heading": "diverticulosis"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c014",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: jaundice",
-  "back": "yellow cast of the skin and eyes.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
-   "heading": "jaundice"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c015",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: dialysis",
-  "back": "mechanical filtration of the blood; used when the kidneys are no longer able to perform normally.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
-   "heading": "dialysis"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c016",
-  "event_id": "nutrition",
-  "unit_id": "u12",
-  "level": 1,
-  "front": "Define: ileostomy",
-  "back": "opening from ileum to abdomen surface.",
-  "tags": [
-   "o-mnt",
-   "fact"
-  ],
-  "type": "fact",
-  "objective_id": "o-mnt",
-  "source": {
-   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
-   "heading": "ileostomy"
-  },
-  "support": "source"
- },
- {
-  "id": "nu-u12-c017",
   "event_id": "nutrition",
   "unit_id": "u12",
   "level": 1,
@@ -4484,12 +4180,12 @@
   "support": "source"
  },
  {
-  "id": "nu-u12-c018",
+  "id": "nu-u12-c003",
   "event_id": "nutrition",
   "unit_id": "u12",
   "level": 1,
-  "front": "Define: nephrons",
-  "back": "unit of the kidney containing a glomerulus.",
+  "front": "Define: oliguria",
+  "back": "decreased output of urine to less than 500 mL a day.",
   "tags": [
    "o-mnt",
    "fact"
@@ -4498,12 +4194,50 @@
   "objective_id": "o-mnt",
   "source": {
    "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
-   "heading": "nephrons"
+   "heading": "oliguria"
   },
   "support": "source"
  },
  {
-  "id": "nu-u12-c019",
+  "id": "nu-u12-c004",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: ulcerative colitis",
+  "back": "disease characterized by inflammation and ulceration of the colon, rectum, and sometimes entire large intestine.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "ulcerative colitis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c005",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: glomerulonephritis",
+  "back": "inflammation of the glomeruli of the kidneys.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "glomerulonephritis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c006",
   "event_id": "nutrition",
   "unit_id": "u12",
   "level": 1,
@@ -4522,7 +4256,7 @@
   "support": "source"
  },
  {
-  "id": "nu-u12-c020",
+  "id": "nu-u12-c007",
   "event_id": "nutrition",
   "unit_id": "u12",
   "level": 1,
@@ -4537,6 +4271,253 @@
   "source": {
    "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
    "heading": "urea"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c008",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: short bowel syndrome",
+  "back": "malabsorption caused by surgical removal or dysfunction of part of the small intestine or colon.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "short bowel syndrome"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c009",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: uremia",
+  "back": "condition in which protein wastes are circulating in the blood.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "uremia"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c010",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: thrush",
+  "back": "a yeast infection of the mucus membrane lining the mouth and tongue.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "thrush"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c011",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: diverticulosis",
+  "back": "intestinal disorder characterized by little pockets forming in the sides of the intestines; pockets are called diverticula.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "diverticulosis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c012",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: purines",
+  "back": "end products of nucleoprotein metabolism.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "purines"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c013",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: gastrostomy",
+  "back": "opening created by the surgeon directly into the stomach for enteral nutrition.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "gastrostomy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c014",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: hydrolyzed formulas",
+  "back": "contain products of digestion of proteins, carbohydrates, and fats; also called elemental formulas; used for clients who have difficulty digesting food.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "hydrolyzed formulas"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c015",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: steatorrhea",
+  "back": "abnormal amounts of fat in the feces.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch18-diet-and-gastrointestinal-disorders.md",
+   "heading": "steatorrhea"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c016",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: peripheral vein",
+  "back": "a vein that is near the surface of the skin.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "peripheral vein"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c017",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: creatinine",
+  "back": "an end (waste) product of protein metabolism.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "creatinine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c018",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: hemodialysis",
+  "back": "cleansing the blood of wastes by circulating the blood through a machine that contains tubing of semipermeable membranes.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch17-diet-and-renal-disease.md",
+   "heading": "hemodialysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c019",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: dumping syndrome",
+  "back": "nausea and diarrhea caused by food moving too quickly from the stomach to the small intestine.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "dumping syndrome"
+  },
+  "support": "source"
+ },
+ {
+  "id": "nu-u12-c020",
+  "event_id": "nutrition",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: enteral nutrition",
+  "back": "feeding by tube directly into the client’s digestive tract.",
+  "tags": [
+   "o-mnt",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-mnt",
+  "source": {
+   "file": "events/nutrition/sources/markdown/ch21-nutritional-care-of-clients-with-special-needs.md",
+   "heading": "enteral nutrition"
   },
   "support": "source"
  },

@@ -46,5 +46,21 @@
   "status": "open",
   "issue": "The PDF text has hyphenation and OCR-like artifacts (for example 'contrib- ute'); card text was cleaned where used, but one stem was quoted exactly from the source.",
   "affects": "u1,u9"
+ },
+ {
+  "id": "nu07",
+  "category": "medical",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Glossary definitions follow the book and some are dated or simplified: type 2 diabetes is defined as occurring after age 40 and type 1 as between ages 1 and 40, and 'saturated fat' and similar entries are textbook-level. Check against current guidance before publishing.",
+  "affects": "u11"
+ },
+ {
+  "id": "nu08",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Read every glossary item; removed ambiguous or duplicate entries (polyunsaturated fats, biochemical tests, primary hypertension, feces) and stripped page-number tails from definitions.",
+  "affects": "all"
  }
 ]
