@@ -46,5 +46,21 @@
   "status": "open",
   "issue": "Several answer options were lengthened by hand to avoid a giveaway; a validator warning about answer length still lists 19 items.",
   "affects": "all"
+ },
+ {
+  "id": "ml07",
+  "category": "source-vs-fact",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Two items repeat dates exactly as the text gives them and should be checked against other sources: Oregon's 1999 rationing program (ch. 13) and the first hospice formed by Cecily Saunders in London in 1965 (ch. 16). Real-world dates for these may differ.",
+  "affects": "u9,u11"
+ },
+ {
+  "id": "ml08",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Re-checked the hand-written items against the quoted passages (four Ds, informed consent topics, Title VII 15 employees, FMLA 1993, Truth in Lending four installments, Fair Credit Billing 60 days, AMA 1847, Nixon 1974 commission): all match the text.",
+  "affects": "all"
  }
 ]
