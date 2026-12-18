@@ -1,0 +1,4244 @@
+[
+ {
+  "id": "ph-u1-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is half-life?",
+  "choices": [
+   "The time required for the body to eliminate 50% of a drug",
+   "The time needed for a drug to be fully absorbed",
+   "The time a drug takes to reach its first effect",
+   "The time a drug stays in the original package"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Half-life refers to the time required for the body to eliminate 50% of the drug"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is metabolism (biotransformation) of a drug?",
+  "choices": [
+   "Absorption of the drug into the bloodstream",
+   "Conversion of the drug by the liver to inactive compounds",
+   "Removal of the drug from the body in the urine",
+   "Binding of the drug to a target site"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Metabolism, also called biotransformation, is the process by which a drug is converted by the liver to inactive compounds"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is a receptor?",
+  "choices": [
+   "A waste product made when a drug is broken down",
+   "A tablet coating that controls dissolving",
+   "A specialized macromolecule that binds to the drug molecule",
+   "A blood vessel that carries the drug to organs"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "A receptor is a specialized macromolecule"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does pharmacokinetics refer to?",
+  "choices": [
+   "The legal rules that govern how a drug is dispensed",
+   "The steps used to manufacture a drug in a plant",
+   "The cost of a drug to the patient",
+   "Activities within the body after a drug is administered"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Pharmacokinetics refers to activities within the body after a drug is administered"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is the pharmaceutic phase of drug action?",
+  "choices": [
+   "The dissolution of the drug",
+   "The binding of the drug to a receptor",
+   "The change of the drug into a metabolite",
+   "The removal of the drug by the kidneys"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "The pharmaceutic phase of drug action is the dissolution of the drug"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What is a pharmacogenetic disorder?",
+  "choices": [
+   "A response that depends on the route of administration",
+   "A genetically determined abnormal response to normal doses of a drug",
+   "An allergic reaction that occurs only after a second dose",
+   "A reaction caused by taking too many drugs at once"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "A pharmacogenetic disorder is a genetically determined abnormal response to normal doses of a drug"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is polypharmacy?",
+  "choices": [
+   "Taking a drug from several different pharmacies",
+   "Taking one drug by several different routes",
+   "Taking numerous drugs that can potentially react with one another",
+   "Taking a drug at several different times of day"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Polypharmacy is the taking of numerous drugs that can potentially react with one another"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What is physical dependency on a drug?",
+  "choices": [
+   "A mild preference for a drug taken for pain",
+   "An allergic response to an ingredient in a drug",
+   "A rapid rise in the blood level of a drug",
+   "A compulsive need to use a substance repeatedly to avoid withdrawal symptoms"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Physical dependency is a compulsive need to use a substance repeatedly to avoid mild to severe withdrawal symptoms"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What are prescription drugs also called?",
+  "choices": [
+   "Legend drugs",
+   "Orphan drugs",
+   "Generic drugs",
+   "Nonlegend drugs"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Prescription drugs, also called legend drugs, are the largest category of drugs"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which route of administration produces the most rapid drug action?",
+  "choices": [
+   "Intramuscular",
+   "Intravenous",
+   "Oral",
+   "Subcutaneous"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Intravenous administration of a drug produces the most rapid drug action"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "After intravenous, which route comes next in speed of drug action, according to the text?",
+  "choices": [
+   "Topical",
+   "Oral",
+   "Intramuscular",
+   "Subcutaneous"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Next in order of time of action is the intramuscular route, followed by the subcutaneous route"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which route usually produces the slowest drug action?",
+  "choices": [
+   "Subcutaneous",
+   "Intramuscular",
+   "Intravenous",
+   "Oral"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Giving a drug orally usually produces the slowest drug action"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What is an idiosyncratic response?",
+  "choices": [
+   "A response different from what is expected of that type of drug",
+   "A response that appears only in children given the drug",
+   "A response that is always an allergic one",
+   "A response that occurs only with overdose"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "This response is an idiosyncratic response because it is different from what the nurse expects"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "The development of drug tolerance is a sign of what?",
+  "choices": [
+   "Drug allergy",
+   "Drug dependence",
+   "Drug absorption",
+   "Drug metabolism"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "The development of drug tolerance is a sign of drug dependence"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is clinical pharmacology?",
+  "choices": [
+   "The study of how drugs are packaged and labeled for sale",
+   "The study of how drugs are priced and reimbursed by insurers",
+   "The study of the biologic effects of a drug on a patient when used as treatment",
+   "The study of drug laws and the federal courts"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Clinical pharmacologyy is the study of the biologic effects of a drug on a patient"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Into which two groups are antibacterial agents classified?",
+  "choices": [
+   "Oral and parenteral",
+   "Natural and synthetic",
+   "Narrow and broad",
+   "Bactericidal and bacteriostatic"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Antibacterial agents are classified in two groups: bactericidal and bacteriostatic"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q017",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "How do antiviral agents act?",
+  "choices": [
+   "By influencing viral replication",
+   "By dissolving the viral protein coat directly",
+   "By blocking the entry of all bacteria",
+   "By raising the body temperature"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "they act by influencing viral replication"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q018",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which immediate reactions to a drug are often the most serious?",
+  "choices": [
+   "Gradual drowsiness over weeks",
+   "Allergic reactions that occur immediately",
+   "Slow weight gain over months",
+   "Mild stomach upset after several days"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Allergic reactions that occur immediately often are the most serious"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q019",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What should be true before any drug is given during pregnancy?",
+  "choices": [
+   "It has been taken before by the mother without any problems",
+   "It is available without a prescription at any pharmacy",
+   "It is clearly needed and the benefit outweighs the potential harm to the fetus",
+   "It is given only by the intravenous route during pregnancy"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "no drug should be administered during pregnancy unless it is clearly needed and the potential benefits outweigh potential harm to the fetus"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q020",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What is the purpose of FDA accelerated approval?",
+  "choices": [
+   "To approve over-the-counter drugs without requiring labeling",
+   "To approve drugs only after ten years of formal testing in patients",
+   "To approve generic drugs without requiring any testing at all",
+   "To make promising products for life-threatening diseases available based on preliminary evidence"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Accelerated approval of drugs is offered by the FDA as a means to make promising products for life-threatening diseases available"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q021",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What are target sites?",
+  "choices": [
+   "Organs or tissues for which a drug has an affinity and where it acts most",
+   "Places in the pharmacy where a drug is stored until use",
+   "Parts of the body where drugs are injected only",
+   "Sites in the body where a drug is excreted"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "which are called target sites"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q022",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What happens when only a few receptor sites are occupied although many are available?",
+  "choices": [
+   "The drug is toxic",
+   "The response will be small",
+   "The drug is inactivated",
+   "The response will be maximal"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "If only a few receptor sites are occupied, although many sites are available, the response will be small"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q023",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What does the term adverse reaction include in this text?",
+  "choices": [
+   "Only reactions that are mild and temporary",
+   "Only reactions that are fatal to the patient",
+   "Mild, severe or life-threatening reactions",
+   "Only reactions caused by an allergy"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "these reactions may be mild, severe, or life threatening"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q024",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which areas are most commonly affected in angioedema-type allergic swelling?",
+  "choices": [
+   "Knees, elbows and shoulders",
+   "Hands, feet and lower legs only",
+   "Back, abdomen and upper legs",
+   "Eyelids, lips, mouth and throat"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Areas that are most commonly affected are the eyelids, lips, mouth, and throat"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q025",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What should a patient do about any herbal remedy or dietary supplement used?",
+  "choices": [
+   "Report it to the nurse and primary health care provider",
+   "Stop taking all other prescribed drugs first",
+   "Take a double dose of it to make it work faster",
+   "Keep it private since it is not a real drug"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "When any herbal remedy or dietary supplement is used, it should be reported to the nurse and the primary health care provider"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u1-q026",
+  "event_id": "pharmacology",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "What must claims about a dietary supplement be?",
+  "choices": [
+   "Based on personal opinion and testimonials only",
+   "Truthful, not misleading and supported by scientific evidence",
+   "Approved before sale by the local pharmacist",
+   "Written in Latin and approved by the DEA"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "The claims must be truthful and not misleading and be supported by scientific evidence"
+  },
+  "objective_id": "o-basic",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which federal law gives incentives to develop drugs for rare diseases?",
+  "choices": [
+   "Drug Listing Act of 1972",
+   "Poison Prevention Packaging Act of 1970",
+   "Orphan Drug Act of 1983",
+   "Kefauver-Harris Amendment of 1962"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "The Orphan Drug Act of 1983 offers federal financial incentives"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What did the Pure Food and Drug Act of 1906 prohibit?",
+  "choices": [
+   "Sale of any drug without a written prescription",
+   "Manufacture of narcotic drugs by private companies",
+   "Interstate advertising of drugs on the radio and television",
+   "Interstate distribution or sale of adulterated and misbranded food and drugs"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "prohibited interstate distribution or sale of adulterated and misbranded food and drugs"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What did the Food, Drug, and Cosmetic Act of 1938 create?",
+  "choices": [
+   "The FDA, and required New Drug Applications",
+   "The USP, and the National Drug Code",
+   "Medicare Part D, and drug discount cards",
+   "The DEA, and the five drug schedules"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "created the FDA and required pharmaceutical manufacturers to file New Drug Applications"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What did the Kefauver-Harris Amendment of 1962 require?",
+  "choices": [
+   "That all drugs must carry child-resistant caps",
+   "That drug products must be effective and safe",
+   "That drug records be kept for five years",
+   "That all drugs be sold only by pharmacists"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "Kefauver–Harris Amendment of 1962 to require that drug products"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which act authorized child-resistant packaging standards?",
+  "choices": [
+   "Drug Listing Act of 1972",
+   "Omnibus Budget Reconciliation Act of 1990",
+   "Poison Prevention Packaging Act of 1970",
+   "Combat Methamphetamine Epidemic Act of 2005"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "The Poison Prevention Packaging Act authorized the Consumer Product Safety Commission to create standards for child-resistant packaging"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What identifies a drug under the Drug Listing Act of 1972?",
+  "choices": [
+   "A Schedule number",
+   "A DEA number",
+   "A lot number only",
+   "A National Drug Code (NDC)"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "each new drug is assigned a unique and permanent product code, known as a National Drug Code"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Into how many schedules does the Controlled Substances Act classify drugs?",
+  "choices": [
+   "Five",
+   "Four",
+   "Seven",
+   "Three"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "classified into five schedules: I, II, III, IV, and V"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which schedule has the highest potential for abuse and no accepted medical use in the United States?",
+  "choices": [
+   "Schedule V",
+   "Schedule I",
+   "Schedule II",
+   "Schedule III"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "Schedule I agents have a high potential for abuse, and they are not accepted for medical use"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which schedule has the lowest abuse potential?",
+  "choices": [
+   "Schedule II",
+   "Schedule I",
+   "Schedule V",
+   "Schedule IV"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "Schedule V agents have the lowest abuse potential"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is true of Schedule II prescriptions?",
+  "choices": [
+   "They may be refilled up to five times",
+   "They may be refilled for one year",
+   "They may be refilled only by a nurse",
+   "They may not be refilled"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "No prescription for Schedule II controlled substances may be refilled"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which DEA form is used to order Schedule I or II controlled substances?",
+  "choices": [
+   "DEA Form 222",
+   "DEA Form 224",
+   "DEA Form 41",
+   "DEA Form 106"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "DEA Form 222 is used to order controlled substances from Schedules I or II"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "How many different items may be ordered on one DEA Form 222?",
+  "choices": [
+   "Twenty",
+   "Ten",
+   "Five",
+   "Fifty"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "a maximum of 10 diﬀerent items may be ordered on one DEA Form 222"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Which agency enforces the Controlled Substances Act?",
+  "choices": [
+   "The Consumer Product Safety Commission",
+   "The Centers for Medicare and Medicaid",
+   "The Drug Enforcement Administration (DEA)",
+   "The United States Pharmacopeia"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "The Drug Enforcement Administration (DEA) within the US Department of Justice is the chief federal agency responsible for enforcing"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What does OBRA 90 require pharmacists to do?",
+  "choices": [
+   "Report every prescription filled to the DEA each week",
+   "Keep every pharmacy record for at least ten years",
+   "Dispense only generic drugs to Medicaid patients",
+   "Offer to discuss new and refill prescriptions with Medicare and Medicaid patients"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "requires pharmacists to offer to discuss information about new and refill prescriptions with Medicare and Medicaid recipients"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What is the United States Pharmacopeia (USP)?",
+  "choices": [
+   "A nonprofit organization that sets standards for drug identity, quality and purity",
+   "A federal agency that licenses pharmacists in every state",
+   "A court that hears cases about drug laws",
+   "A list of drugs covered by Medicare Part D"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "United States Pharmacopeia (USP) – A nonproﬁt organization that sets standards"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is a tort?",
+  "choices": [
+   "A crime against the public as a whole",
+   "A private wrong against another person or their property",
+   "A rule or regulation set by a governing body",
+   "A written order for a drug from a prescriber"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "A tort is a private wrong against another person or their property"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q017",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What is slander?",
+  "choices": [
+   "Written words that harm someone’s reputation in print",
+   "Failure to act when action is required for a good outcome",
+   "Spoken words that jeopardize someone’s reputation or means of livelihood",
+   "Use of a drug without a valid prescription"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "Slander Spoken words that jeopardize someone’s reputation"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q018",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What must be true of a prescription for a controlled substance?",
+  "choices": [
+   "It must be filled within one hour of being written",
+   "It must be written and signed by the pharmacist only",
+   "It must be paid for in cash by the patient",
+   "It must be issued by a practitioner for a valid medical purpose"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "A prescription for a controlled substance must be issued by a practitioner for a valid medical purpose"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q019",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "How does a Class I drug recall differ from Class III?",
+  "choices": [
+   "Class I use or exposure will cause severe adverse reactions or death",
+   "Class I products are not likely to cause any harm",
+   "Class I recalls apply only to labels",
+   "Class I recalls apply only to food"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "Class I: The use or exposure to the product will cause severe adverse reactions or death"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u2-q020",
+  "event_id": "pharmacology",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Who must be registered with a DEA number?",
+  "choices": [
+   "Only nurses who work in hospital settings",
+   "Manufacturers, distributors, pharmacies, hospitals and practitioners",
+   "Only patients who are taking narcotic drugs",
+   "Only drug sales representatives who visit pharmacies"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-pt-pharmacy-law-and-ethics-for-technicians.md",
+   "heading": "A DEA number must be assigned to those who are registered under the law as manufacturers, distributors, wholesalers, pharmacies, hospitals and practitioners"
+  },
+  "objective_id": "o-legal",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Why may children need a dosage reduction and kidney function tests?",
+  "choices": [
+   "They take more drugs than adults",
+   "They have more body fat than adults",
+   "They have immature kidney function",
+   "Their stomachs absorb drugs too slowly"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Children have immature kidney function and may require dosage reduction and kidney function tests"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Why may older adults need lower dosages and careful monitoring?",
+  "choices": [
+   "They absorb all drugs more quickly",
+   "They have faster liver metabolism",
+   "They never develop adverse reactions",
+   "They have diminished kidney function"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "older adults have diminished kidney function and require careful monitoring and lower dosages"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "How do infants and children usually compare with adults in dose?",
+  "choices": [
+   "They usually require smaller doses",
+   "They require doses given twice as often",
+   "They require the same doses",
+   "They usually require larger doses"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Infants and children usually require smaller doses of a drug than adults do"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which organ function is poorly developed in infants and young children, affecting drug metabolism?",
+  "choices": [
+   "Lung function",
+   "Liver function",
+   "Hearing function",
+   "Skin function"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "Liver function is poorly developed in infants and young children"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What does an infant’s immature kidneys impair?",
+  "choices": [
+   "The absorption of drugs in the mouth",
+   "The binding of drugs to receptors",
+   "The elimination of drugs in the urine",
+   "The dissolving of tablets"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "An infant’s immature kidneys impair the elimination of drugs in the urine"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What does the text say about a safe nonprescription dose for a 4-year-old child?",
+  "choices": [
+   "It is the same as the infant dose",
+   "It is always half the adult dose",
+   "It is safe for all children under 12",
+   "It may be dangerous for a 6-month-old infant"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "a safe dose of a nonprescription drug for a 4-year-old child may be dangerous for a 6-month-old infant"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which type of drug may require a smaller dose in an older adult?",
+  "choices": [
+   "A CNS depressant such as a narcotic",
+   "Any drug given by mouth",
+   "Any drug given by injection",
+   "An antibiotic"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "the same older adult may require a smaller dose of a drug that depresses the central nervous system, such as a narcotic"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What does polypharmacy in the elderly lead to?",
+  "choices": [
+   "Fewer drug interactions",
+   "More potential adverse reactions",
+   "Faster recovery",
+   "Lower drug costs"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-general-principles-of-pharmacology.md",
+   "heading": "When practiced by the elderly, polypharmacy leads to an increase in the number of potential adverse reactions"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which dosing rules give only approximate pediatric doses?",
+  "choices": [
+   "Rule of nines, rule of fives and rule of tens",
+   "Ohm’s rule, Boyle’s rule and Dalton’s rule",
+   "Young’s rule, Clark’s rule and Fried’s rule",
+   "Rule of six, rule of eights and rule of twelve"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch16-pt-calculation-of-dosages.md",
+   "heading": "Young’s rule, Clark’s rule, and Fried’s rule, but these rules give only approximate dosages"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "How should a child be viewed when calculating drug dosages?",
+  "choices": [
+   "As a small adult",
+   "As the same as an infant",
+   "As an adult with a lower weight only",
+   "Not as a small adult"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch16-pt-calculation-of-dosages.md",
+   "heading": "do not consider a child to be a small adult"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which injection site is frequently used for infants and small children?",
+  "choices": [
+   "Vastus lateralis",
+   "Deltoid",
+   "Biceps",
+   "Dorsogluteal"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "The vastus lateralis site is frequently used for infants and small children"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What is the maximum volume for the vastus lateralis or ventrogluteal site in infants and children?",
+  "choices": [
+   "5 mL",
+   "2 mL",
+   "1 L",
+   "10 mL"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "Infants and children should be given no more than 2 mL"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What is an ideal way to give liquid medication to children?",
+  "choices": [
+   "A transdermal patch",
+   "A sublingual tablet",
+   "An oral syringe",
+   "A rectal enema"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "Oral syringes are an ideal way to administer liquid medications to children"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "In children younger than 3, how is the earlobe pulled for ear drops?",
+  "choices": [
+   "Up and out",
+   "Straight forward",
+   "Up and back",
+   "Down and back"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "In children younger than 3 years of age, gently pull the earlobe down and back"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Children or teenagers with influenza or chickenpox should not take which drug?",
+  "choices": [
+   "Aspirin",
+   "Insulin",
+   "Acetaminophen",
+   "Naloxone"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch17-nonnarcotic-analgesics-salicylates-and-nonsalicylates.md",
+   "heading": "Children or teenagers with influenza or chickenpox should not take the salicylates"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "Below what age are tetracyclines not given unless absolutely necessary?",
+  "choices": [
+   "18 years",
+   "9 years",
+   "2 years",
+   "14 years"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-tetracyclines-macrolides-and-lincosamides.md",
+   "heading": "not given to children younger than 9 years of age"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q017",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Why are tetracyclines avoided in young children?",
+  "choices": [
+   "They stop growth of the long bones",
+   "They damage the kidneys of young children",
+   "They may cause permanent discoloration of the teeth",
+   "They cause permanent hearing loss in young children"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-tetracyclines-macrolides-and-lincosamides.md",
+   "heading": "may cause permanent yellowgray-brown discoloration of the teeth"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u3-q018",
+  "event_id": "pharmacology",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which tubing is used for slower infusions where accuracy matters, such as pediatric settings?",
+  "choices": [
+   "Nasogastric tubing",
+   "Oxygen tubing",
+   "Macrodrop tubing",
+   "Microdrop tubing"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch16-pt-calculation-of-dosages.md",
+   "heading": "Microdrop tubing is used for slower infusions"
+  },
+  "objective_id": "o-peds",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "How are salicylates thought to relieve pain?",
+  "choices": [
+   "By inhibiting prostaglandins",
+   "By blocking opioid receptors",
+   "By raising blood sugar",
+   "By increasing platelet clumping"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch17-nonnarcotic-analgesics-salicylates-and-nonsalicylates.md",
+   "heading": "analgesic action of the salicylates is due to the inhibition of prostaglandins"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What effect does aspirin have on bleeding time?",
+  "choices": [
+   "It shortens it by increasing clotting",
+   "It prolongs it by inhibiting platelet aggregation",
+   "It has no effect",
+   "It stops bleeding entirely"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch17-nonnarcotic-analgesics-salicylates-and-nonsalicylates.md",
+   "heading": "aspirin also prolongs the bleeding time by inhibiting the aggregation"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What is salicylate toxicity called?",
+  "choices": [
+   "Reye’s syndrome",
+   "Rhabdomyolysis",
+   "Salicylism",
+   "Tardive dyskinesia"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch17-nonnarcotic-analgesics-salicylates-and-nonsalicylates.md",
+   "heading": "Salicylate toxicity produces a condition called salicylism"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which drug may be given for acute acetaminophen overdose to prevent liver damage?",
+  "choices": [
+   "Flumazenil",
+   "Naloxone",
+   "Protamine",
+   "Acetylcysteine"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch17-nonnarcotic-analgesics-salicylates-and-nonsalicylates.md",
+   "heading": "Acute overdosage may be treated with the administration of the drug acetylcysteine"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which drugs are NSAIDs?",
+  "choices": [
+   "Celecoxib, ibuprofen and naproxen",
+   "Morphine, codeine and fentanyl",
+   "Diazepam, lorazepam and alprazolam",
+   "Heparin, warfarin and protamine"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch18-nonnarcotic-analgesics-nonsteroidal-anti-inflammatory-drugs-nsaids.md",
+   "heading": "celecoxib (Celebrex), ibuprofen (Advil), naproxen (Naprosyn)"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "NSAIDs are used cautiously in patients with which condition?",
+  "choices": [
+   "Muscle soreness only",
+   "Bleeding disorders",
+   "Mild headaches",
+   "Seasonal allergies"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch18-nonnarcotic-analgesics-nonsteroidal-anti-inflammatory-drugs-nsaids.md",
+   "heading": "used cautiously in patients with bleeding disorders, renal disease"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which drug is the prototype narcotic analgesic?",
+  "choices": [
+   "Naloxone",
+   "Ibuprofen",
+   "Morphine",
+   "Phenytoin"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch19-narcotic-analgesics.md",
+   "heading": "Morphine is considered the prototype or “model” narcotic"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What is a major hazard of narcotic administration?",
+  "choices": [
+   "Hypertensive crisis",
+   "Gingival hyperplasia",
+   "Crystalluria",
+   "Respiratory depression"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch19-narcotic-analgesics.md",
+   "heading": "One of the major hazards of narcotic administration is respiratory depression"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What eye sign may occur with narcotics such as morphine?",
+  "choices": [
+   "Miosis (pinpoint pupils)",
+   "Nystagmus only",
+   "Mydriasis (dilated pupils)",
+   "Yellow sclera"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch19-narcotic-analgesics.md",
+   "heading": "Miosis (pinpoint pupils) may occur"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which two narcotic antagonists are in use today?",
+  "choices": [
+   "Diazepam and flumazenil",
+   "Naloxone and naltrexone",
+   "Morphine and codeine",
+   "Heparin and warfarin"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch20-narcotic-antagonists.md",
+   "heading": "The two narcotic antagonists in use today are naloxone (Narcan) and naltrexone"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "How quickly can naloxone restore respiratory function?",
+  "choices": [
+   "Within 1 to 2 hours",
+   "Within 6 to 10 minutes",
+   "Within 1 to 2 minutes",
+   "Within 1 to 2 days"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch20-narcotic-antagonists.md",
+   "heading": "Naloxone is capable of restoring respiratory function within 1 to 2 minutes"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What may narcotic antagonists produce in people physically dependent on narcotics?",
+  "choices": [
+   "Hypertension only",
+   "Weight gain",
+   "Sedation",
+   "Withdrawal symptoms"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch20-narcotic-antagonists.md",
+   "heading": "These drugs may produce withdrawal symptoms in those physically dependent on the narcotics"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What does a hypnotic do?",
+  "choices": [
+   "Induces sleep",
+   "Lowers blood pressure",
+   "Relieves cough",
+   "Dissolves clots"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch26-sedatives-and-hypnotics.md",
+   "heading": "A hypnotic is a drug that induces sleep"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Into which two classes may sedatives and hypnotics be divided?",
+  "choices": [
+   "Statins and fibrates as lipid-lowering groups",
+   "Barbiturates and miscellaneous sedatives and hypnotics",
+   "Opioids and their antagonists",
+   "Penicillins and cephalosporins as antibacterial groups"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch26-sedatives-and-hypnotics.md",
+   "heading": "Sedatives and hypnotics may be divided into two classes: barbiturates and miscellaneous"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which CNS stimulants have a high abuse potential?",
+  "choices": [
+   "Antacids",
+   "Analeptics",
+   "Amphetamines",
+   "Anorexiants"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch27-central-nervous-system-stimulants.md",
+   "heading": "the amphetamines, drugs with a high abuse potential"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What are amphetamines used to manage in children?",
+  "choices": [
+   "Bacterial infections of the ear and throat",
+   "High cholesterol in the blood",
+   "Hypertension that is resistant to treatment",
+   "Attention deficit hyperactivity disorder"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch27-central-nervous-system-stimulants.md",
+   "heading": "Amphetamines are used to manage attention deficit hyperactivity disorder (ADHD) in children"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q017",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which is the most commonly prescribed anticonvulsant?",
+  "choices": [
+   "Phenytoin",
+   "Doxapram",
+   "Naltrexone",
+   "Carbamazepine"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch28-anticonvulsants.md",
+   "heading": "Phenytoin is the most commonly prescribed anticonvulsant"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q018",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which adverse reaction is associated with phenytoin?",
+  "choices": [
+   "Tinnitus",
+   "Gingival hyperplasia",
+   "Pinpoint pupils",
+   "Dry cough"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch28-anticonvulsants.md",
+   "heading": "gingival hyperplasia (overgrowth of gum tissue)"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u4-q019",
+  "event_id": "pharmacology",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What is status epilepticus?",
+  "choices": [
+   "A sleep disorder seen after seizures",
+   "A drug-induced coma after anticonvulsant overdose",
+   "Continual seizure activity with no interruptions",
+   "A single brief seizure that ends within a minute"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch28-anticonvulsants.md",
+   "heading": "status epilepticus (an emergency situation characterized by continual seizure activity"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which group includes alprazolam, diazepam and lorazepam?",
+  "choices": [
+   "Barbiturates",
+   "Macrolides",
+   "Opioids",
+   "Benzodiazepines"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch30-antianxiety-drugs.md",
+   "heading": "examples of the benzodiazepines"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which drug is an antidote for benzodiazepine toxicity?",
+  "choices": [
+   "Flumazenil",
+   "Naloxone",
+   "Acetylcysteine",
+   "Protamine"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch30-antianxiety-drugs.md",
+   "heading": "Flumazenil (Romazicon) is an antidote (antagonist) for benzodiazepine toxicity"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Why is long-term use of antianxiety drugs usually not recommended?",
+  "choices": [
+   "It causes permanent staining of the teeth",
+   "It can result in dependence and serious withdrawal symptoms",
+   "It damages the nerve used for hearing",
+   "It raises the blood sugar over time"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch30-antianxiety-drugs.md",
+   "heading": "prolonged therapy can result in drug dependence and serious withdrawal symptoms"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "How do SSRIs work?",
+  "choices": [
+   "By dissolving blood clots in the vessels",
+   "By binding bile acids in the intestine",
+   "By inhibiting neuronal uptake of serotonin in the CNS",
+   "By blocking the enzyme monoamine oxidase"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch31-antidepressant-drugs.md",
+   "heading": "inhibition of CNS neuronal uptake of serotonin"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What do MAOIs inhibit?",
+  "choices": [
+   "The enzyme thrombin",
+   "The enzyme HMG-CoA reductase",
+   "The enzyme cyclooxygenase only",
+   "The enzyme monoamine oxidase"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch31-antidepressant-drugs.md",
+   "heading": "inhibit the activity of monoamine oxidase"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which food component can cause hypertensive crisis in patients taking MAOIs?",
+  "choices": [
+   "Tyramine",
+   "Potassium",
+   "Calcium",
+   "Vitamin K"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch31-antidepressant-drugs.md",
+   "heading": "hypertensive crisis (extremely high blood pressure), which may occur when foods containing tyramine"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "For how long should symptoms occur to be classified as major depression?",
+  "choices": [
+   "For 1 day at a time during stress",
+   "Daily or nearly daily for a period of 2 weeks or more",
+   "For 3 days following a loss",
+   "For 2 years after a diagnosis"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch31-antidepressant-drugs.md",
+   "heading": "daily or nearly every day for a period of 2 weeks or more"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which adverse reactions are among the most significant with antipsychotic drugs?",
+  "choices": [
+   "Gingival bleeding",
+   "Hearing loss",
+   "Extrapyramidal effects",
+   "Respiratory alkalosis"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch32-antipsychotic-drugs.md",
+   "heading": "Among the most significant adverse reactions associated with the antipsychotic drugs are the extrapyramidal effects"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "What is tardive dyskinesia?",
+  "choices": [
+   "A reversible skin rash after a first dose",
+   "A sudden drop in blood pressure on standing",
+   "A form of kidney failure seen with long-term use",
+   "A syndrome of potentially irreversible involuntary movements"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch32-antipsychotic-drugs.md",
+   "heading": "Tardive dyskinesia (TD) is a syndrome consisting of potentially irreversible"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What is psychosis?",
+  "choices": [
+   "A mental disorder in which the capacity to recognize reality is distorted",
+   "A reversible loss of sensation",
+   "A group of disorders marked by hyperexcitability in the CNS",
+   "A fear of crowds"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Psychosis is a mental disorder in which a person’s capacity to recognize reality is distorted"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What is epilepsy?",
+  "choices": [
+   "A loss of bone density in older adults",
+   "A group of disorders characterized by hyperexcitability within the CNS",
+   "A disorder of the thyroid hormone system",
+   "A bacterial infection of the brain and spinal cord"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Epilepsy is a group of disorders that are characterized by hyperexcitability within the CNS"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What is anesthesia?",
+  "choices": [
+   "A permanent loss of memory after surgery",
+   "A fast and irregular heartbeat",
+   "A reversible unconsciousness or loss of sensation",
+   "An increase in the sensation of pain"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "literally, is the unique condition of reversible unconsciousness or a loss of sensation"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What do antihistamines do?",
+  "choices": [
+   "Relieve or prevent coughing",
+   "Lower cholesterol",
+   "Kill bacteria",
+   "Counteract the action of histamine"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Drugs that counteract the action of histamine are called antihistamines"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What do antitussives do?",
+  "choices": [
+   "Relieve or prevent coughing",
+   "Dissolve clots",
+   "Counteract histamine",
+   "Lower blood pressure"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Agents that relieve or prevent coughing are called antitussives"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which drugs are the most potent and consistently effective anti-inflammatory agents currently available?",
+  "choices": [
+   "Antibiotics",
+   "Corticosteroids",
+   "Antacids",
+   "Salicylates"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Corticosteroids are the most potent and consistently effective antiinflammatory agents"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u5-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What are antitubercular drugs used to treat?",
+  "choices": [
+   "Epilepsy",
+   "Asthma",
+   "Tuberculosis",
+   "Diabetes"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Antitubercular drugs are used to treat tuberculosis"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What adverse effect may some patients taking an ACE inhibitor have?",
+  "choices": [
+   "A rise in body temperature at night",
+   "A loss of hearing in both ears",
+   "Yellow-gray discoloration of the teeth",
+   "A dry cough that continues until the drug is stopped"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch42-antihypertensive-drugs.md",
+   "heading": "dry cough that does not subside until the drug therapy is discontinued"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What must a nurse never do with antihypertensive therapy?",
+  "choices": [
+   "Discontinue it abruptly",
+   "Record the dose",
+   "Give it with water",
+   "Check the blood pressure"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch42-antihypertensive-drugs.md",
+   "heading": "the nurse should never discontinue use of the drug abruptly"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "How do many antihypertensives lower blood pressure?",
+  "choices": [
+   "By increasing the heart rate",
+   "By dilating the arterial blood vessels",
+   "By increasing the blood volume",
+   "By constricting the arterial blood vessels"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch42-antihypertensive-drugs.md",
+   "heading": "lower the blood pressure by dilating or increasing the size of the arterial blood vessels"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which four drug types are used to treat hyperlipidemia?",
+  "choices": [
+   "Penicillins, cephalosporins, macrolides, sulfonamides",
+   "Thiazides, loop, osmotic, potassium-sparing diuretics",
+   "Bile acid sequestrants, HMG-CoA reductase inhibitors, fibric acid derivatives, niacin",
+   "Barbiturates, benzodiazepines, opioids, stimulants"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch43-antihyperlipidemic-drugs.md",
+   "heading": "Bile acid sequestrants • HMG-CoA reductase inhibitors • Fibric acid derivatives • Niacin"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What is the target LDL level for treatment in the text?",
+  "choices": [
+   "Less than 30 mg/dL",
+   "Less than 330 mg/dL",
+   "Less than 230 mg/dL",
+   "Less than 130 mg/dL"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch43-antihyperlipidemic-drugs.md",
+   "heading": "The target LDL level for treatment is less that 130 mg/"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Which rare but serious adverse reaction is linked to HMG-CoA reductase inhibitors?",
+  "choices": [
+   "Rhabdomyolysis",
+   "Reye’s syndrome",
+   "Salicylism",
+   "Status epilepticus"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch43-antihyperlipidemic-drugs.md",
+   "heading": "A rare, but more serious, adverse reaction is rhabdomyolysis"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What do cholestyramine and colestipol do?",
+  "choices": [
+   "Raise HDL by stimulating the liver",
+   "Bind bile acids so they are excreted in the feces",
+   "Block cholesterol absorption in the skin",
+   "Dissolve clots"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch43-antihyperlipidemic-drugs.md",
+   "heading": "These drugs bind to bile acids to form an insoluble substance"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What do HDL particles do?",
+  "choices": [
+   "Break down fats in the stomach",
+   "Store cholesterol in bone",
+   "Take cholesterol from peripheral cells to the liver",
+   "Carry cholesterol from the liver to tissues"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch43-antihyperlipidemic-drugs.md",
+   "heading": "High-density lipoproteins (HDL) take cholesterol from the peripheral cells and bring it to the liver"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which drug is a coumarin derivative anticoagulant?",
+  "choices": [
+   "Heparin",
+   "Protamine",
+   "Alteplase",
+   "Warfarin"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch44-anticoagulant-and-thrombolytic-drugs.md",
+   "heading": "warfarin (a coumarin derivative)"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which test is most commonly used to monitor heparin?",
+  "choices": [
+   "Activated partial thromboplastin time (APTT)",
+   "Serum potassium measured weekly",
+   "Blood glucose measured before each dose",
+   "Prothrombin time with the INR only"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch44-anticoagulant-and-thrombolytic-drugs.md",
+   "heading": "The most commonly used test to monitor heparin is activated partial thromboplastin time"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which drug is an antagonist of heparin?",
+  "choices": [
+   "Vitamin K",
+   "Protamine sulfate",
+   "Naloxone",
+   "Flumazenil"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch44-anticoagulant-and-thrombolytic-drugs.md",
+   "heading": "Protamine sulfate, a heparin antagonist"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "How do thrombolytic drugs differ from anticoagulants?",
+  "choices": [
+   "They lower the cholesterol level",
+   "They raise the blood pressure",
+   "They dissolve clots that have already formed",
+   "They prevent platelets from forming"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch44-anticoagulant-and-thrombolytic-drugs.md",
+   "heading": "thrombolytic drugs dissolve blood clots that have already formed"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Which are the five types of diuretic drugs?",
+  "choices": [
+   "Statins, fibrates, bile acid binders, niacin and omega-3s",
+   "Macrolides, penicillins, sulfonamides, cephalosporins and tetracyclines",
+   "Opioids, barbiturates, benzodiazepines, stimulants and antipsychotics",
+   "Carbonic anhydrase inhibitors, loop, osmotic, potassium-sparing and thiazides"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch46-diuretics.md",
+   "heading": "Carbonic anhydrase inhibitors • Loop diuretics • Osmotic diuretics"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What is the risk when hypokalemia occurs with loop diuretics and digitalis?",
+  "choices": [
+   "Increased risk of glycoside toxicity and arrhythmias",
+   "Decreased risk of arrhythmias in the heart",
+   "A drop in blood pressure only",
+   "Increased risk of hearing loss only"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch46-diuretics.md",
+   "heading": "increased risk of glycoside toxicity and digitalis-induced arrhythmias"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Which combination increases the risk of ototoxicity?",
+  "choices": [
+   "Thiazides with potassium",
+   "Loop diuretics with aminoglycosides",
+   "Insulin with metformin",
+   "Statins with niacin"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch46-diuretics.md",
+   "heading": "Ototoxicity is more likely to occur if loop diuretics are given with the aminoglycosides"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is insulin insufficiency expected to cause?",
+  "choices": [
+   "Hypoglycemia",
+   "Hypotension",
+   "Hyperglycemia",
+   "Hypokalemia"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch49-antidiabetic-drugs.md",
+   "heading": "Insulin insufficiency results in elevated blood glucose levels, or hyperglycemia"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q017",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What is type 1 diabetes characterized by?",
+  "choices": [
+   "Resistance to insulin at the cells only",
+   "Excess insulin production from the pancreas",
+   "Too much thyroid hormone in the blood",
+   "A lack of insulin production from the pancreas"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Type I diabetes is characterized by a lack of insulin production from the pancreas"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u6-q018",
+  "event_id": "pharmacology",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Which adverse effect may occur with metformin?",
+  "choices": [
+   "Lactic acidosis",
+   "Gingival hyperplasia",
+   "Ototoxicity",
+   "Tinnitus"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch49-antidiabetic-drugs.md",
+   "heading": "Lactic acidosis (buildup of lactic acid in the blood) may also occur with the administration of metformin"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What is crystalluria, which may occur with sulfonamides?",
+  "choices": [
+   "Crystals in the blood",
+   "Crystals in the urine",
+   "Salt deposits on the skin",
+   "Stones in the gallbladder"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch06-sulfonamides.md",
+   "heading": "Crystalluria (crystals in the urine)"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which serious skin reaction may occur during sulfonamide therapy?",
+  "choices": [
+   "Gingival hyperplasia",
+   "Tardive dyskinesia",
+   "Stevens-Johnson syndrome",
+   "Reye’s syndrome"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch06-sulfonamides.md",
+   "heading": "including Stevens-Johnson syndrome"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "In what year were the antibacterial properties of natural penicillins discovered, according to the text?",
+  "choices": [
+   "1958",
+   "1888",
+   "1988",
+   "1928"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch07-penicillins.md",
+   "heading": "discovered in 1928"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Into which generations are cephalosporins divided?",
+  "choices": [
+   "First, second and third",
+   "First and second only",
+   "Natural and synthetic",
+   "Narrow and broad"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch08-cephalosporins.md",
+   "heading": "divided into first-, second-, and third-generation drugs"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What may happen if alcohol is consumed within 72 hours after cephalosporin administration?",
+  "choices": [
+   "A drop in body temperature",
+   "A disulfiram-like reaction",
+   "An increase in antibiotic absorption",
+   "Complete drug inactivation"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch08-cephalosporins.md",
+   "heading": "A disulfiram-like reaction may occur if alcohol is consumed within 72 hours"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which substances impair absorption of tetracyclines?",
+  "choices": [
+   "Water taken with the tablet",
+   "Fresh fruit eaten at meals",
+   "Antacids and foods high in calcium",
+   "Fats eaten at bedtime alone"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-tetracyclines-macrolides-and-lincosamides.md",
+   "heading": "Antacids containing aluminum, zinc, magnesium, or bismuth salts, or foods high in calcium impair absorption"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which drugs are macrolides?",
+  "choices": [
+   "Doxycycline and minocycline",
+   "Clindamycin and lincomycin",
+   "Ciprofloxacin and gentamicin",
+   "Azithromycin and erythromycin"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-tetracyclines-macrolides-and-lincosamides.md",
+   "heading": "Examples of the macrolides include azithromycin (Zithromax), clarithromycin (Biaxin), and erythromycin"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which antibiotic group can cause pain, inflammation or rupture of a tendon?",
+  "choices": [
+   "Fluoroquinolones",
+   "Lincosamides",
+   "Penicillins",
+   "Sulfonamides"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch10-fluoroquinolones-and-aminoglycosides.md",
+   "heading": "All fluoroquinolone drugs can cause pain, inflammation, or rupture of a tendon"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which two toxic effects can aminoglycosides cause?",
+  "choices": [
+   "Pulmonary and ocular toxicity",
+   "Nephrotoxicity and ototoxicity",
+   "Neurotoxicity and dermatotoxicity",
+   "Hepatotoxicity and cardiotoxicity"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch10-fluoroquinolones-and-aminoglycosides.md",
+   "heading": "capable of causing nephrotoxicity (damage to the kidneys by a toxic substance) and ototoxicity"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Which aminoglycoside is the most nephrotoxic?",
+  "choices": [
+   "Gentamicin",
+   "Streptomycin",
+   "Neomycin",
+   "Tobramycin"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "Neomycin is the most nephrotoxic aminoglycoside, and streptomycin is the least"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What should be asked of patients before giving an antibiotic class with allergy risk?",
+  "choices": [
+   "Their level of education",
+   "Their favorite foods",
+   "Their occupation",
+   "Their allergy histories"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "All patients should be carefully questioned about their allergy histories before they are administered any drug of this class"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which are sympathomimetic bronchodilators?",
+  "choices": [
+   "Albuterol, epinephrine, salmeterol and terbutaline",
+   "Warfarin, heparin, alteplase and protamine",
+   "Ibuprofen, naproxen, celecoxib and aspirin",
+   "Phenytoin, carbamazepine, valproic acid and diazepam"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch37-bronchodilators-and-antiasthma-drugs.md",
+   "heading": "sympathomimetic bronchodilators include albuterol (Ventolin), epinephrine (Adrenalin), salmeterol (Serevent), and terbutaline"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "In which situation is salmeterol contraindicated?",
+  "choices": [
+   "Seasonal allergies",
+   "Acute bronchospasm",
+   "Exercise-induced symptoms",
+   "Chronic asthma prevention"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch37-bronchodilators-and-antiasthma-drugs.md",
+   "heading": "Salmeterol is contraindicated during acute bronchospasm"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What is the risk when sympathomimetics are given with theophylline?",
+  "choices": [
+   "Increased cough",
+   "Decreased drug absorption",
+   "Increased risk of cardiotoxicity",
+   "Loss of hearing"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch37-bronchodilators-and-antiasthma-drugs.md",
+   "heading": "increased risk for cardiotoxicity"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What is a lincosamide?",
+  "choices": [
+   "Doxycycline",
+   "Gentamicin",
+   "Azithromycin",
+   "Clindamycin"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-tetracyclines-macrolides-and-lincosamides.md",
+   "heading": "The lincosamides include clindamycin (Cleocin) and lincomycin"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u7-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which drugs are miscellaneous antibacterial agents?",
+  "choices": [
+   "Chloramphenicol, clindamycin, metronidazole and vancomycin",
+   "Albuterol, epinephrine, salmeterol and terbutaline",
+   "Phenytoin, carbamazepine and valproic acid",
+   "Insulin, metformin and glipizide"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch09-pt-pharmacology.md",
+   "heading": "such as chloramphenicol, clindamycin, metronidazole, and vancomycin"
+  },
+  "objective_id": "o-drugs",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What are the six rights of drug administration?",
+  "choices": [
+   "Patient, nurse, pharmacy, route, price and chart",
+   "Patient, drug, dose, route, time and documentation",
+   "Drug, label, bottle, cap, color and size",
+   "Dose, diet, doctor, date, ward and bed"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "There are six “rights” in the administration of drugs: • Right patient • Right drug • Right dose • Right route • Right time • Right documentation"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "When do drug errors occur?",
+  "choices": [
+   "Only when the pharmacy is closed at night",
+   "Only when a patient refuses to take the drug",
+   "When one or more of the six rights has not been followed",
+   "Only when a drug is given by the intravenous route"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "Drug errors occur when one or more of the six “rights” has not been followed"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "How does the nurse confirm the right patient?",
+  "choices": [
+   "By asking the family",
+   "By reading the room number",
+   "By using the patient’s first name only",
+   "By checking the patient’s wristband"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "This is accomplished by checking the patient’s wristband containing the patient’s name"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What does parenteral drug administration mean?",
+  "choices": [
+   "Giving a drug by the SC, IM, IV or intradermal route",
+   "Giving a drug by inhalation into the lungs",
+   "Giving a drug by mouth with water",
+   "Giving a drug on the surface of the skin only"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "Parenteral drug administration means the giving of a drug by the subcutaneous (SC), intramuscular (IM), intravenous (IV), or intradermal route"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which are other parenteral routes besides SC, IM, IV and intradermal?",
+  "choices": [
+   "Oral, sublingual, buccal and rectal",
+   "Intralesional, intra-arterial, intracardiac and intra-articular",
+   "Topical, otic, nasal and vaginal",
+   "Transdermal, inhalation, enteral and gastric"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "intralesional (into a lesion), intra-arterial (into an artery), intracardiac (into the heart), and intra-articular (into a joint)"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "At what angle is the needle inserted for a subcutaneous injection?",
+  "choices": [
+   "90 degrees",
+   "180 degrees",
+   "45 degrees",
+   "10 degrees"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "When giving a drug by the SC route, insert the needle at a 45-degree angle"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "At what angle is the needle inserted for an intramuscular injection?",
+  "choices": [
+   "30 degrees",
+   "15 degrees",
+   "45 degrees",
+   "90 degrees"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "When giving a drug by the IM route, insert the needle at a 90-degree angle"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "When is the Z-track method of IM injection used?",
+  "choices": [
+   "When a drug is highly irritating to SC tissues or can stain the skin",
+   "When insulin is given under the skin",
+   "When the drug is given as an oral tablet only",
+   "When the patient is a child younger than 2 years"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "The Z-track method of IM injection is used when a drug is highly irritating to SC tissues or has the ability to permanently stain the skin"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Is aspiration necessary for an intradermal or SC injection?",
+  "choices": [
+   "Yes, always",
+   "No, aspiration is not necessary",
+   "Only in children",
+   "Only for intradermal"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "Aspiration is not necessary when giving an intradermal or SC injection"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Where is a buccal drug placed?",
+  "choices": [
+   "In the ear canal of the patient",
+   "On the skin of the abdomen",
+   "Against the mucous membrane of the cheek",
+   "Under the tongue until it dissolves"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "place buccal drugs against the mucous membranes of the cheek"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Where is a sublingual drug placed?",
+  "choices": [
+   "Against the cheek",
+   "Behind the ear",
+   "In the rectum",
+   "Under the tongue"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "sublingual (placed under the tongue) route"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What should be done after giving drugs through a nasogastric tube?",
+  "choices": [
+   "Flush the tube with water",
+   "Lay the patient flat",
+   "Remove the tube",
+   "Give a second dose"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "Flush the tube with water after the drugs are placed in the tube"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which drugs are given by inhalation?",
+  "choices": [
+   "Eye drops and ear drops for local use",
+   "Bronchodilators, mucolytics and some anti-inflammatory drugs",
+   "Insulin, heparin and vitamin B12 only",
+   "Laxatives, antacids and stool softeners"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "Examples of drugs administered through inhalation include bronchodilators, mucolytics"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What do transdermal drug delivery systems do?",
+  "choices": [
+   "Act only on the surface of the skin",
+   "Dissolve slowly inside the mouth",
+   "Provide systemic effects through absorption from the skin",
+   "Pass through a nasal spray into the lungs"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "Drugs administered by the transdermal route are readily absorbed from the skin and provide systemic effects"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "How do most topical drugs act?",
+  "choices": [
+   "By entering the bloodstream quickly",
+   "By dissolving in the stomach",
+   "By acting on the lungs",
+   "On the skin without being absorbed through it"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "Most topical drugs act on the skin but are not absorbed through the skin"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What is an example of lozenges and troches?",
+  "choices": [
+   "Drugs given buccally",
+   "Drugs given intradermally",
+   "Drugs given intramuscularly",
+   "Drugs given rectally"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "Examples of drugs given buccally are lozenges and troches"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u8-q017",
+  "event_id": "pharmacology",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "When must a drug error be reported?",
+  "choices": [
+   "Only if the drug is a narcotic",
+   "Immediately",
+   "At the end of the month",
+   "Only if the patient complains"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch02-the-administration-of-drugs.md",
+   "heading": "it must be reported immediately"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which are forms of tablets?",
+  "choices": [
+   "Elixir, syrup, tincture, spirit and emulsion",
+   "Cream, gel, lotion, paste and ointment",
+   "Chewable, sublingual, buccal, enteric-coated and buffered",
+   "Ampule, vial, cartridge and prefilled bag"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "The various forms of tablets include chewable, sublingual, buccal, enteric-coated, and buffered tablets"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which are examples of liquid drugs?",
+  "choices": [
+   "Suppositories and ointments",
+   "Tablets and capsules",
+   "Patches and gels",
+   "Syrups, elixirs and tinctures"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "Examples of liquid drugs are syrups, spirits, elixirs, tinctures"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which are examples of semisolid drugs?",
+  "choices": [
+   "Suppositories, ointments, creams, gels, lotions and pastes",
+   "Syrups, elixirs, tinctures and fluidextracts",
+   "Tablets, capsules, caplets and pills",
+   "Aerosols, sprays and aromatic waters"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "Semisolid drugs include suppositories, ointments, creams, gels, lotions, and pastes"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which dosage form is commonly used for antacids and for children who cannot swallow?",
+  "choices": [
+   "Suppository",
+   "Chewable tablet",
+   "Sublingual tablet",
+   "Enteric-coated tablet"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "Chewable tablets are commonly used for antacids and antiflatulents and for children who cannot swallow medication"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "How may semisolid drugs be given for transdermal absorption?",
+  "choices": [
+   "As a syrup",
+   "As a tablet",
+   "Via a patch",
+   "By inhalation"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "Semisolid drugs may be administered via a patch for transdermal absorption"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What is an ampule?",
+  "choices": [
+   "A small bottle meant for repeated needle use",
+   "A plastic bag for large-volume fluids",
+   "A type of coated oral tablet",
+   "A sealed glass container that usually holds a single dose"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "ampule – A sealed glass container that usually contains a single dose of medicine"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What is a vial?",
+  "choices": [
+   "A small glass or plastic bottle intended to hold medicine",
+   "A sealed glass container that holds only one dose",
+   "A type of ointment",
+   "A pill coating"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "vial – A small glass or plastic bottle intended to hold medicine"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What is an intradermal injection?",
+  "choices": [
+   "An injection into a muscle",
+   "An injection between the layers of the skin",
+   "An injection into a vein",
+   "An injection under the skin only"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "intradermal injection – Between the layers of the skin"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Which site is considered the safest for administering an injection to infants?",
+  "choices": [
+   "Biceps",
+   "Deltoid",
+   "Vastus lateralis",
+   "Dorsogluteal"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "also considered the safest site of administration for infants"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which veins are commonly used for IV access in infants and children?",
+  "choices": [
+   "The radial artery at the wrist",
+   "The jugular vein in the neck only",
+   "The femoral vein in the groin only",
+   "Scalp vein, and veins in the foot and hand"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "Veins commonly used in infants and children include the scalp vein"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "For which effects are ophthalmic, otic, nasal and vaginal routes used?",
+  "choices": [
+   "Local effects",
+   "Delayed effects only",
+   "Rapid IV effects",
+   "Systemic effects only"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "Other routes, such as ophthalmic, otic, nasal, vaginal, or urethral, are used for their local effects"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Why should the patient be verified by name before a drug is given?",
+  "choices": [
+   "To save time when preparing the dose",
+   "To avoid giving the medication to the wrong person",
+   "To confirm the patient’s insurance plan",
+   "To note the diagnosis in the chart"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch13-pt-medication-errors.md",
+   "heading": "Never assume that a patient is the correct person to receive a medication without verifying his or her name"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "When should a drug requiring an empty stomach be given?",
+  "choices": [
+   "At bedtime only with a snack",
+   "Right after a large meal",
+   "30 minutes before a meal or two hours after",
+   "With a large meal of fatty food"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch13-pt-medication-errors.md",
+   "heading": "usually this means 30 minutes before a meal, or two hours after a meal"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What should be done if a physician’s order is unclear?",
+  "choices": [
+   "It must be destroyed",
+   "It must be skipped",
+   "It must be guessed",
+   "It must be clarified"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch13-pt-medication-errors.md",
+   "heading": "The physician’s order must be clarified if it is unclear"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What should patients be encouraged to do about their medications?",
+  "choices": [
+   "Ask questions",
+   "Double the doses",
+   "Stop them when well",
+   "Share them"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch13-pt-medication-errors.md",
+   "heading": "Patients should be encouraged to ask questions about their medications"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u9-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "Which tablet type is meant to be dissolved under the tongue?",
+  "choices": [
+   "Buffered tablet",
+   "Sublingual tablet",
+   "Chewable tablet",
+   "Enteric-coated tablet"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch05-pt-dosage-forms-and-routes-of-administration.md",
+   "heading": "Special forms of tablets include sublingual tablets and enteric-coated tablets"
+  },
+  "objective_id": "o-admin",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which three systems measure drug doses?",
+  "choices": [
+   "Gram, grain and grid",
+   "Imperial, Celsius and Kelvin",
+   "Metric, apothecaries’ and household",
+   "Metric, Roman and decimal"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-review-of-arithmetic-and-calculation-of-drug-dosages.md",
+   "heading": "There are three systems of measurement of drug dosages: the metric system, the apothecaries’ system, and household measurements"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which system is rarely used in hospitals but may be used at home?",
+  "choices": [
+   "International",
+   "Apothecaries’",
+   "Metric",
+   "Household"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-review-of-arithmetic-and-calculation-of-drug-dosages.md",
+   "heading": "The household system is rarely used in a hospital setting"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Which are units of weight in the apothecaries’ system?",
+  "choices": [
+   "Grains, drams and ounces",
+   "Teaspoons and cups",
+   "Minims and fluid drams only",
+   "Grams, liters and meters"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-review-of-arithmetic-and-calculation-of-drug-dosages.md",
+   "heading": "The units of weight in the apothecaries’ system are grains, drams, and ounces"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "How do you convert kilograms to pounds?",
+  "choices": [
+   "Divide the weight by 1000",
+   "Multiply the weight by 2.2",
+   "Divide the weight by 2.2",
+   "Multiply the weight by 1000"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-review-of-arithmetic-and-calculation-of-drug-dosages.md",
+   "heading": "To convert a known weight in kilograms to pounds, multiply the known weight by 2.2"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "How many kilograms is a patient who weighs 142 lb?",
+  "choices": [
+   "312.4 kg",
+   "142 kg",
+   "64.5 kg",
+   "32.2 kg"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-review-of-arithmetic-and-calculation-of-drug-dosages.md",
+   "heading": "Patient’s weight in pounds is 142 142"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "How many milligrams are in 1 gram?",
+  "choices": [
+   "10",
+   "10000",
+   "100",
+   "1000"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-review-of-arithmetic-and-calculation-of-drug-dosages.md",
+   "heading": "1000 mg"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "Approximately how many milligrams equal 1 grain?",
+  "choices": [
+   "60 mg",
+   "6 mg",
+   "1 mg",
+   "600 mg"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch15-pt-measurement-systems.md",
+   "heading": "60 mg ⫽ 1 grain"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "How many grains equal 1 gram, approximately?",
+  "choices": [
+   "60 grains",
+   "15 grains",
+   "1 grain",
+   "150 grains"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch15-pt-measurement-systems.md",
+   "heading": "1 g ⫽ 15 grains"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "How many pounds are in 1 kilogram?",
+  "choices": [
+   "1 pound",
+   "10 pounds",
+   "2.2 pounds",
+   "22 pounds"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch15-pt-measurement-systems.md",
+   "heading": "1 kg ⫽ 2.2 pounds"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "How many tablespoons equal 1 ounce?",
+  "choices": [
+   "8",
+   "16",
+   "1",
+   "2"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch15-pt-measurement-systems.md",
+   "heading": "There are 2 tbsp to 1 oz"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "How many ounces equal an average cup or glass?",
+  "choices": [
+   "8",
+   "16",
+   "4",
+   "2"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch15-pt-measurement-systems.md",
+   "heading": "8 oz are equal to an average cup or glass"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What does 1 mL of liquid occupy?",
+  "choices": [
+   "One milligram",
+   "One cubic centimeter",
+   "One liter",
+   "One drop"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch15-pt-measurement-systems.md",
+   "heading": "The cubic centimeter is the amount of space that 1 mL of liquid occupies"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What are the freezing and boiling points of water on the Fahrenheit scale?",
+  "choices": [
+   "100 and 32",
+   "0 and 100",
+   "32 and 212",
+   "212 and 32"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-review-of-arithmetic-and-calculation-of-drug-dosages.md",
+   "heading": "freezing point of water"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What is a proportion?",
+  "choices": [
+   "A single ratio of two whole numbers",
+   "A unit of weight in the apothecaries’ system",
+   "A rule used for rounding doses",
+   "A method of expressing equality between two ratios"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch03-review-of-arithmetic-and-calculation-of-drug-dosages.md",
+   "heading": "A proportion is a method of expressing equality between two ratios"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Dramamine 25 mg is ordered and the bottle is labeled 5 mg/4 mL. How many mL are given?",
+  "choices": [
+   "20 mL",
+   "50 mL",
+   "16 mL",
+   "40 mL"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-01-pharmacology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Dramamine 25 mg po is ordered for nausea and vomiting"
+  },
+  "objective_id": "o-dose",
+  "support": "guidelines"
+ },
+ {
+  "id": "ph-u10-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "When should rounding be done in a calculation?",
+  "choices": [
+   "After every step",
+   "Only on the final answer",
+   "Only on the first step",
+   "Never"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-01-pharmacology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "round only the final answer after completing all calculation steps"
+  },
+  "objective_id": "o-dose",
+  "support": "guidelines"
+ },
+ {
+  "id": "ph-u10-q017",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "How should a decimal less than 1 be written?",
+  "choices": [
+   "As a fraction only",
+   "With a trailing zero",
+   "With a leading zero",
+   "Without a zero"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-01-pharmacology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Decimal expressions of less than 1 should be preceded by a zero"
+  },
+  "objective_id": "o-dose",
+  "support": "guidelines"
+ },
+ {
+  "id": "ph-u10-q018",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What is never placed after a whole number?",
+  "choices": [
+   "A space",
+   "A unit abbreviation",
+   "A comma",
+   "A decimal point and a zero"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch01-01-pharmacology-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "number should never be followed by a decimal point and a zero"
+  },
+  "objective_id": "o-dose",
+  "support": "guidelines"
+ },
+ {
+  "id": "ph-u10-q019",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What does gtt abbreviate when calculating a drop rate?",
+  "choices": [
+   "Drops",
+   "Grains",
+   "Grams",
+   "Gallons"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch16-pt-calculation-of-dosages.md",
+   "heading": "how many drops (abbreviated as gtt) per minute"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u10-q020",
+  "event_id": "pharmacology",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What concentration are most types of insulin made in?",
+  "choices": [
+   "1000 units/mL",
+   "100 units/mL",
+   "500 units/mL",
+   "10 units/mL"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch16-pt-calculation-of-dosages.md",
+   "heading": "Most types of insulins are manufactured in concentrations of 100 units/mL"
+  },
+  "objective_id": "o-dose",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q001",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What happens to each new prescription in a bar-code system?",
+  "choices": [
+   "It is shredded after it is filled",
+   "It is sent by fax to the physician",
+   "It is assigned a bar code and bar-coded labels are printed",
+   "It is stored in the system without any record"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch27-pt-computers-in-the-pharmacy.md",
+   "heading": "each new prescription is assigned a bar code and then bar-coded labels are printed"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q002",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What do point-of-sale systems do?",
+  "choices": [
+   "Replace the pharmacist at the counter",
+   "Print patient laboratory test results",
+   "Dispense drugs automatically to patients",
+   "Integrate data to increase security and maintain inventory control"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch27-pt-computers-in-the-pharmacy.md",
+   "heading": "Point-of-sale systems integrate data that are collected to increase security and to maintain better inventory control"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q003",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What do many robotic dispensing programs offer as an integral part?",
+  "choices": [
+   "Touch screens",
+   "Paper queues",
+   "Voice only commands",
+   "Printed manuals only"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch27-pt-computers-in-the-pharmacy.md",
+   "heading": "offer touch screens as an integral part of their system"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q004",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What must technicians prevent regarding pharmacy records?",
+  "choices": [
+   "Use of passwords on any computer",
+   "Compromise of confidential pharmacy records",
+   "Use of electronic databases for patients",
+   "Backups of the pharmacy computer files"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch27-pt-computers-in-the-pharmacy.md",
+   "heading": "the pharmacy technician must be aware of procedures to prevent compromise of confidential pharmacy records"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q005",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What do PDAs offer to provide patient privacy?",
+  "choices": [
+   "Free software updates every year",
+   "Printed receipts of every entry",
+   "Data encryption, password protection and disabling infrared messaging",
+   "Open networks with shared logins"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch27-pt-computers-in-the-pharmacy.md",
+   "heading": "PDAs offer data encryption, password protection, and disabling infrared messaging"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q006",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What is a laminar airflow hood used for?",
+  "choices": [
+   "Storing narcotics in a locked area",
+   "Washing the hands before compounding",
+   "Counting tablets for unit-dose packs",
+   "Providing a sterile working environment"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch22-pt-sterile-compounding.md",
+   "heading": "use of a laminar airflow hood in the pharmacy whenever a sterile working environment is needed"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q007",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "What filter does the air in a laminar flow hood pass through?",
+  "choices": [
+   "A HEPA filter",
+   "A coffee filter",
+   "A sand filter",
+   "A water filter"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch22-pt-sterile-compounding.md",
+   "heading": "high efficiency particulate air (HEPA) filter"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q008",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What is aseptic technique?",
+  "choices": [
+   "Labeling prescriptions for patient pickup",
+   "Preparing and handling sterile products so as to prevent microbial contamination",
+   "Calculating the doses needed for a batch",
+   "Packaging unit doses into blister cards"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch22-pt-sterile-compounding.md",
+   "heading": "aseptic technique – Preparing and handling sterile products in a manner that prevents microbial contamination"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q009",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What does proper hand washing depend on?",
+  "choices": [
+   "Alcohol and gloves only",
+   "Cold water and soap alone",
+   "Running water and friction",
+   "Hot water and bleach"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch22-pt-sterile-compounding.md",
+   "heading": "Proper hand washing depends on two factors: running water and friction"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q010",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What can large volume parenterals deliver?",
+  "choices": [
+   "Only eye drops for local use",
+   "Only oral tablets and capsules",
+   "Only vaccines for children",
+   "Electrolytes, total parenteral nutrition solutions and chemotherapy"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch22-pt-sterile-compounding.md",
+   "heading": "Large volume parenterals (LVP) are able to deliver large quantities of electrolytes, total parenteral nutrition"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q011",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What is an autoclave?",
+  "choices": [
+   "A sterilizing machine",
+   "A packaging machine",
+   "A counting tray",
+   "A computer terminal"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch22-pt-sterile-compounding.md",
+   "heading": "autoclave – A sterilizing machine"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q012",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Which standards relate to sterile compounding?",
+  "choices": [
+   "Parking rules for the pharmacy staff",
+   "Beyond-use dating and quality of sterile preparations after leaving the pharmacy",
+   "Dress codes for pharmacists and technicians",
+   "Marketing rules for pharmacy advertising"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch22-pt-sterile-compounding.md",
+   "heading": "standards that relate to sterile compounding include beyond-use dating"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q013",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What is automation?",
+  "choices": [
+   "Manual counting of tablets on a tray",
+   "Writing paper orders by hand at the counter",
+   "Automatic control or operation of equipment, often robotic and computer controlled",
+   "Ordering drugs by telephone from a wholesaler"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch18-pt-hospital-pharmacy-practice.md",
+   "heading": "automation – The automatic control or operation of equipment"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q014",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "How are unit doses packaged?",
+  "choices": [
+   "Only by hand at the pharmacy counter",
+   "By patients at home each day",
+   "By physicians in the clinic office",
+   "By automated machinery designed for the purpose"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch20-pt-advanced-pharmacy.md",
+   "heading": "Unit-doses are packaged by automated machinery designed specifically for the purpose"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q015",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What do databases in pharmacy allow?",
+  "choices": [
+   "Ready access to everyone who needs to add or modify patient information",
+   "Anonymous orders with no patient name",
+   "Hidden records that no one can open",
+   "Slower access to patient records for staff"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch27-pt-computers-in-the-pharmacy.md",
+   "heading": "Data can now be organized into databases that offer ready access"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ },
+ {
+  "id": "ph-u11-q016",
+  "event_id": "pharmacology",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What is telemedicine, in the pharmacy chapter?",
+  "choices": [
+   "A class of antibiotic drugs",
+   "An area of medicine with promising future developments",
+   "A type of coated tablet",
+   "A federal pharmacy law"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/pharmacology/sources/markdown/ch27-pt-computers-in-the-pharmacy.md",
+   "heading": "Another area of medicine in which the future offers promising developments is the area of telemedicine"
+  },
+  "objective_id": "o-tech",
+  "support": "source"
+ }
+]

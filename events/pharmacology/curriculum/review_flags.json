@@ -1,0 +1,66 @@
+[
+ {
+  "id": "ph01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Roach and Moini PDFs are `copyrighted` in the manifest and card text follows them closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "ph02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "Dean Vaughn's Pharmacology by Body System (the sponsor's course) is an official reference but is not in the repo; real questions may draw on it.",
+  "affects": "all"
+ },
+ {
+  "id": "ph03",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Drug classes (30% of the test) are covered by about 25 of the 58 Roach chapters and mostly by class-level facts. Generic and brand names, dosage ranges and many classes (antiarrhythmics, cardiotonics, GI, hormones, antineoplastics, ophthalmic) are not covered.",
+  "affects": "u4-u7"
+ },
+ {
+  "id": "ph04",
+  "category": "medical",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The textbooks are older editions (for example rofecoxib/Vioxx and propoxyphene are listed, and both have been withdrawn). Some drug facts may not match current practice. Items state only what the text says.",
+  "affects": "u4,u6"
+ },
+ {
+  "id": "ph05",
+  "category": "source-error",
+  "severity": "low",
+  "status": "open",
+  "issue": "Roach ch. 7 names the discoverer of penicillin as 'Sir Arthur Fleming'; the discoverer is Sir Alexander Fleming. No item asks for the name; the year 1928 is used.",
+  "affects": "u7"
+ },
+ {
+  "id": "ph06",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Distractors were written by hand but are generic. Run a review pass for plausibility before publication.",
+  "affects": "all"
+ },
+ {
+  "id": "ph07",
+  "category": "conversion",
+  "severity": "low",
+  "status": "open",
+  "issue": "Tables in the Roach drug chapters (generic/trade names, dosage ranges) came out garbled from the PDF, so dosage-range and brand-name items were not written.",
+  "affects": "u4-u7"
+ },
+ {
+  "id": "ph08",
+  "category": "calc",
+  "severity": "low",
+  "status": "open",
+  "issue": "The calculation items (kg to lb, Dramamine) are taken from the text or the guidelines sample question; more worked dosage problems are needed for the 10% dosage topic.",
+  "affects": "u10"
+ }
+]
