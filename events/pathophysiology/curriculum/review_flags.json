@@ -28,7 +28,7 @@
   "category": "conversion",
   "severity": "medium",
   "status": "open",
-  "issue": "The PDF text dropped ligatures (fi, fl, ff, th). Card text was repaired by a spell-checker script and spot-checked, but a stray error may remain.",
+  "issue": "The PDF text dropped ligatures (fi, fl, ff, th). Card text was repaired by a spell-checker script and spot-checked, but a stray error may remain. Remaining unknown words in card text were checked: all are medical terms, and the merged or broken ones were fixed or removed.",
   "affects": "all"
  },
  {
@@ -46,5 +46,13 @@
   "status": "open",
   "issue": "Descriptions come from one edition of one textbook. Statistics such as case counts were not used in items.",
   "affects": "all"
+ },
+ {
+  "id": "pa07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Checked every definition item for answer words leaking into the stem; reworded three stems (closed reduction, clean-catch specimen, hyaline membrane). Definition items such as thyroidectomy and urethritis keep the word-part in the definition by nature.",
+  "affects": "u1,u3,u10"
  }
 ]
