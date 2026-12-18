@@ -1285,18 +1285,18 @@
   "event_id": "human-growth-and-development",
   "unit_id": "u4",
   "level": 1,
-  "stem": "Which term is defined as follows? that begins at the head and progresses downward toward the feet.",
+  "stem": "Which term is defined as follows? refers to Freud’s theory that all experiences that are within one’s immediate awareness.",
   "choices": [
    "rationalization",
-   "development",
+   "conscious",
    "reaction formation",
-   "conscious"
+   "conversion"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch05-theories-of-growth-and-development.md",
-   "heading": "development"
+   "heading": "conscious"
   },
   "objective_id": "o-theory",
   "support": "source"
@@ -1306,18 +1306,18 @@
   "event_id": "human-growth-and-development",
   "unit_id": "u4",
   "level": 1,
-  "stem": "Which term is defined as follows? traits of another person, usually one held in high esteem.",
+  "stem": "Which term is defined as follows? a mental mechanism in which the individual acts in a manner that symbolically cancels a previous unacceptable thought or action.",
   "choices": [
-   "unconscious",
+   "suppression",
    "compensation",
-   "personality",
-   "subconscious"
+   "undoing",
+   "stagnation"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch05-theories-of-growth-and-development.md",
-   "heading": "personality"
+   "heading": "undoing"
   },
   "objective_id": "o-theory",
   "support": "source"
@@ -3343,35 +3343,14 @@
   "event_id": "human-growth-and-development",
   "unit_id": "u8",
   "level": 1,
-  "stem": "What does the onset of menses in girls mark, according to the text?",
-  "choices": [
-   "The beginning of toddlerhood and walking alone",
-   "The beginning of school age and formal schooling",
-   "The beginning of middle adulthood and the climacteric",
-   "The end of puberty and the beginning of adolescence"
-  ],
-  "correct_index": 3,
-  "explanation": "The source states this.",
-  "source": {
-   "file": "events/human-growth-and-development/sources/markdown/ch10-puberty-and-adolescence.md",
-   "heading": "Puberty ends (and adolescence begins) with the onset of menses, or menarche, in girls"
-  },
-  "objective_id": "o-ca",
-  "support": "source"
- },
- {
-  "id": "hg-u8-q018",
-  "event_id": "human-growth-and-development",
-  "unit_id": "u8",
-  "level": 1,
   "stem": "What should good sex education include?",
   "choices": [
-   "Information on preventing sexually transmitted infections and unwanted pregnancy",
+   "Only information on abstinence provided by the school",
    "Only the legal age of consent in the state of residence",
    "Only information about being a parent and raising a child",
-   "Only information on abstinence provided by the school"
+   "Information on preventing sexually transmitted infections and unwanted pregnancy"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch10-puberty-and-adolescence.md",
@@ -3381,18 +3360,18 @@
   "support": "source"
  },
  {
-  "id": "hg-u8-q019",
+  "id": "hg-u8-q018",
   "event_id": "human-growth-and-development",
   "unit_id": "u8",
   "level": 1,
   "stem": "What may fashion trends have added to?",
   "choices": [
-   "The rise of school grades and test scores in schools",
    "The increased number of eating disorders",
+   "The rise of school grades and test scores in schools",
    "The use of seat belts and helmets among older teens",
    "The decline in obesity among teenagers and young adults"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch10-puberty-and-adolescence.md",
@@ -3409,11 +3388,11 @@
   "stem": "Which term is defined as follows? the amount of time a person can stay exposed to sunlight without burning.",
   "choices": [
    "obesity",
-   "Papanicolaou test",
    "sun protection factor",
+   "Papanicolaou test",
    "respectability"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3431,10 +3410,10 @@
   "choices": [
    "aerobic exercise",
    "Mantoux skin test",
-   "resistance exercise",
-   "presbyopia"
+   "presbyopia",
+   "resistance exercise"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3450,12 +3429,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? an intracutaneous test for tuberculosis.",
   "choices": [
-   "Mantoux skin test",
    "occult blood",
    "unsaturated fats",
-   "presbyopia"
+   "presbyopia",
+   "Mantoux skin test"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3471,12 +3450,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? the ability of the lungs to move air in and out.",
   "choices": [
-   "presbyopia",
    "vital capacity",
+   "presbyopia",
    "free radicals",
    "reaction time"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3493,11 +3472,11 @@
   "stem": "Which term is defined as follows? fats that are usually liquid at room temperature and are derived from plant sources.",
   "choices": [
    "reciprocity",
-   "gingivitis",
    "unsaturated fats",
+   "gingivitis",
    "vital capacity"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3515,10 +3494,10 @@
   "choices": [
    "gingivitis",
    "resistance exercise",
-   "proximity",
-   "occult blood"
+   "occult blood",
+   "proximity"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3534,12 +3513,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a disorder characterized by decreased bone mass resulting from the loss of minerals from the bones.",
   "choices": [
-   "osteoporosis",
    "vital capacity",
    "gingivitis",
-   "presbyopia"
+   "presbyopia",
+   "osteoporosis"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3555,12 +3534,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? weightlifting that builds muscle mass.",
   "choices": [
-   "presbyopia",
    "resistance exercise",
+   "presbyopia",
    "proximity",
    "reaction time"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3577,11 +3556,11 @@
   "stem": "Which term is defined as follows? nearness in location.",
   "choices": [
    "hypertension",
-   "compatibility",
    "proximity",
+   "compatibility",
    "vital capacity"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3599,10 +3578,10 @@
   "choices": [
    "resistance exercise",
    "sexuality",
-   "trans fats",
-   "Papanicolaou test"
+   "Papanicolaou test",
+   "trans fats"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3618,12 +3597,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a component of many foods in our diet.",
   "choices": [
-   "cholesterol",
    "gingivitis",
    "Mantoux skin test",
-   "mammography"
+   "mammography",
+   "cholesterol"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3639,12 +3618,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? breast x-ray for diagnostic screening.",
   "choices": [
-   "reciprocity",
    "mammography",
+   "reciprocity",
    "gingivitis",
    "introspection"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3661,11 +3640,11 @@
   "stem": "Which term is defined as follows? a form of self-reflection.",
   "choices": [
    "sun protection factor",
-   "gingivitis",
    "introspection",
+   "gingivitis",
    "cholesterol"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3683,10 +3662,10 @@
   "choices": [
    "sexuality",
    "compatibility",
-   "hypertension",
-   "intimacy"
+   "intimacy",
+   "hypertension"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3702,12 +3681,12 @@
   "level": 1,
   "stem": "When is peak bone mass attained?",
   "choices": [
-   "By age 35",
    "By age 65",
    "By age 18",
-   "By age 50"
+   "By age 50",
+   "By age 35"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3723,12 +3702,12 @@
   "level": 1,
   "stem": "What task does ego identity allow adults to accomplish next?",
   "choices": [
-   "Initiative",
    "Intimacy",
+   "Initiative",
    "Generativity",
    "Autonomy"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3745,11 +3724,11 @@
   "stem": "Which goals are listed for early adulthood?",
   "choices": [
    "Retiring from work and moving to a long-term care facility",
-   "Learning to walk, talk and feed oneself with a spoon",
    "Choosing careers, establishing homes and families, and developing maturity",
+   "Learning to walk, talk and feed oneself with a spoon",
    "Entering puberty and developing secondary sex characteristics"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3767,10 +3746,10 @@
   "choices": [
    "Sleeping for eight hours each night in a quiet room",
    "Drinking plenty of water throughout each day for good health",
-   "Regular exercise and eating more fresh fruits and vegetables",
-   "Using alcohol and tobacco and eating foods high in cholesterol"
+   "Using alcohol and tobacco and eating foods high in cholesterol",
+   "Regular exercise and eating more fresh fruits and vegetables"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3786,12 +3765,12 @@
   "level": 1,
   "stem": "What does exercise help increase?",
   "choices": [
-   "Endurance, strength and muscle tone in the body",
    "The cholesterol level in the blood of the person",
    "Only the height of the person over several years",
-   "Only the weight of the person’s body over time"
+   "Only the weight of the person’s body over time",
+   "Endurance, strength and muscle tone in the body"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch11-early-adulthood.md",
@@ -3807,12 +3786,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a disease of the eye characterized by increased intraocular pressure.",
   "choices": [
-   "fibrocystic breast disease",
    "glaucoma",
+   "fibrocystic breast disease",
    "coitus",
    "stagnation"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -3829,11 +3808,11 @@
   "stem": "Which term is defined as follows? sensations caused by vasodilatation of the capillaries that produces a rush of blood to the skin surface.",
   "choices": [
    "presbycusis",
-   "osteoporosis",
    "hot flashes",
+   "osteoporosis",
    "hormone replacement therapy"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -3851,10 +3830,10 @@
   "choices": [
    "hot flashes",
    "procreation",
-   "generativity",
-   "fibrocystic breast disease"
+   "fibrocystic breast disease",
+   "generativity"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -3870,12 +3849,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? the ability to reproduce.",
   "choices": [
-   "procreation",
    "dyspareunia",
    "coitus",
-   "menopause"
+   "menopause",
+   "procreation"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -3891,12 +3870,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a benign enlargement of the prostate gland that causes difficulty voiding, diminished urine stream, dribbling, and frequency.",
   "choices": [
-   "coitus",
    "benign prostatic hyperplasia",
+   "coitus",
    "hormone replacement therapy",
    "dermis"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -3913,11 +3892,11 @@
   "stem": "Which term is defined as follows? pain or discomfort during intercourse.",
   "choices": [
    "procreation",
-   "hot flashes",
    "dyspareunia",
+   "hot flashes",
    "benign prostatic hyperplasia"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -3935,10 +3914,10 @@
   "choices": [
    "stagnation",
    "menopause",
-   "hot flashes",
-   "hormone replacement therapy"
+   "hormone replacement therapy",
+   "hot flashes"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -3954,12 +3933,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? an impairment of high-frequency hearing associated with advancing age.",
   "choices": [
-   "presbycusis",
    "dermis",
    "glaucoma",
-   "dyspareunia"
+   "dyspareunia",
+   "presbycusis"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -3975,12 +3954,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a term used to define the reaction to having grown children leave the home.",
   "choices": [
-   "dyspareunia",
    "empty-nest syndrome",
+   "dyspareunia",
    "coitus",
    "dermis"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -3997,11 +3976,11 @@
   "stem": "Which term is defined as follows? another term for sexual intercourse.",
   "choices": [
    "stagnation",
-   "fibrocystic breast disease",
    "coitus",
+   "fibrocystic breast disease",
    "dyspareunia"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -4019,10 +3998,10 @@
   "choices": [
    "From age 65 to age 80 in most people’s lives",
    "From age 20 to age 30 in most people’s lives",
-   "From age 12 to age 20 in most people’s lives",
-   "From the mid-40s through the early 60s of life"
+   "From the mid-40s through the early 60s of life",
+   "From age 12 to age 20 in most people’s lives"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -4038,12 +4017,12 @@
   "level": 1,
   "stem": "What is the primary task of middle adulthood in Erikson’s view?",
   "choices": [
-   "Generativity",
    "Identity",
    "Integrity",
-   "Intimacy"
+   "Intimacy",
+   "Generativity"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -4059,12 +4038,12 @@
   "level": 1,
   "stem": "What is the sandwich generation?",
   "choices": [
-   "Children who help to care for grandparents in their home",
    "Adult caregivers between their grown children and their elderly parents",
+   "Children who help to care for grandparents in their home",
    "People who retire early to enjoy their savings and hobbies",
    "Adults in their twenties who still live with their parents"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -4081,11 +4060,11 @@
   "stem": "What is the climacteric?",
   "choices": [
    "A disease of the heart that starts in middle adulthood",
-   "The loss of hearing for high sounds in later middle age",
    "The change of life that occurs in both men and women",
+   "The loss of hearing for high sounds in later middle age",
    "The first sign of old age seen in the skin of the face"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -4103,10 +4082,10 @@
   "choices": [
    "A loss of memory",
    "A loss of hearing for high sounds",
-   "A thinning of the bones",
-   "A decreased ability to focus on near objects"
+   "A decreased ability to focus on near objects",
+   "A thinning of the bones"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -4122,12 +4101,12 @@
   "level": 1,
   "stem": "When does bone mass decline rapidly in women?",
   "choices": [
-   "After menopause",
    "At age 20",
    "Before puberty",
-   "During pregnancy"
+   "During pregnancy",
+   "After menopause"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch12-middle-adulthood.md",
@@ -4143,12 +4122,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a theory of aging that suggests that it results when the immune system is unable to perform its function.",
   "choices": [
-   "continuity-developmental theory",
    "immune-system-failure theory",
+   "continuity-developmental theory",
    "integumentary system",
    "health care proxy"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4165,11 +4144,11 @@
   "stem": "Which term is defined as follows? the symptoms or changes associated with normal aging.",
   "choices": [
    "demographics",
-   "delirium",
    "senescence",
+   "delirium",
    "lumen"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4187,10 +4166,10 @@
   "choices": [
    "residual volume",
    "living will",
-   "life span",
-   "gerontology"
+   "gerontology",
+   "life span"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4206,12 +4185,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? the study of a group of people, including the size of the group, changes within the group, and information about where the group lives.",
   "choices": [
-   "demographics",
    "melanocytes",
    "nephrons",
-   "dysphagia"
+   "dysphagia",
+   "demographics"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4227,12 +4206,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? skin and related structures.",
   "choices": [
-   "autoimmune theory",
    "integumentary system",
+   "autoimmune theory",
    "disengagement theory",
    "ego integrity"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4249,11 +4228,11 @@
   "stem": "Which term is defined as follows? an aging theory that suggests that aging should be viewed as part of the life cycle, not as a separate terminal stage.",
   "choices": [
    "life span",
-   "opacity",
    "continuity-developmental theory",
+   "opacity",
    "kyphosis"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4271,10 +4250,10 @@
   "choices": [
    "lipofuscin",
    "activity theory",
-   "clockwork theory",
-   "dysphagia"
+   "dysphagia",
+   "clockwork theory"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4290,12 +4269,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? pigmented skin cells.",
   "choices": [
-   "melanocytes",
    "antioxidants",
    "young old",
-   "xerostomia"
+   "xerostomia",
+   "melanocytes"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4311,12 +4290,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a form of advance directive that states the wishes of a person for life-sustaining treatment in case of serious illness.",
   "choices": [
-   "immune-system-failure theory",
    "living will",
+   "immune-system-failure theory",
    "free-radical theory",
    "keratosis"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4333,11 +4312,11 @@
   "stem": "Which term is defined as follows? ringing in the ears.",
   "choices": [
    "lumen",
-   "ego integrity",
    "tinnitus",
+   "ego integrity",
    "life expectancy"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4355,10 +4334,10 @@
   "choices": [
    "disengagement theory",
    "residual volume",
-   "senile lentigo",
-   "life expectancy"
+   "life expectancy",
+   "senile lentigo"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4374,12 +4353,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? theory that suggests that individuals remain active and engaged throughout their later years.",
   "choices": [
-   "aging",
    "lumen",
    "pruritus",
-   "cerumen"
+   "cerumen",
+   "aging"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4395,12 +4374,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a progressive loss of cognitive ability.",
   "choices": [
-   "continuity-developmental theory",
    "dementia",
+   "continuity-developmental theory",
    "peristalsis",
    "free-radical theory"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4417,11 +4396,11 @@
   "stem": "Which term is defined as follows? theory suggesting that after repeated injury, cells wear out and cease to function, hastening the aging process.",
   "choices": [
    "senescence",
-   "lumen",
    "wear-and-tear theory",
+   "lumen",
    "ageism"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4439,10 +4418,10 @@
   "choices": [
    "Maldistribution",
    "Keratinization",
-   "Atherosclerosis",
-   "Senile lentigo"
+   "Senile lentigo",
+   "Atherosclerosis"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4458,12 +4437,12 @@
   "level": 1,
   "stem": "What causes senile lentigo?",
   "choices": [
-   "An uneven distribution of melanocytes in the skin",
    "Too much sunscreen applied to the skin each day",
    "A loss of collagen in the deeper layers of the skin",
-   "A lack of vitamin C in the diet of the older adult"
+   "A lack of vitamin C in the diet of the older adult",
+   "An uneven distribution of melanocytes in the skin"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4479,12 +4458,12 @@
   "level": 1,
   "stem": "Who loses bone mass faster in older age?",
   "choices": [
-   "Older men",
    "Postmenopausal women",
+   "Older men",
    "Teenagers",
    "Young adults"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4501,11 +4480,11 @@
   "stem": "What is ageism?",
   "choices": [
    "A theory of aging",
-   "Fear of growing old",
    "Prejudice against older people",
+   "Fear of growing old",
    "Respect for the elderly"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4523,10 +4502,10 @@
   "choices": [
    "Older people regain their youth with proper exercise",
    "Older people should stay active and engaged in life",
-   "Aging is caused by free radicals damaging the cells",
-   "Society and the individual gradually withdraw from each other"
+   "Society and the individual gradually withdraw from each other",
+   "Aging is caused by free radicals damaging the cells"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4542,12 +4521,12 @@
   "level": 1,
   "stem": "How do the five senses change with age?",
   "choices": [
-   "They all become less efficient",
    "They all become sharper",
    "They do not change",
-   "Only sight is affected"
+   "Only sight is affected",
+   "They all become less efficient"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch13-late-adulthood.md",
@@ -4563,12 +4542,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a state of having sustained a loss.",
   "choices": [
-   "Do Not Resuscitate",
    "bereavement",
+   "Do Not Resuscitate",
    "Patient Self-Determination Act",
    "physician-assisted dying"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4585,11 +4564,11 @@
   "stem": "Which term is defined as follows? an order that guides health care workers regarding the wishes of patients should the patient go into cardiac or respiratory arrest.",
   "choices": [
    "maladaptive grief",
-   "hospice care",
    "Do Not Resuscitate",
+   "hospice care",
    "Patient Self-Determination Act"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4607,10 +4586,10 @@
   "choices": [
    "physician-assisted dying",
    "loss",
-   "hospice care",
-   "mourning"
+   "mourning",
+   "hospice care"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4626,12 +4605,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a form of helping to relieve the suffering of terminally ill persons.",
   "choices": [
-   "palliative care",
    "mourning",
    "maladaptive grief",
-   "anticipatory grief"
+   "anticipatory grief",
+   "palliative care"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4647,12 +4626,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? a legal document that states the person’s wishes for medical treatment if they cannot make these decisions.",
   "choices": [
-   "loss",
    "advance directive",
+   "loss",
    "palliative care",
    "bereavement"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4669,11 +4648,11 @@
   "stem": "Which term is defined as follows? a health care organization, under Medicare and Medicaid and other third-party insurers, that provides care to terminally ill persons in the comfort of their homes.",
   "choices": [
    "maladaptive grief",
-   "mourning",
    "hospice care",
+   "mourning",
    "palliative care"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4691,10 +4670,10 @@
   "choices": [
    "living will",
    "advance directive",
-   "physician-assisted dying",
-   "death with dignity"
+   "death with dignity",
+   "physician-assisted dying"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4710,12 +4689,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? irregular respiratory rates with periods of apnea.",
   "choices": [
-   "Cheyne-Stokes respirations",
    "loss",
    "bereavement",
-   "living will"
+   "living will",
+   "Cheyne-Stokes respirations"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4731,12 +4710,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? the deliberate ending of a patient’s life (also known as MAID – medical assistance in dying).",
   "choices": [
-   "bereavement",
    "physician-assisted dying",
+   "bereavement",
    "loss",
    "living will"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4753,11 +4732,11 @@
   "stem": "Which term is defined as follows? responses to loss that usually exhibit an exaggerated, lengthy, unpredictable course that results in unresolved conflicts.",
   "choices": [
    "physician-assisted dying",
-   "mourning",
    "maladaptive grief",
+   "mourning",
    "advance directive"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4775,10 +4754,10 @@
   "choices": [
    "living will",
    "loss",
-   "physician-assisted dying",
-   "anticipatory grief"
+   "anticipatory grief",
+   "physician-assisted dying"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4794,12 +4773,12 @@
   "level": 1,
   "stem": "What is grief?",
   "choices": [
-   "The feeling or outward expression in response to a loss",
    "One of the five stages of dying described by Kübler-Ross",
    "A form of care given to the dying person at home",
-   "A legal document that states wishes about medical treatment"
+   "A legal document that states wishes about medical treatment",
+   "The feeling or outward expression in response to a loss"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4815,12 +4794,12 @@
   "level": 1,
   "stem": "What is an advance directive?",
   "choices": [
-   "A medical order that provides pain relief to the dying person",
    "A legal document stating wishes for medical treatment if the person cannot decide",
+   "A medical order that provides pain relief to the dying person",
    "A bill from the hospital for the care given to the person",
    "A plan for the funeral and burial of the dying person"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4837,11 +4816,11 @@
   "stem": "What is the third stage in Kübler-Ross’s stages of dying, in which the patient tries to get more time?",
   "choices": [
    "Anger",
-   "Denial",
    "Bargaining",
+   "Denial",
    "Acceptance"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4859,10 +4838,10 @@
   "choices": [
    "Care that is given only in hospitals to the very ill",
    "Surgery that removes the disease from the body of the person",
-   "A cure for terminal illness using new experimental drugs",
-   "A form of helping to relieve the suffering of the terminally ill"
+   "A form of helping to relieve the suffering of the terminally ill",
+   "A cure for terminal illness using new experimental drugs"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4878,12 +4857,12 @@
   "level": 1,
   "stem": "How long does hospice offer bereavement counseling for family members?",
   "choices": [
-   "13 months",
    "5 years",
    "1 week",
-   "3 months"
+   "3 months",
+   "13 months"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4899,12 +4878,12 @@
   "level": 1,
   "stem": "What decides the order of the five stages of dying?",
   "choices": [
-   "A strict fixed schedule that is the same for every dying person",
    "A person’s individuality, cultural influences and length of illness",
+   "A strict fixed schedule that is the same for every dying person",
    "The doctor’s choice of the order for the patient",
    "The hospital rules that apply to all of the dying patients"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",
@@ -4921,11 +4900,11 @@
   "stem": "What are typical cognitive responses to grief and loss?",
   "choices": [
    "Pride and gratitude",
-   "Joy and relief",
    "Denial, disbelief and anger",
+   "Joy and relief",
    "Boredom and hunger"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/human-growth-and-development/sources/markdown/ch14-death-and-dying.md",

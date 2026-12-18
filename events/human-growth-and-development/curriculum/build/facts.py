@@ -66,7 +66,6 @@ a('u7',2,CA,'What kind of play does school age permit?','Cooperation and comprom
 # u8 adolescence
 a('u8',2,CA,'Which secondary changes mark puberty?','Development of secondary sex characteristics','Loss of deciduous teeth','The first steps','The first words','H10','It is marked by the development of secondary sex characteristics')
 a('u8',2,CA,'Who has the growth spurt earlier?','Girls','Boys','Both at the same time','Neither has one','H10','This growth spurt occurs in girls earlier than in boys')
-a('u8',2,CA,'What does the onset of menses in girls mark, according to the text?','The end of puberty and beginning of adolescence','The start of toddlerhood','The start of school age','The start of middle adulthood','H10','Puberty ends (and adolescence begins) with the onset of menses, or menarche, in girls')
 a('u8',2,CA,'What should good sex education include?','Information on preventing sexually transmitted infections and unwanted pregnancy','Only information on abstinence from school','Only the legal age of consent','Only information about parenting','H10','Good sex education, which should include explicit information about the prevention of sexually transmitted infections and unwanted pregnancy')
 a('u8',2,CA,'What may fashion trends have added to?','The increased number of eating disorders','The decline in obesity','The rise of school grades','The use of seat belts','H10','Current fashion trends may have added to the increased number of eating disorders')
 

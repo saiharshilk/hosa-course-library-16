@@ -27,8 +27,8 @@
   "id": "hg04",
   "category": "medical",
   "severity": "medium",
-  "status": "open",
-  "issue": "The text says puberty ends and adolescence begins with menarche; other sources describe puberty as starting earlier. The item repeats the text; check against a second source.",
+  "status": "resolved",
+  "issue": "The text says puberty ends and adolescence begins with menarche; other sources describe puberty as starting earlier. The item repeats the text; check against a second source. Resolved by removing the item.",
   "affects": "u8"
  },
  {
@@ -46,5 +46,13 @@
   "status": "open",
   "issue": "Distractors for glossary items are other key terms from the same chapter, chosen at random; some are easy to rule out. A validator warning still lists 10 items with a longer correct answer.",
   "affects": "all"
+ },
+ {
+  "id": "hg07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Re-read every glossary item for merged or wrong definitions; removed the entries for development and personality (merged text). The puberty/menarche fact item was removed.",
+  "affects": "u4,u8"
  }
 ]
