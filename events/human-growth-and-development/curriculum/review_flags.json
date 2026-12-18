@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hg01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The Polan and Taylor PDF is `copyrighted` in the manifest and card text follows it closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "hg02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "Kato (Lifespan Development) is an official reference but not in the repo, and the Simmers book in the repo is the DHO 9th edition, not used here. A sample question on macular degeneration (Kato) is not covered.",
+  "affects": "all"
+ },
+ {
+  "id": "hg03",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "About 60% of items are glossary definitions, which test vocabulary more than application. More milestone, nutrition, safety and health-promotion items are needed for infancy to old age.",
+  "affects": "all"
+ },
+ {
+  "id": "hg04",
+  "category": "medical",
+  "severity": "medium",
+  "status": "resolved",
+  "issue": "The text says puberty ends and adolescence begins with menarche; other sources describe puberty as starting earlier. The item repeats the text; check against a second source. Resolved by removing the item.",
+  "affects": "u8"
+ },
+ {
+  "id": "hg05",
+  "category": "source-quality",
+  "severity": "low",
+  "status": "open",
+  "issue": "The text describes object permanence in a confusing way in the Piaget section, so no item uses it. Glossary entries that merged with the next entry were excluded by hand; others were not each verified.",
+  "affects": "u4"
+ },
+ {
+  "id": "hg06",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Distractors for glossary items are other key terms from the same chapter, chosen at random; some are easy to rule out. A validator warning still lists 10 items with a longer correct answer.",
+  "affects": "all"
+ },
+ {
+  "id": "hg07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Re-read every glossary item for merged or wrong definitions; removed the entries for development and personality (merged text). The puberty/menarche fact item was removed.",
+  "affects": "u4,u8"
+ }
+]
