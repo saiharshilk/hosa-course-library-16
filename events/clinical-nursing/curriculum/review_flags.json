@@ -1,0 +1,42 @@
+[
+ {
+  "id": "cn01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The Rosdahl PDF is `copyrighted` in the manifest and card text follows it closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "cn02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "Perry and Potter is an official reference but not in the repo, and the Rosdahl PDF stops after chapter 20 (of 103). About half of the 60% systems topic (assessment, diagnosis, pharmacology, medications, medical and surgical treatments, nutrition) and parts of the life span topic (maternal, pediatrics, mental health) have no source here. The test is only partly covered.",
+  "affects": "all"
+ },
+ {
+  "id": "cn03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Round Two (skills assessment) is not covered, and Round One sample questions (reflective journaling, postoperative nephrectomy signs) are not covered.",
+  "affects": "all"
+ },
+ {
+  "id": "cn04",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Items are fill-in-the-blank sentences from the chapters, with distractors from the same chapter's term list. Where the sentence is not a definition, more than one term can fit; definitional sentences were chosen first but not every item was checked.",
+  "affects": "all"
+ },
+ {
+  "id": "cn05",
+  "category": "medical",
+  "severity": "low",
+  "status": "open",
+  "issue": "Facts follow one edition of one textbook; statistics and practice details may be dated.",
+  "affects": "all"
+ }
+]

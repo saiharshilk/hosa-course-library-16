@@ -1,0 +1,11 @@
+F=[]
+def a(u,l,o,q,c,w1,w2,w3,code,h): F.append((u,l,o,q,c,w1,w2,w3,code,h))
+S='o-sys'
+a('u14',1,S,'What does endocrinology study?','Endocrine glands, their secretions and related disorders','Nerves and the brain','Bones and joints','The skin and hair','C20','Endocrinology is the specialty that studies endocrine glands, their secretions, and related disorders')
+a('u14',2,S,'How is the hypothalamus attached to the pituitary?','By the infundibular (hypophyseal) stalk','By a bone ligament','By a blood vessel only','It is not attached','C20','attached to the pituitary by means of the infundibular (hypophyseal) stalk')
+a('u14',2,S,'What is the anterior pituitary lobe also called?','The adenohypophysis','The neurohypophysis','The infundibulum','The pineal body','C20','The anterior (largest) pituitary lobe, the adenohypophysis')
+a('u14',2,S,'Why are LH/ICSH and FSH called gonadotropic hormones?','They influence the gonads, the reproductive organs','They influence the adrenal glands','They influence the thyroid gland','They influence the pancreas','C20','known as gonadotropic hormones because they influence the gonads')
+a('u14',2,S,'Why must a person’s diet supply iodine?','The thyroid requires iodine to form T4','The pituitary requires iodine to form growth hormone','The adrenal requires iodine to form cortisol','The pancreas requires iodine to form insulin','C20','Because the thyroid requires iodine to form T4, a person’s diet must supply iodine')
+a('u14',2,S,'What may a lack of dietary iodine cause?','An enlarged thyroid gland (goiter)','A shrunken thyroid gland','Diabetes insipidus','Gigantism','C20','A lack of dietary iodine may cause an enlarged thyroid gland (goiter)')
+a('u14',2,S,'Which are the smallest known endocrine glands, about the size of a pea?','The parathyroids','The adrenals','The pituitary','The thyroid','C20','The parathyroids are the smallest known endocrine glands')
+a('u14',2,S,'What is an example of a hormonal axis?','The hypothalamic, pituitary, adrenal axis','The thyroid, pancreas, liver axis','The parathyroid, ovary, uterus axis','The pineal, thymus, kidney axis','C20','An example of a hormonal axis is the hypothalamic → pituitary → adrenal axis')
