@@ -1,0 +1,25 @@
+# When a course changes on main, rebuild the study site so new and updated courses go live.
+# The site's own workflow (pages.yml on the frontend branch) exports every finished course from main.
+name: Redeploy the study site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "events/*/curriculum/**"
+      - "curriculum_status.csv"
+      - "events.json"
+      - "backend/src/**"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run the frontend's Pages deploy
+        run: gh workflow run pages.yml --ref frontend --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
