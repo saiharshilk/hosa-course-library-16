@@ -1,0 +1,466 @@
+{
+ "hi-u1-q003": {
+  "choices": [
+   "Implementation and evaluation of health information systems",
+   "Machine learning and prediction of patient outcomes",
+   "Genomic data analysis for precision medicine",
+   "Wearable sensor design for patient monitoring"
+  ]
+ },
+ "hi-u1-q004": {
+  "choices": [
+   "Any information system used to manage patient data, from billing to medical history",
+   "Only the billing system that a hospital uses to charge patients",
+   "Only the laboratory results system that a hospital uses daily",
+   "Only a patient’s older paper chart kept in the records room"
+  ]
+ },
+ "hi-u1-q006": {
+  "choices": [
+   "So the data can be analyzed together rather than as separate transactions",
+   "So the data can be deleted after each patient visit is done",
+   "So the data become unstructured and harder for staff to read",
+   "So the data can be sold to an outside company for profit"
+  ]
+ },
+ "hi-u1-q011": {
+  "choices": [
+   "Data from wearable sensors and genomic data sources",
+   "Only paper chart data and handwritten notes",
+   "Only billing data and insurance claim forms",
+   "Only imaging reports and scanned lab slips"
+  ]
+ },
+ "hi-u1-q013": {
+  "choices": [
+   "Automated information retrievable in a timely way, with patient confidentiality ensured",
+   "Paper reports only, filed in a locked cabinet for each patient",
+   "A single user login that is shared by all of the staff members",
+   "Free access for any person who requests a patient’s record"
+  ]
+ },
+ "hi-u1-q014": {
+  "choices": [
+   "Electronic health record (EHR) platforms in healthcare",
+   "Paper filing platforms used in the records room",
+   "Billing code platforms used by insurance companies",
+   "Clinical trial platforms used by research groups"
+  ]
+ },
+ "hi-u2-q014": {
+  "choices": [
+   "The data and functions of specialized CIS solutions",
+   "Only the paper charts that a clinic keeps on file",
+   "Only the billing data that an insurer sends to the clinic",
+   "Only the image files that a radiology unit produces"
+  ]
+ },
+ "hi-u2-q015": {
+  "choices": [
+   "Document care and use business intelligence at the point of medication orders and tests",
+   "Replace all of the clinicians who work in the hospital wards",
+   "Print every record on paper for the patient’s family to keep",
+   "Avoid using computers whenever the clinic is very busy"
+  ]
+ },
+ "hi-u6-q014": {
+  "choices": [
+   "A type of qualitative data where the categories are simply names",
+   "A type of numerical data that has a true zero point value",
+   "A type of continuous measurement data with equal intervals",
+   "A type of ranked data with equal gaps between each rank"
+  ]
+ },
+ "hi-u6-q016": {
+  "choices": [
+   "There is an infinite number of possible measurement values",
+   "They are collected every day without any breaks in time",
+   "They have only two possible values, such as yes or no",
+   "They are always whole numbers such as 1, 2 or 3"
+  ]
+ },
+ "hi-u6-q017": {
+  "choices": [
+   "A branch of AI that converts human free text into structured data",
+   "A kind of database language used to query tables of data",
+   "A way to encrypt text so only staff can read the messages",
+   "A kind of coding standard used to bill insurance companies"
+  ]
+ },
+ "hi-u6-q018": {
+  "choices": [
+   "Its sheer size, or volume, of the databases",
+   "Its variety, or the mix of the different data types",
+   "Its velocity, or the speed at which new data arrive",
+   "Its value, or the knowledge that can be extracted"
+  ]
+ },
+ "hi-u6-q019": {
+  "choices": [
+   "Value: being able to extract information and knowledge from big data",
+   "Volume: the sheer size of the databases involved in big data",
+   "Velocity: the speed at which new data arrive in big data",
+   "Variety: the mix of different types of data in big data"
+  ]
+ },
+ "hi-u6-q020": {
+  "choices": [
+   "When the options are limited or must conform to a specific standard",
+   "When every entry needs free text written by the clinician",
+   "When no standard exists for any of the entries to use",
+   "Never, since structured data are not suited for data entry"
+  ]
+ },
+ "hi-u7-q003": {
+  "choices": [
+   "A repository for data processed for a specific purpose",
+   "A large collection of unstructured or structured raw data",
+   "A tool that encrypts data before it is sent over a network",
+   "A tool that draws graphs and charts from a data table"
+  ]
+ },
+ "hi-u7-q004": {
+  "choices": [
+   "Transforming incomplete, inconsistent and imbalanced data into a usable form",
+   "Collecting raw data from patients at the time of their visits",
+   "Presenting the results of an analysis as graphs and tables",
+   "Deleting data from the database after the analysis is done"
+  ]
+ },
+ "hi-u7-q005": {
+  "choices": [
+   "Preparing raw data for analysis by removing data errors",
+   "Making data unreadable so that it cannot be read by others",
+   "Copying data to a backup server on a daily schedule",
+   "Selling data to outside companies that request the records"
+  ]
+ },
+ "hi-u7-q007": {
+  "choices": [
+   "The variables or attributes of the data set",
+   "The patients who are enrolled in the data set",
+   "The reports that are written from the data set",
+   "The servers that store each file in the data set"
+  ]
+ },
+ "hi-u7-q008": {
+  "choices": [
+   "Computers trained to make decisions or predictions based on given data",
+   "Computers that follow fixed rules typed by programmers for each case",
+   "A type of database that stores patient records in tables",
+   "A method of data entry that uses a keyboard and a screen"
+  ]
+ },
+ "hi-u7-q010": {
+  "choices": [
+   "When the target is nominal or categorical, such as cancer versus no cancer",
+   "When the target is a number such as income or age or weight",
+   "When the data are unlabeled and have no known target at all",
+   "When no target is known and no data have been collected"
+  ]
+ },
+ "hi-u7-q011": {
+  "choices": [
+   "Classification, usually with a binary outcome such as alive or dead",
+   "Predicting a numerical target such as income, age or weight",
+   "Grouping unlabeled data into clusters of similar patients",
+   "Cleaning data by removing errors and missing values"
+  ]
+ },
+ "hi-u7-q013": {
+  "choices": [
+   "An unsupervised learning algorithm in which each cluster has a centroid",
+   "A supervised learning algorithm that is used for regression",
+   "A method for replacing missing values with the mean",
+   "A method for encrypting the data that are stored"
+  ]
+ },
+ "hi-u7-q014": {
+  "choices": [
+   "A simple use case of unsupervised learning in healthcare",
+   "A supervised learning task that always uses labeled data",
+   "A method of manual data entry used by clinic staff",
+   "A coding standard for billing used by insurance plans"
+  ]
+ },
+ "hi-u7-q015": {
+  "choices": [
+   "Training data are used to train the model; testing data evaluate it",
+   "Training data are used to evaluate the model; testing data train it",
+   "Training data and testing data are exactly the same data",
+   "Both are used only after the model has been deployed"
+  ]
+ },
+ "hi-u7-q016": {
+  "choices": [
+   "A type of machine learning that learns by interacting with its environment",
+   "A type of learning that uses only labeled data to predict labels",
+   "A way to clean data that has errors and missing values",
+   "A way to store data in a lake before it is processed"
+  ]
+ },
+ "hi-u7-q017": {
+  "choices": [
+   "Reduces the dimensionality of data by combining features into fewer components",
+   "Adds more features to the data set so that it grows larger",
+   "Labels the data so that it can be used in supervised learning",
+   "Deletes outliers from the data set before it is analyzed"
+  ]
+ },
+ "hi-u8-q007": {
+  "choices": [
+   "Accessibility, accuracy, consistency, comprehensiveness, currency, definition, granularity, relevancy, precision and timeliness",
+   "Volume, variety, velocity, veracity and value are the five big data characteristics",
+   "Confidentiality, integrity and availability are the three security goals of data",
+   "Application, collection, warehousing and analysis are the data handling processes"
+  ]
+ },
+ "hi-u8-q011": {
+  "choices": [
+   "ePHI is not altered or destroyed in an unauthorized manner",
+   "ePHI is made available to every user who asks for it",
+   "ePHI is shared with the public in a de-identified form",
+   "ePHI is stored only on paper in a locked room"
+  ]
+ },
+ "hi-u8-q014": {
+  "choices": [
+   "Examining data thoroughly to detect wrong or inconsistent data",
+   "Deleting all of the older records from the database each year",
+   "Encrypting all of the stored data so that no one can read it",
+   "Copying the data to a new server and deleting the first copy"
+  ]
+ },
+ "hi-u8-q015": {
+  "choices": [
+   "Information on special processing uses in producing the data set",
+   "The names and addresses of the patients in the data set",
+   "A list of the drug prices that the pharmacy charges",
+   "The work schedule of the physicians who treat patients"
+  ]
+ },
+ "hi-u9-q003": {
+  "choices": [
+   "The overall administration, through defined procedures and plans, assuring the availability, integrity, security and usability of data",
+   "The act of storing large amounts of data on servers at a hospital",
+   "A method of coding diagnoses and procedures for insurance claims",
+   "A law that protects the privacy of patient health information"
+  ]
+ },
+ "hi-u9-q005": {
+  "choices": [
+   "The data owner, steward, architect, modeler and analyst",
+   "Only the chief executive officer of the organization",
+   "Only the help desk staff of the IT department",
+   "Only the patients who receive care at the facility"
+  ]
+ },
+ "hi-u9-q008": {
+  "choices": [
+   "After transaction systems and coding technologies led to structured data with high integrity",
+   "Before computers were invented and used in any hospital",
+   "After the first telehealth visit was done by a physician",
+   "After the Common Rule was passed by the federal government"
+  ]
+ },
+ "hi-u9-q010": {
+  "choices": [
+   "Enforces data governance in the organization",
+   "Writes clinical notes for the physicians at the bedside",
+   "Builds the computer hardware that the hospital will use",
+   "Trains patients to use the patient portal at home"
+  ]
+ },
+ "hi-u9-q011": {
+  "choices": [
+   "Manager-level or higher leaders who link business and IT",
+   "Only patients who receive care from the organization",
+   "Only the IT help desk staff who answer the phones",
+   "Only vendors who sell the software to the organization"
+  ]
+ },
+ "hi-u9-q014": {
+  "choices": [
+   "Policy and procedure development and enforcement",
+   "Selecting the data governance support team members",
+   "Establishing a skilled business team of the organization",
+   "Setting up the data governance office of the organization"
+  ]
+ },
+ "hi-u9-q017": {
+  "choices": [
+   "Choose the data governance working group",
+   "Set up the data governance office for the organization",
+   "Select the data governance support team members",
+   "Establish a skilled IT team for the organization"
+  ]
+ },
+ "hi-u9-q019": {
+  "choices": [
+   "An essential component of data management and an emerging practice",
+   "An outdated practice that is no longer used in healthcare",
+   "A purely clinical practice that only physicians carry out",
+   "A legal penalty that is given to organizations for violations"
+  ]
+ },
+ "hi-u11-q015": {
+  "choices": [
+   "A set of regulations about human research governed by the IRB",
+   "A rule for coding diagnoses and procedures in claims",
+   "A standard for exchanging data between health systems",
+   "A law about billing and payment for the health services"
+  ]
+ },
+ "hi-u11-q016": {
+  "choices": [
+   "To test a hypothesis with numerical data and statistical analysis",
+   "To gather opinions in interviews and describe personal stories",
+   "To work when no data can be collected from the participants",
+   "To build a theory from the stories that are told by patients"
+  ]
+ },
+ "hi-u11-q017": {
+  "choices": [
+   "The universe of phenomena, people or data under investigation from which a sample is taken",
+   "A small group chosen from a larger group to test a new system",
+   "The data that are stored in a hospital’s clinical database",
+   "The staff members who work in a hospital or clinic setting"
+  ]
+ },
+ "hi-u11-q018": {
+  "choices": [
+   "To select an unbiased group of study participants",
+   "To select the sickest patients for the study group",
+   "To select volunteers only, without any other criteria",
+   "To select people by their income level and their age"
+  ]
+ },
+ "hi-u11-q019": {
+  "choices": [
+   "Test a theory by defining measurable variables and testing relationships among them",
+   "Tell personal stories that describe how people feel about care",
+   "Describe cultural beliefs of a group without using any numbers",
+   "Avoid numbers and measurements in every part of the study"
+  ]
+ },
+ "hi-u12-q012": {
+  "choices": [
+   "An institutional culture that values ethical decision-making and ethical behavior",
+   "A culture of strict secrecy about errors and about problems",
+   "A culture that is focused on making profit above other goals",
+   "A culture with no written policies for staff members to follow"
+  ]
+ },
+ "hi-u12-q013": {
+  "choices": [
+   "Determines a user’s access levels by their assigned role at work",
+   "Gives every user the same full access to all of the systems",
+   "Lets patients choose the access level of each staff member",
+   "Removes the need for passwords for all of the staff members"
+  ]
+ },
+ "hi-u12-q014": {
+  "choices": [
+   "Social communications through internet-based social media tools such as email and text messaging",
+   "Meetings that are held in a hospital cafeteria with other staff",
+   "Training sessions that are offered by a software vendor on site",
+   "Communication that is carried out by paper mail between offices"
+  ]
+ },
+ "hi-u12-q015": {
+  "choices": [
+   "Means that risk inappropriate disclosure of data",
+   "Any use of computers in the course of clinical work",
+   "Contact with patients during the course of their care",
+   "Any teamwork with other members of the health care team"
+  ]
+ },
+ "hi-u12-q016": {
+  "choices": [
+   "The practice of medicine and public health supported by mobile devices",
+   "The use of ambulances to carry patients in rural areas",
+   "A hospital that is built on wheels for use in disasters",
+   "A program that moves patients between different hospitals"
+  ]
+ },
+ "hi-u12-q017": {
+  "choices": [
+   "Features like location can be used to deliver interventions that match the patient’s situation",
+   "Patients can see their laboratory results on the screen of a phone",
+   "Hospitals can send their bills faster to the patients’ insurers",
+   "Doctors can avoid scheduling visits with their patients"
+  ]
+ },
+ "hi-u12-q018": {
+  "choices": [
+   "When a patient’s information must be sent before a synchronous interaction",
+   "When a live video call is required between a patient and a provider",
+   "When a patient is a hospital inpatient in a room with a nurse",
+   "When no data of any kind are collected from the patient"
+  ]
+ },
+ "hi-u12-q019": {
+  "choices": [
+   "It should not replace all in-person visits but should complement them",
+   "It should replace all in-person visits whenever it is possible",
+   "It should be used only in emergencies and in no other cases",
+   "It should be avoided because it cannot help in any treatment"
+  ]
+ },
+ "hi-u12-q020": {
+  "choices": [
+   "A videoconferencing system for live visits",
+   "A paper letter sent by regular mail to the patient",
+   "A fax machine used at the nursing station",
+   "A telegram sent to the home of the patient"
+  ]
+ },
+ "hi-u12-q021": {
+  "choices": [
+   "Access to care, rather than limiting patient choice of services",
+   "The cost of drugs, with no change in access to care",
+   "Staff schedules, with no change in services for patients",
+   "The look of the building, with no change in the care given"
+  ]
+ },
+ "hi-u12-q022": {
+  "choices": [
+   "Gene pattern activity that could lead to a blood test to detect sepsis quickly",
+   "The color of a patient’s eyes and their hair from their genes",
+   "The age of a patient from a sample of their blood alone",
+   "The home address of a patient from their health records"
+  ]
+ },
+ "hi-u12-q023": {
+  "choices": [
+   "The Department of Veterans Affairs (VA)",
+   "A national pharmacy chain with many stores",
+   "A software vendor that sells EHR systems",
+   "A medical school that trains new physicians"
+  ]
+ },
+ "hi-u12-q024": {
+  "choices": [
+   "People, security processes and technologies working together",
+   "Only firewalls that are placed on the network of a hospital",
+   "Only strong passwords that are changed often by the staff",
+   "Only encryption of the data that are stored on servers"
+  ]
+ },
+ "hi-u12-q025": {
+  "choices": [
+   "Restoration of data is faster, minimizing inconvenience to staff and patients",
+   "They replace the EHR system with a simpler system for staff",
+   "They make data restoration slower and more costly for staff",
+   "They make passwords unnecessary for all the users of a system"
+  ]
+ },
+ "hi-u12-q026": {
+  "choices": [
+   "Most patient data must be kept for decades while remaining available",
+   "Patient data are deleted from all systems after one year",
+   "Archives are not needed because the EHR keeps all data live",
+   "It is cheaper to print the data and store the paper records"
+  ]
+ }
+}

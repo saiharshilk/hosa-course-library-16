@@ -1,0 +1,58 @@
+[
+ {
+  "id": "hi01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The textbook PDF is `copyrighted` in the manifest and card text follows it closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "hi02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "White (A Practical Approach to Analyzing Healthcare Data) is an official reference but is not in the repo, and the repo copy is a different title (Leming-Zhou) than the guideline's Zhou and Clack. Real questions may draw on both.",
+  "affects": "all"
+ },
+ {
+  "id": "hi03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Careers and roles (part of the 8% history topic) have no items because the book has no clean passage on them; history items cover the overview chapter (emergence in the 1960s, EHR, meaningful use, data to wisdom). A second source is needed for careers and roles.",
+  "affects": "u1"
+ },
+ {
+  "id": "hi04",
+  "category": "conversion",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Source text is OCR; a few glossary definitions had recognition errors (one was repaired by hand: field studies). Heading phrases may differ slightly from the printed book.",
+  "affects": "all"
+ },
+ {
+  "id": "hi05",
+  "category": "source-quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The glossary definitions of recovery point objective and recovery time objective appear swapped or garbled in the converted text, so both were excluded.",
+  "affects": "u10"
+ },
+ {
+  "id": "hi06",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Glossary terms were assigned to units by frequency, so a few may sit in a neighboring unit; vague definitions (for example usability, functionality) were excluded by hand but others were not each verified. Distractors are other terms chosen by similar length.",
+  "affects": "all"
+ },
+ {
+  "id": "hi07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Searched the converted chapters again for careers and roles: none found, so added history items instead (1960s emergence, central role, meaningful use incentives, workforce need). Spot-checked card text for OCR errors with a spell checker; one error repaired.",
+  "affects": "u1"
+ }
+]
