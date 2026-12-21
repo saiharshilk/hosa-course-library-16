@@ -178,7 +178,7 @@ function LessonDay({ event, day, firstOfUnit, onFinish }: { event: HosaEvent; da
   const steps: { id: Step; name: string }[] = [
     { id: "read", name: firstOfUnit ? "Recap" : "Read" },
     { id: "cards", name: `${cards.length} new cards` },
-    { id: "quiz", name: `Quiz of ${quiz.length}` },
+    ...(quiz.length ? [{ id: "quiz" as const, name: `Quiz of ${quiz.length}` }] : []),
   ];
   return (
     <>
@@ -193,7 +193,7 @@ function LessonDay({ event, day, firstOfUnit, onFinish }: { event: HosaEvent; da
       {step === "read" && firstOfUnit && (
         <>
           <p className="max-w-[62ch] text-[16px] text-ink/85">
-            You started this unit on week {firstOfUnit.week}, day {firstOfUnit.day}. Today adds {cards.length} new cards and a quiz of {quiz.length} on the same lesson.
+            You started this unit on week {firstOfUnit.week}, day {firstOfUnit.day}. Today adds {cards.length} new cards{quiz.length ? ` and a quiz of ${quiz.length}` : ""} on the same lesson.
           </p>
           <div className="mt-5 flex flex-wrap gap-2">
             <button type="button" className={BTN.primary} onClick={() => setStep("cards")}>
@@ -218,7 +218,7 @@ function LessonDay({ event, day, firstOfUnit, onFinish }: { event: HosaEvent; da
           </button>
         </>
       )}
-      {step === "cards" && <CardRun cards={cards} doneLabel="On to the quiz" onDone={() => setStep("quiz")} />}
+      {step === "cards" && (quiz.length ? <CardRun cards={cards} doneLabel="On to the quiz" onDone={() => setStep("quiz")} /> : <CardRun cards={cards} doneLabel="Finish the day" onDone={onFinish} />)}
       {step === "quiz" && <Quiz event={event} qs={quiz} doneLabel="Finish the day" onDone={onFinish} />}
     </>
   );

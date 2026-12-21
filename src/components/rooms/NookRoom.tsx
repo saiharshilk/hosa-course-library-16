@@ -52,7 +52,17 @@ export function NookRoom() {
 
 type Say = (t: React.ReactNode, r?: "yes" | "no") => void;
 
-const TYPE_NAME: Record<string, string> = { term: "Terms", fact: "Facts", calc: "Calculations", abbreviation: "Abbreviations", wordpart: "Word parts" };
+const TYPE_NAME: Record<string, string> = {
+  term: "Terms",
+  definition: "Definitions",
+  fact: "Facts",
+  calc: "Calculations",
+  abbreviation: "Abbreviations",
+  wordpart: "Word parts",
+  "word-part": "Word parts",
+  application: "Applications",
+  spelling: "Spelling",
+};
 
 /** The event's course cards. "Again" sends a card to the back of the deck. */
 function Terms({ onBack, say }: { onBack: () => void; say: Say }) {
