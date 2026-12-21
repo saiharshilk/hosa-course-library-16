@@ -2650,35 +2650,14 @@
   "event_id": "clinical-nursing",
   "unit_id": "u7",
   "level": 1,
-  "stem": "Which term best completes the sentence? The _____ is often more important than the family and can influence adolescents in many ways.",
-  "choices": [
-   "puberty",
-   "menarche",
-   "peer group",
-   "adolescence"
-  ],
-  "correct_index": 2,
-  "explanation": "The source states this.",
-  "source": {
-   "file": "events/clinical-nursing/sources/markdown/ch11-adolescence.md",
-   "heading": "peer group"
-  },
-  "objective_id": "o-life",
-  "support": "source"
- },
- {
-  "id": "cn-u7-q006",
-  "event_id": "clinical-nursing",
-  "unit_id": "u7",
-  "level": 1,
   "stem": "Which term best completes the sentence? Key Concept Establishing _____ is a key challenge for young adults.",
   "choices": [
-   "isolation",
    "presbyopia",
    "stagnation",
-   "intimacy"
+   "intimacy",
+   "isolation"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch12-early-and-middle-adulthood.md",
@@ -2688,18 +2667,18 @@
   "support": "source"
  },
  {
-  "id": "cn-u7-q007",
+  "id": "cn-u7-q006",
   "event_id": "clinical-nursing",
   "unit_id": "u7",
   "level": 1,
   "stem": "Which term best completes the sentence? _____ is the loss of flexibility of the lenses of both eyes, making it difficult to see close objects.",
   "choices": [
-   "presbyopia",
-   "presbycusis",
+   "stagnation",
    "isolation",
-   "stagnation"
+   "presbycusis",
+   "presbyopia"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch12-early-and-middle-adulthood.md",
@@ -2709,22 +2688,43 @@
   "support": "source"
  },
  {
-  "id": "cn-u7-q008",
+  "id": "cn-u7-q007",
   "event_id": "clinical-nursing",
   "unit_id": "u7",
   "level": 1,
   "stem": "Which term best completes the sentence? The term _____ may be applied to the very diverse and unique period of life that ranges from the later teens to the mid40s.",
   "choices": [
-   "presbycusis",
    "emerging adulthood",
    "generativity",
+   "presbycusis",
    "demographics"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/clinical-nursing/sources/markdown/ch12-early-and-middle-adulthood.md",
+   "heading": "emerging adulthood"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "cn-u7-q008",
+  "event_id": "clinical-nursing",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term best completes the sentence? _____ is the gradual loss of hearing in both ears that occurs gradually starting in middle age and becoming very noticeable by the mid-60s.",
+  "choices": [
+   "stagnation",
+   "presbycusis",
+   "generativity",
+   "presbyopia"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch12-early-and-middle-adulthood.md",
-   "heading": "emerging adulthood"
+   "heading": "presbycusis"
   },
   "objective_id": "o-life",
   "support": "source"
@@ -2734,18 +2734,18 @@
   "event_id": "clinical-nursing",
   "unit_id": "u7",
   "level": 1,
-  "stem": "Which term best completes the sentence? _____ is the gradual loss of hearing in both ears that occurs gradually starting in middle age and becoming very noticeable by the mid-60s.",
+  "stem": "Which term best completes the sentence? Other natural developments of _____ are a change in voice and the appearance of chin whiskers.",
   "choices": [
-   "stagnation",
-   "generativity",
-   "presbycusis",
-   "presbyopia"
+   "adolescence",
+   "peer group",
+   "puberty",
+   "menarche"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/clinical-nursing/sources/markdown/ch12-early-and-middle-adulthood.md",
-   "heading": "presbycusis"
+   "file": "events/clinical-nursing/sources/markdown/ch11-adolescence.md",
+   "heading": "puberty"
   },
   "objective_id": "o-life",
   "support": "source"
@@ -2755,35 +2755,14 @@
   "event_id": "clinical-nursing",
   "unit_id": "u7",
   "level": 1,
-  "stem": "Which term best completes the sentence? Other natural developments of _____ are a change in voice and the appearance of chin whiskers.",
-  "choices": [
-   "peer group",
-   "adolescence",
-   "menarche",
-   "puberty"
-  ],
-  "correct_index": 3,
-  "explanation": "The source states this.",
-  "source": {
-   "file": "events/clinical-nursing/sources/markdown/ch11-adolescence.md",
-   "heading": "puberty"
-  },
-  "objective_id": "o-life",
-  "support": "source"
- },
- {
-  "id": "cn-u7-q011",
-  "event_id": "clinical-nursing",
-  "unit_id": "u7",
-  "level": 1,
   "stem": "Which term best completes the sentence? The variety of ages in _____ has become part of the definition of the developmental ages and stages.",
   "choices": [
-   "demographics",
    "presbycusis",
+   "stagnation",
    "generativity",
-   "stagnation"
+   "demographics"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch12-early-and-middle-adulthood.md",
@@ -2793,18 +2772,18 @@
   "support": "source"
  },
  {
-  "id": "cn-u7-q012",
+  "id": "cn-u7-q011",
   "event_id": "clinical-nursing",
   "unit_id": "u7",
   "level": 1,
   "stem": "Which term best completes the sentence? Early Adulthood _____ Early adulthood encompasses the conversion from adolescence to adulthood.",
   "choices": [
-   "demographics",
    "emerging adulthood",
-   "presbycusis",
-   "generativity"
+   "generativity",
+   "demographics",
+   "presbycusis"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch12-early-and-middle-adulthood.md",
@@ -2814,79 +2793,16 @@
   "support": "source"
  },
  {
-  "id": "cn-u7-q013",
+  "id": "cn-u7-q012",
   "event_id": "clinical-nursing",
   "unit_id": "u7",
   "level": 1,
   "stem": "Which term best completes the sentence? A rapid growth spurt marks _____, by the end of which individuals achieve adult height.",
   "choices": [
-   "menarche",
    "peer group",
    "adolescence",
-   "puberty"
-  ],
-  "correct_index": 2,
-  "explanation": "The source states this.",
-  "source": {
-   "file": "events/clinical-nursing/sources/markdown/ch11-adolescence.md",
-   "heading": "adolescence"
-  },
-  "objective_id": "o-life",
-  "support": "source"
- },
- {
-  "id": "cn-u7-q014",
-  "event_id": "clinical-nursing",
-  "unit_id": "u7",
-  "level": 1,
-  "stem": "Which term best completes the sentence? By the age of 13 years, many girls have experienced _____, the onset of menstruation.",
-  "choices": [
-   "peer group",
    "puberty",
-   "adolescence",
    "menarche"
-  ],
-  "correct_index": 3,
-  "explanation": "The source states this.",
-  "source": {
-   "file": "events/clinical-nursing/sources/markdown/ch11-adolescence.md",
-   "heading": "menarche"
-  },
-  "objective_id": "o-life",
-  "support": "source"
- },
- {
-  "id": "cn-u7-q015",
-  "event_id": "clinical-nursing",
-  "unit_id": "u7",
-  "level": 1,
-  "stem": "Which term best completes the sentence? Sexual Development Development in Boys Some boys at the age of 11 years do not yet show the changes of _____.",
-  "choices": [
-   "puberty",
-   "menarche",
-   "adolescence",
-   "peer group"
-  ],
-  "correct_index": 0,
-  "explanation": "The source states this.",
-  "source": {
-   "file": "events/clinical-nursing/sources/markdown/ch11-adolescence.md",
-   "heading": "puberty"
-  },
-  "objective_id": "o-life",
-  "support": "source"
- },
- {
-  "id": "cn-u7-q016",
-  "event_id": "clinical-nursing",
-  "unit_id": "u7",
-  "level": 1,
-  "stem": "Which term best completes the sentence? As individuals go through the various stages of _____, they confront many difficult decisions.",
-  "choices": [
-   "menarche",
-   "adolescence",
-   "peer group",
-   "puberty"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -2898,18 +2814,81 @@
   "support": "source"
  },
  {
-  "id": "cn-u7-q017",
+  "id": "cn-u7-q013",
+  "event_id": "clinical-nursing",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term best completes the sentence? By the age of 13 years, many girls have experienced _____, the onset of menstruation.",
+  "choices": [
+   "peer group",
+   "puberty",
+   "menarche",
+   "adolescence"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/clinical-nursing/sources/markdown/ch11-adolescence.md",
+   "heading": "menarche"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "cn-u7-q014",
+  "event_id": "clinical-nursing",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term best completes the sentence? Sexual Development Development in Boys Some boys at the age of 11 years do not yet show the changes of _____.",
+  "choices": [
+   "peer group",
+   "menarche",
+   "adolescence",
+   "puberty"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/clinical-nursing/sources/markdown/ch11-adolescence.md",
+   "heading": "puberty"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "cn-u7-q015",
+  "event_id": "clinical-nursing",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term best completes the sentence? As individuals go through the various stages of _____, they confront many difficult decisions.",
+  "choices": [
+   "adolescence",
+   "peer group",
+   "puberty",
+   "menarche"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/clinical-nursing/sources/markdown/ch11-adolescence.md",
+   "heading": "adolescence"
+  },
+  "objective_id": "o-life",
+  "support": "source"
+ },
+ {
+  "id": "cn-u7-q016",
   "event_id": "clinical-nursing",
   "unit_id": "u7",
   "level": 1,
   "stem": "Which term best completes the sentence? Loud music and other noises (e.g., loud engines), which occurred in adolescence or young adulthood, are common causes of hearing loss that occur before the onset of _____.",
   "choices": [
    "generativity",
-   "presbyopia",
    "presbycusis",
-   "stagnation"
+   "stagnation",
+   "presbyopia"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch12-early-and-middle-adulthood.md",
@@ -2919,18 +2898,18 @@
   "support": "source"
  },
  {
-  "id": "cn-u7-q018",
+  "id": "cn-u7-q017",
   "event_id": "clinical-nursing",
   "unit_id": "u7",
   "level": 1,
   "stem": "Which term best completes the sentence? The welfare of future generations and contributions to others are not of major concern to an individual in the phase of _____.",
   "choices": [
-   "presbycusis",
-   "presbyopia",
    "isolation",
-   "stagnation"
+   "presbycusis",
+   "stagnation",
+   "presbyopia"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch12-early-and-middle-adulthood.md",
@@ -2946,12 +2925,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? _____ is the process of becoming old or can refer to the characteristics of old age.",
   "choices": [
-   "senescence",
    "young-old",
    "stagnation",
-   "geriatrics"
+   "geriatrics",
+   "senescence"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -2967,12 +2946,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? _____ is the use of multiple medications and/or the administration of medications that may not be clinically effective.",
   "choices": [
-   "oldest adult",
    "polypharmacy",
+   "oldest adult",
    "reminiscence",
    "generativity"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -2989,11 +2968,11 @@
   "stem": "Which term best completes the sentence? _____ is the study of medical and social problems and care associated with older adult individuals.",
   "choices": [
    "stagnation",
-   "senescence",
    "geriatrics",
+   "senescence",
    "young-old"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3011,10 +2990,10 @@
   "choices": [
    "senescence",
    "geriatrics",
-   "reminiscence",
-   "gerontology"
+   "gerontology",
+   "reminiscence"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3030,12 +3009,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? _____ refers to labeling and discriminating against older adult individuals.",
   "choices": [
-   "ageism",
    "stagnation",
    "senescence",
-   "young-old"
+   "young-old",
+   "ageism"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3051,12 +3030,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? As people age, muscle flexibility, bone strength, and the sense of _____ are diminished.",
   "choices": [
-   "polypharmacy",
    "proprioception",
+   "polypharmacy",
    "generativity",
    "reminiscence"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3073,11 +3052,11 @@
   "stem": "Which term best completes the sentence? _____ is the unconscious awareness of how one’s body is positioned when standing, sitting, or moving in a space, that is, spatial orientation.",
   "choices": [
    "oldest adult",
-   "polypharmacy",
    "proprioception",
+   "polypharmacy",
    "generativity"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3095,10 +3074,10 @@
   "choices": [
    "polypharmacy",
    "geriatrics",
-   "oldest adult",
-   "gerontology"
+   "gerontology",
+   "oldest adult"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3114,12 +3093,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? _____ is appropriate for situations when death is the expected outcome of the disease or disorder.",
   "choices": [
-   "palliative care",
    "Cheyne–Stokes",
    "terminal illness",
-   "incontinence"
+   "incontinence",
+   "palliative care"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch14-the-end-of-life-death-dying-grief-and-loss.md",
@@ -3135,12 +3114,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? Changes start to _____ (purplish-bluish occur in distal extremities and progress to proximal extremities. blotches) noted Gravity affects pooling of blood.",
   "choices": [
-   "impaction",
    "mottling",
+   "impaction",
    "cyanosis",
    "depression"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch14-the-end-of-life-death-dying-grief-and-loss.md",
@@ -3157,11 +3136,11 @@
   "stem": "Which term best completes the sentence? Examples of _____ are the assumption that older people are incapable of thinking for themselves, uninformed, and dependent upon others for care or that they are grumpy, rigid, or stingy.",
   "choices": [
    "young-old",
-   "geriatrics",
    "ageism",
+   "geriatrics",
    "senescence"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3179,10 +3158,10 @@
   "choices": [
    "geriatrics",
    "senescence",
-   "stagnation",
-   "young-old"
+   "young-old",
+   "stagnation"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3198,12 +3177,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? _____ is a state in which an individual faces a medical condition that will end in death within a relatively limited period.",
   "choices": [
-   "terminal illness",
    "palliative care",
    "incontinence",
-   "Cheyne–Stokes"
+   "Cheyne–Stokes",
+   "terminal illness"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch14-the-end-of-life-death-dying-grief-and-loss.md",
@@ -3219,12 +3198,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? During the months, days, or hours that occur during a terminal condition, _____ is often incorporated into the treatment plan.",
   "choices": [
-   "incontinence",
    "palliative care",
+   "incontinence",
    "terminal illness",
    "Cheyne–Stokes"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch14-the-end-of-life-death-dying-grief-and-loss.md",
@@ -3241,11 +3220,11 @@
   "stem": "Which term best completes the sentence? Sometimes, the person facing _____ is young, which brings additional stress.",
   "choices": [
    "palliative care",
-   "incontinence",
    "terminal illness",
+   "incontinence",
    "Cheyne–Stokes"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch14-the-end-of-life-death-dying-grief-and-loss.md",
@@ -3263,10 +3242,10 @@
   "choices": [
    "reminiscence",
    "generativity",
-   "oldest adult",
-   "polypharmacy"
+   "polypharmacy",
+   "oldest adult"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3280,35 +3259,14 @@
   "event_id": "clinical-nursing",
   "unit_id": "u8",
   "level": 1,
-  "stem": "Which term best completes the sentence? Impact of the Dying Process Often families and caregivers are coping with deep feelings of anticipated _____.",
-  "choices": [
-   "loss",
-   "grief",
-   "anger",
-   "denial"
-  ],
-  "correct_index": 0,
-  "explanation": "The source states this.",
-  "source": {
-   "file": "events/clinical-nursing/sources/markdown/ch14-the-end-of-life-death-dying-grief-and-loss.md",
-   "heading": "loss"
-  },
-  "objective_id": "o-life",
-  "support": "source"
- },
- {
-  "id": "cn-u8-q018",
-  "event_id": "clinical-nursing",
-  "unit_id": "u8",
-  "level": 1,
   "stem": "Which term best completes the sentence? The _____ adult begins to notice and to live with the majority of physical, psychosocial, and economic trends of biological aging.",
   "choices": [
-   "stagnation",
-   "young-old",
+   "geriatrics",
    "senescence",
-   "geriatrics"
+   "stagnation",
+   "young-old"
   ],
-  "correct_index": 1,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3318,18 +3276,18 @@
   "support": "source"
  },
  {
-  "id": "cn-u8-q019",
+  "id": "cn-u8-q018",
   "event_id": "clinical-nursing",
   "unit_id": "u8",
   "level": 1,
   "stem": "Which term best completes the sentence? Be there as sign of support Listen Only offer counseling or social service assistance if client requests assistance Allow person to rest _____ Self-reliance and a feeling of peace My time is close, and it’s OK.",
   "choices": [
-   "bargaining",
-   "infarction",
    "acceptance",
-   "depression"
+   "bargaining",
+   "depression",
+   "infarction"
   ],
-  "correct_index": 2,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch14-the-end-of-life-death-dying-grief-and-loss.md",
@@ -3339,18 +3297,18 @@
   "support": "source"
  },
  {
-  "id": "cn-u8-q020",
+  "id": "cn-u8-q019",
   "event_id": "clinical-nursing",
   "unit_id": "u8",
   "level": 1,
   "stem": "Which term best completes the sentence? The _____ individuals include the fastest growing segment of current generations.",
   "choices": [
-   "polypharmacy",
-   "generativity",
    "reminiscence",
-   "oldest adult"
+   "oldest adult",
+   "generativity",
+   "polypharmacy"
   ],
-  "correct_index": 3,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch13-older-adulthood-and-aging.md",
@@ -3360,39 +3318,18 @@
   "support": "source"
  },
  {
-  "id": "cn-u8-q021",
-  "event_id": "clinical-nursing",
-  "unit_id": "u8",
-  "level": 1,
-  "stem": "Which term best completes the sentence? _____ of appetite Rationale: Blood flow decreases to organs which are shutting down.",
-  "choices": [
-   "loss",
-   "denial",
-   "anger",
-   "grief"
-  ],
-  "correct_index": 0,
-  "explanation": "The source states this.",
-  "source": {
-   "file": "events/clinical-nursing/sources/markdown/ch14-the-end-of-life-death-dying-grief-and-loss.md",
-   "heading": "loss"
-  },
-  "objective_id": "o-life",
-  "support": "source"
- },
- {
-  "id": "cn-u8-q022",
+  "id": "cn-u8-q020",
   "event_id": "clinical-nursing",
   "unit_id": "u8",
   "level": 1,
   "stem": "Which term best completes the sentence? Nursing Alert In caring for an older adult client who is dying, it is important to use the client’s statements as clues to the client’s stage of _____.",
   "choices": [
+   "denial",
    "anger",
    "grief",
-   "denial",
    "loss"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch14-the-end-of-life-death-dying-grief-and-loss.md",
@@ -3410,10 +3347,10 @@
   "choices": [
    "diaphragm",
    "anabolism",
-   "cytoplasm",
-   "posterior"
+   "posterior",
+   "cytoplasm"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3429,12 +3366,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? _____ is the breaking down, disintegrating, or tearing of substances into simpler substances.",
   "choices": [
+   "catabolism",
    "transverse",
    "metabolism",
-   "chromosome",
-   "catabolism"
+   "chromosome"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3450,12 +3387,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? Simple cuboidal _____ is found in the ovaries, thyroid, sweat glands, and salivary glands.",
   "choices": [
-   "tissue",
    "distal",
+   "tissue",
    "enzyme",
    "system"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3472,11 +3409,11 @@
   "stem": "Which term best completes the sentence? Unit 11 describes and discusses deviations from this normal structure and function in children (_____) and disorders of adults are discussed in Unit 12.",
   "choices": [
    "physical change",
-   "pathophysiology",
    "plasma membrane",
+   "pathophysiology",
    "chemical change"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3494,10 +3431,10 @@
   "choices": [
    "pathophysiology",
    "chemical change",
-   "medical terminology",
-   "anatomic position"
+   "anatomic position",
+   "medical terminology"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3513,12 +3450,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? _____ means physical and emotional equilibrium (balance) and involves an individual’s cumulative chemical reactions, physical condition, and emotional status.",
   "choices": [
+   "homeostasis",
    "body cavity",
    "protoplasm",
-   "transverse",
-   "homeostasis"
+   "transverse"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3534,12 +3471,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? _____ is the building up, assimilation, or conversion of ingested substances.",
   "choices": [
-   "anabolism",
    "diaphragm",
+   "anabolism",
    "cytoplasm",
    "posterior"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3556,11 +3493,11 @@
   "stem": "Which term best completes the sentence? Structures in the _____ are inclusions, such as melanin and glycogen, and distinct structures called organelles.",
   "choices": [
    "posterior",
-   "cytoplasm",
    "anabolism",
+   "cytoplasm",
    "diaphragm"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3578,10 +3515,10 @@
   "choices": [
    "mixture",
    "ventral",
-   "nucleus",
-   "lateral"
+   "lateral",
+   "nucleus"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3597,12 +3534,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? The human or animal body is a group of cells, and _____ is responsible for growth, repair, and replacement of injured and dead tissues.",
   "choices": [
+   "mitosis",
    "viscera",
    "lateral",
-   "frontal",
-   "mitosis"
+   "frontal"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3618,12 +3555,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? In places where epithelium is subject to much destruction, the _____ is modified to provide greater protection.",
   "choices": [
-   "tissue",
    "eponym",
+   "tissue",
    "enzyme",
    "dorsal"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3640,11 +3577,11 @@
   "stem": "Which term best completes the sentence? When atoms of two or more elements react chemically with one another, they form a substance called a _____.",
   "choices": [
    "superior",
-   "compound",
    "sagittal",
+   "compound",
    "electron"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3662,10 +3599,10 @@
   "choices": [
    "proton",
    "distal",
-   "dorsal",
-   "medial"
+   "medial",
+   "dorsal"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3681,12 +3618,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? ER is a network of tubules enclosed in a _____ and is made up of “rough ER” (which produces some proteins) and “smooth ER” (which contains enzymes to synthesize lipids [fats]).",
   "choices": [
+   "membrane",
    "quadrant",
    "superior",
-   "compound",
-   "membrane"
+   "compound"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3702,12 +3639,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? DNA directs the formation of thousands of different proteins to meet the needs of _____ production.",
   "choices": [
-   "enzyme",
    "system",
+   "enzyme",
    "eponym",
    "proton"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3724,11 +3661,11 @@
   "stem": "Which term best completes the sentence? Synovial _____ lines freely moveable joint cavities and secretes synovial fluid, a lubricant that provides for smoother motion of bone, reducing friction between moving parts.",
   "choices": [
    "proximal",
-   "membrane",
    "superior",
+   "membrane",
    "compound"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3746,10 +3683,10 @@
   "choices": [
    "chemical change",
    "physical change",
-   "plasma membrane",
-   "pathophysiology"
+   "pathophysiology",
+   "plasma membrane"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3765,12 +3702,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? Despite being the smallest living subunit of the human body, the _____ functions as a member of a highly organized team.",
   "choices": [
+   "cell",
    "plane",
    "atom",
-   "gene",
-   "cell"
+   "gene"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3786,12 +3723,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? The smallest forms of life, such as bacteria, are composed of a single _____.",
   "choices": [
-   "cell",
    "gene",
+   "cell",
    "organ",
    "atom"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3808,11 +3745,11 @@
   "stem": "Which term best completes the sentence? The number of protons plus neutrons determines the approximate atomic mass of the _____.",
   "choices": [
    "isotope",
-   "element",
    "anatomy",
+   "element",
    "meiosis"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch15-organization-of-the-human-body.md",
@@ -3830,10 +3767,10 @@
   "choices": [
    "friable",
    "cerumen",
-   "melanin",
-   "keratin"
+   "keratin",
+   "melanin"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch16-the-integumentary-system.md",
@@ -3849,12 +3786,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? The major one is _____ (“colla” means glue), a tough, resistant, and flexible fibrous protein.",
   "choices": [
+   "collagen",
    "vitiligo",
    "freckles",
-   "alopecia",
-   "collagen"
+   "alopecia"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch16-the-integumentary-system.md",
@@ -3870,12 +3807,12 @@
   "level": 1,
   "stem": "Which term best completes the sentence? Each hair grows from a tiny sac or bulb within a _____ (see Fig. 16-1).",
   "choices": [
-   "hair follicle",
    "evaporation",
+   "hair follicle",
    "integumentary",
    "desquamation"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/clinical-nursing/sources/markdown/ch16-the-integumentary-system.md",
@@ -3889,33 +3826,12 @@
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
-  "stem": "Which term best completes the sentence? _____ is the oily secretion of these glands; it travels to the surface of the skin through hair follicles.",
-  "choices": [
-   "pores",
-   "sebum",
-   "nevus",
-   "corium"
-  ],
-  "correct_index": 1,
-  "explanation": "The source states this.",
-  "source": {
-   "file": "events/clinical-nursing/sources/markdown/ch16-the-integumentary-system.md",
-   "heading": "sebum"
-  },
-  "objective_id": "o-sys",
-  "support": "source"
- },
- {
-  "id": "cn-u10-q005",
-  "event_id": "clinical-nursing",
-  "unit_id": "u10",
-  "level": 1,
   "stem": "Which term best completes the sentence? Key Concept In a burn, the skin’s control of _____ is lost, causing excessive fluid loss.",
   "choices": [
-   "diaphoresis",
    "skin turgor",
+   "transdermal",
    "evaporation",
-   "transdermal"
+   "diaphoresis"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -3927,14 +3843,14 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q006",
+  "id": "cn-u10-q005",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? These cells are rubbed off constantly through washing and friction (_____).",
   "choices": [
-   "evaporation",
    "diaphoresis",
+   "evaporation",
    "skin turgor",
    "desquamation"
   ],
@@ -3948,16 +3864,16 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q007",
+  "id": "cn-u10-q006",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? Sebaceous or Oil Glands The _____ (oil glands) lie close to the hair follicles, into which they usually drain (see Fig. 16-1).",
   "choices": [
    "sebaceous glands",
-   "integumentary",
    "thermoregulation",
-   "subcutaneous tissue"
+   "subcutaneous tissue",
+   "integumentary"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -3969,15 +3885,15 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q008",
+  "id": "cn-u10-q007",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? Deeper in the _____ are hair follicles, sweat (sudoriferous) glands, and oil (sebaceous) glands.",
   "choices": [
-   "corium",
-   "dermis",
    "cerumen",
+   "dermis",
+   "corium",
    "pores"
   ],
   "correct_index": 1,
@@ -3990,16 +3906,16 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q009",
+  "id": "cn-u10-q008",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? The three types of _____ are apocrine, eccrine, and mammary glands.",
   "choices": [
    "subcutaneous tissue",
-   "sebaceous glands",
+   "thermoregulation",
    "sudoriferous glands",
-   "thermoregulation"
+   "sebaceous glands"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -4011,15 +3927,15 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q010",
+  "id": "cn-u10-q009",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? Oxygen binds to _____ (Hb, Hgb) and is carried by the red blood cells.",
   "choices": [
-   "hypodermis",
    "conduction",
    "integument",
+   "hypodermis",
    "hemoglobin"
   ],
   "correct_index": 3,
@@ -4032,16 +3948,16 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q011",
+  "id": "cn-u10-q010",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? Surrounding each _____ are small, smooth muscles called arrector pili (singular: arrectores pilorum).",
   "choices": [
    "hair follicle",
-   "diaphoresis",
+   "desquamation",
    "integumentary",
-   "desquamation"
+   "diaphoresis"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4053,7 +3969,7 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q012",
+  "id": "cn-u10-q011",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
@@ -4061,8 +3977,8 @@
   "choices": [
    "friable",
    "cerumen",
-   "keratin",
-   "melanin"
+   "melanin",
+   "keratin"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -4074,14 +3990,14 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q013",
+  "id": "cn-u10-q012",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? The _____ (subcutaneous [under the skin] tissue), a single fatty layer, lies directly below the dermis.",
   "choices": [
-   "hemoglobin",
    "integument",
+   "hemoglobin",
    "hypodermis",
    "conduction"
   ],
@@ -4095,15 +4011,15 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q014",
+  "id": "cn-u10-q013",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? Key Concept Since fat is stored in _____, the thickness of the tissue is greatly influenced by a person’s nutritional status.",
   "choices": [
-   "sudoriferous glands",
    "sebaceous glands",
    "thermoregulation",
+   "sudoriferous glands",
    "subcutaneous tissue"
   ],
   "correct_index": 3,
@@ -4116,16 +4032,16 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q015",
+  "id": "cn-u10-q014",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? Perspiration also moisturizes the skin and excretes wastes through the _____.",
   "choices": [
    "pores",
-   "dermis",
+   "nevus",
    "sebum",
-   "nevus"
+   "dermis"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4137,7 +4053,7 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q016",
+  "id": "cn-u10-q015",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
@@ -4145,8 +4061,8 @@
   "choices": [
    "skin turgor",
    "evaporation",
-   "diaphoresis",
-   "transdermal"
+   "transdermal",
+   "diaphoresis"
   ],
   "correct_index": 1,
   "explanation": "The source states this.",
@@ -4158,16 +4074,16 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q017",
+  "id": "cn-u10-q016",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? Sunscreen may cause problems for people with skin conditions, such as skin cancer, psoriasis, or lupus or for people undergoing _____ or chemotherapy.",
   "choices": [
-   "cutaneous",
+   "alopecia",
    "epidermis",
    "radiation",
-   "alopecia"
+   "cutaneous"
   ],
   "correct_index": 2,
   "explanation": "The source states this.",
@@ -4179,15 +4095,15 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q018",
+  "id": "cn-u10-q017",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? Below the _____ lies a thicker layer, the dermis, which contains important structures: hair, glands, blood vessels, and nerves.",
   "choices": [
-   "squamous",
    "cutaneous",
    "radiation",
+   "squamous",
    "epidermis"
   ],
   "correct_index": 3,
@@ -4200,16 +4116,16 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q019",
+  "id": "cn-u10-q018",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? The _____ also contains loose connective tissue, to cushion and protect the delicate nerve endings and blood vessels within it.",
   "choices": [
    "dermis",
-   "corium",
+   "friable",
    "keratin",
-   "friable"
+   "corium"
   ],
   "correct_index": 0,
   "explanation": "The source states this.",
@@ -4221,15 +4137,15 @@
   "support": "source"
  },
  {
-  "id": "cn-u10-q020",
+  "id": "cn-u10-q019",
   "event_id": "clinical-nursing",
   "unit_id": "u10",
   "level": 1,
   "stem": "Which term best completes the sentence? _____ The dissemination of heat by motion between areas of unequal intensity.",
   "choices": [
-   "hypodermis",
-   "convection",
    "integument",
+   "convection",
+   "hypodermis",
    "hemoglobin"
   ],
   "correct_index": 1,
