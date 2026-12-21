@@ -20,7 +20,7 @@
   "category": "coverage",
   "severity": "medium",
   "status": "open",
-  "issue": "Basic healthcare skills (10%) and special populations (24%) rely on definitions and a few facts; procedures (bathing, positioning, transfers, vital signs steps) are not covered, and Round Two skills are not covered.",
+  "issue": "Basic healthcare skills (10%) and special populations (24%) rely on definitions and a few facts. Eleven facts on oral and denture care, positions, weighing, aspiration and negligence were added to the skills unit; step-by-step procedures (bathing, transfers, vital-sign steps) and the Round Two skills are still not covered.",
   "affects": "u7,u8"
  },
  {
@@ -46,5 +46,13 @@
   "status": "open",
   "issue": "Facts follow one edition of one textbook (for example COVID-19 signs, blood pressure thresholds); check against current guidance before publishing.",
   "affects": "u2,u8"
+ },
+ {
+  "id": "hh07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Searched the text for procedure content: found oral care, denture care, positioning and weighing guidance and added items for them. Checked that new items land in the right unit.",
+  "affects": "u8"
  }
 ]

@@ -3736,5 +3736,236 @@
   },
   "objective_id": "o-skill",
   "support": "source"
+ },
+ {
+  "id": "hh-u8-q023",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "How often is oral care performed at a minimum?",
+  "choices": [
+   "Once a month",
+   "Only when the client asks",
+   "At least twice each day",
+   "Once a week"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Oral care, or care of the mouth, teeth, and"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q024",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which tasks does oral care include?",
+  "choices": [
+   "Only rinsing with water",
+   "Only flossing",
+   "Only brushing the teeth",
+   "Brushing teeth, tongue and gums; flossing; caring for lips; and caring for dentures"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Oral care includes brushing teeth, tongue, and gums; flossing teeth with dental floss; caring for lips; and caring for dentures"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q025",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What should the HHA do if a client’s dentures are chipped, missing or do not fit?",
+  "choices": [
+   "Notify the supervisor",
+   "Ignore it",
+   "Throw them away",
+   "Glue them"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "The HHA should notify his supervisor if a client’s dentures do not fit properly, are chipped, or are missing"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q026",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "How should dentures be stored when cleaned?",
+  "choices": [
+   "Dry, on a tissue",
+   "In denture solution or in clean, moderate or cool water, not hot water",
+   "In hot water",
+   "In bleach"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "they should either be returned to the client or stored in denture solution or in clean, moderate/cool water (not hot water)"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q027",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Where should dentures be stored when the client is not wearing them?",
+  "choices": [
+   "In the trash",
+   "On the bedside table",
+   "In a labeled denture cup",
+   "Wrapped in a napkin"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "always store them in a labeled denture cup when the client is not wearing them"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q028",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is a client in the supine position doing?",
+  "choices": [
+   "Sitting upright",
+   "Lying on the side",
+   "Lying on the stomach",
+   "Lying flat on the back"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "A person in the supine position is lying flat on her back"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q029",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is a client in the lateral position doing?",
+  "choices": [
+   "Lying on either side",
+   "Lying flat on the back",
+   "Lying on the stomach",
+   "Standing"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "A client in the lateral position is"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q030",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Why should the same scale be used each time to weigh a client?",
+  "choices": [
+   "To avoid writing it down",
+   "Scales can differ, and using one scale helps identify weight gain or loss to report",
+   "To save time",
+   "To keep the scale clean"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "using the same scale each time to weigh the client will help identify weight gain or loss that must be reported"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q031",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is inhaling food, fluid or a foreign material into the lungs called?",
+  "choices": [
+   "Elimination",
+   "Digestion",
+   "Aspiration",
+   "Absorption"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part10-pdf-pages-375-414.md",
+   "heading": "Inhaling food, fluid, or foreign material into the lungs is called aspiration"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q032",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Is a daily bath or shower necessary for every client?",
+  "choices": [
+   "Yes, every day without exception",
+   "Only after exercise",
+   "Only for older adults",
+   "No, many prefer one but it is not really necessary"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Many people prefer a daily bath or shower, but this is not really necessary"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q033",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is an example of negligence?",
+  "choices": [
+   "An HHA forgetting to lock a client’s wheelchair before transferring her",
+   "An HHA greeting the client at the door",
+   "An HHA writing down a client’s weight",
+   "An HHA washing a client’s hands before a meal"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "An example of negligence is an HHA forgetting to lock a client’s wheelchair before transferring her"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
  }
 ]
