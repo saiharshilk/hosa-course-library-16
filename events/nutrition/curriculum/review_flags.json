@@ -1,0 +1,66 @@
+[
+ {
+  "id": "nu01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The Roth PDF is `copyrighted` in the manifest and card text follows it closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "nu02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "West, Nutrition and Wellness for Life, is an official reference but not in the repo.",
+  "affects": "all"
+ },
+ {
+  "id": "nu03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Vitamin and mineral functions, deficiency diseases and food sources are only lightly covered (the book's tables did not convert cleanly), and weight management (ch. 14) and the appendices are unused. Real questions ask about these.",
+  "affects": "u3,u4"
+ },
+ {
+  "id": "nu04",
+  "category": "medical",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Some facts depend on guidelines current at the book's publication (pregnancy calorie needs, diabetes diagnosis, food labels, MyPlate, DASH). Check against current guidance before publishing.",
+  "affects": "u6,u9,u11"
+ },
+ {
+  "id": "nu05",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Glossary terms were assigned to units by frequency in the chapters, so a few may sit in a neighboring unit; distractors are other terms from the same unit, chosen at random, so some are easy to rule out.",
+  "affects": "all"
+ },
+ {
+  "id": "nu06",
+  "category": "conversion",
+  "severity": "low",
+  "status": "open",
+  "issue": "The PDF text has hyphenation and OCR-like artifacts (for example 'contrib- ute'); card text was cleaned where used, but one stem was quoted exactly from the source.",
+  "affects": "u1,u9"
+ },
+ {
+  "id": "nu07",
+  "category": "medical",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Glossary definitions follow the book and some are dated or simplified: type 2 diabetes is defined as occurring after age 40 and type 1 as between ages 1 and 40, and 'saturated fat' and similar entries are textbook-level. Check against current guidance before publishing.",
+  "affects": "u11"
+ },
+ {
+  "id": "nu08",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Read every glossary item; removed ambiguous or duplicate entries (polyunsaturated fats, biochemical tests, primary hypertension, feces) and stripped page-number tails from definitions.",
+  "affects": "all"
+ }
+]

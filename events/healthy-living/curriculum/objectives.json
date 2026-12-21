@@ -1,0 +1,32 @@
+{
+ "event_id": "healthy-living",
+ "derived": false,
+ "authority": "HOSA Healthy Living Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-nut",
+   "title": "Nutrition",
+   "weight_percent": 25
+  },
+  {
+   "id": "o-pa",
+   "title": "Physical Activity",
+   "weight_percent": 25
+  },
+  {
+   "id": "o-mh",
+   "title": "Mental Health",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-well",
+   "title": "Wellness through the Lifespan",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-dp",
+   "title": "Disease Prevention",
+   "weight_percent": 20
+  }
+ ]
+}

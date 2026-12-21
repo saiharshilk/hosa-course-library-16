@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hl01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "NASM unit PDFs are `unknown` license in the manifest; card text follows them closely. Confirm rights.",
+  "affects": "all"
+ },
+ {
+  "id": "hl02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "Wellness unit 4 and disease prevention unit 1 are in the repo only as needs-manual scans, nutrition 7 is missing, and the supplementation unit behind HOSA's cinnamon sample question is not covered. Real Round One questions can ask about these.",
+  "affects": "all"
+ },
+ {
+  "id": "hl03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Thin: about 16 facts per unit from 20-85 KB units. Mental health (10%) rests on one unit. Videos and webinars are not in the repo.",
+  "affects": "all"
+ },
+ {
+  "id": "hl04",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "partly-resolved",
+  "issue": "Some stems were paraphrased from partial sentences, and several 'what is' questions reduce a definition to a short phrase. Statistics come from the NASM guides' own citations and were not independently checked. Review pass: re-checked the IgG food-test item, the two rest days a week, the three ESS criteria, the 30-60 second static stretch range and the glucose 20% of body figure against the units; all match. Statistics still come from the NASM guides' own citations.",
+  "affects": "all"
+ },
+ {
+  "id": "hl05",
+  "category": "distractors",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Most wrong answers were hand-written quickly; a few are exaggerated and easy to eliminate.",
+  "affects": "all"
+ },
+ {
+  "id": "hl06",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Round Two (SMART goal portfolio and 5-minute presentation) is not covered.",
+  "affects": "all"
+ }
+]

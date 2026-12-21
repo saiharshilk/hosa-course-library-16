@@ -1,2118 +1,3174 @@
 {
-  "questions": [
-    {
-      "id": "mock-word-parts-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.2 Components and Categories of Medical Terms"
-      },
-      "stem": "Which reading best follows the word parts in arthr/o/pathy?",
-      "choices": [
-        "Inflammation of a muscle",
-        "Repair of a bone",
-        "Disease of a joint",
-        "Pain in a nerve"
-      ],
-      "correct_index": 2,
-      "explanation": "Arthr refers to a joint and -pathy indicates disease.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.2 Components and Categories of Medical Terms"
-      },
-      "stem": "How would you classify an abbreviation made from initials that speakers pronounce as a word?",
-      "choices": [
-        "A combining vowel",
-        "An eponym",
-        "A word root",
-        "An acronym"
-      ],
-      "correct_index": 3,
-      "explanation": "The use of initials and word-like pronunciation identifies an acronym.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.2 Components and Categories of Medical Terms"
-      },
-      "stem": "What is the most direct meaning of intra/ven/ous?",
-      "choices": [
-        "Between the ribs",
-        "Around the heart",
-        "Within a vein",
-        "Below the liver"
-      ],
-      "correct_index": 2,
-      "explanation": "Intra- is within and ven refers to a vein.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-007",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Two sides are involved. Which prefix in bilateral supplies that detail?",
-      "choices": [
-        "mono-",
-        "tri-",
-        "bi-",
-        "nulli-"
-      ],
-      "correct_index": 2,
-      "explanation": "Bi- indicates two or both.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-009",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which prefix would mean after in a term that locates an event in time?",
-      "choices": [
-        "pre-",
-        "ante-",
-        "post-",
-        "neo-"
-      ],
-      "correct_index": 2,
-      "explanation": "Post- indicates after.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-011",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "A word part conveys the idea of self. Which prefix fits?",
-      "choices": [
-        "auto-",
-        "pseudo-",
-        "iso-",
-        "neo-"
-      ],
-      "correct_index": 0,
-      "explanation": "Auto- means self.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-013",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which pair of prefixes contrasts slow and fast, in that order?",
-      "choices": [
-        "hyper- and hypo-",
-        "ab- and ad-",
-        "brady- and tachy-",
-        "pre- and post-"
-      ],
-      "correct_index": 2,
-      "explanation": "Brady- denotes slowness and tachy- denotes rapidity.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-015",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "What does trans- contribute to a term about travel through a structure?",
-      "choices": [
-        "Fixed or straight",
-        "Across or through",
-        "Small or deficient",
-        "Before or after"
-      ],
-      "correct_index": 1,
-      "explanation": "Trans- conveys movement across or through.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-017",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which prefix specifies one?",
-      "choices": [
-        "nulli-",
-        "uni-",
-        "poly-",
-        "tri-"
-      ],
-      "correct_index": 1,
-      "explanation": "Uni- means one.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-019",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which prefix denotes a quantity of none?",
-      "choices": [
-        "mono-",
-        "nulli-",
-        "poly-",
-        "hemi-"
-      ],
-      "correct_index": 1,
-      "explanation": "Nulli- means none.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-021",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "What does dys- add to a term such as dysuria?",
-      "choices": [
-        "A location above",
-        "A rapid rate",
-        "Difficulty or pain",
-        "A count of two"
-      ],
-      "correct_index": 2,
-      "explanation": "Dys- may indicate difficulty or pain, as in painful urination.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-023",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "Which organ does hyster/o identify?",
-      "choices": [
-        "Gallbladder",
-        "Colon",
-        "Urinary bladder",
-        "Uterus"
-      ],
-      "correct_index": 3,
-      "explanation": "Hyster/o refers to the uterus.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-025",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "Which combining form refers to the gallbladder?",
-      "choices": [
-        "gastr/o",
-        "duoden/o",
-        "arteri/o",
-        "cholecyst/o"
-      ],
-      "correct_index": 3,
-      "explanation": "Cholecyst/o is the combining form for gallbladder.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-027",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "What is the meaning of the shared part in hemat/o and hem/o?",
-      "choices": [
-        "Hearing",
-        "Blood",
-        "White",
-        "Sugar"
-      ],
-      "correct_index": 1,
-      "explanation": "Both hemat/o and hem/o refer to blood.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-029",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "What does my/o name?",
-      "choices": [
-        "Joint",
-        "Muscle",
-        "Cell",
-        "Nerve"
-      ],
-      "correct_index": 1,
-      "explanation": "My/o refers to muscle.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-031",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "Which rule generally applies at the boundary between a prefix and a root?",
-      "choices": [
-        "Attach the prefix directly to the root.",
-        "Turn the prefix into a suffix.",
-        "Put o between them every time.",
-        "Drop the root's first vowel."
-      ],
-      "correct_index": 0,
-      "explanation": "A prefix and a root join without an added combining vowel.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-033",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "What does -centesis name?",
-      "choices": [
-        "Puncture to withdraw fluid",
-        "Suturing a structure",
-        "Visual inspection",
-        "Incision through tissue"
-      ],
-      "correct_index": 0,
-      "explanation": "-centesis names surgical withdrawal of fluid.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-035",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "What does the ending -megaly indicate?",
-      "choices": [
-        "Rupture",
-        "Hardening",
-        "Enlargement",
-        "Drooping"
-      ],
-      "correct_index": 2,
-      "explanation": "-megaly indicates enlargement.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-037",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which meaning does -algia add?",
-      "choices": [
-        "Vision disturbance",
-        "Inflammation",
-        "Paralysis",
-        "Pain"
-      ],
-      "correct_index": 3,
-      "explanation": "-algia is a pain suffix.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-039",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which ending indicates a process of measuring?",
-      "choices": [
-        "-meter",
-        "-tome",
-        "-metry",
-        "-tomy"
-      ],
-      "correct_index": 2,
-      "explanation": "-metry names the measurement process. -meter names the tool.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-041",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "What does -rrhea mean?",
-      "choices": [
-        "Rupture",
-        "Flow or discharge",
-        "Fixation",
-        "Suturing"
-      ],
-      "correct_index": 1,
-      "explanation": "-rrhea indicates a flow or discharge.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-043",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which ending names a visual examination rather than the tool used?",
-      "choices": [
-        "-scope",
-        "-tome",
-        "-scopy",
-        "-gram"
-      ],
-      "correct_index": 2,
-      "explanation": "-scopy means the examination process.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-045",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which suffix expresses the breakdown of a substance or structure?",
-      "choices": [
-        "-oma",
-        "-lysis",
-        "-opia",
-        "-oid"
-      ],
-      "correct_index": 1,
-      "explanation": "-lysis can mean breakdown or destruction.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-body-overview-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-body-overview",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
-        "heading": "2.2 Levels of Organization"
-      },
-      "stem": "Which sequence orders the four levels from smallest to largest?",
-      "choices": [
-        "Organ system, organ, tissue, cell",
-        "Tissue, cell, organ, organ system",
-        "Cell, organ, tissue, organ system",
-        "Cell, tissue, organ, organ system"
-      ],
-      "correct_index": 3,
-      "explanation": "Cells form tissues, tissues form organs, and organs work in systems.",
-      "objective_id": "objective-body-overview"
-    },
-    {
-      "id": "mock-body-overview-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-body-overview",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
-        "heading": "2.3 Body Cavities"
-      },
-      "stem": "A diagram shows the lungs and heart together inside the rib cage. Which cavity is shown?",
-      "choices": [
-        "Thoracic",
-        "Spinal",
-        "Abdominopelvic",
-        "Cranial"
-      ],
-      "correct_index": 0,
-      "explanation": "Both organs are in the thoracic cavity.",
-      "objective_id": "objective-body-overview"
-    },
-    {
-      "id": "mock-skeletal-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-skeletal",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
-        "heading": "13.2 Word Components Related to the Skeletal System"
-      },
-      "stem": "Which root identifies a joint in a skeletal term?",
-      "choices": [
-        "encephal/o",
-        "oste/o",
-        "chondr/o",
-        "arthr/o"
-      ],
-      "correct_index": 3,
-      "explanation": "Arthr/o refers to a joint.",
-      "objective_id": "objective-skeletal"
-    },
-    {
-      "id": "mock-skeletal-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-skeletal",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
-        "heading": "13.4 Anatomy of the Skeletal System"
-      },
-      "stem": "Which division includes the limbs together with their girdles?",
-      "choices": [
-        "Vertebral column",
-        "Axial skeleton",
-        "Appendicular skeleton",
-        "Thoracic cage"
-      ],
-      "correct_index": 2,
-      "explanation": "The appendicular division comprises the limbs and their attachments to the central skeleton.",
-      "objective_id": "objective-skeletal"
-    },
-    {
-      "id": "mock-skeletal-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-skeletal",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
-        "heading": "13.5 Physiology of the Skeletal System"
-      },
-      "stem": "Which cells build new bone tissue?",
-      "choices": [
-        "Osteoblasts",
-        "Osteocytes",
-        "Osteoclasts",
-        "Chondrocytes"
-      ],
-      "correct_index": 0,
-      "explanation": "Osteoblasts are the bone-forming cells.",
-      "objective_id": "objective-skeletal"
-    },
-    {
-      "id": "mock-muscular-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-muscular",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
-        "heading": "14.4 Anatomy of the Muscular System"
-      },
-      "stem": "Which type is typical in the wall of a hollow organ?",
-      "choices": [
-        "Smooth muscle",
-        "Tendon",
-        "Cardiac muscle",
-        "Skeletal muscle"
-      ],
-      "correct_index": 0,
-      "explanation": "Smooth muscle is present in the walls of many hollow organs.",
-      "objective_id": "objective-muscular"
-    },
-    {
-      "id": "mock-muscular-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-muscular",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
-        "heading": "14.4 Anatomy of the Muscular System"
-      },
-      "stem": "What does the rotator cuff help stabilize?",
-      "choices": [
-        "Wrist",
-        "Shoulder",
-        "Ankle",
-        "Knee"
-      ],
-      "correct_index": 1,
-      "explanation": "The rotator cuff is a set of shoulder muscles and tendons.",
-      "objective_id": "objective-muscular"
-    },
-    {
-      "id": "mock-respiratory-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-respiratory",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
-        "heading": "4.4 Anatomy of the Respiratory System"
-      },
-      "stem": "Which structure contains the vocal cords and lies above the trachea?",
-      "choices": [
-        "Alveolus",
-        "Esophagus",
-        "Larynx",
-        "Bronchus"
-      ],
-      "correct_index": 2,
-      "explanation": "The larynx is the voice box.",
-      "objective_id": "objective-respiratory"
-    },
-    {
-      "id": "mock-respiratory-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-respiratory",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
-        "heading": "4.4 Anatomy of the Respiratory System"
-      },
-      "stem": "Which substance helps prevent alveoli from collapsing?",
-      "choices": [
-        "Mucus",
-        "Surfactant",
-        "Pleural fluid",
-        "Hemoglobin"
-      ],
-      "correct_index": 1,
-      "explanation": "Surfactant reduces surface tension within the alveoli.",
-      "objective_id": "objective-respiratory"
-    },
-    {
-      "id": "mock-respiratory-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-respiratory",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
-        "heading": "4.5 Physiology of the Respiratory System"
-      },
-      "stem": "What term describes insufficient oxygen at the tissue level?",
-      "choices": [
-        "Hypoxemia",
-        "Hypoxia",
-        "Bradypnea",
-        "Tachypnea"
-      ],
-      "correct_index": 1,
-      "explanation": "Hypoxia is inadequate tissue oxygenation.",
-      "objective_id": "objective-respiratory"
-    },
-    {
-      "id": "mock-digestive-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-digestive",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
-        "heading": "12.2 Word Components Related to the Digestive System"
-      },
-      "stem": "Which organ is identified by cholecyst/o?",
-      "choices": [
-        "Colon",
-        "Liver",
-        "Stomach",
-        "Gallbladder"
-      ],
-      "correct_index": 3,
-      "explanation": "Cholecyst/o identifies the gallbladder.",
-      "objective_id": "objective-digestive"
-    },
-    {
-      "id": "mock-digestive-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-digestive",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
-        "heading": "12.4 Anatomy of the Digestive System"
-      },
-      "stem": "Which small-intestine segment lies between the duodenum and ileum?",
-      "choices": [
-        "Cecum",
-        "Colon",
-        "Jejunum",
-        "Rectum"
-      ],
-      "correct_index": 2,
-      "explanation": "The jejunum is the middle segment of the small intestine.",
-      "objective_id": "objective-digestive"
-    },
-    {
-      "id": "mock-cardiovascular-lymphatic-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-cardiovascular-lymphatic",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
-        "heading": "9.4 Anatomy of the Cardiovascular System"
-      },
-      "stem": "Which vessels supply the heart muscle with blood?",
-      "choices": [
-        "Pulmonary veins",
-        "Coronary arteries",
-        "Venae cavae",
-        "Radial arteries"
-      ],
-      "correct_index": 1,
-      "explanation": "Coronary arteries carry blood to the heart muscle.",
-      "objective_id": "objective-cardiovascular-lymphatic"
-    },
-    {
-      "id": "mock-cardiovascular-lymphatic-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-cardiovascular-lymphatic",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
-        "heading": "9.5 Physiology of the Cardiovascular System"
-      },
-      "stem": "Which phase name applies when the ventricles contract and eject blood?",
-      "choices": [
-        "Systole",
-        "Diastole",
-        "Filling",
-        "Repolarization"
-      ],
-      "correct_index": 0,
-      "explanation": "Ventricular contraction and ejection occur during systole.",
-      "objective_id": "objective-cardiovascular-lymphatic"
-    },
-    {
-      "id": "mock-cardiovascular-lymphatic-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-cardiovascular-lymphatic",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
-        "heading": "9.6 Diseases and Disorders of the Cardiovascular System"
-      },
-      "stem": "Which term names chest discomfort due to reduced blood supply to the heart muscle?",
-      "choices": [
-        "Arrhythmia",
-        "Angina",
-        "Atherosclerosis",
-        "Myocardial infarction"
-      ],
-      "correct_index": 1,
-      "explanation": "The term angina describes reduced-flow chest discomfort.",
-      "objective_id": "objective-cardiovascular-lymphatic"
-    },
-    {
-      "id": "mock-integumentary-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-integumentary",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
-        "heading": "3.2 Word Components Related to the Integumentary System"
-      },
-      "stem": "Which combining form conveys dark or black coloration?",
-      "choices": [
-        "melan/o",
-        "leuk/o",
-        "derm/o",
-        "trich/o"
-      ],
-      "correct_index": 0,
-      "explanation": "Melan/o means dark or black.",
-      "objective_id": "objective-integumentary"
-    },
-    {
-      "id": "mock-integumentary-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-integumentary",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
-        "heading": "3.4 Anatomy and Physiology of the Integumentary System"
-      },
-      "stem": "Which layer contains connective tissue with hair follicles and many skin glands?",
-      "choices": [
-        "Epidermis",
-        "Dermis",
-        "Stratum corneum",
-        "Nail plate"
-      ],
-      "correct_index": 1,
-      "explanation": "The dermis houses follicles and many skin glands.",
-      "objective_id": "objective-integumentary"
-    },
-    {
-      "id": "mock-nervous-senses-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-nervous-senses",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
-        "heading": "16.4 Anatomy of the Nervous System"
-      },
-      "stem": "Which brain region helps coordinate movement and maintain balance?",
-      "choices": [
-        "Cerebrum",
-        "Medulla oblongata",
-        "Hypothalamus",
-        "Cerebellum"
-      ],
-      "correct_index": 3,
-      "explanation": "The cerebellum helps coordinate movement and balance.",
-      "objective_id": "objective-nervous-senses"
-    },
-    {
-      "id": "mock-nervous-senses-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-nervous-senses",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
-        "heading": "16.6 Diseases and Disorders of the Nervous System"
-      },
-      "stem": "Which term applies to lasting brain injury from interrupted blood flow or bleeding?",
-      "choices": [
-        "Otitis media",
-        "Myopia",
-        "Stroke",
-        "Transient ischemic attack"
-      ],
-      "correct_index": 2,
-      "explanation": "A stroke damages brain tissue through impaired circulation or bleeding.",
-      "objective_id": "objective-nervous-senses"
-    },
-    {
-      "id": "mock-nervous-senses-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-nervous-senses",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
-        "heading": "16.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Nervous System"
-      },
-      "stem": "What does the abbreviation EEG stand for in this chapter?",
-      "choices": [
-        "Electronystagmogram",
-        "Electroencephalogram",
-        "Electromyogram",
-        "Electrocardiogram"
-      ],
-      "correct_index": 1,
-      "explanation": "Electroencephalogram denotes a recording of brain electrical activity.",
-      "objective_id": "objective-nervous-senses"
-    },
-    {
-      "id": "mock-endocrine-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-endocrine",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
-        "heading": "17.4 Anatomy of the Endocrine System"
-      },
-      "stem": "Which adrenal region produces epinephrine?",
-      "choices": [
-        "Adrenal medulla",
-        "Anterior pituitary",
-        "Adrenal cortex",
-        "Thyroid isthmus"
-      ],
-      "correct_index": 0,
-      "explanation": "The inner adrenal medulla produces epinephrine.",
-      "objective_id": "objective-endocrine"
-    },
-    {
-      "id": "mock-endocrine-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-endocrine",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
-        "heading": "17.6 Diseases and Disorders of the Endocrine System"
-      },
-      "stem": "Which word refers to production of too much thyroid hormone?",
-      "choices": [
-        "Hyperthyroidism",
-        "Goiter",
-        "Hypopituitarism",
-        "Hypothyroidism"
-      ],
-      "correct_index": 0,
-      "explanation": "Hyper- means excessive and the term specifies thyroid function.",
-      "objective_id": "objective-endocrine"
-    },
-    {
-      "id": "mock-reproductive-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-reproductive",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch06-male-reproductive-system-terminology.md",
-        "heading": "6.4 Anatomy of the Male Reproductive System"
-      },
-      "stem": "Which gland below the bladder contributes fluid to semen?",
-      "choices": [
-        "Pituitary",
-        "Thyroid",
-        "Adrenal",
-        "Prostate"
-      ],
-      "correct_index": 3,
-      "explanation": "The prostate sits below the bladder and contributes fluid to semen.",
-      "objective_id": "objective-reproductive"
-    },
-    {
-      "id": "mock-reproductive-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-reproductive",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch06-male-reproductive-system-terminology.md",
-        "heading": "6.6 Diseases and Disorders of the Male Reproductive System"
-      },
-      "stem": "Which term names inflammation of the prostate?",
-      "choices": [
-        "Vasectomy",
-        "Prostatitis",
-        "Benign prostatic hyperplasia",
-        "Orchiectomy"
-      ],
-      "correct_index": 1,
-      "explanation": "Prostatitis combines the organ name with the inflammation suffix.",
-      "objective_id": "objective-reproductive"
-    },
-    {
-      "id": "mock-reproductive-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-reproductive",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
-        "heading": "7.4 Anatomy of the Female Reproductive System"
-      },
-      "stem": "Which structure carries an oocyte toward the uterus?",
-      "choices": [
-        "Uterine tube",
-        "Cervix",
-        "Endometrium",
-        "Vagina"
-      ],
-      "correct_index": 0,
-      "explanation": "An oocyte travels through the uterine tube.",
-      "objective_id": "objective-reproductive"
-    },
-    {
-      "id": "mock-urinary-001",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-urinary",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
-        "heading": "5.2 Word Components Related to the Urinary System"
-      },
-      "stem": "Which pair contains two combining forms that both refer to a kidney?",
-      "choices": [
-        "nephr/o and ren/o",
-        "pyel/o and ureter/o",
-        "cyst/o and pyel/o",
-        "cyst/o and urethr/o"
-      ],
-      "correct_index": 0,
-      "explanation": "Nephr/o and ren/o both identify the kidney.",
-      "objective_id": "objective-urinary"
-    },
-    {
-      "id": "mock-urinary-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-urinary",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
-        "heading": "5.4 Anatomy of the Urinary System"
-      },
-      "stem": "What is the name of the basic functional unit of the kidney?",
-      "choices": [
-        "Renal pelvis",
-        "Urethra",
-        "Ureter",
-        "Nephron"
-      ],
-      "correct_index": 3,
-      "explanation": "The nephron filters and processes fluid to form urine.",
-      "objective_id": "objective-urinary"
-    },
-    {
-      "id": "mock-word-parts-002",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.2 Components and Categories of Medical Terms"
-      },
-      "stem": "In sub/hepat/ic, which word part identifies the affected structure?",
-      "choices": [
-        "sub-",
-        "-ic",
-        "hepat",
-        "/o/"
-      ],
-      "correct_index": 2,
-      "explanation": "Hepat refers to the liver.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.2 Components and Categories of Medical Terms"
-      },
-      "stem": "Which division keeps the root and suffix of hepatitis intact?",
-      "choices": [
-        "hepat/itis",
-        "he/pa/titis",
-        "hepatit/is",
-        "hepa/titis"
-      ],
-      "correct_index": 0,
-      "explanation": "Hepat identifies the liver and -itis means inflammation.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-006",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.2 Components and Categories of Medical Terms"
-      },
-      "stem": "What role does the first o play in oste/o/arthr/o/pathy?",
-      "choices": [
-        "It joins two roots.",
-        "It turns the next root into a prefix.",
-        "It gives the meaning disease.",
-        "It specifies the organ affected."
-      ],
-      "correct_index": 0,
-      "explanation": "The first o connects oste and arthr.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-008",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which prefix supplies the low-volume idea in oliguria?",
-      "choices": [
-        "poly-",
-        "macro-",
-        "ortho-",
-        "oligo-"
-      ],
-      "correct_index": 3,
-      "explanation": "Oligo- means a small amount.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-010",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which prefix means toward?",
-      "choices": [
-        "retro-",
-        "ad-",
-        "sub-",
-        "ab-"
-      ],
-      "correct_index": 1,
-      "explanation": "Ad- expresses motion toward or nearness to something.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-012",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "In a term denoting a false resemblance, which prefix means false?",
-      "choices": [
-        "supra-",
-        "pseudo-",
-        "eu-",
-        "pre-"
-      ],
-      "correct_index": 1,
-      "explanation": "Pseudo- means false.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-014",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which prefix would put a structure beneath the named landmark?",
-      "choices": [
-        "supra-",
-        "epi-",
-        "ante-",
-        "sub-"
-      ],
-      "correct_index": 3,
-      "explanation": "Sub- indicates a lower position.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-016",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which prefix indicates that an action applies to all of a group?",
-      "choices": [
-        "oligo-",
-        "hemi-",
-        "bi-",
-        "pan-"
-      ],
-      "correct_index": 3,
-      "explanation": "Pan- denotes all.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-018",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which prefix suggests the location is within the named structure?",
-      "choices": [
-        "inter-",
-        "intra-",
-        "supra-",
-        "ecto-"
-      ],
-      "correct_index": 1,
-      "explanation": "Intra- means inside or within.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-020",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.3 Common Prefixes"
-      },
-      "stem": "Which prefix would describe something new or recent?",
-      "choices": [
-        "ortho-",
-        "retro-",
-        "mal-",
-        "neo-"
-      ],
-      "correct_index": 3,
-      "explanation": "Neo- indicates newness.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-022",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "Which combining form would you look for in a term referring to tissue?",
-      "choices": [
-        "glyc/o",
-        "cyt/o",
-        "hist/o",
-        "gastr/o"
-      ],
-      "correct_index": 2,
-      "explanation": "Hist/o means tissue. Cyt/o means cell.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-024",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "Which lookup leads to the brain rather than a nerve in general?",
-      "choices": [
-        "encephal/o",
-        "laryng/o",
-        "neur/o",
-        "thorac/o"
-      ],
-      "correct_index": 0,
-      "explanation": "Encephal/o means brain.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-026",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "Which combining form identifies the larynx?",
-      "choices": [
-        "laryng/o",
-        "bronch/o",
-        "thorac/o",
-        "pneum/o"
-      ],
-      "correct_index": 0,
-      "explanation": "Laryng/o designates the larynx.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-028",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "Which combining form indicates red?",
-      "choices": [
-        "cyt/o",
-        "glyc/o",
-        "leuk/o",
-        "erythr/o"
-      ],
-      "correct_index": 3,
-      "explanation": "Erythr/o means red.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-030",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.4 Common Word Roots and Combining Vowels"
-      },
-      "stem": "What structure does gastr/o designate?",
-      "choices": [
-        "Duodenum",
-        "Colon",
-        "Stomach",
-        "Gallbladder"
-      ],
-      "correct_index": 2,
-      "explanation": "Gastr/o refers to the stomach.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-032",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which ending points to surgical reconstruction?",
-      "choices": [
-        "-lysis",
-        "-rrhexis",
-        "-pexy",
-        "-plasty"
-      ],
-      "correct_index": 3,
-      "explanation": "-plasty denotes surgical reconstruction.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-034",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which suffix would describe a record that has already been produced?",
-      "choices": [
-        "-gram",
-        "-graph",
-        "-metry",
-        "-graphy"
-      ],
-      "correct_index": 0,
-      "explanation": "-gram refers to the record itself.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-036",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which suffix expresses a shortage of something?",
-      "choices": [
-        "-penia",
-        "-rrhagia",
-        "-plasia",
-        "-megaly"
-      ],
-      "correct_index": 0,
-      "explanation": "-penia signals deficiency.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-038",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which suffix would mean fixation of a structure by suturing?",
-      "choices": [
-        "-rrhea",
-        "-rrhaphy",
-        "-rrhagia",
-        "-rrhexis"
-      ],
-      "correct_index": 1,
-      "explanation": "-rrhaphy is the suturing suffix.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-040",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "What does -ptosis describe?",
-      "choices": [
-        "Drooping",
-        "Formation",
-        "Stopping",
-        "Crushing"
-      ],
-      "correct_index": 0,
-      "explanation": "-ptosis denotes drooping.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-042",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which ending is associated with paralysis?",
-      "choices": [
-        "-phobia",
-        "-plegia",
-        "-phagia",
-        "-plasia"
-      ],
-      "correct_index": 1,
-      "explanation": "-plegia expresses paralysis.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-word-parts-044",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-word-parts",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
-        "heading": "1.5 Common Suffixes"
-      },
-      "stem": "Which pair correctly matches a procedure with its word ending?",
-      "choices": [
-        "Artificial opening and -tomy",
-        "Surgical removal and -ectomy",
-        "Visual examination and -scope",
-        "Incision and -stomy"
-      ],
-      "correct_index": 1,
-      "explanation": "-ectomy signifies surgical removal.",
-      "objective_id": "objective-word-parts"
-    },
-    {
-      "id": "mock-body-overview-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-body-overview",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
-        "heading": "2.5 Tissue Membranes"
-      },
-      "stem": "Which serous layer lies directly on an enclosed organ?",
-      "choices": [
-        "Synovial",
-        "Mucous",
-        "Parietal",
-        "Visceral"
-      ],
-      "correct_index": 3,
-      "explanation": "The visceral layer covers the organ itself.",
-      "objective_id": "objective-body-overview"
-    },
-    {
-      "id": "mock-body-overview-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-body-overview",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
-        "heading": "2.6 Anatomical View of the Body, Positions, Locations, and Directional Terms"
-      },
-      "stem": "A patient has a finding on the right arm and another on the left arm. Which term describes their relationship?",
-      "choices": [
-        "Ipsilateral",
-        "Contralateral",
-        "Superficial",
-        "Proximal"
-      ],
-      "correct_index": 1,
-      "explanation": "The sites are on opposite sides.",
-      "objective_id": "objective-body-overview"
-    },
-    {
-      "id": "mock-body-overview-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-body-overview",
-      "level": 1,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
-        "heading": "2.7 Body Planes"
-      },
-      "stem": "An image divides the body into unequal right and left portions. What plane produced it?",
-      "choices": [
-        "Parasagittal",
-        "Coronal",
-        "Transverse",
-        "Midsagittal"
-      ],
-      "correct_index": 0,
-      "explanation": "A parasagittal plane is parallel to the midline sagittal plane and lies off center.",
-      "objective_id": "objective-body-overview"
-    },
-    {
-      "id": "mock-skeletal-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-skeletal",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
-        "heading": "13.6 Diseases and Disorders of the Skeletal System"
-      },
-      "stem": "Which term denotes excessive inward curvature of the lower back?",
-      "choices": [
-        "Scoliosis",
-        "Lordosis",
-        "Kyphosis",
-        "Osteoporosis"
-      ],
-      "correct_index": 1,
-      "explanation": "Lordosis describes the exaggerated lumbar curve in this context.",
-      "objective_id": "objective-skeletal"
-    },
-    {
-      "id": "mock-skeletal-006",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-skeletal",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
-        "heading": "13.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Skeletal System"
-      },
-      "stem": "Which term describes replacement of the femoral head and acetabular surfaces?",
-      "choices": [
-        "Joint aspiration",
-        "Vertebroplasty",
-        "Total hip arthroplasty",
-        "Total knee arthroplasty"
-      ],
-      "correct_index": 2,
-      "explanation": "Total hip arthroplasty replaces parts of the hip articulation.",
-      "objective_id": "objective-skeletal"
-    },
-    {
-      "id": "mock-muscular-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-muscular",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
-        "heading": "14.5 Physiology of the Muscular System"
-      },
-      "stem": "A person points the foot downward at the ankle. What motion occurred?",
-      "choices": [
-        "Extension of the knee",
-        "Plantar flexion",
-        "Supination of the forearm",
-        "Dorsiflexion"
-      ],
-      "correct_index": 1,
-      "explanation": "Pointing the foot downward is plantar flexion.",
-      "objective_id": "objective-muscular"
-    },
-    {
-      "id": "mock-muscular-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-muscular",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
-        "heading": "14.5 Physiology of the Muscular System"
-      },
-      "stem": "The arm moves back toward the trunk from an outstretched lateral position. Which movement is this?",
-      "choices": [
-        "Abduction",
-        "Circumduction",
-        "Dorsiflexion",
-        "Adduction"
-      ],
-      "correct_index": 3,
-      "explanation": "Adduction moves the arm toward the midline.",
-      "objective_id": "objective-muscular"
-    },
-    {
-      "id": "mock-muscular-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-muscular",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
-        "heading": "14.6 Diseases and Disorders of the Muscular System"
-      },
-      "stem": "Which disorder is characterized by widespread pain along with fatigue and sleep problems?",
-      "choices": [
-        "Myasthenia gravis",
-        "Tendinitis",
-        "Muscle atrophy",
-        "Fibromyalgia"
-      ],
-      "correct_index": 3,
-      "explanation": "Widespread pain and associated fatigue and sleep problems are features of fibromyalgia.",
-      "objective_id": "objective-muscular"
-    },
-    {
-      "id": "mock-respiratory-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-respiratory",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
-        "heading": "4.6 Diseases and Disorders of the Respiratory System"
-      },
-      "stem": "Which disorder is characterized by chronic obstruction of airflow out of the lungs?",
-      "choices": [
-        "Pulmonary embolism",
-        "Chronic obstructive pulmonary disease",
-        "Pleural effusion",
-        "Hemoptysis"
-      ],
-      "correct_index": 1,
-      "explanation": "COPD is a chronic lung disease with airflow obstruction.",
-      "objective_id": "objective-respiratory"
-    },
-    {
-      "id": "mock-respiratory-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-respiratory",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
-        "heading": "4.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Respiratory System"
-      },
-      "stem": "Which abbreviation refers to a group of tests assessing lung function?",
-      "choices": [
-        "PFTs",
-        "FVC",
-        "PE",
-        "COPD"
-      ],
-      "correct_index": 0,
-      "explanation": "PFTs stands for pulmonary function tests.",
-      "objective_id": "objective-respiratory"
-    },
-    {
-      "id": "mock-digestive-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-digestive",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
-        "heading": "12.5 Physiology of the Digestive System"
-      },
-      "stem": "What is the semifluid mixture produced when food mixes with stomach secretions?",
-      "choices": [
-        "Chyme",
-        "Saliva",
-        "Melena",
-        "Bile"
-      ],
-      "correct_index": 0,
-      "explanation": "Chyme is the mixture prepared in the stomach.",
-      "objective_id": "objective-digestive"
-    },
-    {
-      "id": "mock-digestive-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-digestive",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
-        "heading": "12.6 Diseases and Disorders of the Digestive System"
-      },
-      "stem": "Which condition repeatedly sends stomach contents back into the esophagus?",
-      "choices": [
-        "Hepatitis",
-        "Cholelithiasis",
-        "Cirrhosis",
-        "Gastroesophageal reflux disease"
-      ],
-      "correct_index": 3,
-      "explanation": "GERD is repeated gastroesophageal reflux.",
-      "objective_id": "objective-digestive"
-    },
-    {
-      "id": "mock-digestive-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-digestive",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
-        "heading": "12.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Digestive System"
-      },
-      "stem": "Which procedure is a visual examination of the large bowel rather than the upper digestive tract?",
-      "choices": [
-        "Cholecystectomy",
-        "Upper GI endoscopy",
-        "Gastrostomy",
-        "Colonoscopy"
-      ],
-      "correct_index": 3,
-      "explanation": "Colonoscopy is the examination of the colon and rectum.",
-      "objective_id": "objective-digestive"
-    },
-    {
-      "id": "mock-cardiovascular-lymphatic-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-cardiovascular-lymphatic",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch10-blood-terminology.md",
-        "heading": "10.4 Anatomy of the Hematology System"
-      },
-      "stem": "Which term is another name for a platelet?",
-      "choices": [
-        "Lymphocyte",
-        "Thrombocyte",
-        "Erythrocyte",
-        "Monocyte"
-      ],
-      "correct_index": 1,
-      "explanation": "Thrombocytes are platelets.",
-      "objective_id": "objective-cardiovascular-lymphatic"
-    },
-    {
-      "id": "mock-cardiovascular-lymphatic-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-cardiovascular-lymphatic",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch11-lymphatic-and-immune-systems-terminology.md",
-        "heading": "11.4 Anatomy of the Lymphatic and Immune Systems"
-      },
-      "stem": "Which organ is the site of T-cell maturation?",
-      "choices": [
-        "Thymus",
-        "Spleen",
-        "Gallbladder",
-        "Pancreas"
-      ],
-      "correct_index": 0,
-      "explanation": "The thymus is the primary lymphoid organ in which T cells mature.",
-      "objective_id": "objective-cardiovascular-lymphatic"
-    },
-    {
-      "id": "mock-integumentary-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-integumentary",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
-        "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
-      },
-      "stem": "Which cancer is named for its origin in basal cells of the skin?",
-      "choices": [
-        "Melanoma",
-        "Eczema",
-        "Psoriasis",
-        "Basal cell carcinoma"
-      ],
-      "correct_index": 3,
-      "explanation": "Basal cell carcinoma arises in basal cells.",
-      "objective_id": "objective-integumentary"
-    },
-    {
-      "id": "mock-integumentary-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-integumentary",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
-        "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
-      },
-      "stem": "Which term describes a chronic disorder associated with scaly skin patches and increased skin-cell turnover?",
-      "choices": [
-        "Erythema",
-        "Psoriasis",
-        "Melanoma",
-        "Edema"
-      ],
-      "correct_index": 1,
-      "explanation": "Psoriasis can cause scaly patches because skin cells accumulate rapidly.",
-      "objective_id": "objective-integumentary"
-    },
-    {
-      "id": "mock-integumentary-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-integumentary",
-      "level": 2,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
-        "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
-      },
-      "stem": "What term describes transferring skin tissue to cover a damaged area?",
-      "choices": [
-        "Biopsy",
-        "Debridement",
-        "Excision of a sample",
-        "Skin grafting"
-      ],
-      "correct_index": 3,
-      "explanation": "A skin graft transfers skin to a recipient site.",
-      "objective_id": "objective-integumentary"
-    },
-    {
-      "id": "mock-nervous-senses-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-nervous-senses",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
-        "heading": "15.4 Anatomy and Physiology of the Sensory Systems"
-      },
-      "stem": "Which membrane vibrates with incoming sound at the boundary between the outer and middle ear?",
-      "choices": [
-        "Arachnoid mater",
-        "Tympanic membrane",
-        "Retina",
-        "Cornea"
-      ],
-      "correct_index": 1,
-      "explanation": "The tympanic membrane is the eardrum.",
-      "objective_id": "objective-nervous-senses"
-    },
-    {
-      "id": "mock-nervous-senses-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-nervous-senses",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
-        "heading": "15.5 Diseases and Disorders Related to the Sensory Systems"
-      },
-      "stem": "Which term describes difficulty focusing on nearby objects caused by age-related loss of lens flexibility?",
-      "choices": [
-        "Tinnitus",
-        "Cataract",
-        "Presbyopia",
-        "Myopia"
-      ],
-      "correct_index": 2,
-      "explanation": "Presbyopia is age-related loss of near focusing ability.",
-      "objective_id": "objective-nervous-senses"
-    },
-    {
-      "id": "mock-endocrine-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-endocrine",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
-        "heading": "17.6 Diseases and Disorders of the Endocrine System"
-      },
-      "stem": "Which condition is autoimmune and leads to excess thyroid hormone production?",
-      "choices": [
-        "Diabetes insipidus",
-        "Graves disease",
-        "Cushing syndrome",
-        "Type 1 diabetes"
-      ],
-      "correct_index": 1,
-      "explanation": "Graves disease is an autoimmune cause of hyperthyroidism.",
-      "objective_id": "objective-endocrine"
-    },
-    {
-      "id": "mock-endocrine-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-endocrine",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
-        "heading": "17.6 Diseases and Disorders of the Endocrine System"
-      },
-      "stem": "Which disorder's name refers to high blood glucose from impaired insulin production or action?",
-      "choices": [
-        "Diabetes mellitus",
-        "Diabetes insipidus",
-        "Hypothyroidism",
-        "Goiter"
-      ],
-      "correct_index": 0,
-      "explanation": "Diabetes mellitus refers to glucose regulation and insulin.",
-      "objective_id": "objective-endocrine"
-    },
-    {
-      "id": "mock-endocrine-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-endocrine",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
-        "heading": "17.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Endocrine System"
-      },
-      "stem": "Which structure is removed in a hypophysectomy?",
-      "choices": [
-        "Pancreas",
-        "Adrenal gland",
-        "Pituitary gland",
-        "Thyroid gland"
-      ],
-      "correct_index": 2,
-      "explanation": "Hypophysectomy denotes removal of the pituitary.",
-      "objective_id": "objective-endocrine"
-    },
-    {
-      "id": "mock-reproductive-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-reproductive",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
-        "heading": "7.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Female Reproductive System"
-      },
-      "stem": "Which structure is removed in a hysterectomy?",
-      "choices": [
-        "Uterine tube only",
-        "Ovary",
-        "Uterus",
-        "Prostate"
-      ],
-      "correct_index": 2,
-      "explanation": "Hyster refers to the uterus and -ectomy indicates removal.",
-      "objective_id": "objective-reproductive"
-    },
-    {
-      "id": "mock-reproductive-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-reproductive",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch08-obstetrics-terminology.md",
-        "heading": "8.4 Fertilization, Pregnancy, Labor, Delivery, Newborn Care, and Postpartum Care"
-      },
-      "stem": "What structure connects the fetus to the placenta?",
-      "choices": [
-        "Cervix",
-        "Uterine tube",
-        "Endometrium",
-        "Umbilical cord"
-      ],
-      "correct_index": 3,
-      "explanation": "The umbilical cord connects the fetus with the placenta.",
-      "objective_id": "objective-reproductive"
-    },
-    {
-      "id": "mock-urinary-003",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-urinary",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
-        "heading": "5.5 Physiology of the Urinary System"
-      },
-      "stem": "Which term indicates excessive urine production rather than a painful void?",
-      "choices": [
-        "Hematuria",
-        "Polyuria",
-        "Anuria",
-        "Dysuria"
-      ],
-      "correct_index": 1,
-      "explanation": "Poly- indicates excessive and the term refers to urine volume.",
-      "objective_id": "objective-urinary"
-    },
-    {
-      "id": "mock-urinary-004",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-urinary",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
-        "heading": "5.6 Diseases and Disorders of the Urinary System"
-      },
-      "stem": "Which term names the presence or formation of stones in the kidney?",
-      "choices": [
-        "Nephrolithiasis",
-        "Hematuria",
-        "Dysuria",
-        "Pyelonephritis"
-      ],
-      "correct_index": 0,
-      "explanation": "Nephrolithiasis combines kidney and stone word parts.",
-      "objective_id": "objective-urinary"
-    },
-    {
-      "id": "mock-urinary-005",
-      "event_id": "medical-terminology",
-      "unit_id": "unit-urinary",
-      "level": 3,
-      "source": {
-        "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
-        "heading": "5.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Urinary System"
-      },
-      "stem": "Which procedure specifically uses a scope to examine a ureter?",
-      "choices": [
-        "Ureteroscopy",
-        "Urinalysis",
-        "Cystoscopy",
-        "Hemodialysis"
-      ],
-      "correct_index": 0,
-      "explanation": "Ureteroscopy identifies the ureter as the target of visual examination.",
-      "objective_id": "objective-urinary"
-    }
-  ],
-  "tests": [
-    {
-      "id": "mock-test-a",
-      "title": "Medical Terminology Mock Test A",
-      "question_ids": [
-        "mock-word-parts-027",
-        "mock-skeletal-001",
-        "mock-word-parts-013",
-        "mock-integumentary-002",
-        "mock-cardiovascular-lymphatic-003",
-        "mock-cardiovascular-lymphatic-002",
-        "mock-reproductive-001",
-        "mock-integumentary-001",
-        "mock-digestive-002",
-        "mock-word-parts-007",
-        "mock-endocrine-001",
-        "mock-nervous-senses-001",
-        "mock-word-parts-045",
-        "mock-word-parts-033",
-        "mock-word-parts-011",
-        "mock-word-parts-037",
-        "mock-skeletal-004",
-        "mock-word-parts-021",
-        "mock-word-parts-031",
-        "mock-word-parts-023",
-        "mock-word-parts-017",
-        "mock-endocrine-002",
-        "mock-nervous-senses-002",
-        "mock-word-parts-001",
-        "mock-word-parts-041",
-        "mock-word-parts-015",
-        "mock-muscular-002",
-        "mock-skeletal-003",
-        "mock-urinary-001",
-        "mock-respiratory-003",
-        "mock-word-parts-019",
-        "mock-nervous-senses-003",
-        "mock-word-parts-039",
-        "mock-word-parts-003",
-        "mock-word-parts-035",
-        "mock-word-parts-025",
-        "mock-word-parts-043",
-        "mock-respiratory-002",
-        "mock-muscular-001",
-        "mock-digestive-001",
-        "mock-reproductive-003",
-        "mock-respiratory-001",
-        "mock-word-parts-005",
-        "mock-word-parts-009",
-        "mock-body-overview-001",
-        "mock-urinary-002",
-        "mock-reproductive-002",
-        "mock-body-overview-002",
-        "mock-cardiovascular-lymphatic-001",
-        "mock-word-parts-029"
-      ]
-    },
-    {
-      "id": "mock-test-b",
-      "title": "Medical Terminology Mock Test B",
-      "question_ids": [
-        "mock-urinary-003",
-        "mock-word-parts-026",
-        "mock-word-parts-002",
-        "mock-digestive-003",
-        "mock-word-parts-034",
-        "mock-word-parts-016",
-        "mock-nervous-senses-005",
-        "mock-word-parts-014",
-        "mock-muscular-005",
-        "mock-endocrine-005",
-        "mock-body-overview-005",
-        "mock-word-parts-040",
-        "mock-endocrine-003",
-        "mock-word-parts-042",
-        "mock-word-parts-004",
-        "mock-skeletal-006",
-        "mock-body-overview-003",
-        "mock-word-parts-006",
-        "mock-word-parts-008",
-        "mock-integumentary-003",
-        "mock-body-overview-004",
-        "mock-urinary-005",
-        "mock-word-parts-020",
-        "mock-integumentary-005",
-        "mock-word-parts-012",
-        "mock-skeletal-005",
-        "mock-word-parts-018",
-        "mock-digestive-004",
-        "mock-reproductive-004",
-        "mock-urinary-004",
-        "mock-word-parts-030",
-        "mock-muscular-004",
-        "mock-word-parts-032",
-        "mock-word-parts-010",
-        "mock-word-parts-024",
-        "mock-word-parts-038",
-        "mock-cardiovascular-lymphatic-005",
-        "mock-endocrine-004",
-        "mock-reproductive-005",
-        "mock-cardiovascular-lymphatic-004",
-        "mock-nervous-senses-004",
-        "mock-word-parts-044",
-        "mock-digestive-005",
-        "mock-respiratory-004",
-        "mock-word-parts-036",
-        "mock-integumentary-004",
-        "mock-word-parts-028",
-        "mock-muscular-003",
-        "mock-respiratory-005",
-        "mock-word-parts-022"
-      ]
-    }
-  ]
+ "questions": [
+  {
+   "id": "mock-word-parts-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.2 Components and Categories of Medical Terms"
+   },
+   "stem": "Which reading best follows the word parts in arthr/o/pathy?",
+   "choices": [
+    "Inflammation of a muscle",
+    "Repair of a bone",
+    "Disease of a joint",
+    "Pain in a nerve"
+   ],
+   "correct_index": 2,
+   "explanation": "Arthr refers to a joint and -pathy indicates disease.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.2 Components and Categories of Medical Terms"
+   },
+   "stem": "How would you classify an abbreviation made from initials that speakers pronounce as a word?",
+   "choices": [
+    "A combining vowel",
+    "An eponym",
+    "A word root",
+    "An acronym"
+   ],
+   "correct_index": 3,
+   "explanation": "The use of initials and word-like pronunciation identifies an acronym.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.2 Components and Categories of Medical Terms"
+   },
+   "stem": "What is the most direct meaning of intra/ven/ous?",
+   "choices": [
+    "Between the ribs",
+    "Around the heart",
+    "Within a vein",
+    "Below the liver"
+   ],
+   "correct_index": 2,
+   "explanation": "Intra- is within and ven refers to a vein.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-007",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Two sides are involved. Which prefix in bilateral supplies that detail?",
+   "choices": [
+    "mono-",
+    "tri-",
+    "bi-",
+    "nulli-"
+   ],
+   "correct_index": 2,
+   "explanation": "Bi- indicates two or both.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-009",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which prefix would mean after in a term that locates an event in time?",
+   "choices": [
+    "pre-",
+    "ante-",
+    "post-",
+    "neo-"
+   ],
+   "correct_index": 2,
+   "explanation": "Post- indicates after.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-011",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "A word part conveys the idea of self. Which prefix fits?",
+   "choices": [
+    "auto-",
+    "pseudo-",
+    "iso-",
+    "neo-"
+   ],
+   "correct_index": 0,
+   "explanation": "Auto- means self.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-013",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which pair of prefixes contrasts slow and fast, in that order?",
+   "choices": [
+    "hyper- and hypo-",
+    "ab- and ad-",
+    "brady- and tachy-",
+    "pre- and post-"
+   ],
+   "correct_index": 2,
+   "explanation": "Brady- denotes slowness and tachy- denotes rapidity.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-015",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does trans- contribute to a term about travel through a structure?",
+   "choices": [
+    "Fixed or straight",
+    "Across or through",
+    "Small or deficient",
+    "Before or after"
+   ],
+   "correct_index": 1,
+   "explanation": "Trans- conveys movement across or through.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-017",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which prefix specifies one?",
+   "choices": [
+    "nulli-",
+    "uni-",
+    "poly-",
+    "tri-"
+   ],
+   "correct_index": 1,
+   "explanation": "Uni- means one.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-019",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which prefix denotes a quantity of none?",
+   "choices": [
+    "mono-",
+    "nulli-",
+    "poly-",
+    "hemi-"
+   ],
+   "correct_index": 1,
+   "explanation": "Nulli- means none.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-021",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does dys- add to a term such as dysuria?",
+   "choices": [
+    "A location above",
+    "A rapid rate",
+    "Difficulty or pain",
+    "A count of two"
+   ],
+   "correct_index": 2,
+   "explanation": "Dys- may indicate difficulty or pain, as in painful urination.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-023",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "Which organ does hyster/o identify?",
+   "choices": [
+    "Gallbladder",
+    "Colon",
+    "Urinary bladder",
+    "Uterus"
+   ],
+   "correct_index": 3,
+   "explanation": "Hyster/o refers to the uterus.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-025",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "Which combining form refers to the gallbladder?",
+   "choices": [
+    "gastr/o",
+    "duoden/o",
+    "arteri/o",
+    "cholecyst/o"
+   ],
+   "correct_index": 3,
+   "explanation": "Cholecyst/o is the combining form for gallbladder.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-027",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What is the meaning of the shared part in hemat/o and hem/o?",
+   "choices": [
+    "Hearing",
+    "Blood",
+    "White",
+    "Sugar"
+   ],
+   "correct_index": 1,
+   "explanation": "Both hemat/o and hem/o refer to blood.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-029",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What does my/o name?",
+   "choices": [
+    "Joint",
+    "Muscle",
+    "Cell",
+    "Nerve"
+   ],
+   "correct_index": 1,
+   "explanation": "My/o refers to muscle.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-031",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "Which rule generally applies at the boundary between a prefix and a root?",
+   "choices": [
+    "Attach the prefix directly to the root.",
+    "Turn the prefix into a suffix.",
+    "Put o between them every time.",
+    "Drop the root's first vowel."
+   ],
+   "correct_index": 0,
+   "explanation": "A prefix and a root join without an added combining vowel.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-033",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does -centesis name?",
+   "choices": [
+    "Puncture to withdraw fluid",
+    "Suturing a structure",
+    "Visual inspection",
+    "Incision through tissue"
+   ],
+   "correct_index": 0,
+   "explanation": "-centesis names surgical withdrawal of fluid.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-035",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does the ending -megaly indicate?",
+   "choices": [
+    "Rupture",
+    "Hardening",
+    "Enlargement",
+    "Drooping"
+   ],
+   "correct_index": 2,
+   "explanation": "-megaly indicates enlargement.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-037",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which meaning does -algia add?",
+   "choices": [
+    "Vision disturbance",
+    "Inflammation",
+    "Paralysis",
+    "Pain"
+   ],
+   "correct_index": 3,
+   "explanation": "-algia is a pain suffix.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-039",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which ending indicates a process of measuring?",
+   "choices": [
+    "-meter",
+    "-tome",
+    "-metry",
+    "-tomy"
+   ],
+   "correct_index": 2,
+   "explanation": "-metry names the measurement process. -meter names the tool.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-041",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does -rrhea mean?",
+   "choices": [
+    "Rupture",
+    "Flow or discharge",
+    "Fixation",
+    "Suturing"
+   ],
+   "correct_index": 1,
+   "explanation": "-rrhea indicates a flow or discharge.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-043",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which ending names a visual examination rather than the tool used?",
+   "choices": [
+    "-scope",
+    "-tome",
+    "-scopy",
+    "-gram"
+   ],
+   "correct_index": 2,
+   "explanation": "-scopy means the examination process.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-045",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which suffix expresses the breakdown of a substance or structure?",
+   "choices": [
+    "-oma",
+    "-lysis",
+    "-opia",
+    "-oid"
+   ],
+   "correct_index": 1,
+   "explanation": "-lysis can mean breakdown or destruction.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-body-overview-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-body-overview",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+    "heading": "2.2 Levels of Organization"
+   },
+   "stem": "Which sequence orders the four levels from smallest to largest?",
+   "choices": [
+    "Organ system, organ, tissue, cell",
+    "Tissue, cell, organ, organ system",
+    "Cell, organ, tissue, organ system",
+    "Cell, tissue, organ, organ system"
+   ],
+   "correct_index": 3,
+   "explanation": "Cells form tissues, tissues form organs, and organs work in systems.",
+   "objective_id": "objective-body-overview"
+  },
+  {
+   "id": "mock-body-overview-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-body-overview",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+    "heading": "2.3 Body Cavities"
+   },
+   "stem": "A diagram shows the lungs and heart together inside the rib cage. Which cavity is shown?",
+   "choices": [
+    "Thoracic",
+    "Spinal",
+    "Abdominopelvic",
+    "Cranial"
+   ],
+   "correct_index": 0,
+   "explanation": "Both organs are in the thoracic cavity.",
+   "objective_id": "objective-body-overview"
+  },
+  {
+   "id": "mock-skeletal-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-skeletal",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+    "heading": "13.2 Word Components Related to the Skeletal System"
+   },
+   "stem": "Which root identifies a joint in a skeletal term?",
+   "choices": [
+    "encephal/o",
+    "oste/o",
+    "chondr/o",
+    "arthr/o"
+   ],
+   "correct_index": 3,
+   "explanation": "Arthr/o refers to a joint.",
+   "objective_id": "objective-skeletal"
+  },
+  {
+   "id": "mock-skeletal-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-skeletal",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+    "heading": "13.4 Anatomy of the Skeletal System"
+   },
+   "stem": "Which division includes the limbs together with their girdles?",
+   "choices": [
+    "Vertebral column",
+    "Axial skeleton",
+    "Appendicular skeleton",
+    "Thoracic cage"
+   ],
+   "correct_index": 2,
+   "explanation": "The appendicular division comprises the limbs and their attachments to the central skeleton.",
+   "objective_id": "objective-skeletal"
+  },
+  {
+   "id": "mock-skeletal-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-skeletal",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+    "heading": "13.5 Physiology of the Skeletal System"
+   },
+   "stem": "Which cells build new bone tissue?",
+   "choices": [
+    "Osteoblasts",
+    "Osteocytes",
+    "Osteoclasts",
+    "Chondrocytes"
+   ],
+   "correct_index": 0,
+   "explanation": "Osteoblasts are the bone-forming cells.",
+   "objective_id": "objective-skeletal"
+  },
+  {
+   "id": "mock-muscular-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-muscular",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+    "heading": "14.4 Anatomy of the Muscular System"
+   },
+   "stem": "Which type is typical in the wall of a hollow organ?",
+   "choices": [
+    "Smooth muscle",
+    "Tendon",
+    "Cardiac muscle",
+    "Skeletal muscle"
+   ],
+   "correct_index": 0,
+   "explanation": "Smooth muscle is present in the walls of many hollow organs.",
+   "objective_id": "objective-muscular"
+  },
+  {
+   "id": "mock-muscular-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-muscular",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+    "heading": "14.4 Anatomy of the Muscular System"
+   },
+   "stem": "What does the rotator cuff help stabilize?",
+   "choices": [
+    "Wrist",
+    "Shoulder",
+    "Ankle",
+    "Knee"
+   ],
+   "correct_index": 1,
+   "explanation": "The rotator cuff is a set of shoulder muscles and tendons.",
+   "objective_id": "objective-muscular"
+  },
+  {
+   "id": "mock-respiratory-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-respiratory",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+    "heading": "4.4 Anatomy of the Respiratory System"
+   },
+   "stem": "Which structure contains the vocal cords and lies above the trachea?",
+   "choices": [
+    "Alveolus",
+    "Esophagus",
+    "Larynx",
+    "Bronchus"
+   ],
+   "correct_index": 2,
+   "explanation": "The larynx is the voice box.",
+   "objective_id": "objective-respiratory"
+  },
+  {
+   "id": "mock-respiratory-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-respiratory",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+    "heading": "4.4 Anatomy of the Respiratory System"
+   },
+   "stem": "Which substance helps prevent alveoli from collapsing?",
+   "choices": [
+    "Mucus",
+    "Surfactant",
+    "Pleural fluid",
+    "Hemoglobin"
+   ],
+   "correct_index": 1,
+   "explanation": "Surfactant reduces surface tension within the alveoli.",
+   "objective_id": "objective-respiratory"
+  },
+  {
+   "id": "mock-respiratory-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-respiratory",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+    "heading": "4.5 Physiology of the Respiratory System"
+   },
+   "stem": "What term describes insufficient oxygen at the tissue level?",
+   "choices": [
+    "Hypoxemia",
+    "Hypoxia",
+    "Bradypnea",
+    "Tachypnea"
+   ],
+   "correct_index": 1,
+   "explanation": "Hypoxia is inadequate tissue oxygenation.",
+   "objective_id": "objective-respiratory"
+  },
+  {
+   "id": "mock-digestive-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-digestive",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+    "heading": "12.2 Word Components Related to the Digestive System"
+   },
+   "stem": "Which organ is identified by cholecyst/o?",
+   "choices": [
+    "Colon",
+    "Liver",
+    "Stomach",
+    "Gallbladder"
+   ],
+   "correct_index": 3,
+   "explanation": "Cholecyst/o identifies the gallbladder.",
+   "objective_id": "objective-digestive"
+  },
+  {
+   "id": "mock-digestive-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-digestive",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+    "heading": "12.4 Anatomy of the Digestive System"
+   },
+   "stem": "Which small-intestine segment lies between the duodenum and ileum?",
+   "choices": [
+    "Cecum",
+    "Colon",
+    "Jejunum",
+    "Rectum"
+   ],
+   "correct_index": 2,
+   "explanation": "The jejunum is the middle segment of the small intestine.",
+   "objective_id": "objective-digestive"
+  },
+  {
+   "id": "mock-cardiovascular-lymphatic-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-cardiovascular-lymphatic",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+    "heading": "9.4 Anatomy of the Cardiovascular System"
+   },
+   "stem": "Which vessels supply the heart muscle with blood?",
+   "choices": [
+    "Pulmonary veins",
+    "Coronary arteries",
+    "Venae cavae",
+    "Radial arteries"
+   ],
+   "correct_index": 1,
+   "explanation": "Coronary arteries carry blood to the heart muscle.",
+   "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+   "id": "mock-cardiovascular-lymphatic-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-cardiovascular-lymphatic",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+    "heading": "9.5 Physiology of the Cardiovascular System"
+   },
+   "stem": "Which phase name applies when the ventricles contract and eject blood?",
+   "choices": [
+    "Systole",
+    "Diastole",
+    "Filling",
+    "Repolarization"
+   ],
+   "correct_index": 0,
+   "explanation": "Ventricular contraction and ejection occur during systole.",
+   "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+   "id": "mock-cardiovascular-lymphatic-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-cardiovascular-lymphatic",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+    "heading": "9.6 Diseases and Disorders of the Cardiovascular System"
+   },
+   "stem": "Which term names chest discomfort due to reduced blood supply to the heart muscle?",
+   "choices": [
+    "Arrhythmia",
+    "Angina",
+    "Atherosclerosis",
+    "Myocardial infarction"
+   ],
+   "correct_index": 1,
+   "explanation": "The term angina describes reduced-flow chest discomfort.",
+   "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+   "id": "mock-integumentary-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-integumentary",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+    "heading": "3.2 Word Components Related to the Integumentary System"
+   },
+   "stem": "Which combining form conveys dark or black coloration?",
+   "choices": [
+    "melan/o",
+    "leuk/o",
+    "derm/o",
+    "trich/o"
+   ],
+   "correct_index": 0,
+   "explanation": "Melan/o means dark or black.",
+   "objective_id": "objective-integumentary"
+  },
+  {
+   "id": "mock-integumentary-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-integumentary",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+    "heading": "3.4 Anatomy and Physiology of the Integumentary System"
+   },
+   "stem": "Which layer contains connective tissue with hair follicles and many skin glands?",
+   "choices": [
+    "Epidermis",
+    "Dermis",
+    "Stratum corneum",
+    "Nail plate"
+   ],
+   "correct_index": 1,
+   "explanation": "The dermis houses follicles and many skin glands.",
+   "objective_id": "objective-integumentary"
+  },
+  {
+   "id": "mock-nervous-senses-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-nervous-senses",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+    "heading": "16.4 Anatomy of the Nervous System"
+   },
+   "stem": "Which brain region helps coordinate movement and maintain balance?",
+   "choices": [
+    "Cerebrum",
+    "Medulla oblongata",
+    "Hypothalamus",
+    "Cerebellum"
+   ],
+   "correct_index": 3,
+   "explanation": "The cerebellum helps coordinate movement and balance.",
+   "objective_id": "objective-nervous-senses"
+  },
+  {
+   "id": "mock-nervous-senses-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-nervous-senses",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+    "heading": "16.6 Diseases and Disorders of the Nervous System"
+   },
+   "stem": "Which term applies to lasting brain injury from interrupted blood flow or bleeding?",
+   "choices": [
+    "Otitis media",
+    "Myopia",
+    "Stroke",
+    "Transient ischemic attack"
+   ],
+   "correct_index": 2,
+   "explanation": "A stroke damages brain tissue through impaired circulation or bleeding.",
+   "objective_id": "objective-nervous-senses"
+  },
+  {
+   "id": "mock-nervous-senses-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-nervous-senses",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+    "heading": "16.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Nervous System"
+   },
+   "stem": "What does the abbreviation EEG stand for in this chapter?",
+   "choices": [
+    "Electronystagmogram",
+    "Electroencephalogram",
+    "Electromyogram",
+    "Electrocardiogram"
+   ],
+   "correct_index": 1,
+   "explanation": "Electroencephalogram denotes a recording of brain electrical activity.",
+   "objective_id": "objective-nervous-senses"
+  },
+  {
+   "id": "mock-endocrine-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-endocrine",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+    "heading": "17.4 Anatomy of the Endocrine System"
+   },
+   "stem": "Which adrenal region produces epinephrine?",
+   "choices": [
+    "Adrenal medulla",
+    "Anterior pituitary",
+    "Adrenal cortex",
+    "Thyroid isthmus"
+   ],
+   "correct_index": 0,
+   "explanation": "The inner adrenal medulla produces epinephrine.",
+   "objective_id": "objective-endocrine"
+  },
+  {
+   "id": "mock-endocrine-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-endocrine",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+    "heading": "17.6 Diseases and Disorders of the Endocrine System"
+   },
+   "stem": "Which word refers to production of too much thyroid hormone?",
+   "choices": [
+    "Hyperthyroidism",
+    "Goiter",
+    "Hypopituitarism",
+    "Hypothyroidism"
+   ],
+   "correct_index": 0,
+   "explanation": "Hyper- means excessive and the term specifies thyroid function.",
+   "objective_id": "objective-endocrine"
+  },
+  {
+   "id": "mock-reproductive-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-reproductive",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch06-male-reproductive-system-terminology.md",
+    "heading": "6.4 Anatomy of the Male Reproductive System"
+   },
+   "stem": "Which gland below the bladder contributes fluid to semen?",
+   "choices": [
+    "Pituitary",
+    "Thyroid",
+    "Adrenal",
+    "Prostate"
+   ],
+   "correct_index": 3,
+   "explanation": "The prostate sits below the bladder and contributes fluid to semen.",
+   "objective_id": "objective-reproductive"
+  },
+  {
+   "id": "mock-reproductive-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-reproductive",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch06-male-reproductive-system-terminology.md",
+    "heading": "6.6 Diseases and Disorders of the Male Reproductive System"
+   },
+   "stem": "Which term names inflammation of the prostate?",
+   "choices": [
+    "Vasectomy",
+    "Prostatitis",
+    "Benign prostatic hyperplasia",
+    "Orchiectomy"
+   ],
+   "correct_index": 1,
+   "explanation": "Prostatitis combines the organ name with the inflammation suffix.",
+   "objective_id": "objective-reproductive"
+  },
+  {
+   "id": "mock-reproductive-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-reproductive",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+    "heading": "7.4 Anatomy of the Female Reproductive System"
+   },
+   "stem": "Which structure carries an oocyte toward the uterus?",
+   "choices": [
+    "Uterine tube",
+    "Cervix",
+    "Endometrium",
+    "Vagina"
+   ],
+   "correct_index": 0,
+   "explanation": "An oocyte travels through the uterine tube.",
+   "objective_id": "objective-reproductive"
+  },
+  {
+   "id": "mock-urinary-001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-urinary",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+    "heading": "5.2 Word Components Related to the Urinary System"
+   },
+   "stem": "Which pair contains two combining forms that both refer to a kidney?",
+   "choices": [
+    "nephr/o and ren/o",
+    "pyel/o and ureter/o",
+    "cyst/o and pyel/o",
+    "cyst/o and urethr/o"
+   ],
+   "correct_index": 0,
+   "explanation": "Nephr/o and ren/o both identify the kidney.",
+   "objective_id": "objective-urinary"
+  },
+  {
+   "id": "mock-urinary-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-urinary",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+    "heading": "5.4 Anatomy of the Urinary System"
+   },
+   "stem": "What is the name of the basic functional unit of the kidney?",
+   "choices": [
+    "Renal pelvis",
+    "Urethra",
+    "Ureter",
+    "Nephron"
+   ],
+   "correct_index": 3,
+   "explanation": "The nephron filters and processes fluid to form urine.",
+   "objective_id": "objective-urinary"
+  },
+  {
+   "id": "mock-word-parts-002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.2 Components and Categories of Medical Terms"
+   },
+   "stem": "In sub/hepat/ic, which word part identifies the affected structure?",
+   "choices": [
+    "sub-",
+    "-ic",
+    "hepat",
+    "/o/"
+   ],
+   "correct_index": 2,
+   "explanation": "Hepat refers to the liver.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.2 Components and Categories of Medical Terms"
+   },
+   "stem": "Which division keeps the root and suffix of hepatitis intact?",
+   "choices": [
+    "hepat/itis",
+    "he/pa/titis",
+    "hepatit/is",
+    "hepa/titis"
+   ],
+   "correct_index": 0,
+   "explanation": "Hepat identifies the liver and -itis means inflammation.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-006",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.2 Components and Categories of Medical Terms"
+   },
+   "stem": "What role does the first o play in oste/o/arthr/o/pathy?",
+   "choices": [
+    "It joins two roots.",
+    "It turns the next root into a prefix.",
+    "It gives the meaning disease.",
+    "It specifies the organ affected."
+   ],
+   "correct_index": 0,
+   "explanation": "The first o connects oste and arthr.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-008",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which prefix supplies the low-volume idea in oliguria?",
+   "choices": [
+    "poly-",
+    "macro-",
+    "ortho-",
+    "oligo-"
+   ],
+   "correct_index": 3,
+   "explanation": "Oligo- means a small amount.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-010",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which prefix means toward?",
+   "choices": [
+    "retro-",
+    "ad-",
+    "sub-",
+    "ab-"
+   ],
+   "correct_index": 1,
+   "explanation": "Ad- expresses motion toward or nearness to something.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-012",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "In a term denoting a false resemblance, which prefix means false?",
+   "choices": [
+    "supra-",
+    "pseudo-",
+    "eu-",
+    "pre-"
+   ],
+   "correct_index": 1,
+   "explanation": "Pseudo- means false.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-014",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which prefix would put a structure beneath the named landmark?",
+   "choices": [
+    "supra-",
+    "epi-",
+    "ante-",
+    "sub-"
+   ],
+   "correct_index": 3,
+   "explanation": "Sub- indicates a lower position.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-016",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which prefix indicates that an action applies to all of a group?",
+   "choices": [
+    "oligo-",
+    "hemi-",
+    "bi-",
+    "pan-"
+   ],
+   "correct_index": 3,
+   "explanation": "Pan- denotes all.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-018",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which prefix suggests the location is within the named structure?",
+   "choices": [
+    "inter-",
+    "intra-",
+    "supra-",
+    "ecto-"
+   ],
+   "correct_index": 1,
+   "explanation": "Intra- means inside or within.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-020",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "Which prefix would describe something new or recent?",
+   "choices": [
+    "ortho-",
+    "retro-",
+    "mal-",
+    "neo-"
+   ],
+   "correct_index": 3,
+   "explanation": "Neo- indicates newness.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-022",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "Which combining form would you look for in a term referring to tissue?",
+   "choices": [
+    "glyc/o",
+    "cyt/o",
+    "hist/o",
+    "gastr/o"
+   ],
+   "correct_index": 2,
+   "explanation": "Hist/o means tissue. Cyt/o means cell.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-024",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "Which lookup leads to the brain rather than a nerve in general?",
+   "choices": [
+    "encephal/o",
+    "laryng/o",
+    "neur/o",
+    "thorac/o"
+   ],
+   "correct_index": 0,
+   "explanation": "Encephal/o means brain.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-026",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "Which combining form identifies the larynx?",
+   "choices": [
+    "laryng/o",
+    "bronch/o",
+    "thorac/o",
+    "pneum/o"
+   ],
+   "correct_index": 0,
+   "explanation": "Laryng/o designates the larynx.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-028",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "Which combining form indicates red?",
+   "choices": [
+    "cyt/o",
+    "glyc/o",
+    "leuk/o",
+    "erythr/o"
+   ],
+   "correct_index": 3,
+   "explanation": "Erythr/o means red.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-030",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What structure does gastr/o designate?",
+   "choices": [
+    "Duodenum",
+    "Colon",
+    "Stomach",
+    "Gallbladder"
+   ],
+   "correct_index": 2,
+   "explanation": "Gastr/o refers to the stomach.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-032",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which ending points to surgical reconstruction?",
+   "choices": [
+    "-lysis",
+    "-rrhexis",
+    "-pexy",
+    "-plasty"
+   ],
+   "correct_index": 3,
+   "explanation": "-plasty denotes surgical reconstruction.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-034",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which suffix would describe a record that has already been produced?",
+   "choices": [
+    "-gram",
+    "-graph",
+    "-metry",
+    "-graphy"
+   ],
+   "correct_index": 0,
+   "explanation": "-gram refers to the record itself.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-036",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which suffix expresses a shortage of something?",
+   "choices": [
+    "-penia",
+    "-rrhagia",
+    "-plasia",
+    "-megaly"
+   ],
+   "correct_index": 0,
+   "explanation": "-penia signals deficiency.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-038",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which suffix would mean fixation of a structure by suturing?",
+   "choices": [
+    "-rrhea",
+    "-rrhaphy",
+    "-rrhagia",
+    "-rrhexis"
+   ],
+   "correct_index": 1,
+   "explanation": "-rrhaphy is the suturing suffix.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-040",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does -ptosis describe?",
+   "choices": [
+    "Drooping",
+    "Formation",
+    "Stopping",
+    "Crushing"
+   ],
+   "correct_index": 0,
+   "explanation": "-ptosis denotes drooping.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-042",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which ending is associated with paralysis?",
+   "choices": [
+    "-phobia",
+    "-plegia",
+    "-phagia",
+    "-plasia"
+   ],
+   "correct_index": 1,
+   "explanation": "-plegia expresses paralysis.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-044",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "Which pair correctly matches a procedure with its word ending?",
+   "choices": [
+    "Artificial opening and -tomy",
+    "Surgical removal and -ectomy",
+    "Visual examination and -scope",
+    "Incision and -stomy"
+   ],
+   "correct_index": 1,
+   "explanation": "-ectomy signifies surgical removal.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-body-overview-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-body-overview",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+    "heading": "2.5 Tissue Membranes"
+   },
+   "stem": "Which serous layer lies directly on an enclosed organ?",
+   "choices": [
+    "Synovial",
+    "Mucous",
+    "Parietal",
+    "Visceral"
+   ],
+   "correct_index": 3,
+   "explanation": "The visceral layer covers the organ itself.",
+   "objective_id": "objective-body-overview"
+  },
+  {
+   "id": "mock-body-overview-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-body-overview",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+    "heading": "2.6 Anatomical View of the Body, Positions, Locations, and Directional Terms"
+   },
+   "stem": "A patient has a finding on the right arm and another on the left arm. Which term describes their relationship?",
+   "choices": [
+    "Ipsilateral",
+    "Contralateral",
+    "Superficial",
+    "Proximal"
+   ],
+   "correct_index": 1,
+   "explanation": "The sites are on opposite sides.",
+   "objective_id": "objective-body-overview"
+  },
+  {
+   "id": "mock-body-overview-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-body-overview",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+    "heading": "2.7 Body Planes"
+   },
+   "stem": "An image divides the body into unequal right and left portions. What plane produced it?",
+   "choices": [
+    "Parasagittal",
+    "Coronal",
+    "Transverse",
+    "Midsagittal"
+   ],
+   "correct_index": 0,
+   "explanation": "A parasagittal plane is parallel to the midline sagittal plane and lies off center.",
+   "objective_id": "objective-body-overview"
+  },
+  {
+   "id": "mock-skeletal-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-skeletal",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+    "heading": "13.6 Diseases and Disorders of the Skeletal System"
+   },
+   "stem": "Which term denotes excessive inward curvature of the lower back?",
+   "choices": [
+    "Scoliosis",
+    "Lordosis",
+    "Kyphosis",
+    "Osteoporosis"
+   ],
+   "correct_index": 1,
+   "explanation": "Lordosis describes the exaggerated lumbar curve in this context.",
+   "objective_id": "objective-skeletal"
+  },
+  {
+   "id": "mock-skeletal-006",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-skeletal",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+    "heading": "13.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Skeletal System"
+   },
+   "stem": "Which term describes replacement of the femoral head and acetabular surfaces?",
+   "choices": [
+    "Joint aspiration",
+    "Vertebroplasty",
+    "Total hip arthroplasty",
+    "Total knee arthroplasty"
+   ],
+   "correct_index": 2,
+   "explanation": "Total hip arthroplasty replaces parts of the hip articulation.",
+   "objective_id": "objective-skeletal"
+  },
+  {
+   "id": "mock-muscular-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-muscular",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+    "heading": "14.5 Physiology of the Muscular System"
+   },
+   "stem": "A person points the foot downward at the ankle. What motion occurred?",
+   "choices": [
+    "Extension of the knee",
+    "Plantar flexion",
+    "Supination of the forearm",
+    "Dorsiflexion"
+   ],
+   "correct_index": 1,
+   "explanation": "Pointing the foot downward is plantar flexion.",
+   "objective_id": "objective-muscular"
+  },
+  {
+   "id": "mock-muscular-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-muscular",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+    "heading": "14.5 Physiology of the Muscular System"
+   },
+   "stem": "The arm moves back toward the trunk from an outstretched lateral position. Which movement is this?",
+   "choices": [
+    "Abduction",
+    "Circumduction",
+    "Dorsiflexion",
+    "Adduction"
+   ],
+   "correct_index": 3,
+   "explanation": "Adduction moves the arm toward the midline.",
+   "objective_id": "objective-muscular"
+  },
+  {
+   "id": "mock-muscular-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-muscular",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+    "heading": "14.6 Diseases and Disorders of the Muscular System"
+   },
+   "stem": "Which disorder is characterized by widespread pain along with fatigue and sleep problems?",
+   "choices": [
+    "Myasthenia gravis",
+    "Tendinitis",
+    "Muscle atrophy",
+    "Fibromyalgia"
+   ],
+   "correct_index": 3,
+   "explanation": "Widespread pain and associated fatigue and sleep problems are features of fibromyalgia.",
+   "objective_id": "objective-muscular"
+  },
+  {
+   "id": "mock-respiratory-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-respiratory",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+    "heading": "4.6 Diseases and Disorders of the Respiratory System"
+   },
+   "stem": "Which disorder is characterized by chronic obstruction of airflow out of the lungs?",
+   "choices": [
+    "Pulmonary embolism",
+    "Chronic obstructive pulmonary disease",
+    "Pleural effusion",
+    "Hemoptysis"
+   ],
+   "correct_index": 1,
+   "explanation": "COPD is a chronic lung disease with airflow obstruction.",
+   "objective_id": "objective-respiratory"
+  },
+  {
+   "id": "mock-respiratory-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-respiratory",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+    "heading": "4.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Respiratory System"
+   },
+   "stem": "Which abbreviation refers to a group of tests assessing lung function?",
+   "choices": [
+    "PFTs",
+    "FVC",
+    "PE",
+    "COPD"
+   ],
+   "correct_index": 0,
+   "explanation": "PFTs stands for pulmonary function tests.",
+   "objective_id": "objective-respiratory"
+  },
+  {
+   "id": "mock-digestive-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-digestive",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+    "heading": "12.5 Physiology of the Digestive System"
+   },
+   "stem": "What is the semifluid mixture produced when food mixes with stomach secretions?",
+   "choices": [
+    "Chyme",
+    "Saliva",
+    "Melena",
+    "Bile"
+   ],
+   "correct_index": 0,
+   "explanation": "Chyme is the mixture prepared in the stomach.",
+   "objective_id": "objective-digestive"
+  },
+  {
+   "id": "mock-digestive-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-digestive",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+    "heading": "12.6 Diseases and Disorders of the Digestive System"
+   },
+   "stem": "Which condition repeatedly sends stomach contents back into the esophagus?",
+   "choices": [
+    "Hepatitis",
+    "Cholelithiasis",
+    "Cirrhosis",
+    "Gastroesophageal reflux disease"
+   ],
+   "correct_index": 3,
+   "explanation": "GERD is repeated gastroesophageal reflux.",
+   "objective_id": "objective-digestive"
+  },
+  {
+   "id": "mock-digestive-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-digestive",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+    "heading": "12.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Digestive System"
+   },
+   "stem": "Which procedure is a visual examination of the large bowel rather than the upper digestive tract?",
+   "choices": [
+    "Cholecystectomy",
+    "Upper GI endoscopy",
+    "Gastrostomy",
+    "Colonoscopy"
+   ],
+   "correct_index": 3,
+   "explanation": "Colonoscopy is the examination of the colon and rectum.",
+   "objective_id": "objective-digestive"
+  },
+  {
+   "id": "mock-cardiovascular-lymphatic-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-cardiovascular-lymphatic",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch10-blood-terminology.md",
+    "heading": "10.4 Anatomy of the Hematology System"
+   },
+   "stem": "Which term is another name for a platelet?",
+   "choices": [
+    "Lymphocyte",
+    "Thrombocyte",
+    "Erythrocyte",
+    "Monocyte"
+   ],
+   "correct_index": 1,
+   "explanation": "Thrombocytes are platelets.",
+   "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+   "id": "mock-cardiovascular-lymphatic-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-cardiovascular-lymphatic",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch11-lymphatic-and-immune-systems-terminology.md",
+    "heading": "11.4 Anatomy of the Lymphatic and Immune Systems"
+   },
+   "stem": "Which organ is the site of T-cell maturation?",
+   "choices": [
+    "Thymus",
+    "Spleen",
+    "Gallbladder",
+    "Pancreas"
+   ],
+   "correct_index": 0,
+   "explanation": "The thymus is the primary lymphoid organ in which T cells mature.",
+   "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+   "id": "mock-integumentary-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-integumentary",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+    "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
+   },
+   "stem": "Which cancer is named for its origin in basal cells of the skin?",
+   "choices": [
+    "Melanoma",
+    "Eczema",
+    "Psoriasis",
+    "Basal cell carcinoma"
+   ],
+   "correct_index": 3,
+   "explanation": "Basal cell carcinoma arises in basal cells.",
+   "objective_id": "objective-integumentary"
+  },
+  {
+   "id": "mock-integumentary-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-integumentary",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+    "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
+   },
+   "stem": "Which term describes a chronic disorder associated with scaly skin patches and increased skin-cell turnover?",
+   "choices": [
+    "Erythema",
+    "Psoriasis",
+    "Melanoma",
+    "Edema"
+   ],
+   "correct_index": 1,
+   "explanation": "Psoriasis can cause scaly patches because skin cells accumulate rapidly.",
+   "objective_id": "objective-integumentary"
+  },
+  {
+   "id": "mock-integumentary-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-integumentary",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+    "heading": "3.5 Diseases, Disorders, and Injuries of the Integumentary System"
+   },
+   "stem": "What term describes transferring skin tissue to cover a damaged area?",
+   "choices": [
+    "Biopsy",
+    "Debridement",
+    "Excision of a sample",
+    "Skin grafting"
+   ],
+   "correct_index": 3,
+   "explanation": "A skin graft transfers skin to a recipient site.",
+   "objective_id": "objective-integumentary"
+  },
+  {
+   "id": "mock-nervous-senses-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-nervous-senses",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+    "heading": "15.4 Anatomy and Physiology of the Sensory Systems"
+   },
+   "stem": "Which membrane vibrates with incoming sound at the boundary between the outer and middle ear?",
+   "choices": [
+    "Arachnoid mater",
+    "Tympanic membrane",
+    "Retina",
+    "Cornea"
+   ],
+   "correct_index": 1,
+   "explanation": "The tympanic membrane is the eardrum.",
+   "objective_id": "objective-nervous-senses"
+  },
+  {
+   "id": "mock-nervous-senses-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-nervous-senses",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+    "heading": "15.5 Diseases and Disorders Related to the Sensory Systems"
+   },
+   "stem": "Which term describes difficulty focusing on nearby objects caused by age-related loss of lens flexibility?",
+   "choices": [
+    "Tinnitus",
+    "Cataract",
+    "Presbyopia",
+    "Myopia"
+   ],
+   "correct_index": 2,
+   "explanation": "Presbyopia is age-related loss of near focusing ability.",
+   "objective_id": "objective-nervous-senses"
+  },
+  {
+   "id": "mock-endocrine-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-endocrine",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+    "heading": "17.6 Diseases and Disorders of the Endocrine System"
+   },
+   "stem": "Which condition is autoimmune and leads to excess thyroid hormone production?",
+   "choices": [
+    "Diabetes insipidus",
+    "Graves disease",
+    "Cushing syndrome",
+    "Type 1 diabetes"
+   ],
+   "correct_index": 1,
+   "explanation": "Graves disease is an autoimmune cause of hyperthyroidism.",
+   "objective_id": "objective-endocrine"
+  },
+  {
+   "id": "mock-endocrine-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-endocrine",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+    "heading": "17.6 Diseases and Disorders of the Endocrine System"
+   },
+   "stem": "Which disorder's name refers to high blood glucose from impaired insulin production or action?",
+   "choices": [
+    "Diabetes mellitus",
+    "Diabetes insipidus",
+    "Hypothyroidism",
+    "Goiter"
+   ],
+   "correct_index": 0,
+   "explanation": "Diabetes mellitus refers to glucose regulation and insulin.",
+   "objective_id": "objective-endocrine"
+  },
+  {
+   "id": "mock-endocrine-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-endocrine",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+    "heading": "17.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Endocrine System"
+   },
+   "stem": "Which structure is removed in a hypophysectomy?",
+   "choices": [
+    "Pancreas",
+    "Adrenal gland",
+    "Pituitary gland",
+    "Thyroid gland"
+   ],
+   "correct_index": 2,
+   "explanation": "Hypophysectomy denotes removal of the pituitary.",
+   "objective_id": "objective-endocrine"
+  },
+  {
+   "id": "mock-reproductive-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-reproductive",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+    "heading": "7.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Female Reproductive System"
+   },
+   "stem": "Which structure is removed in a hysterectomy?",
+   "choices": [
+    "Uterine tube only",
+    "Ovary",
+    "Uterus",
+    "Prostate"
+   ],
+   "correct_index": 2,
+   "explanation": "Hyster refers to the uterus and -ectomy indicates removal.",
+   "objective_id": "objective-reproductive"
+  },
+  {
+   "id": "mock-reproductive-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-reproductive",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch08-obstetrics-terminology.md",
+    "heading": "8.4 Fertilization, Pregnancy, Labor, Delivery, Newborn Care, and Postpartum Care"
+   },
+   "stem": "What structure connects the fetus to the placenta?",
+   "choices": [
+    "Cervix",
+    "Uterine tube",
+    "Endometrium",
+    "Umbilical cord"
+   ],
+   "correct_index": 3,
+   "explanation": "The umbilical cord connects the fetus with the placenta.",
+   "objective_id": "objective-reproductive"
+  },
+  {
+   "id": "mock-urinary-003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-urinary",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+    "heading": "5.5 Physiology of the Urinary System"
+   },
+   "stem": "Which term indicates excessive urine production rather than a painful void?",
+   "choices": [
+    "Hematuria",
+    "Polyuria",
+    "Anuria",
+    "Dysuria"
+   ],
+   "correct_index": 1,
+   "explanation": "Poly- indicates excessive and the term refers to urine volume.",
+   "objective_id": "objective-urinary"
+  },
+  {
+   "id": "mock-urinary-004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-urinary",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+    "heading": "5.6 Diseases and Disorders of the Urinary System"
+   },
+   "stem": "Which term names the presence or formation of stones in the kidney?",
+   "choices": [
+    "Nephrolithiasis",
+    "Hematuria",
+    "Dysuria",
+    "Pyelonephritis"
+   ],
+   "correct_index": 0,
+   "explanation": "Nephrolithiasis combines kidney and stone word parts.",
+   "objective_id": "objective-urinary"
+  },
+  {
+   "id": "mock-urinary-005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-urinary",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+    "heading": "5.7 Medical Specialists, Diagnostic Testing, and Procedures Related to the Urinary System"
+   },
+   "stem": "Which procedure specifically uses a scope to examine a ureter?",
+   "choices": [
+    "Ureteroscopy",
+    "Urinalysis",
+    "Cystoscopy",
+    "Hemodialysis"
+   ],
+   "correct_index": 0,
+   "explanation": "Ureteroscopy identifies the ureter as the target of visual examination.",
+   "objective_id": "objective-urinary"
+  },
+  {
+   "id": "mock-digestive-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-digestive",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+    "heading": "12.9 Glossary"
+   },
+   "stem": "Which term is defined as: A serous membrane lining the cavity of the abdomen and covering the abdominal organs?",
+   "choices": [
+    "Peritoneum",
+    "Uvula",
+    "Defecation",
+    "Palpate"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-digestive"
+  },
+  {
+   "id": "mock-urinary-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-urinary",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+    "heading": "5.9 Glossary"
+   },
+   "stem": "Which term is defined as: Circular muscles that constrict and close a natural body passage; in the urinary system, they control the release of urine from the bladder?",
+   "choices": [
+    "Diuresis",
+    "Sphincters",
+    "End-stage renal disease",
+    "Urinary catheterization"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-urinary"
+  },
+  {
+   "id": "mock-muscular-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-muscular",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+    "heading": "14.9 Glossary"
+   },
+   "stem": "Which term is defined as: Skilled health care workers who work under the supervision of a physical therapist to provide therapy services?",
+   "choices": [
+    "Hemiplegia",
+    "Gastrocnemius",
+    "Physical therapist assistants",
+    "Rectus abdominis"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-muscular"
+  },
+  {
+   "id": "mock-word-parts-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does the suffix -poiesis, -poietic mean?",
+   "choices": [
+    "Breathing",
+    "Berry shaped",
+    "Substance that produces/causes",
+    "Production, manufacture of"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does the prefix amphi- mean?",
+   "choices": [
+    "Double, both sides",
+    "Old age",
+    "Within, inner",
+    "All"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+    "heading": "13.2 Word Components Related to the Skeletal System"
+   },
+   "stem": "What does the word root chondr (as spelled in the skeletal chapter) mean?",
+   "choices": [
+    "Blood",
+    "Cartilage",
+    "Stomach",
+    "Gallbladder"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c004",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What does the word root gastr mean?",
+   "choices": [
+    "Vessel",
+    "Red",
+    "Stomach",
+    "Cell"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c005",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What does the word root gynec mean?",
+   "choices": [
+    "Kidney",
+    "Artery",
+    "Hearing",
+    "Female reproductive system"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-skeletal-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-skeletal",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+    "heading": "13.9 Glossary"
+   },
+   "stem": "Which term is defined as: Inflammation of an intervertebral disk?",
+   "choices": [
+    "Diskitis",
+    "Coccyx",
+    "Tarsals",
+    "Fibula"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-skeletal"
+  },
+  {
+   "id": "mock-nervous-senses-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-nervous-senses",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch15-sensory-system-terminology.md",
+    "heading": "15.8 Glossary"
+   },
+   "stem": "Which term is defined as: A small anvil-shaped bone in the middle ear, connecting the malleus to the stapes?",
+   "choices": [
+    "Stye",
+    "Incus",
+    "Presbycusis",
+    "Amblyopia"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-nervous-senses"
+  },
+  {
+   "id": "mock-skeletal-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-skeletal",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+    "heading": "13.9 Glossary"
+   },
+   "stem": "Which term is defined as: The surgical immobilization of a joint by fusion of the adjacent bones?",
+   "choices": [
+    "Fibula",
+    "Diskectomy",
+    "Arthrodesis",
+    "Scapula"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-skeletal"
+  },
+  {
+   "id": "mock-word-parts-c006",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does the prefix quadri- mean?",
+   "choices": [
+    "Normal",
+    "Within, inside",
+    "Many, multiple",
+    "Four"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-integumentary-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-integumentary",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+    "heading": "3.8 Glossary"
+   },
+   "stem": "Which term is defined as: Thickened, white patches on the mucous membranes of the mouth, tongue, or cheek?",
+   "choices": [
+    "Leukoplakia",
+    "Vascularized",
+    "Keratin",
+    "Keloid"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-integumentary"
+  },
+  {
+   "id": "mock-word-parts-c007",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does the suffix -coccus mean?",
+   "choices": [
+    "Disease, abnormality",
+    "Berry shaped",
+    "Process of visual examination",
+    "To stop"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c008",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does the prefix ambi-, ambo- mean?",
+   "choices": [
+    "Below, beneath, deficient",
+    "Rapid, fast",
+    "Both",
+    "Beyond, beside, after"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c009",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does the suffix -spasm mean?",
+   "choices": [
+    "Tumor",
+    "Instrument used to measure",
+    "Formation, development",
+    "Sudden, involuntary"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-muscular-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-muscular",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch14-muscular-system-terminology.md",
+    "heading": "14.9 Glossary"
+   },
+   "stem": "Which term is defined as: The action of turning outward the sole of the foot away from the body’s midline?",
+   "choices": [
+    "Eversion",
+    "Tenomyoplasty",
+    "Tendonitis",
+    "Hypertrophy"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-muscular"
+  },
+  {
+   "id": "mock-word-parts-c010",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What does the word root bronch mean?",
+   "choices": [
+    "Cartilage",
+    "Bronchus/lung",
+    "Hearing",
+    "Chest"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c011",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does the suffix -trophic, -trophy mean?",
+   "choices": [
+    "Excessive flow",
+    "Intense fear of",
+    "Growth, development",
+    "Surgical reconstruction"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-cardiovascular-lymphatic-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-cardiovascular-lymphatic",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+    "heading": "9.9 Glossary"
+   },
+   "stem": "Which term is defined as: A treatment to dissolve dangerous clots in blood vessels, improve blood flow, and prevent damage to tissues and organs?",
+   "choices": [
+    "Heart failure",
+    "Ischemia",
+    "Stethoscope",
+    "Thrombolysis"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+   "id": "mock-integumentary-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-integumentary",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+    "heading": "3.8 Glossary"
+   },
+   "stem": "Which term is defined as: The habit of biting the nails?",
+   "choices": [
+    "Onychophagia",
+    "Onycholysis",
+    "Mole",
+    "Rule of Nines"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-integumentary"
+  },
+  {
+   "id": "mock-body-overview-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-body-overview",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+    "heading": "2.9 Glossary"
+   },
+   "stem": "Which term is defined as: The body cavity that includes the thoracic and abdominopelvic cavities?",
+   "choices": [
+    "Inferior or caudal",
+    "Ventral cavity",
+    "Frontal plane",
+    "Superior or cranial"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-body-overview"
+  },
+  {
+   "id": "mock-cardiovascular-lymphatic-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-cardiovascular-lymphatic",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch09-cardiovascular-system-terminology.md",
+    "heading": "9.9 Glossary"
+   },
+   "stem": "Which term is defined as: A condition in which one or more of the heart’s valves do not function properly, affecting blood flow within the heart?",
+   "choices": [
+    "Cerebrovascular disease",
+    "Murmur",
+    "Valvular heart disease",
+    "Ischemia"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+   "id": "mock-body-overview-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-body-overview",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+    "heading": "2.9 Glossary"
+   },
+   "stem": "Which term is defined as: A position above or higher than another part of the body. For example, the head is superior to the neck?",
+   "choices": [
+    "Frontal plane",
+    "Inferior or caudal",
+    "Ventral cavity",
+    "Superior or cranial"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-body-overview"
+  },
+  {
+   "id": "mock-reproductive-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-reproductive",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch06-male-reproductive-system-terminology.md",
+    "heading": "6.9 Glossary"
+   },
+   "stem": "Which term is defined as: A laboratory test that increases the amount of DNA or RNA in a sample to detect the presence of specific organisms, such as bacteria or viruses?",
+   "choices": [
+    "Nucleic acid amplification testing",
+    "Testicular torsion",
+    "Spermatic cord",
+    "Radical laparoscopic prostatectomy"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-reproductive"
+  },
+  {
+   "id": "mock-endocrine-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-endocrine",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+    "heading": "17.9 Glossary"
+   },
+   "stem": "Which term is defined as: A hormone produced by the pituitary gland, stimulating the adrenal cortex to produce cortisol and other hormones?",
+   "choices": [
+    "Hyperparathyroidism",
+    "Adrenocorticotropic hormone",
+    "Hyperglycemia",
+    "Pineal gland"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-endocrine"
+  },
+  {
+   "id": "mock-respiratory-c001",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-respiratory",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+    "heading": "4.9 Glossary"
+   },
+   "stem": "Which term is defined as: A sleep disorder characterized by pauses in breathing or periods of shallow breathing during sleep?",
+   "choices": [
+    "Ventilation",
+    "Metastases",
+    "Obstructive sleep apnea",
+    "Endotracheal tube"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-respiratory"
+  },
+  {
+   "id": "mock-digestive-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-digestive",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch12-digestive-system-terminology.md",
+    "heading": "12.9 Glossary"
+   },
+   "stem": "Which term is defined as: The opening at the end of the digestive tract where feces leave the body?",
+   "choices": [
+    "Amino acids",
+    "Colon resection with colostomy",
+    "Obesity",
+    "Anus"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-digestive"
+  },
+  {
+   "id": "mock-word-parts-c012",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What does the word root cyst mean?",
+   "choices": [
+    "Bladder or cyst",
+    "White",
+    "Joint",
+    "Esophagus"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c013",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does the prefix extra-, extro- mean?",
+   "choices": [
+    "Below, beneath",
+    "Beyond, outside of, outward",
+    "Under, beneath",
+    "In front of, before, preceding"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c014",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What does the word root duoden mean?",
+   "choices": [
+    "Stomach",
+    "Larynx",
+    "Duodenum",
+    "Cell"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-urinary-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-urinary",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch05-urinary-system-terminology.md",
+    "heading": "5.9 Glossary"
+   },
+   "stem": "Which term is defined as: Study of the physiology and diseases of the kidneys?",
+   "choices": [
+    "Retrograde pyelography",
+    "Nephroscope",
+    "Chronic kidney disease",
+    "Nephrology"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-urinary"
+  },
+  {
+   "id": "mock-body-overview-c003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-body-overview",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch02-medical-language-related-to-the-whole-body.md",
+    "heading": "2.9 Glossary"
+   },
+   "stem": "Which term is defined as: A position below or lower than another part of the body?",
+   "choices": [
+    "Inferior or caudal",
+    "Ventral cavity",
+    "Dorsal cavity",
+    "Superior or cranial"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-body-overview"
+  },
+  {
+   "id": "mock-endocrine-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-endocrine",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+    "heading": "17.9 Glossary"
+   },
+   "stem": "Which term is defined as: A hormone produced by the parathyroid glands that regulates calcium and phosphate balance in the blood and bone metabolism?",
+   "choices": [
+    "Endocrinologists",
+    "Parathyroid hormone",
+    "Hyperglycemia",
+    "Dwarfism"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-endocrine"
+  },
+  {
+   "id": "mock-endocrine-c003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-endocrine",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch17-endocrine-system-terminology.md",
+    "heading": "17.9 Glossary"
+   },
+   "stem": "Which term is defined as: The study of the structure, function, and disorders of the endocrine system?",
+   "choices": [
+    "Adenoma",
+    "Cushing’s disease",
+    "Endocrinology",
+    "Human growth hormone"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-endocrine"
+  },
+  {
+   "id": "mock-nervous-senses-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-nervous-senses",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch16-nervous-system-terminology.md",
+    "heading": "16.9 Glossary"
+   },
+   "stem": "Which term is defined as: A medical doctor specializing in the diagnosis, prevention, study, and treatment of mental disorders, including prescribing medication?",
+   "choices": [
+    "Neurosurgeons",
+    "Psychology",
+    "Hematoma",
+    "Psychiatrist"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-nervous-senses"
+  },
+  {
+   "id": "mock-word-parts-c015",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does the suffix -plasm mean?",
+   "choices": [
+    "Growth, substance, formation",
+    "Vision condition",
+    "Tumor",
+    "Excessive flow"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-reproductive-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-reproductive",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch07-female-reproductive-system-terminology.md",
+    "heading": "7.9 Glossary"
+   },
+   "stem": "Which term is defined as: Another term for lymph node dissection, often used in the context of cancer treatment?",
+   "choices": [
+    "Radical hysterectomy",
+    "Lymphadenectomy",
+    "Menometrorrhagia",
+    "Rectocele"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-reproductive"
+  },
+  {
+   "id": "mock-word-parts-c016",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What does the word root hemat mean?",
+   "choices": [
+    "Joint",
+    "Sugar",
+    "Blood",
+    "White"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-cardiovascular-lymphatic-c003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-cardiovascular-lymphatic",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch11-lymphatic-and-immune-systems-terminology.md",
+    "heading": "11.9 Glossary"
+   },
+   "stem": "Which term is defined as: A process to ensure organ compatibility between a donor and recipient, involving the identification of unique human leukocyte antigens (HLAs)?",
+   "choices": [
+    "Autoimmune disease",
+    "Human immunodeficiency virus",
+    "Chyle",
+    "Tissue typing"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-cardiovascular-lymphatic"
+  },
+  {
+   "id": "mock-skeletal-c003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-skeletal",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch13-skeletal-system-terminology.md",
+    "heading": "13.9 Glossary"
+   },
+   "stem": "Which term is defined as: The medial bone of the forearm, on the same side as the pinky finger?",
+   "choices": [
+    "Ulna",
+    "Ischium",
+    "Articular disks",
+    "Pubic symphysis"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-skeletal"
+  },
+  {
+   "id": "mock-integumentary-c003",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-integumentary",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch03-integumentary-system-terminology.md",
+    "heading": "3.8 Glossary"
+   },
+   "stem": "Which term is defined as: Jock itch; causes an itchy, burning rash in the groin area?",
+   "choices": [
+    "Shingles",
+    "Tinea cruris",
+    "Petechiae",
+    "Human papillomavirus"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-integumentary"
+  },
+  {
+   "id": "mock-word-parts-c017",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does the prefix intro- mean?",
+   "choices": [
+    "Towards, to, near",
+    "Separated, derived from",
+    "Into, within",
+    "Below, beneath, deficient"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c018",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.4 Common Word Roots and Combining Vowels"
+   },
+   "stem": "What does the word root andr mean?",
+   "choices": [
+    "Kidney",
+    "Chest",
+    "Sugar",
+    "Male"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c019",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does the suffix -scopic mean?",
+   "choices": [
+    "Visual examination",
+    "Surgical fixation, suspension",
+    "Excessive flow",
+    "Produced by"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c020",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.5 Common Suffixes"
+   },
+   "stem": "What does the suffix -stasis mean?",
+   "choices": [
+    "Surgical reconstruction",
+    "To stop",
+    "Instrument used to cut",
+    "Instrument used to measure"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c021",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does the prefix infra- mean?",
+   "choices": [
+    "Separated, derived from",
+    "Double, both sides",
+    "Below, beneath",
+    "Within, inner"
+   ],
+   "correct_index": 2,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-respiratory-c002",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-respiratory",
+   "level": 3,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch04-respiratory-system-terminology.md",
+    "heading": "4.9 Glossary"
+   },
+   "stem": "Which term is defined as: An infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus?",
+   "choices": [
+    "Sputum culture",
+    "Metastases",
+    "Mechanical ventilator",
+    "Pneumonia"
+   ],
+   "correct_index": 3,
+   "explanation": "The chapter glossary defines this term.",
+   "objective_id": "objective-respiratory"
+  },
+  {
+   "id": "mock-word-parts-c022",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 1,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does the prefix brachy- mean?",
+   "choices": [
+    "Short",
+    "Excessive, beyond",
+    "Small amount",
+    "Below, beneath, deficient"
+   ],
+   "correct_index": 0,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  },
+  {
+   "id": "mock-word-parts-c023",
+   "event_id": "medical-terminology",
+   "unit_id": "unit-word-parts",
+   "level": 2,
+   "source": {
+    "file": "events/medical-terminology/sources/markdown/ch01-foundational-concepts-identifying-word-parts.md",
+    "heading": "1.3 Common Prefixes"
+   },
+   "stem": "What does the prefix tri- mean?",
+   "choices": [
+    "Towards, to, near",
+    "Three",
+    "Self, by yourself",
+    "Double, both sides"
+   ],
+   "correct_index": 1,
+   "explanation": "The chapter lists this meaning.",
+   "objective_id": "objective-word-parts"
+  }
+ ],
+ "tests": [
+  {
+   "id": "mock-test-a",
+   "title": "Medical Terminology Mock Test A",
+   "question_ids": [
+    "mock-word-parts-027",
+    "mock-skeletal-001",
+    "mock-word-parts-013",
+    "mock-integumentary-002",
+    "mock-cardiovascular-lymphatic-003",
+    "mock-cardiovascular-lymphatic-002",
+    "mock-reproductive-001",
+    "mock-integumentary-001",
+    "mock-digestive-002",
+    "mock-word-parts-007",
+    "mock-endocrine-001",
+    "mock-nervous-senses-001",
+    "mock-word-parts-045",
+    "mock-word-parts-033",
+    "mock-word-parts-011",
+    "mock-word-parts-037",
+    "mock-skeletal-004",
+    "mock-word-parts-021",
+    "mock-word-parts-031",
+    "mock-word-parts-023",
+    "mock-word-parts-017",
+    "mock-endocrine-002",
+    "mock-nervous-senses-002",
+    "mock-word-parts-001",
+    "mock-word-parts-041",
+    "mock-word-parts-015",
+    "mock-muscular-002",
+    "mock-skeletal-003",
+    "mock-urinary-001",
+    "mock-respiratory-003",
+    "mock-word-parts-019",
+    "mock-nervous-senses-003",
+    "mock-word-parts-039",
+    "mock-word-parts-003",
+    "mock-word-parts-035",
+    "mock-word-parts-025",
+    "mock-word-parts-043",
+    "mock-respiratory-002",
+    "mock-muscular-001",
+    "mock-digestive-001",
+    "mock-reproductive-003",
+    "mock-respiratory-001",
+    "mock-word-parts-005",
+    "mock-word-parts-009",
+    "mock-body-overview-001",
+    "mock-urinary-002",
+    "mock-reproductive-002",
+    "mock-body-overview-002",
+    "mock-cardiovascular-lymphatic-001",
+    "mock-word-parts-029"
+   ]
+  },
+  {
+   "id": "mock-test-b",
+   "title": "Medical Terminology Mock Test B",
+   "question_ids": [
+    "mock-urinary-003",
+    "mock-word-parts-026",
+    "mock-word-parts-002",
+    "mock-digestive-003",
+    "mock-word-parts-034",
+    "mock-word-parts-016",
+    "mock-nervous-senses-005",
+    "mock-word-parts-014",
+    "mock-muscular-005",
+    "mock-endocrine-005",
+    "mock-body-overview-005",
+    "mock-word-parts-040",
+    "mock-endocrine-003",
+    "mock-word-parts-042",
+    "mock-word-parts-004",
+    "mock-skeletal-006",
+    "mock-body-overview-003",
+    "mock-word-parts-006",
+    "mock-word-parts-008",
+    "mock-integumentary-003",
+    "mock-body-overview-004",
+    "mock-urinary-005",
+    "mock-word-parts-020",
+    "mock-integumentary-005",
+    "mock-word-parts-012",
+    "mock-skeletal-005",
+    "mock-word-parts-018",
+    "mock-digestive-004",
+    "mock-reproductive-004",
+    "mock-urinary-004",
+    "mock-word-parts-030",
+    "mock-muscular-004",
+    "mock-word-parts-032",
+    "mock-word-parts-010",
+    "mock-word-parts-024",
+    "mock-word-parts-038",
+    "mock-cardiovascular-lymphatic-005",
+    "mock-endocrine-004",
+    "mock-reproductive-005",
+    "mock-cardiovascular-lymphatic-004",
+    "mock-nervous-senses-004",
+    "mock-word-parts-044",
+    "mock-digestive-005",
+    "mock-respiratory-004",
+    "mock-word-parts-036",
+    "mock-integumentary-004",
+    "mock-word-parts-028",
+    "mock-muscular-003",
+    "mock-respiratory-005",
+    "mock-word-parts-022"
+   ]
+  },
+  {
+   "id": "mock-test-c",
+   "title": "Medical Terminology Mock Test C",
+   "question_ids": [
+    "mock-digestive-c001",
+    "mock-urinary-c001",
+    "mock-muscular-c001",
+    "mock-word-parts-c001",
+    "mock-word-parts-c002",
+    "mock-word-parts-c003",
+    "mock-word-parts-c004",
+    "mock-word-parts-c005",
+    "mock-skeletal-c001",
+    "mock-nervous-senses-c001",
+    "mock-skeletal-c002",
+    "mock-word-parts-c006",
+    "mock-integumentary-c001",
+    "mock-word-parts-c007",
+    "mock-word-parts-c008",
+    "mock-word-parts-c009",
+    "mock-muscular-c002",
+    "mock-word-parts-c010",
+    "mock-word-parts-c011",
+    "mock-cardiovascular-lymphatic-c001",
+    "mock-integumentary-c002",
+    "mock-body-overview-c001",
+    "mock-cardiovascular-lymphatic-c002",
+    "mock-body-overview-c002",
+    "mock-reproductive-c001",
+    "mock-endocrine-c001",
+    "mock-respiratory-c001",
+    "mock-digestive-c002",
+    "mock-word-parts-c012",
+    "mock-word-parts-c013",
+    "mock-word-parts-c014",
+    "mock-urinary-c002",
+    "mock-body-overview-c003",
+    "mock-endocrine-c002",
+    "mock-endocrine-c003",
+    "mock-nervous-senses-c002",
+    "mock-word-parts-c015",
+    "mock-reproductive-c002",
+    "mock-word-parts-c016",
+    "mock-cardiovascular-lymphatic-c003",
+    "mock-skeletal-c003",
+    "mock-integumentary-c003",
+    "mock-word-parts-c017",
+    "mock-word-parts-c018",
+    "mock-word-parts-c019",
+    "mock-word-parts-c020",
+    "mock-word-parts-c021",
+    "mock-respiratory-c002",
+    "mock-word-parts-c022",
+    "mock-word-parts-c023"
+   ]
+  }
+ ]
 }

@@ -1,0 +1,66 @@
+[
+ {
+  "id": "ml01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The Tamparo PDF is `copyrighted` in the manifest and card text follows it closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "ml02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "Ritter and Graham is an official reference (the sample questions cite it) but is not in the repo; real questions may draw on it. The Fremgen excerpt is only three chapters and was not used for items.",
+  "affects": "all"
+ },
+ {
+  "id": "ml03",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "About 60% of the items are Key Term definitions, which test vocabulary more than application. More scenario questions (consent cases, negligence cases, confidentiality cases) are needed.",
+  "affects": "all"
+ },
+ {
+  "id": "ml04",
+  "category": "legal",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Items state what the textbook says (a U.S. text, edition 8). Laws change and vary by state; statute lengths and court cases are not used as exam answers. Reproductive and end-of-life court decisions have changed since publication and were not used for items beyond the text's own facts.",
+  "affects": "u10,u11"
+ },
+ {
+  "id": "ml05",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Distractors for Key Term items are other terms from the same chapter, chosen at random; some are easy to rule out. Some Key Terms that came out of the PDF with merged text were excluded by hand.",
+  "affects": "all"
+ },
+ {
+  "id": "ml06",
+  "category": "quality",
+  "severity": "low",
+  "status": "open",
+  "issue": "Several answer options were lengthened by hand to avoid a giveaway; a validator warning about answer length still lists 19 items.",
+  "affects": "all"
+ },
+ {
+  "id": "ml07",
+  "category": "source-vs-fact",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Two items repeat dates exactly as the text gives them and should be checked against other sources: Oregon's 1999 rationing program (ch. 13) and the first hospice formed by Cecily Saunders in London in 1965 (ch. 16). Real-world dates for these may differ.",
+  "affects": "u9,u11"
+ },
+ {
+  "id": "ml08",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Re-checked the hand-written items against the quoted passages (four Ds, informed consent topics, Title VII 15 employees, FMLA 1993, Truth in Lending four installments, Fair Credit Billing 60 days, AMA 1847, Nixon 1974 commission): all match the text.",
+  "affects": "all"
+ }
+]

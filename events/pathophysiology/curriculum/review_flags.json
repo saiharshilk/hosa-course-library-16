@@ -1,0 +1,58 @@
+[
+ {
+  "id": "pa01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The Frazier PDF is `copyrighted` in the manifest and the card text follows it closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "pa02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "iCEV and Zelman are official references but not in the repo; real questions may draw on them.",
+  "affects": "all"
+ },
+ {
+  "id": "pa03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Items cover disease definitions and glossary terms only. Etiology, signs and symptoms, diagnosis and treatment, and the lab tests in Appendix I, are not covered, though real questions ask about them. A second pass is needed.",
+  "affects": "all"
+ },
+ {
+  "id": "pa04",
+  "category": "conversion",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The PDF text dropped ligatures (fi, fl, ff, th). Card text was repaired by a spell-checker script and spot-checked, but a stray error may remain. Remaining unknown words in card text were checked: all are medical terms, and the merged or broken ones were fixed or removed.",
+  "affects": "all"
+ },
+ {
+  "id": "pa05",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Distractors for the 'which term means' items are other glossary terms from the same body system, chosen at random; some are easy to rule out. Glossary entries that came out merged were excluded by hand, but the rest were not each verified.",
+  "affects": "all"
+ },
+ {
+  "id": "pa06",
+  "category": "medical",
+  "severity": "low",
+  "status": "open",
+  "issue": "Descriptions come from one edition of one textbook. Statistics such as case counts were not used in items.",
+  "affects": "all"
+ },
+ {
+  "id": "pa07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Checked every definition item for answer words leaking into the stem; reworded three stems (closed reduction, clean-catch specimen, hyaline membrane). Definition items such as thyroidectomy and urethritis keep the word-part in the definition by nature.",
+  "affects": "u1,u3,u10"
+ }
+]

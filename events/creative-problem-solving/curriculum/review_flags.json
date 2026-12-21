@@ -1,0 +1,58 @@
+[
+ {
+  "id": "cp01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "Textbooks are `copyrighted` or `unknown`. Confirm rights before public release.",
+  "affects": "all"
+ },
+ {
+  "id": "cp02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "Two named references are missing (Adair; Thinknetic's Critical Thinking and Logic Mastery) and HOSA's sample questions cite Sternad, Adair and McShane pages. Real Round One questions can ask things these cards do not cover (e.g. QWERTY and invisible rules, the classic decision-making steps, the team charter).",
+  "affects": "all"
+ },
+ {
+  "id": "cp03",
+  "category": "coverage",
+  "severity": "high",
+  "status": "open",
+  "issue": "Thin: about 15 facts per unit. McShane ch06 and ch07 (130 KB each) are covered by 16 and 15 facts; the critical thinking book chapters by a few facts each.",
+  "affects": "all"
+ },
+ {
+  "id": "cp04",
+  "category": "accuracy",
+  "severity": "medium",
+  "status": "partly-resolved",
+  "issue": "Review pass: checked the riskiest stems against the text. Confirmed 'Red Herring' is the fallacy that throws out an irrelevant issue (card renamed) and that the 'visualize the ideal outcome' step belongs to planning a chosen solution (stem reworded). Also confirmed the Mercier and Sperber quote, the Paul-Elder framework and the 5 problem-solving steps. Mindset statements are paraphrased from the book's boxes.",
+  "affects": "all"
+ },
+ {
+  "id": "cp05",
+  "category": "distractors",
+  "severity": "medium",
+  "status": "open",
+  "issue": "All distractors were hand-written; some are loosely worded or repeat other answers (e.g. mindset questions use the other mindsets as wrong answers).",
+  "affects": "all"
+ },
+ {
+  "id": "cp06",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Round Two (15-minute prep, 10-minute presentation, rubric) is not covered with practice problems.",
+  "affects": "all"
+ },
+ {
+  "id": "cp07",
+  "category": "level",
+  "severity": "low",
+  "status": "open",
+  "issue": "The Critical Thinking book copy was converted from a PDF with some OCR noise; facts were taken from clean sentences.",
+  "affects": "all"
+ }
+]

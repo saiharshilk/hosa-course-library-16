@@ -1,0 +1,42 @@
+{
+ "event_id": "pharmacology",
+ "derived": false,
+ "authority": "HOSA Pharmacology Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-basic",
+   "title": "Basic Concepts in Pharmacology",
+   "weight_percent": 15
+  },
+  {
+   "id": "o-legal",
+   "title": "Ethical and Legal Responsibilities",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-peds",
+   "title": "Pediatrics and Geriatrics Adaptations",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-drugs",
+   "title": "Drug Names, Classifications, Actions, and Interactions",
+   "weight_percent": 30
+  },
+  {
+   "id": "o-admin",
+   "title": "Drug Administration",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-dose",
+   "title": "Drug Measurement, Dosage, Conversions",
+   "weight_percent": 10
+  },
+  {
+   "id": "o-tech",
+   "title": "Technologies",
+   "weight_percent": 5
+  }
+ ]
+}

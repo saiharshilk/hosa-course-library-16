@@ -1,0 +1,3824 @@
+[
+ {
+  "id": "bd-u1-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What are age beliefs, as defined in Breaking the Age Code?",
+  "choices": [
+   "Mental maps of how we expect older people to behave based on age",
+   "Medical tests that measure biological age",
+   "Rules about how old people may dress",
+   "Laws that set the retirement age and the pension rules for workers"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "Age beliefs are mental maps of how we expect older people to behave based on age"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does structural bias refer to?",
+  "choices": [
+   "The personal dislike that one individual feels toward another person",
+   "Policies or practices of institutions that discriminate, such as against workers or patients",
+   "The personal dislike one person feels for another",
+   "A bias that only affects children"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "Structural bias refers to policies or practices of societal institutions"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is Levy's framework that explains how negative age beliefs harm health?",
+  "choices": [
+   "Attachment theory",
+   "Terror management theory",
+   "Stereotype embodiment theory (SET)",
+   "Social cognitive theory"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "stereotype embodiment theory (SET)"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "About how many studies by other scientists have confirmed the effects of positive and negative age beliefs?",
+  "choices": [
+   "About fifty, in one country",
+   "Over ten thousand, in every country",
+   "About ten, in two countries",
+   "Over four hundred, on five continents"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "confirmed by over four hundred studies conducted by other scientists in five continents"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Through which three pathways do age beliefs act on health?",
+  "choices": [
+   "Psychological, behavioral and biological",
+   "Genetic, chemical and physical",
+   "Social, medical and educational",
+   "Legal, financial and political"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "three pathways age beliefs use to act on health outcomes: psychological, behavioral, and biological"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "When do the worst effects of negative age beliefs hit us?",
+  "choices": [
+   "When we are young children and first hear the stereotypes at home",
+   "When we get older, because the beliefs become self-relevant",
+   "At age twenty, when we start work",
+   "In childhood, when we first hear them"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "The worst effects of negative age beliefs don’t hit us until we get older because of the self-relevance"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Why are we especially susceptible to negative age stereotypes?",
+  "choices": [
+   "They are taught in medical school only",
+   "We hear them only from our doctors and never from our own families",
+   "We absorb them decades before they refer to our own age group",
+   "We hear them only from doctors"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "age stereotypes decades before they refer to our own age group"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "How did Levy present age stereotypes in experiments to study their effects?",
+  "choices": [
+   "By direct commands",
+   "Only in written exams",
+   "Only in long lectures",
+   "Subliminally"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "an effective way to activate age stereotypes is to present them subliminally"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Are age beliefs the same as optimistic or pessimistic thinking?",
+  "choices": [
+   "No, they are not the same thing",
+   "Yes, they are identical",
+   "Only in older people",
+   "Only in children"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "age beliefs are not the same thing as pessimistic or optimistic thinking"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 2,
+  "stem": "Which gene did Levy find age beliefs can buffer against dementia risk for?",
+  "choices": [
+   "CFTR",
+   "APOE ε4",
+   "HTT",
+   "BRCA1"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch02-introduction-ideas-bouncing-between-the-us-and-japan.md",
+   "heading": "age beliefs can even act as a buffer against developing dementia in people who carry the dreaded Alzheimer’s gene, APOE ε4"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "How long did the positive age stereotype activation take to improve memory and gait in Levy's lab?",
+  "choices": [
+   "About ten months",
+   "About ten weeks",
+   "About ten minutes",
+   "About ten days"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch02-introduction-ideas-bouncing-between-the-us-and-japan.md",
+   "heading": "by activating positive age stereotypes for just ten minutes or so"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "What did Levy want to learn by going to Japan?",
+  "choices": [
+   "How to build a hospital",
+   "How to cure a disease",
+   "How to design a hospital building suited to an older population",
+   "How people aged and thought differently about aging there"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch02-introduction-ideas-bouncing-between-the-us-and-japan.md",
+   "heading": "investigate how people aged and thought differently about aging in Japan"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "What kind of science is social psychology, as Levy describes it?",
+  "choices": [
+   "The science of how individuals' thinking, behavior and health are affected by their society and groups",
+   "The science of drugs and doses",
+   "The science of money and trade",
+   "The science of drugs, doses and how medicines are given to patients"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch02-introduction-ideas-bouncing-between-the-us-and-japan.md",
+   "heading": "social psychology, the science of how individuals’ thinking, behavior, and health are impacted by their society"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "What is a rough guide for who counts as an 'older person' in this book?",
+  "choices": [
+   "Someone over ninety",
+   "Someone at least in their fifties, with no set threshold",
+   "Someone over seventy-five only",
+   "Only people over ninety, since the book sets a strict age threshold"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch03-1-the-pictures-in-our-head.md",
+   "heading": "I’m usually referring to someone who is at least in their fifties"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u1-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u1",
+  "level": 3,
+  "stem": "Which type of memory did Levy test in a cross-cultural study, which specialists say declines with age?",
+  "choices": [
+   "Motor memory",
+   "Sensory memory",
+   "Episodic memory",
+   "Muscle memory"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch04-2-anatomy-of-a-senior-moment.md",
+   "heading": "I designed the study to test the type of memory that cognitive specialists often claim declines with old"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which cultures did Levy compare to study age beliefs and memory?",
+  "choices": [
+   "Only Japanese, French and American hearing cultures in one comparison",
+   "Only Indian culture",
+   "Only Japanese culture",
+   "Chinese, American Deaf and American hearing cultures"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch04-2-anatomy-of-a-senior-moment.md",
+   "heading": "I chose Chinese culture for its two thousand years of Confucian values"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which group of older participants had the most negative age beliefs and worst memory?",
+  "choices": [
+   "The American hearing group",
+   "The Deaf American group",
+   "The Chinese group",
+   "The Japanese group"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch04-2-anatomy-of-a-senior-moment.md",
+   "heading": "Of the older participants, the American hearing group expressed the most-negative age beliefs and performed worse on all four memory tasks"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Within all three cultures, what did more positive age beliefs predict?",
+  "choices": [
+   "No change in memory",
+   "Higher memory scores",
+   "Shorter lives",
+   "Lower memory scores"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch04-2-anatomy-of-a-senior-moment.md",
+   "heading": "more-positive age beliefs predicted higher memory scores"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What do memory lapses have to do with age?",
+  "choices": [
+   "They are always a sign of dementia",
+   "They occur only after seventy",
+   "They can occur at any age and brains form new connections to compensate",
+   "They occur only after the age of seventy and always signal dementia"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch04-2-anatomy-of-a-senior-moment.md",
+   "heading": "memory lapses can occur at any age, and our brains form new connections in later life that can compensate"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Why does unconscious priming work so well?",
+  "choices": [
+   "It requires great effort",
+   "It makes participants angry so they pay closer attention to the task",
+   "It makes people angry",
+   "It bypasses the strategies we use to protect our existing age beliefs"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch04-2-anatomy-of-a-senior-moment.md",
+   "heading": "unconscious priming works so well is that it is able to bypass the psychological strategies we use to protect our existing positive or negative age beliefs"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What did older people primed with positive stereotypes for ten minutes do?",
+  "choices": [
+   "Improved their memory performance",
+   "Showed no change",
+   "Fell asleep",
+   "Lost their memory performance"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch04-2-anatomy-of-a-senior-moment.md",
+   "heading": "Participants who had been primed with positive age stereotypes for just ten minutes improved their memory performance"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What is 'perception without awareness' in priming?",
+  "choices": [
+   "Listening carefully",
+   "Words flashed fast enough to be absorbed but not consciously noticed",
+   "Seeing a long video",
+   "Words read slowly aloud so that every participant clearly notices them"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch04-2-anatomy-of-a-senior-moment.md",
+   "heading": "what is called “perception without"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Who is the 'Iron Nun' who completed over 350 triathlons?",
+  "choices": [
+   "Penelope Lively",
+   "Maggie Kuhn",
+   "Sister Madonna Buder",
+   "Wilhelmina Delco"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch05-3-old-and-fast.md",
+   "heading": "Sister Madonna Buder has completed over 350 triathlons, earning the nickname “The Iron Nun.”"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "What did participants with positive age beliefs show over an eighteen-year period?",
+  "choices": [
+   "Worse functional health",
+   "No difference in health",
+   "Faster aging",
+   "Much better functional health"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch05-3-old-and-fast.md",
+   "heading": "participants with positive age beliefs showed much better functional health over an eighteen-year period"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 2,
+  "stem": "Why did Levy run a lab experiment after the long-term study?",
+  "choices": [
+   "To be sure cause and effect were not the other way around",
+   "To shorten the study",
+   "To save money by ending the long-term study that came before it",
+   "To test a new drug"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch05-3-old-and-fast.md",
+   "heading": "I still had to be sure that the cause and effect were not the other way around"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "When did the priming effect on walking begin to fade in the lab study?",
+  "choices": [
+   "After about a year",
+   "After about an hour",
+   "After about a minute",
+   "It never faded"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch05-3-old-and-fast.md",
+   "heading": "the effect started to fade after an hour"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Over the two months of the study, what happened to the benefit of positive age beliefs?",
+  "choices": [
+   "It vanished",
+   "It stayed flat",
+   "It grew",
+   "It reversed"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch05-3-old-and-fast.md",
+   "heading": "this beneficial influence of positive age beliefs grew over the two months of the study"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "Are age beliefs a better predictor of later functional health than youthful exercise?",
+  "choices": [
+   "The text says they are always a worse predictor than youthful exercise",
+   "Yes, in all cases",
+   "They are unrelated",
+   "The text says they might be a better determinant"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch05-3-old-and-fast.md",
+   "heading": "age beliefs might even be a better determinant of later functional health than whether you exercised in your youth"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "What else do positive age beliefs help older people do?",
+  "choices": [
+   "Recover from illnesses and injuries",
+   "Avoid all injuries",
+   "Avoid every injury and illness that comes with growing older",
+   "Skip exercise"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch05-3-old-and-fast.md",
+   "heading": "Positive age beliefs not only offer the possibility of greater functional health in older people, they help them recover from illnesses and injuries, too"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u2-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u2",
+  "level": 3,
+  "stem": "What lesson does Wilhelmina Delco's story show about exercise?",
+  "choices": [
+   "Exercise is only for the young",
+   "It is never too late to start exercising",
+   "Aging bodies cannot improve",
+   "Swimming is unsafe"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch05-3-old-and-fast.md",
+   "heading": "it is never too late to start exercising, that the aging body responds extraordinarily well to exercise"
+  },
+  "objective_id": "o-age1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Who was the doctor who treated Auguste Deter in 1901?",
+  "choices": [
+   "Sigmund Freud",
+   "Carl Jung",
+   "Alois Alzheimer",
+   "Emil Kraepelin"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch06-4-brawny-brains-genes-aren-t-destiny.md",
+   "heading": "Auguste Deter came under the care of a doctor named Alois Alzheimer"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which study did Levy use to test age beliefs and brain scans?",
+  "choices": [
+   "The Nurses' Health Study",
+   "The Framingham Heart Study",
+   "The Framingham Heart Study of adult volunteers over several decades",
+   "The Baltimore Longitudinal Study of Aging"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch06-4-brawny-brains-genes-aren-t-destiny.md",
+   "heading": "the Baltimore Longitudinal Study of Aging, which has long been testing a group of volunteers with yearly brain scans"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which gene makes people more prone to Alzheimer's?",
+  "choices": [
+   "APOE ε4",
+   "APOE ε2",
+   "MTHFR",
+   "FTO"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch06-4-brawny-brains-genes-aren-t-destiny.md",
+   "heading": "people born with a certain gene called APOE ε4 are more prone to developing Alzheimer’s than others"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What is epigenetics?",
+  "choices": [
+   "A field that studies how fossils form in layers of rock over time",
+   "A field studying how factors affect gene expression",
+   "The study of fossils",
+   "The study of planets"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch06-4-brawny-brains-genes-aren-t-destiny.md",
+   "heading": "great advances have been made in a field called epigenetics"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What did positive age beliefs do for people with the risky APOE ε4 gene?",
+  "choices": [
+   "Increased their risk of dementia",
+   "Changed their genes into ε2",
+   "Reduced their risk of dementia",
+   "Had no effect"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch06-4-brawny-brains-genes-aren-t-destiny.md",
+   "heading": "These beliefs reduced the risk of dementia for all participants, including those with the risky gene APOE ε4"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "How strong was the effect of age beliefs on cognition compared with a well-known gene?",
+  "choices": [
+   "About one hundred times smaller",
+   "About the same",
+   "About half as strong",
+   "About fifteen times greater"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch06-4-brawny-brains-genes-aren-t-destiny.md",
+   "heading": "age beliefs had a fifteen-times-greater impact than one of the best-known genes"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What do older lab rats show when given an enriched experience?",
+  "choices": [
+   "Neural growth",
+   "No change",
+   "Faster death",
+   "Neural loss"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch06-4-brawny-brains-genes-aren-t-destiny.md",
+   "heading": "you see the same kind of neural growth in older lab rats when they are given an enriched experience"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What does cardiovascular reactivity measure?",
+  "choices": [
+   "The number of steps taken",
+   "The spike in heart rate, blood pressure and sweat in response to a stressor",
+   "The length of a heartbeat",
+   "The number of hours of sleep that a person gets on a typical night"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch07-5-later-life-mental-health-growth.md",
+   "heading": "cardiovascular reactivity—that is, how much people experience a spike in their heart rate, blood pressure, and sweat gland activity in response to a stressor"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What stress biomarker rose in people holding negative age stereotypes?",
+  "choices": [
+   "Cholesterol",
+   "Insulin",
+   "Cortisol",
+   "Melatonin"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch07-5-later-life-mental-health-growth.md",
+   "heading": "Participants holding these stereotypes showed an increase in the stress biomarker cortisol"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "Which stereotype about older patients goes back to Freud?",
+  "choices": [
+   "That they cannot speak",
+   "That they are too young to treat",
+   "That they are too young to be treated for any health problems at all",
+   "That they are too rigid to be treated for mental health problems"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch07-5-later-life-mental-health-growth.md",
+   "heading": "The harmful stereotype that older people can’t be treated for mental health problems because they are too rigid goes all the way back to Sigmund Freud"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "What can happen when professionals dismiss older patients' symptoms?",
+  "choices": [
+   "Underdiagnosing or misdiagnosing mental health problems",
+   "Fewer prescriptions",
+   "Faster recovery",
+   "Faster recovery and fewer prescriptions for the older patients"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch07-5-later-life-mental-health-growth.md",
+   "heading": "Underdiagnosing or misdiagnosing older patients’ mental health problems stems in part from medical professionals’ tendency to dismiss older patients’ symptoms"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "How do age beliefs act like eyeglasses, in Levy's analogy?",
+  "choices": [
+   "They make people see better",
+   "They determine the kind and amount of stressors that reach our bodies",
+   "They block all stress",
+   "They make people see better at a distance and block out all stress"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch07-5-later-life-mental-health-growth.md",
+   "heading": "our age beliefs determine the kind and amount of stressors that make it through to our bodies and psyches"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "What happens to happiness, depression and anxiety in later life, according to studies?",
+  "choices": [
+   "Happiness always falls",
+   "Depression always rises",
+   "Happiness often increases while depression and anxiety decline",
+   "Happiness always falls while depression and anxiety always rise"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch15-appendix-2-ammunition-to-debunk-negative-age-stereotypes.md",
+   "heading": "often happiness increases, whereas depression, anxiety, and substance abuse decline in later life"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 3,
+  "stem": "What does misuse of medication in for-profit long-term care involve?",
+  "choices": [
+   "Too much exercise and too many visitors for the residents",
+   "Too many visitors",
+   "Too little paperwork",
+   "Inappropriate use of drugs to sedate residents"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch07-5-later-life-mental-health-growth.md",
+   "heading": "Misuse of medications is especially rampant in the for-profit long-termcare facilities"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u3-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u3",
+  "level": 2,
+  "stem": "What does Levy say few medical schools require?",
+  "choices": [
+   "A geriatrics course",
+   "An anatomy course",
+   "A statistics course",
+   "A writing course"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch07-5-later-life-mental-health-growth.md",
+   "heading": "Few medical schools require students to take a geriatrics course"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which study provided the data linking age beliefs to longevity?",
+  "choices": [
+   "The Seattle Longitudinal Study",
+   "The Ohio Longitudinal Study on Aging and Retirement",
+   "The Harvard Study of Adult Development, which tracked graduates for decades",
+   "The Baltimore Longitudinal Study"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch08-6-longevity-advantage-of-7-5-years.md",
+   "heading": "the Ohio Longitudinal Study on Aging and Retirement"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "How many years longer did people with positive age beliefs live?",
+  "choices": [
+   "25 years",
+   "15 years",
+   "7.5 years",
+   "2 years"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch08-6-longevity-advantage-of-7-5-years.md",
+   "heading": "Participants with positive age beliefs lived an average of 7.5 years longer than those with negative age beliefs"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "In how many countries have the longevity findings been replicated?",
+  "choices": [
+   "Fifty",
+   "One",
+   "Two",
+   "Ten"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch08-6-longevity-advantage-of-7-5-years.md",
+   "heading": "its findings have been replicated in ten countries"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which organization built a campaign against ageism on the longevity finding?",
+  "choices": [
+   "The World Health Organization",
+   "The Red Cross",
+   "The Red Cross, which ran a campaign built on a blood donation study",
+   "The Peace Corps"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch08-6-longevity-advantage-of-7-5-years.md",
+   "heading": "become the cornerstone of a recent World Health Organization campaign to combat ageism"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What does the 'will to live' do in the Ohio study?",
+  "choices": [
+   "It has no connection to survival and only affects younger people",
+   "It is one of the ways age beliefs impact survival",
+   "It only affects the young",
+   "It has no link to survival"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch08-6-longevity-advantage-of-7-5-years.md",
+   "heading": "the will to live is one of the ways age beliefs impact survival"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Which pathway did Levy suspect for longevity involves stress?",
+  "choices": [
+   "The financial pathway",
+   "The political pathway",
+   "The biological pathway",
+   "The legal pathway"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch08-6-longevity-advantage-of-7-5-years.md",
+   "heading": "the biological pathway by which age beliefs impact longevity involves the way we experience stress"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What did the Ohio data control for when linking age beliefs to lifespan?",
+  "choices": [
+   "Only the weather and the diet of the participants in each town",
+   "Only diet",
+   "Only the weather",
+   "Gender, race, socioeconomic status, age and loneliness"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch08-6-longevity-advantage-of-7-5-years.md",
+   "heading": "age beliefs were determining their life spans above and beyond the influence of gender, race, socioeconomic status, age, loneliness"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What did Levy compare the 7.5-year effect to?",
+  "choices": [
+   "A virus that diminished life by over 7 years",
+   "A new vitamin that was found to extend life by more than seven years",
+   "A change of diet",
+   "A road accident"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch08-6-longevity-advantage-of-7-5-years.md",
+   "heading": "If a previously unidentified virus was found to diminish life by over 7 years"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "Can the social environment outweigh genes for longevity?",
+  "choices": [
+   "No, never",
+   "Yes, it can trump genes",
+   "Only in animals",
+   "Only in cities"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch08-6-longevity-advantage-of-7-5-years.md",
+   "heading": "when it comes to factors that determine longevity, the social environment can trump genes"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 2,
+  "stem": "What does Levy say about 'perception' and Asch's experiments?",
+  "choices": [
+   "Peer pressure never affects perception, which is purely physical",
+   "Experiments cannot show perception",
+   "Perception of size and length can be influenced by peer pressure and desire to conform",
+   "Perception is purely physical"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch09-7-stars-invisible-by-day-creativity-and-the-senses.md",
+   "heading": "our perception of the size and length of objects can be influenced by peer pressure and our desire to conform"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "What can intergenerational activities such as making music do?",
+  "choices": [
+   "Cause conflict only",
+   "Replace learning",
+   "Weaken positive beliefs",
+   "Reinforce positive age beliefs"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch09-7-stars-invisible-by-day-creativity-and-the-senses.md",
+   "heading": "Meaningful intergenerational activities, such as making music together, can also reinforce positive age beliefs"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "What does Levy propose exists between positive age beliefs, creativity and sensory experience?",
+  "choices": [
+   "A virtuous cycle",
+   "No link",
+   "A vicious cycle",
+   "A broken link"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch09-7-stars-invisible-by-day-creativity-and-the-senses.md",
+   "heading": "a virtuous cycle can exist between positive age beliefs, creativity, and sensory experience"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "What did Michelangelo say in later life?",
+  "choices": [
+   "Sic transit",
+   "Ancora imparo, 'I'm still learning'",
+   "Carpe diem, which means seize the day, as he began a new work",
+   "Veni vidi vici"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch09-7-stars-invisible-by-day-creativity-and-the-senses.md",
+   "heading": "Ancora imparo , “I’m still learning.”"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "What are 'late bloomers' in this chapter?",
+  "choices": [
+   "Workers who retire late",
+   "Plants that flower late",
+   "Creatives who peak in later life",
+   "Children who grow slowly"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch09-7-stars-invisible-by-day-creativity-and-the-senses.md",
+   "heading": "or “creatives” who peak in later life"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u4-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u4",
+  "level": 3,
+  "stem": "What do the monks do when the long pattern is finally finished?",
+  "choices": [
+   "Sell it to raise money for the temple community",
+   "Copy it onto a wall so that it can be used again",
+   "Keep it forever in a museum for visitors to study",
+   "Destroy it as a reminder of the impermanence of life"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch09-7-stars-invisible-by-day-creativity-and-the-senses.md",
+   "heading": "the monks destroy it, as a reminder of the impermanence of life"
+  },
+  "objective_id": "o-age2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is ageism, as defined by Robert Butler?",
+  "choices": [
+   "Systematic stereotyping or discrimination against people because they are old",
+   "A law about retirement",
+   "A type of illness",
+   "A fear of dying that people develop as they pass the age of sixty"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "Butler later defined ageism as a “process of systematic stereotyping or discrimination against people because they are old.”"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What are the two components of ageism?",
+  "choices": [
+   "Law and custom",
+   "Stereotyping and discrimination, which reinforce each other",
+   "Fear and anger, which make people avoid contact with older people",
+   "Fear and anger"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "The two components of ageism, he realized, are mutually reinforcing"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What psychological need do negative age beliefs fill for younger people?",
+  "choices": [
+   "Gaining wealth and status by competing with older people at work",
+   "Gaining wealth",
+   "Distancing themselves from those who are old",
+   "Learning faster"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "fill a societally created psychological need by those who are not old to distance themselves from those who are old"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Why are many companies promoting negative age beliefs?",
+  "choices": [
+   "They want to help older people",
+   "They cannot avoid it",
+   "They are required by law",
+   "They earn a stunning profit from them"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "A number of commercial enterprises make a stunning profit from promoting negative age beliefs"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What did Levy find about Facebook hate-speech rules at the time?",
+  "choices": [
+   "Hate speech based on sexual orientation, gender, race and religion was banned but ageism was left out",
+   "Ageism was banned first",
+   "No hate speech was banned",
+   "Ageism was banned first and all other hate speech was left out"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "hate speech on the basis of sexual orientation, gender, race, and religion was prohibited on Facebook, but ageism was left out"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "How does older age appear on TV and in movies?",
+  "choices": [
+   "Older characters are never shown",
+   "Older characters get short shrift",
+   "Older characters lead most shows",
+   "Older characters dominate comedies"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "older characters continue to get short shrift"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What has happened to intergenerational contact as the older population grew?",
+  "choices": [
+   "It stayed the same",
+   "It was banned",
+   "It has declined",
+   "It has grown"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "intergenerational contact has seen a steady decline"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "What are older workers' strengths according to the chapter?",
+  "choices": [
+   "Less dependable",
+   "Less dependable, with more absences and more accidents on the job",
+   "More accident prone",
+   "More dependable with less turnover, absenteeism and accidents"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "Older workers are not only capable of remarkable breakthroughs; they’re more dependable and have less turnover, less absenteeism, as well as fewer accidents"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Why does Western medicine rely on negative age stereotypes, per Levy?",
+  "choices": [
+   "They are profitable",
+   "They are scientifically proven",
+   "They are taught in high school",
+   "They are rare"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "One reason Western medicine so heavily relies on negative age stereotypes, with their narrative of inevitable decline, is that it’s profitable"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Which activist group did Levy join in graduate school?",
+  "choices": [
+   "The Silver Fox",
+   "The Gray Panthers",
+   "The Black Panthers",
+   "The Red Hats"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "I joined a local chapter of the Gray Panthers, an intergenerational antiageism activist group"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "What did the 'evil octopus' image in the chapter title stand for?",
+  "choices": [
+   "A sea creature that older people are said to fear when they swim",
+   "A medical device",
+   "Interlocking negative age beliefs operating at societal level",
+   "A type of surgery"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "negative age beliefs operate on a societal level in silent, complex, and often deadly ways, intertwining and flexing like octopus tentacles"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Which kind of party-store product does Levy cite as ageist?",
+  "choices": [
+   "Birthday cakes and balloons sold in the aisle for younger birthdays",
+   "Birthday cakes",
+   "Party hats only",
+   "Older-birthday items such as wigs, canes and walkers"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "He encouraged parents to send their kids to school in white wigs, large plastic glasses, miniature toy canes, and walkers"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "What does Levy say trivializing ageism does?",
+  "choices": [
+   "It compounds the problem by blaming older people for the prejudice",
+   "It makes people laugh",
+   "It solves the problem by making people laugh about the stereotypes",
+   "It solves the problem"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "The trivialization of ageism and blaming older people for the prejudice and discrimination they face compounds the problem"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 3,
+  "stem": "Why did doctors sometimes dismiss back pain in older adults?",
+  "choices": [
+   "They were busy",
+   "They said 'you're old'",
+   "They found no pain",
+   "They lacked equipment"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "old.” This is exactly what happened to one participant in a study led by geriatrician Cary Reid"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u5-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u5",
+  "level": 2,
+  "stem": "Why do negative age beliefs persist, per Levy?",
+  "choices": [
+   "They are caused only by the media",
+   "They are caused only by doctors",
+   "They have both individual and structural causes",
+   "They are caused only by older people"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch10-8-ageism-the-evil-octopus.md",
+   "heading": "The stubborn persistence of negative age beliefs has both individual and structural causes"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What does the ABC method refer to in Levy's book?",
+  "choices": [
+   "A method to count calories",
+   "A method used to teach children how to read and write letters",
+   "A method to design buildings",
+   "A method to bolster positive age beliefs"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch14-appendix-1-abc-method-to-bolster-positive-age-beliefs.md",
+   "heading": "ABC Method to Bolster Positive Age Beliefs"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What can you do first to identify your own age beliefs?",
+  "choices": [
+   "Record the negative and positive images of aging you encounter for a week",
+   "Stop talking to older people",
+   "Move to a new town",
+   "Take a new medicine that is given to people to change their beliefs"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch14-appendix-1-abc-method-to-bolster-positive-age-beliefs.md",
+   "heading": "record both negative and positive images of aging that you encounter in the course of just one week"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What simple test can show whether a remark is ageist?",
+  "choices": [
+   "Count the words",
+   "Switch the target to another marginalized group such as women",
+   "Check the date",
+   "Count the words in the remark and check the date it was spoken"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch14-appendix-1-abc-method-to-bolster-positive-age-beliefs.md",
+   "heading": "try switching it so that the target is another marginalized group, such as women"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What do we become more of as we get older, according to Levy?",
+  "choices": [
+   "More alike, since everyone slowly moves to the same pattern of aging",
+   "More forgetful",
+   "More different from one another",
+   "More silent"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch11-9-individual-age-liberation-how-to-free-your-mind.md",
+   "heading": "we become more different from one another the older we become"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What does age blindness do?",
+  "choices": [
+   "Helps end ageism",
+   "Improves health",
+   "Helps end ageism by making every person look and act the same",
+   "Dismisses the importance of age, like color blindness dismisses race"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch11-9-individual-age-liberation-how-to-free-your-mind.md",
+   "heading": "Just as color blindness dismisses the importance of race, age blindness dismisses the importance of age"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is the Baader-Meinhof effect?",
+  "choices": [
+   "Noticing a phenomenon everywhere once you start paying attention to it",
+   "Forgetting a phenomenon",
+   "A rare disease",
+   "Forgetting a phenomenon completely after a single exposure to it"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch11-9-individual-age-liberation-how-to-free-your-mind.md",
+   "heading": "takes place when you start to pay closer attention to a single phenomenon"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Where does the B phase of ABC direct blame when someone is targeted by ageism?",
+  "choices": [
+   "Toward oneself, because the person must have caused the ageism",
+   "Away from oneself and toward ageism and its societal sources",
+   "Toward the family",
+   "Toward the self"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch11-9-individual-age-liberation-how-to-free-your-mind.md",
+   "heading": "blame from oneself when targeted by ageism, including negative age stereotypes, to the proper target of blame: the ageism itself"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "How should younger people think of older people?",
+  "choices": [
+   "As a different species",
+   "As burdens",
+   "As older people in training",
+   "As strangers"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch11-9-individual-age-liberation-how-to-free-your-mind.md",
+   "heading": "think of ourselves as older people in training"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "Who founded the Gray Panthers after losing her job in 1970?",
+  "choices": [
+   "Gloria Steinem",
+   "Betty Friedan",
+   "Rosa Parks",
+   "Maggie Kuhn"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch12-10-societal-age-liberation-a-new-social-movement.md",
+   "heading": "In 1970, a sixty-five-year-old woman named Maggie Kuhn was fired from her job at a Philadelphia church"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What did Maggie Kuhn call younger Gray Panthers members?",
+  "choices": [
+   "Cubs",
+   "Juniors",
+   "Kittens",
+   "Pups"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch12-10-societal-age-liberation-a-new-social-movement.md",
+   "heading": "what she called its “cubs,” her affectionate nickname for its younger members"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What does collective identification involve in a social movement?",
+  "choices": [
+   "Hiding grievances",
+   "Creating a sense of belonging by showing members they are targeted by ageism",
+   "Splitting a group so that each part works alone and in secret",
+   "Splitting a group"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch12-10-societal-age-liberation-a-new-social-movement.md",
+   "heading": "Collective identification involves creating a sense of belonging to a group"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 2,
+  "stem": "What book by Betty Friedan began consciousness raising for the women's movement?",
+  "choices": [
+   "Silent Spring",
+   "The Second Sex",
+   "The Feminine Mystique (1963)",
+   "Silent Spring, a book on pesticides that began the environmental movement"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch12-10-societal-age-liberation-a-new-social-movement.md",
+   "heading": "Betty Friedan’s 1963 bestseller, The Feminine Mystique"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What is the final stage of an effective social movement?",
+  "choices": [
+   "Rebranding",
+   "Silence, in which members avoid conflict and wait for change to come",
+   "Retreat",
+   "Protest, directed at structural sources of marginalization"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch12-10-societal-age-liberation-a-new-social-movement.md",
+   "heading": "The final stage of any effective social movement, protest"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "Which industry does the most to promote ageism, given that it funds so much media?",
+  "choices": [
+   "The advertising industry",
+   "The farming industry",
+   "The banking industry",
+   "The shipping industry"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch12-10-societal-age-liberation-a-new-social-movement.md",
+   "heading": "the advertising industry is the one that does the most to promote ageism"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What share of US medical schools have departments of geriatrics (Appendix 3)?",
+  "choices": [
+   "About half",
+   "Only 5 of 145",
+   "None of them",
+   "All of them"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch16-appendix-3-a-call-to-end-structural-ageism.md",
+   "heading": "Of the 145 medical schools in the US, only 5 have departments of geriatrics"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q016",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "How many US hospitals have geriatric emergency departments (Appendix 3)?",
+  "choices": [
+   "About 90 percent",
+   "None",
+   "Only 2 percent",
+   "About 50 percent"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch16-appendix-3-a-call-to-end-structural-ageism.md",
+   "heading": "only 2 percent have geriatric emergency departments"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u6-q017",
+  "event_id": "biomedical-debate",
+  "unit_id": "u6",
+  "level": 3,
+  "stem": "What does the appendix call for at the federal level?",
+  "choices": [
+   "A new tax",
+   "A ban on retirement",
+   "A new hospital",
+   "An antiageism tsar and agency"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch16-appendix-3-a-call-to-end-structural-ageism.md",
+   "heading": "Create an antiageism tsar and an antiageism agency on the federal level"
+  },
+  "objective_id": "o-age3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What does the book argue about rationing in health care?",
+  "choices": [
+   "It is inevitable, widespread and can be ethical",
+   "It never happens in practice and is always wrong when it does",
+   "It happens only in public systems",
+   "It is always wrong"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch17-introduction.md",
+   "heading": "Our aim in this book is to show you that health care rationing not only can be ethical, but it must be"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "In what kind of system does rationing occur?",
+  "choices": [
+   "Only in public systems",
+   "Both private and public health care systems",
+   "Only in private systems",
+   "Only in public, government-run systems and never in private ones"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch17-introduction.md",
+   "heading": "privately run health care is rationed just as much as publicly run health care"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What can rationing in health care apply to?",
+  "choices": [
+   "Only drugs",
+   "Only surgery",
+   "Treatments, services, pharmaceuticals and procedures",
+   "Only to the price of drugs and not to any treatments or services"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch17-introduction.md",
+   "heading": "rationing can apply to treatments, services, pharmaceuticals, medical procedures, and so on"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Where has traditional bioethics mostly focused?",
+  "choices": [
+   "Public health policy",
+   "Allocating resources and public health policy for whole populations",
+   "Allocating resources",
+   "The doctor-patient relationship and medical research"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch17-introduction.md",
+   "heading": "Traditionally, bioethics has focused on ethical issues that arise in the doctor— patient relationship and in medical research"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What are two problems the book takes up in later chapters?",
+  "choices": [
+   "Discrimination against people with disabilities and the relevance of age",
+   "Hospital food and parking",
+   "Hospital food and parking, which the authors discuss in detail",
+   "Doctor pay and uniforms"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch17-introduction.md",
+   "heading": "One of these problems is discrimination against people with disabilities and chronic health conditions"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What does a government do when it decides which pharmaceuticals to subsidize?",
+  "choices": [
+   "It avoids rationing",
+   "It engages in rationing",
+   "It ends scarcity",
+   "It sets doctor pay"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "when the government decides which pharmaceuticals to subsidize from the health care budget, it engages in rationing"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What does an insurance provider do when it chooses which treatments to cover?",
+  "choices": [
+   "Reduces need",
+   "Avoids rationing",
+   "Engages in rationing",
+   "Ends costs"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "When an insurance provider decides which treatments to include in its plans, it engages in rationing"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "Which example do affluent countries most often cite as rationing?",
+  "choices": [
+   "Vaccination",
+   "Eye exams",
+   "Dental care",
+   "Organ transplantation"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "Most people in affluent countries could probably mention organ transplantation as an example of health care rationing"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What is the aim of the island vaccination thought experiment?",
+  "choices": [
+   "To shed light on ethical principles for distributing benefits when resources are scarce",
+   "To teach geography",
+   "To test vaccines on children living on a remote island",
+   "To test vaccines"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "designed to shed light on the ethical principles that are relevant to the distribution of benefits in conditions when resources are scarce"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 2,
+  "stem": "What does ethics study, per the chapter?",
+  "choices": [
+   "Only customs",
+   "Principles that determine which acts or policies are right or wrong",
+   "Only the laws that apply to doctors, nurses and hospital staff",
+   "Only feelings"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "developing and defending principles and theories that can be used to determine which acts or policies are right and which are wrong"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What does relativism not imply?",
+  "choices": [
+   "That morals matter",
+   "That cultures differ",
+   "That anything goes",
+   "That debate exists"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "relativism does not imply that “anything goes.”"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What is the book's view on aiming resource allocation?",
+  "choices": [
+   "At the lowest cost only",
+   "At the lowest possible cost whatever the health outcomes are",
+   "At the highest prices",
+   "At the best consequences, achieving the best health outcomes, within constraints"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "the allocation of health care resources should aim at the best consequences — to achieve the best health outcomes"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What do the authors say rationing is, since it is inevitable?",
+  "choices": [
+   "Indispensable, so societies must allocate resources efficiently and equitably",
+   "Optional",
+   "Optional, since societies can avoid scarcity by spending more money",
+   "Harmful"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "Since it is inevitable, rationing is indispensable"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "What does the chapter say everyone should have?",
+  "choices": [
+   "Free housing",
+   "Access to basic health care services",
+   "Free cars and housing along with a guaranteed place in a hospital",
+   "Free tuition"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "everyone should have access to basic health care services; no one should be excluded"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u7-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u7",
+  "level": 3,
+  "stem": "Who has the responsibility to reflect on the values used when choosing resource uses?",
+  "choices": [
+   "Nobody",
+   "Patients only",
+   "Policymakers",
+   "Doctors only"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch18-ethics-and-health-care.md",
+   "heading": "It is the responsibility of policymakers to reflect on the values they take into account"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What does the EQ-5D describe?",
+  "choices": [
+   "Insurance plans",
+   "Drug doses and prices for the main treatments used in a hospital",
+   "Hospital costs",
+   "Health states along five dimensions of health"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "the EQ-5D, a widely used questionnaire for describing health states"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "How many health states does the five-level EQ-5D describe?",
+  "choices": [
+   "3,125",
+   "5",
+   "243",
+   "10,000"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "describes 3,125 different health states"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is the rating scale method?",
+  "choices": [
+   "Measuring height",
+   "Giving health states values on a scale to establish quality of life values",
+   "Weighing patients",
+   "Measuring the height and weight of patients on a clinic scale"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "The method for establishing quality of life values for health states that we have just presented is called the rating scale method"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What does the standard gamble ask patients to consider?",
+  "choices": [
+   "Their income",
+   "How much money a patient would pay for a treatment out of pocket",
+   "A treatment that could restore full health or carry a risk",
+   "How much they spend"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "One of the best-known methods is called the standard gamble"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What does a time trade-off ask?",
+  "choices": [
+   "How many pills one would take",
+   "How much money one would pay",
+   "How much money one would pay to avoid a worse state of health",
+   "How much time one would give up to avoid a worse health state"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "how much time (typically, in years of life) she would be willing to give up to avoid living in a health state that is worse than full health"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What is a QALY?",
+  "choices": [
+   "A combination of health-related quality of life and years of life",
+   "A cost measure used to set the price of insurance plans",
+   "A cost measure",
+   "A hospital rating"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "A QALY is a combination of health-related quality of life and years of life"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What can 1 QALY represent?",
+  "choices": [
+   "One hospital day",
+   "One year in full health, or two years at quality 0.5",
+   "Ten dollars",
+   "One hospital day, or ten dollars paid toward a surgical procedure"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "1 QALY can represent one year of life in full health; or it can represent two years at health-related quality of life level 0.5"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What does DALY stand for?",
+  "choices": [
+   "Death-averted life year",
+   "Disease-adjusted lifetime",
+   "Disability-adjusted life year",
+   "Daily adjusted life year"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "called disability-adjusted life year (DALY)"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What does the DALY represent compared to QALY?",
+  "choices": [
+   "The benefit of a treatment measured as dollars saved by a hospital",
+   "The price of insurance",
+   "The benefit of a treatment",
+   "The gap between actual health and an ideal, focused on harm"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "DALYs represent the gap between actual health and"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "Which project uses DALYs?",
+  "choices": [
+   "The Global Burden of Disease studies",
+   "The Manhattan Project",
+   "The Human Genome Project, which mapped all of the human genes",
+   "The Human Genome Project"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "the Global Burden of Disease project is called disability-adjusted life year (DALY)"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "What are the two components of DALYs?",
+  "choices": [
+   "Birth and death",
+   "Years of life lost and years lived with disability",
+   "Cost and benefit",
+   "Cost and benefit, which are added to rate each health program"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "The other component of DALYs is years of life lived with disability"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "How are disability weights scaled in DALYs?",
+  "choices": [
+   "Full health is 1, death is 0 and disabilities are above 1",
+   "Full health is 1 and death is 0",
+   "Full health is 0, death is 1 and disabilities are between 0 and 1",
+   "All values are above 1"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "full health is represented by 0, death is represented by 1, and disabilities are represented by weights between 0 and 1"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "What is a limit of life expectancy at birth as a measure?",
+  "choices": [
+   "It shows pain",
+   "It is an exact measure of pain and well-being in every country",
+   "It shows cost",
+   "It is a crude approximation of wellbeing and health-related quality of life"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "life expectancy at birth is a very crude approximation of wellbeing"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 3,
+  "stem": "Roughly how many diseases and injuries does the latest Global Burden of Disease study include?",
+  "choices": [
+   "Almost three hundred",
+   "About fifty",
+   "About ten",
+   "About ten thousand"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "includes almost three hundred different diseases and injuries"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u8-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u8",
+  "level": 2,
+  "stem": "What are the health states defined by the EQ-5D?",
+  "choices": [
+   "Final measures of well-being",
+   "Simply descriptions, which still need valuations",
+   "Final measures of well-being that need no further valuation",
+   "Hospital rankings"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch19-the-value-of-health.md",
+   "heading": "the health states defined by the EQ-5D and similar questionnaires are simply descriptions"
+  },
+  "objective_id": "o-eth1",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does cost-effectiveness analysis compare?",
+  "choices": [
+   "Only the cost of building a hospital against its yearly income",
+   "Only doctor salaries",
+   "The cost and the benefit of health interventions",
+   "Only hospital buildings"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "is a tool for evaluating the overall health benefits of interventions"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does the cost-effectiveness priority list include?",
+  "choices": [
+   "A list of hospitals",
+   "A list of doctors ranked by how many patients they treat each week",
+   "A list of drugs by price",
+   "Interventions ordered by cost-effectiveness with a cut-off point"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "into a priority list, they establish a cut-off point on the list"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is the goal when you maximize health benefits?",
+  "choices": [
+   "Getting the largest health gain for the resources",
+   "Choosing at random",
+   "Spending nothing on health care so that taxes can be reduced",
+   "Spending nothing"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "Suppose your goal is to maximize health benefits"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Why is QALY cost-effectiveness useful?",
+  "choices": [
+   "It replaces doctors",
+   "It simplifies evaluation of interventions",
+   "It makes drugs free",
+   "It replaces doctors and removes the need for any other measures"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "Measuring cost-effectiveness in terms of QALYs greatly simplifies the evaluation of interventions and health care services"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which US state tried to extend Medicaid with a priority list?",
+  "choices": [
+   "Utah",
+   "Maine",
+   "Oregon",
+   "Texas"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "the government of the state of Oregon in the United States attempted to extend Medicaid coverage"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which country introduced a National Advisory Committee on Core Health Services in 1993?",
+  "choices": [
+   "Canada",
+   "Japan",
+   "Brazil",
+   "New Zealand"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "In 1993, New Zealand also introduced reforms to its publicly funded health care system"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What does NICE do in the United Kingdom?",
+  "choices": [
+   "Assesses new medical technologies and medicines and issues guidelines",
+   "Builds hospitals and trains nurses for the National Health Service",
+   "Trains nurses",
+   "Builds hospitals"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "NICE carries out assessments of new medical technologies and medicines"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What is NICE interested in?",
+  "choices": [
+   "Hospital size, doctor age and the design of the waiting rooms",
+   "Incremental cost-effectiveness: better value than existing services",
+   "Waiting room design",
+   "Hospital size"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "NICE is interested in the incremental costeffectiveness of new technologies and services"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "Which organization supported the Disease Control Priorities Project?",
+  "choices": [
+   "The Red Cross only",
+   "UNICEF only",
+   "The World Bank and the World Health Organization",
+   "The Red Cross, which ran the project with no other group"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "the World Bank, the World Health Organization, and other institutions and foundations have been supporting the work"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 2,
+  "stem": "What do all health systems and insurers consider when allocating resources?",
+  "choices": [
+   "Only costs, because benefits cannot be measured in practice",
+   "Only costs",
+   "Only benefits",
+   "Costs and benefits, one way or another"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "all health care systems and health insurance providers consider costs and benefits one way or another"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What is cost-effectiveness analysis often equated with?",
+  "choices": [
+   "A form of utilitarianism",
+   "A form of socialism",
+   "A form of mysticism",
+   "A form of pacifism"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "cost-effectiveness analysis is often equated with one form"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What is the unit of benefit in the saving-lives example?",
+  "choices": [
+   "A saved dollar",
+   "A saved life",
+   "A saved hour",
+   "A saved bed"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "In our example, the unit of benefit is a saved life"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What do QALYs let policymakers calculate at system level?",
+  "choices": [
+   "The price of beds",
+   "The number of nurses",
+   "How much interventions reduce morbidity and mortality in the population",
+   "The price of hospital beds and the number of nurses on a ward"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "how much different interventions and health care services reduce morbidity and mortality in the population"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What is true of most health care rationing, the authors say?",
+  "choices": [
+   "It is always about denying care and is done at random",
+   "It is always denial",
+   "It is always random",
+   "It is not about denying interventions but about which to provide first"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "most health care rationing is not about rationing care or deciding which interventions to provide or deny"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u9-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u9",
+  "level": 3,
+  "stem": "What did Oregon do after its first priority list drew objections?",
+  "choices": [
+   "Revised the list and reapplied for permission in 1993",
+   "Ended the program",
+   "Ignored the objections",
+   "Ended the program and sold the plan to a private insurance company"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch20-ethics-and-cost-effectiveness.md",
+   "heading": "the state government revised its priority list, and re-applied for a permission in 1993"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What is the disability discrimination objection?",
+  "choices": [
+   "QALYs cost too much to calculate and are too complex to use",
+   "Using QALYs unfairly disadvantages people with disabilities",
+   "QALYs are too complex",
+   "QALYs ignore age only"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "Some critics have argued that the use of quality of life information leads to unfair discrimination against people with disabilities"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Why do the authors say a lower QALY ranking does not mean a worse life?",
+  "choices": [
+   "Disability is rare",
+   "Costs matter more",
+   "Health is only one component of well-being and can be compensated by others",
+   "QALYs are exact, so a lower ranking always means a worse life"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "health is only one component of well-being, and its limitations can be compensated by other components"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Where does the authors' reply say the objection goes wrong?",
+  "choices": [
+   "It uses the wrong numbers and ignores the money spent on care",
+   "It uses wrong numbers",
+   "It ignores money",
+   "It misunderstands what a lower QALY ranking implies"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "This is a misunderstanding"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Where did triage originate?",
+  "choices": [
+   "On the battlefields of World War I",
+   "In modern hospitals",
+   "In ancient Greece, where doctors ranked patients by their wealth",
+   "In ancient Greece"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "triage — a practice originating from the battlefields of World War I"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "How does triage divide the injured?",
+  "choices": [
+   "By age only, so that the youngest are always treated first",
+   "Likely to live anyway, likely to die anyway, and those who can be saved only with care",
+   "By nationality",
+   "By age only"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "doctors separated the injured into three groups"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What does cost-effectiveness analysis rank, ideally?",
+  "choices": [
+   "Doctors",
+   "Hospitals",
+   "Treatments, rather than patients",
+   "Patients, rather than treatments"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "since it can also be used for ranking patients, rather than ranking treatments"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What care is often not covered in terminal cancer in some systems?",
+  "choices": [
+   "Pain relief",
+   "All care",
+   "All care, including pain relief and hospice care, in every case",
+   "Treatments with very little quality of life gain for enormous cost"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "some forms of treatment for the final stages of terminal cancer are not covered"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What do the authors conclude about cost-effectiveness analysis and disability?",
+  "choices": [
+   "It does not lead to unfair discrimination against people with disabilities",
+   "It always discriminates and is therefore illegal to use anywhere",
+   "It is irrelevant",
+   "It always discriminates"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "We have argued that the use of cost-effectiveness analysis does not lead to unfair discrimination against people with disabilities"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "In comparing 20-year-olds and 70-year-olds who will each live ten more years, what is the difference in expected benefit?",
+  "choices": [
+   "It is large, because the 20-year-olds are always worth more than the 70-year-olds",
+   "None, because all would spend the ten years in good health",
+   "Negative",
+   "Unknown"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "Since all patients would spend the remaining ten years of their lives in good health, there is no difference in expected benefit"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What are age weights, also called equity weights, for life years?",
+  "choices": [
+   "Weights of patients",
+   "Weights of patients that are used to size hospital beds and wards",
+   "Weights that give different value to life years by age",
+   "Weights of drugs"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "equity weights to life years — or age weights, as they are often called"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "Has age weighting been used in practice?",
+  "choices": [
+   "Only in the UK",
+   "Yes, it has been widely used in the United Kingdom since 1999",
+   "Only in Oregon",
+   "To the authors' knowledge, never"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "To the best of our knowledge, this sort of age-weighting has never been used in practice"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "What did Oregon rank high on its priority list?",
+  "choices": [
+   "Child health care services",
+   "Cosmetic surgery",
+   "Dental implants",
+   "Late-stage AIDS treatment"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "Oregon ranked child health care services high and treatment for the final stages of AIDS low"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "What may make treating a disabled person more costly?",
+  "choices": [
+   "They refuse treatment",
+   "Treatment may be more complex, uncertain or expensive",
+   "They are richer",
+   "They refuse treatment and are always older and richer than others"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "the treatment of a disabled person may be more complex, uncertain, or expensive"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 3,
+  "stem": "What is the claim of the age objection?",
+  "choices": [
+   "That age is irrelevant",
+   "That age is illegal",
+   "That age should be relevant in allocating resources",
+   "That age is illegal as a factor and never matters in allocation"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch17-introduction.md",
+   "heading": "Some people believe that age should be a relevant consideration in the allocation of health care resources"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u10-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u10",
+  "level": 2,
+  "stem": "What moral belief does the disability objection claim QALYs conflict with?",
+  "choices": [
+   "Beliefs about taxes and the price of hospital services in cities",
+   "Beliefs about prices",
+   "Beliefs about hospitals",
+   "Widely and deeply held beliefs about the value of life"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch21-problems-of-discrimination.md",
+   "heading": "The claim is that the use of QALYs conflicts with some widely and deeply held moral belief about the value of life"
+  },
+  "objective_id": "o-eth2",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What principle does cost-effectiveness analysis rest on?",
+  "choices": [
+   "Maximizing health benefits in the population",
+   "Equal pay for all doctors and free health care for all people",
+   "Free health care for all",
+   "Equal pay for doctors"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "Cost-effectiveness analysis rests on the idea that health care resources should be allocated in a way that provides the best value for money"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What does the aggregation thesis claim?",
+  "choices": [
+   "Benefits cannot be added across people, so only deaths are counted",
+   "Very small benefits to many can outweigh much larger benefits to a few",
+   "Benefits cannot be added",
+   "Only deaths count"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "very small benefits to a great number of people can outweigh far more significant benefits to a few people"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What is the number problem?",
+  "choices": [
+   "A rounding rule",
+   "A counting error",
+   "A difficulty for critics of aggregation, concerning the number of people affected",
+   "A counting error that occurs when a hospital rounds its figures"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "the number problem"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What is a weighted lottery?",
+  "choices": [
+   "A fixed order",
+   "A game of chance that is played for fun at a hospital fair",
+   "A game of chance for fun",
+   "A randomized decision procedure giving each side chances"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "A weighted lottery is a randomized decision procedure"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 1,
+  "stem": "What is the idea behind the weighted lottery?",
+  "choices": [
+   "Each person has an equally strong moral claim to the good",
+   "The majority wins",
+   "The majority always wins and the richest group is chosen first",
+   "The richest wins"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "Each one of the six people has an equally strong moral claim to the good"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What does prioritarianism say?",
+  "choices": [
+   "Maximize total benefits only and ignore who is better off",
+   "Give greater weight to benefiting the worse off and add up the weighted well-being",
+   "Help only the best off",
+   "Maximize total benefits only"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "you should give greater weight to benefiting the worse off and add up the weighted well-being"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What does leximin do?",
+  "choices": [
+   "Adds all benefits and picks the average outcome for the group",
+   "Picks the average",
+   "Compares worst off first, then second-worst off, like a dictionary",
+   "Ignores the worst off"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "Like maximin, leximin first compares the outcomes for the worst off"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "How are QALYs aggregated under benefit maximization?",
+  "choices": [
+   "By multiplying them",
+   "By ignoring them",
+   "By averaging them",
+   "By simply adding them up"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "QALYs are aggregated by simply adding them up"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What was compared in the Oregon QALY example?",
+  "choices": [
+   "Tooth capping and appendectomy",
+   "Eye exams and flu shots",
+   "Heart surgery and bypass",
+   "Knee and hip care"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "An appendectomy is a much greater benefit than a tooth capping"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 2,
+  "stem": "What is the 2009 pandemic cited for vaccine shortage?",
+  "choices": [
+   "Zika",
+   "H1N1 swine flu",
+   "SARS",
+   "Ebola"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "In the 2009 H1N1 flu (or “swine flu”) pandemic, many countries did not have a sufficient amount of vaccines stockpiled"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "What does maximizing health benefits presuppose?",
+  "choices": [
+   "Prioritarianism",
+   "The weighted lottery",
+   "The aggregation thesis",
+   "Leximin"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "Maximizing health benefits presupposes the aggregation thesis"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "What is a rescue case in this chapter?",
+  "choices": [
+   "A drug trial",
+   "A real event",
+   "A real event in which a hospital rescued a group of patients",
+   "A thought experiment about saving one person or a group"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "The rescue case was a toy example — a thought experiment"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "What do critics of aggregation face?",
+  "choices": [
+   "The number problem with a serious cost to rejecting aggregation",
+   "Easy rebuttals",
+   "No difficulties",
+   "No difficulties, because the answers are easy to give in all cases"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "The cost of rejecting the aggregation thesis turns out to be serious"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Does QALY prioritarianism consider overall well-being?",
+  "choices": [
+   "Only for the rich",
+   "No",
+   "Yes, always",
+   "Only for the old"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "does not consider overall well-being"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u11-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u11",
+  "level": 3,
+  "stem": "Is health care in real life allocated in simple ways?",
+  "choices": [
+   "Only by age",
+   "Only by price",
+   "No, in a much more complex way",
+   "Yes, it is allocated in very simple ways by price alone"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch22-the-aggregation-of-health-benefits.md",
+   "heading": "health care resources are allocated in a much more complex way"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q001",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What does the health-only framework say?",
+  "choices": [
+   "Allocation depends on lifestyle",
+   "Allocation depends on a patient's wealth and age instead of health",
+   "Allocation depends on wealth",
+   "Allocation is determined solely by health benefits"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "In this “health-only” framework, the allocation of health care resources is determined solely by health benefits"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q002",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What is the professional duty of health care workers in this framework?",
+  "choices": [
+   "To restore and maintain patients' health, not their economic value",
+   "To make a profit and to collect the taxes from patients",
+   "To judge patients",
+   "To collect taxes"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "The professional duty of health care workers is to focus on restoring and maintaining their patients’ health"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q003",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What is luck egalitarianism?",
+  "choices": [
+   "Lucky people pay more",
+   "Inequality of well-being is unjust when it reflects the bad effects of brute luck",
+   "Luck is unfair, so everyone should be given an equal prize",
+   "Everyone is lucky"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "luck egalitarianism holds that inequality of wellbeing is unjust when and because it reflects the bad effects of brute luck"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q004",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What do critics worry luck-based intuitions reflect?",
+  "choices": [
+   "Pure chance",
+   "Pure science and pure mathematics that have no social element",
+   "Social ideas about acceptable behavior or prejudice",
+   "Pure science"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "our intuitions about responsibility might in part reflect social ideas about acceptable and objectionable behavior, or even prejudice"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q005",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What does the fair equality of opportunity view hold?",
+  "choices": [
+   "Only the healthy matter",
+   "Health care is a luxury",
+   "Health care is a luxury, so only the very sick should be treated",
+   "Health care protects the ability to pursue what you value, so health inequalities matter"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "health, and therefore health care, has special, strategic importance for people"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q006",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Does fair equality of opportunity rule out taxing tobacco?",
+  "choices": [
+   "Not necessarily",
+   "Only for the poor",
+   "Only for the rich",
+   "Yes, always"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "the fair equality of opportunity view does not necessarily rule out taxing tobacco"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q007",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "What is the health gradient?",
+  "choices": [
+   "The poor live longer",
+   "People with higher income, wealth, education or status live longer and healthier lives",
+   "Everyone lives equally long whatever their income and education may be",
+   "Everyone lives equally"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "Individuals with higher income, greater wealth, higher education, or higher social status live longer and healthier lives"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q008",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "Which service gives everyone in England access to health care?",
+  "choices": [
+   "Private insurers",
+   "Medicaid",
+   "The National Health Service",
+   "Medicare"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "everyone in England has access to health care through the National Health Service"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q009",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "What is the belief behind addressing socioeconomic inequality for health?",
+  "choices": [
+   "Reducing wealth causes illness, so inequality should be increased",
+   "Health has no social causes",
+   "Reducing wealth causes illness",
+   "Reducing socioeconomic inequality will reduce health inequality"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "reduction of inequalities in socioeconomic conditions will subsequently reduce health inequalities"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q010",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 2,
+  "stem": "What problem arises with causal claims about socioeconomic status and health?",
+  "choices": [
+   "Causation can run in the opposite direction",
+   "Causation is always clear",
+   "Causation is always clear and always runs in one fixed direction",
+   "Causation is irrelevant"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "the causal relation goes in the opposite direction"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q011",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "What is one way people tend to see health care's role in health?",
+  "choices": [
+   "It is the only factor",
+   "It is just one of many factors that contribute to health",
+   "It is the main factor",
+   "It is the only factor, and it has no other social causes"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "health care is just one of the many factors that contribute to people’s health"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q012",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "What do the authors argue about luck egalitarianism?",
+  "choices": [
+   "It is unnecessary",
+   "It is perfect",
+   "There are many problems with how it accounts for responsibility in health care",
+   "It is perfect and needs no further discussion of responsibility"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "there are many problems with the way luck egalitarianism accounts for responsibility in health care"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q013",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "What example do the authors use to compare two heart disease patients?",
+  "choices": [
+   "Two cousins",
+   "Two doctors",
+   "Two twins who both lived in the same town and ate the same food",
+   "One chose an unhealthy lifestyle knowing the risks and the other did not"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "A chose an unhealthy lifestyle even though he knew that smoking increases the risk"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q014",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "How does the text propose to fund the health costs of smoking, in the tax argument?",
+  "choices": [
+   "A tax rate high enough to cover the increased costs",
+   "A fee charged to doctors who treat people with smoking illnesses",
+   "A ban on hospitals",
+   "A fee on doctors"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "the tax rate must be set at a sufficiently high level to cover the increased health care costs"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ },
+ {
+  "id": "bd-u12-q015",
+  "event_id": "biomedical-debate",
+  "unit_id": "u12",
+  "level": 3,
+  "stem": "What do governments and organizations care about beyond equal access?",
+  "choices": [
+   "Doctor pay",
+   "Health inequalities",
+   "Building size",
+   "Fashion"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/biomedical-debate/sources/markdown/ch23-responsibility-for-health.md",
+   "heading": "governments and international organizations care about health inequalities beyond ensuring equal access"
+  },
+  "objective_id": "o-eth3",
+  "support": "source"
+ }
+]
