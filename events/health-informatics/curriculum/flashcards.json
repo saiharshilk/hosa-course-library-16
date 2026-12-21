@@ -1,0 +1,4201 @@
+[
+ {
+  "id": "hi-u1-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Define: Health information system",
+  "back": "A set of components and procedures organized with the objective of generating information that improves healthcare management decisions at all levels of the health system.",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "Health information system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is the relationship between health informatics and health data science, as shown in the HI figure?",
+  "back": "Health informatics is a broader field that includes health data science",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "HI is a broader field that includes health data science"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What was the main component of health informatics in its early stages?",
+  "back": "Implementation and evaluation of health information systems",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "in the early stages of HI as a field, implementation and evaluation of health information systems were the main component of HI"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What does EHR refer to as a general term?",
+  "back": "Any information system used to manage patients’ health data, from billing to medical history",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "EHR is a general term to refer to any information system that is used to manage patients health data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is the process of managing the availability, integrity and security of data called?",
+  "back": "Data governance",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "The process of managing availability, integrity, and security of the data is called data governance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Why must transactional data be aggregated and combined before analysis?",
+  "back": "So the data can be analyzed together rather than as separate transactions",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "The transactional data must be aggregated and combined before being analyzed"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Which kind of data is more difficult to manage and analyze?",
+  "back": "Unstructured data",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "Unstructured data are more difficult to manage and to analyze"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What does the word \"semantic\" refer to in the semantic gap?",
+  "back": "The meaning of the term or data item",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "The word “semantic” here is used to refer to as the meaning of the term or data item"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is the ability to use actionable knowledge for data-driven decisions called?",
+  "back": "Wisdom",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "The ability to use actionable knowledge for data-driven decisions is called wisdom"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is an example of a raw fact?",
+  "back": "A baby’s birth weight",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "An example of a raw fact is a baby’s birth weight"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What will future health data include as it grows more complex?",
+  "back": "Data from wearable sensors and genomic data",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "The data will get more complex in the future as it will include data from wearable sensors to genomic data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What does the right side of the HI cycle do?",
+  "back": "Transforms data to knowledge",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "the right side of the HI cycle is a process that transforms data to knowledge"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What must a meaningful user’s system provide?",
+  "back": "Automated information retrievable in a timely way by users in different places, and patient confidentiality",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "To qualify as a meaningful user, the provider must utilize a system that provides automated information that is retrievable in a timely manner"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "Which concept are the data and functions of specialized CIS solutions integrated into?",
+  "back": "Electronic health record (EHR) platforms",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "The platforms that integrate the data and functions of specialized CIS solutions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What is a patient portal?",
+  "back": "A PHR that is tied to an EHR",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "a PHR that is tied to an EHR is called a patient portal"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Clinical information systems",
+  "back": "Systems designed to facilitate the management of the activities of various clinical departments and to provide electronic charge capture and results reporting.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Clinical information systems"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Clinical data repository",
+  "back": "A central database that focuses on clinical information.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Clinical data repository"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Integrated",
+  "back": "Designed to bring together multiple information systems and allow them to communicate in a timely and effective manner and work together as one system.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Integrated"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Institute of Medicine",
+  "back": "An independent, nonprofit organization that works outside of government to provide unbiased and authoritative advice to decision makers and the public.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Institute of Medicine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Discrete data",
+  "back": "Data elements that represent mutually exclusive categories or labels.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Discrete data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Interfaces",
+  "back": "Hardware or software that enable disparate CIS and HIS software systems to communicate with each other.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Interfaces"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Electronic medication administration records",
+  "back": "Use of technology and bar coding to track medications from when ordered to when given to the patient.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Electronic medication administration records"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Health Information and Management Systems Society",
+  "back": "A cause-based not-for-profit organization exclusively focused on providing global leadership for the optimal use of IT and management systems for the betterment of healthcare.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Health Information and Management Systems Society"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Certification",
+  "back": "An evaluation performed to establish the extent to which a particular computer system, network design. or application implementation meets a prespecified set of requirements.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Certification"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Laboratory information system",
+  "back": "A system that provides a hub to integrate laboratory information, including orders with results: there may be user access to the information.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Laboratory information system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "Define: Computer-based patient record",
+  "back": "A historical term for an electronic patient record that provides complete and accurate data, alerts. reminders, clinical decision support, links to medical knowledge, and other aids.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "Computer-based patient record"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What does CPOE stand for in the examples of EHR functions?",
+  "back": "Computerized provider order entry used for medications and tests",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "CPOE for medications, diagnostic tests and other things that must be ordered for the patient"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What are the eMAR and bar coding integrated with to maximize medication safety?",
+  "back": "CPOE and pharmacy",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "The eMAR and bar coding or other auto identification technology, such as radio frequency identification (RFID), are implemented and integrated with CPOE and pharmacy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What do EHR platforms integrate?",
+  "back": "The data and functions of specialized CIS solutions",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "The platforms that integrate the data and functions of specialized CIS solutions in hospitals"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u2-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u2",
+  "level": 1,
+  "front": "What can providers do with comprehensive EHR functions?",
+  "back": "Document care and interact with business intelligence at the point of medication orders and clinical testing",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
+   "heading": "EHR platforms involve comprehensive functions such as the ability for clinical providers to document care"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Opt-out",
+  "back": "A model for HIE that allows for a predetermined set of data to be automatically included in an HIE. but a patient may still deny access to information in the exchange.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Opt-out"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Morbidity",
+  "back": "Diseases or conditions for which patients seek treatment.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Morbidity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Healthcare code sets",
+  "back": "Any set of codes used for encoding data elements, such as tables of terms, medical concepts, medical diagnostic codes, or medical procedure codes.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Healthcare code sets"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Population",
+  "back": "The universe of phenomena, objects, people, or data under investigation from which a sample is taken.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Population"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: RxNORM",
+  "back": "A system created by the National Library of Medicine, for describing clinical drugs.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "RxNORM"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Classification system",
+  "back": "A system that arranges or organizes like or related entities for easy retrieval.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Classification system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Interoperability",
+  "back": "Standards that allow different health information systems to work together within and across organizational boundaries in order to advance the effective delivery of healthcare for individuals and communities.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Interoperability"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Logical Observation Identifiers Names and Codes",
+  "back": "A dictionary of laboratory codes and clinical test descriptors, originated by Regenstrief Institute and funded by federal support grants as a public resource for the common good.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Logical Observation Identifiers Names and Codes"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Centralized",
+  "back": "A system in which the systems processing functions occur on a single computer.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Centralized"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Terminology",
+  "back": "A set of terms representing the system of concepts of a particular subject field.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Terminology"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Vital statistics",
+  "back": "Statistics on events such as birth and death: important enough that a government collects information on them through certain registration procedures.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Vital statistics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Opt-in with restrictions",
+  "back": "A model for HIE that allows patients to make all or some defined amount of their data available for electronic exchange.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Opt-in with restrictions"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: No-consent",
+  "back": "A model for HIE that does not require any agreement on the part of the patient to participate in an HIE. HIEs that have adopted this model operate in states that explicitly allow this model via legislation.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "No-consent"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Health Information Exchange",
+  "back": "As a noun, HIE refers to an organization that supports, oversees, or governs the exchange of health-related information among organizations according to nationally recognized standards.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Health Information Exchange"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Healthcare Common Procedure Coding System",
+  "back": "Consists of two levels or systems.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Healthcare Common Procedure Coding System"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u3-c016",
+  "event_id": "health-informatics",
+  "unit_id": "u3",
+  "level": 1,
+  "front": "Define: Vocabulary",
+  "back": "A dictionary of terms; that is, words and phrases with their meanings.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
+   "heading": "Vocabulary"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Health informatics",
+  "back": "The field of information science concerned with the management of all aspects of health data and information through the application of computers and computer technologies.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch15-public-health-informatics.md",
+   "heading": "Health informatics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: C-suite",
+  "back": "Executive management, such as the chief operating officer (COO), chief information officer (CIO), and so on.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "C-suite"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Legacy data",
+  "back": "Existing data, some of which are on paper, and some of which may already be digital.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Legacy data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Clinical analytics",
+  "back": "Mining discrete patient healthcare data such as laboratory results, medication, and genetics to make clinical decisions or to aid in translating data for research or further healthcare treatment.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Clinical analytics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Clinical decision support system",
+  "back": "A special subcategory of clinical information systems that is designed to help healthcare providers make knowledge-based clinical decisions.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Clinical decision support system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Natural language processing",
+  "back": "A technology that converts human language (structured or unstructured) into data that can be translated then manipulated by computer systems.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Natural language processing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Use case",
+  "back": "A technique that develops scenarios based on how users will use information to assist in developing information systems that support the information requirements.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Use case"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Computer-assisted coding",
+  "back": "Software that extracts and translates transcribed or computer-generated free-text data into diagnosis and procedural codes for billing and coding purposes.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Computer-assisted coding"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Clinical decision support",
+  "back": "The process in which individual data elements are represented in the computer by a special code to be used in making comparisons, trending results, and supplying clinical reminders and alerts.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Clinical decision support"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Unintended consequences",
+  "back": "Unanticipated and undesirable issues or problems.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Unintended consequences"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Blue Button",
+  "back": "A big, virtual button on existing patient portals in order to give patients access to their health information.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Blue Button"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Computerized provider order entry",
+  "back": "Applications that allow providers to write orders for medications or other treatments and transmit them electronically.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Computerized provider order entry"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Public health informatics",
+  "back": "The systematic application of information and utilization of computer technology to support public health initiatives as related to research, education, and delivery of public health services.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch15-public-health-informatics.md",
+   "heading": "Public health informatics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Physician champion",
+  "back": "A physician tasked with the responsibility of representing the views of the physician users.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch04-implementing-healthcare-information-systems.md",
+   "heading": "Physician champion"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u4-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u4",
+  "level": 1,
+  "front": "Define: Electronic patient portals",
+  "back": "Provide access to personal health information from a patient’s healthcare organization.",
+  "tags": [
+   "o-sys",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-sys",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
+   "heading": "Electronic patient portals"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Data dictionary",
+  "back": "A tool that provides metadata or information about data.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Data dictionary"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Structured Query Language",
+  "back": "A fourth-generation computer language that includes both DDL and DML components and is used to create and manipulate relational databases.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Structured Query Language"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Relational database",
+  "back": "In such a database, data with a common purpose. concept, or source are arranged into tables.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Relational database"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Clinical data warehouse",
+  "back": "Snapshots of a variety of clinical databases found throughout a healthcare organization that are combined for the purpose of reporting and analysis.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Clinical data warehouse"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Systematized Nomenclature of Medicine Clinical Terms",
+  "back": "A processable collection of medical terminology covering most areas of clinical information such as lab results, nonlab interventions and procedures, anatomy, diagnosis and problems, and nursing.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Systematized Nomenclature of Medicine Clinical Terms"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Data warehouse",
+  "back": "A database that makes it possible to access data from multiple databases and combine the results into a single query and reporting interface.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Data warehouse"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Object-oriented databases",
+  "back": "Designed to handle data types beyond text and numbers.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Object-oriented databases"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Field",
+  "back": "Data elements representing attributes of the information being collected.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Field"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Entity relationship diagram",
+  "back": "Displays the relationship between tables in a relational database.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Entity relationship diagram"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Foreign key",
+  "back": "A variable in one table that is a primary key in another table.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Foreign key"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Primary key",
+  "back": "Uniquely identifies the row in a database.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Primary key"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Column-delimited data",
+  "back": "A flat file database format where information is stored in text files as columns of data.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Column-delimited data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Comma-separated values",
+  "back": "A flat file database format where fields are delimited by a comma.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Comma-separated values"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Database management system",
+  "back": "A system installed locally on each machine that is designed to keep track of data locations and coordinate data modifications: creates and maintains a database.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Database management system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Data table",
+  "back": "Grouping of data organized with records or rows and fields or columns.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Data table"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c016",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Cardinality",
+  "back": "Describes the relationship between two data tables by referring to the number of elements in each table of a database.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Cardinality"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c017",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Data model",
+  "back": "A representation of the data to be stored in a database and the relationships between the tables and data fields.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Data model"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u5-c018",
+  "event_id": "health-informatics",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Define: Join",
+  "back": "Combine data from two or more tables in a database.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
+   "heading": "Join"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Crosstabs",
+  "back": "Serve to highlight any errors where there is an expected or explicit relationship between two data elements.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Crosstabs"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Null hypothesis",
+  "back": "A hypothesis that states there is no association between the independent and dependent variables in a research study.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Null hypothesis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Ordinal data",
+  "back": "Data where the names or labels have an order to them with meaning attached.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Ordinal data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Primary data use",
+  "back": "Use of healthcare data for direct patient care.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Primary data use"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Secondary data use",
+  "back": "The nondirect care use of personal health information and other healthcare data.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Secondary data use"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Categorical data",
+  "back": "Data elements that represent mutually exclusive categories or labels.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Categorical data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Big data",
+  "back": "“High-volume, high-velocity and high-variety information assets that demand cost- effective. innovative forms of information processing for enhanced insight and decision making” (Gartner 2016).",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Big data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Interval data",
+  "back": "A category of continuous data that do not have a true zero and can have negative numbers.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Interval data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Imputation",
+  "back": "A process that uses special statistical methods to provide missing values in data records.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Imputation"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Structured data",
+  "back": "Binary, machine-readable data in discrete fields, with limitations on what can be entered into the field.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Structured data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: T-test",
+  "back": "Used to compare current data to a company benchmark.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "T-test"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Nominal data",
+  "back": "Those data where the categories are simply names.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Nominal data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Define: Metadata",
+  "back": "Data that provide information about another piece of data.",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Metadata"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What does nominal data mean?",
+  "back": "A type of qualitative data where the categories are simply names",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Nominal data are a type of qualitative data where the categories are simply names"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is ratio data?",
+  "back": "A type of continuous numerical data",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Ratio data are a type of continuous numerical data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c016",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Why are continuous data called continuous?",
+  "back": "There is an infinite number of possible measurement values",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "These data are called continuous because there is an infinite number of possible data measurement values"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c017",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is natural language processing (NLP)?",
+  "back": "A branch of AI that converts human free text into structured data",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "natural language processing (NLP), which is a branch of artificial intelligence"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c018",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is the first differentiator of big data?",
+  "back": "Its sheer size, or volume",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "The first differentiator for big data is the sheer size, or volume, of the databases"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c019",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What is the fifth characteristic of big data?",
+  "back": "Value: extracting information and knowledge from it",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "The fifth characteristic of big data is value"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c020",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "When are structured data recommended for data entry?",
+  "back": "When the options are limited or must conform to a specific standard",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Structured data are appropriate and highly recommended for data entry when the options are limited"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u6-c021",
+  "event_id": "health-informatics",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "What should be documented when replacing missing data?",
+  "back": "All procedures used to replace the missing data",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "All procedures used to replace missing data must be documented"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What question does prescriptive analytics answer?",
+  "back": "What should we do?",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Prescriptive analytics basically answers the question, “What should we do?”"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is a data lake?",
+  "back": "A large collection of unstructured or structured raw data",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "A data lake is a large collection of unstructured or structured raw data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is a data warehouse?",
+  "back": "A repository where data processed for a specific purpose can be stored",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "A data warehouse is a repository where the data, which have been processed for a specific purpose, can be stored"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What does data preprocessing refer to?",
+  "back": "Transforming incomplete, inconsistent and imbalanced data into a usable form",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Data preprocessing refers to the transformation of incomplete"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is data cleaning?",
+  "back": "Preparing raw data for analysis by removing data errors",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Data cleaning is the process of preparing raw data for analysis by removing these data errors"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is mean substitution?",
+  "back": "Using the mean of a variable in place of its missing values",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "In mean substitution, the mean values of a variable are used in place of the missing values"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What are features in a data set?",
+  "back": "The variables or attributes",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Features are the variables or attributes in a data set"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is machine learning?",
+  "back": "A technology whereby computers are trained to make decisions or predictions based on given data",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Machine learning is a technology whereby computers are trained to make decisions or predictions based on given data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "When is regression used?",
+  "back": "When the target variable is numerical, such as income or age",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Regression is used when the target variable is numerical"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "When is classification used?",
+  "back": "When the target is nominal or categorical, such as cancer versus no cancer",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Classification is used when the target is nominal or categorical"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is logistic regression used for?",
+  "back": "Classification, usually with a binary outcome such as alive or dead",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Logistic regression is used for classification, usually with a binary outcome"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is unsupervised learning?",
+  "back": "Using algorithms to identify patterns from unlabeled data",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Unsupervised learning refers to the use of algorithms to identify patterns from unlabeled data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is K-means clustering?",
+  "back": "An unsupervised learning algorithm in which each cluster is paired with a centroid",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "K-means clustering is an unsupervised learning algorithm"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is patient segmentation, as an example of unsupervised learning?",
+  "back": "A simple use case of unsupervised learning in healthcare",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "Patient segmentation is a simple use case of unsupervised learning in healthcare"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "How do training data differ from testing data?",
+  "back": "Training data are used to train the model; testing data are used to evaluate it",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "The training data contain samples of the input data, which are initially used to train the machine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c016",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What is reinforcement learning?",
+  "back": "A type of machine learning that learns by interacting with its environment",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "is a type of machine learning that learns by interacting with its environment"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u7-c017",
+  "event_id": "health-informatics",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "What does PCA do?",
+  "back": "Reduces the dimensionality of data by combining features into fewer principal components",
+  "tags": [
+   "o-ana",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-ana",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
+   "heading": "PCA projects the high-dimensional input data into lower-dimensional data by combining features"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: Characteristics of data quality",
+  "back": "Part of the Data Quality Management Model from AHIMA. The 10 characteristics are accessibility, accuracy, consistency, comprehensiveness, currency, definition, granularity. relevancy, precision, and timeliness.",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Characteristics of data quality"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: Internal validity",
+  "back": "An attribute of a study's design that contributes to the accuracy of its findings.",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Internal validity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: External validity",
+  "back": "An attribute of a study's design that allows its findings to be applied to other groups.",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "External validity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: Data cleaning",
+  "back": "Sometimes termed data scrubbing, this involves examining the data thoroughly to detect wrong or inconsistent data.",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "Data cleaning"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: Data Quality Management Model",
+  "back": "A model presented by AHIMA covering the different processes of data handling during which data quality should be addressed.",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Data Quality Management Model"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Define: Integrity",
+  "back": "Under the HIPAA Security Rule, this means that electronic protected health information is not altered or destroyed in an unauthorized manner.",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Integrity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which are AHIMA’s 10 characteristics of data quality?",
+  "back": "Accessibility, accuracy, consistency, comprehensiveness, currency, definition, granularity, relevancy, precision and timeliness",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "10 characteristics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Into which four data handling processes does the AHIMA Data Quality Management Model group data work?",
+  "back": "Application, collection, warehousing and analysis",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "The data handling processes are"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "At what levels can poor data quality affect an organization?",
+  "back": "Both operational and strategic levels",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "poor data quality can affect an organization at both operational and strategic levels"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Why must newborn weights be recorded in ounces?",
+  "back": "For accuracy",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Newborn weights must be recorded in terms of ounces for accuracy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Under the HIPAA Security Rule, what does integrity mean?",
+  "back": "ePHI is not altered or destroyed in an unauthorized manner",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "health information"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Who must a professional assessing data quality first understand?",
+  "back": "Who the data consumers are",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "must first understand who the data consumers are"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What are the Five Vs of big data?",
+  "back": "Volume, variety, velocity, veracity and value",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Value of data Variety of data Velocity of data Veracity of data Volume of data"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What does data cleaning involve?",
+  "back": "Examining data thoroughly to detect wrong or inconsistent data",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "this involves"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u8-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "What does a data dictionary need to include, in addition to definitions?",
+  "back": "Information regarding special processing uses in producing the data set",
+  "tags": [
+   "o-integ",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-integ",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
+   "heading": "the data dictionary should include information regarding special processing uses in the production of the data set"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Define: Information governance",
+  "back": "The accountability framework and decision rights to achieve enterprise information management (EIM).",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Information governance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Define: Data governance",
+  "back": "Making decisions and exercising authority for data-related matters; establishing a culture where quality data is obtained and valued to drive the business.",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Data governance"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How does AHIMA define data governance?",
+  "back": "The overall administration, through defined procedures and plans, assuring the availability, integrity, security and usability of data",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "AHIMA defines data governance as “the overall administration, through clearly defined procedures and plans"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How does data governance differ from data management?",
+  "back": "Governance is concerned with what decisions should be made; management makes and implements decisions",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "data management involves making and implementing decisions, whereas data governance is concerned with what decisions should be made"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Who should the data governance support team include?",
+  "back": "The data owner, steward, architect, modeler and analyst",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "The data governance support team should include the data owner, data steward, data architect, data modeler, and data analyst"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Who should data governance teams include, besides IT experts?",
+  "back": "Business experts",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Data governance teams should be comprised of both business experts and IT experts"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What should the data governance working group create based on the program goals?",
+  "back": "Policies in the charter",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "The individuals in the data governance working group should create policies based on the program goals in the charter"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "When did data governance arrive as a concept in health information management?",
+  "back": "After transaction systems and coding technologies led to structured data with high integrity",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Data governance arrived as a concept in the field of health information management (HIM) after transaction systems and coding technologies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How should a data governance strategy relate to an information governance strategy?",
+  "back": "It should be integrated with it",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "An organization’s data governance strategy should be integrated with its information governance strategy"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What does the data governance office do?",
+  "back": "Enforces data governance in the organization",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "The data governance office enforces data governance in the organization"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Who typically makes up the data governance working group?",
+  "back": "Manager-level or higher leaders who are liaisons between business and IT",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "The data governance working group typically includes manager- level or higher leaders in the organization who are liaisons between business and IT"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What kind of team does step 10 of data governance establish?",
+  "back": "A skilled IT team",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Step 10: Establish a skilled IT team The IT team should be composed of individuals who are highly skilled in technology"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is step 7 of setting up data governance?",
+  "back": "Select the data governance support team",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Step 7: Select the data governance support team"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is step 8 of setting up data governance?",
+  "back": "Policy and procedure development and enforcement",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Step 8: Policy and procedure development and enforcement"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is step 9 of setting up data governance?",
+  "back": "Establish a skilled business team",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Step 9: Establish a skilled business team"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c016",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is step 5 of setting up data governance?",
+  "back": "Set up the data governance office",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Step 5: Set up the data governance office"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c017",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "What is step 6 of setting up data governance?",
+  "back": "Choose the data governance working group",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Step 6: Choose the data governance working group"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c018",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How are data governance and stewardship described in healthcare?",
+  "back": "Relatively new aspects of data management",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Data governance and stewardship are relatively new aspects of data management in healthcare organizations"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u9-c019",
+  "event_id": "health-informatics",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "How is data governance described in the field of health informatics?",
+  "back": "An essential component of data management and an emerging practice",
+  "tags": [
+   "o-gov",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-gov",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
+   "heading": "Data governance is an essential component of the management of data in the field of health informatics and is an emerging practice in the healthcare industry"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Pre-empt",
+  "back": "In law, the principle that a statute at one level supersedes or is applied over the same or similar statute at a lower level.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
+   "heading": "Pre-empt"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Security incident",
+  "back": "The attempted or successful unauthorized access, use, disclosure. modification, or destruction of information or interference with system operations in an information system.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Security incident"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: National Institute of Standards and Technology",
+  "back": "An agency of the US Department of Commerce, founded in 1901 as the nation’s first federal physical science research laboratory.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "National Institute of Standards and Technology"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Disclosure",
+  "back": "The output and release upon request of appropriate health record documents.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
+   "heading": "Disclosure"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Recovery point objective",
+  "back": "The length of time that you can operate without a particular application.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Recovery point objective"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Covered entity",
+  "back": "A healthcare provider, health plan, or healthcare clearinghouse that transmits health information in electronic form in connection with healthcare transactions.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
+   "heading": "Covered entity"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Limited data set",
+  "back": "Protected health information from which certain specified direct identifiers of individuals and their relatives, household members, and employers have been removed.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
+   "heading": "Limited data set"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Security Risk Analysis",
+  "back": "Provides covered entities and business associates with the structural framework upon which to build their HIPAA Security Plan.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Security Risk Analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Availability",
+  "back": "Under the HIPAA Security Rule, the concept of ensuring electronic protected health information can be accessed as needed by authorized users.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Availability"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Physical safeguards",
+  "back": "Physical measures, policies, and procedures to protect a covered entity's electronic information systems and related buildings and equipment, from natural and environmental hazards, and unauthorized intrusion.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Physical safeguards"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Minimum necessary",
+  "back": "Requires covered entities to evaluate their practices and enhance safeguards as needed to limit unnecessary or inappropriate access to and disclosure of protected health information.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
+   "heading": "Minimum necessary"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Legal hold",
+  "back": "A legal concept that requires special, tracked handling of patient records to ensure no changes can be made to a record involved in litigation.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
+   "heading": "Legal hold"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Addressable implementation specifications",
+  "back": "Standards under the HIPAA Security Rule that should be implemented unless an organization determines that the specification is not reasonable and appropriate.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Addressable implementation specifications"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Required implementation specifications",
+  "back": "Standards under the HIPAA Security Rule that are not optional, but must be implemented in conformance with the regulation.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Required implementation specifications"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Business continuity planning",
+  "back": "Includes the recovery and use of the technology as in disaster recovery planning as well as the ability of the organization to continue the processes required for ongoing business operations.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Business continuity planning"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c016",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Warm site",
+  "back": "A type of data backup facility.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Warm site"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c017",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Backup",
+  "back": "The process of maintaining a copy of all software and data for use in the case that the primary source becomes compromised.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Backup"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c018",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Technical safeguards",
+  "back": "The technology and the policy and procedures for its use that protect electronic protected health information and control access to it.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Technical safeguards"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c019",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Accounting of disclosures",
+  "back": "A listing of all of the disclosures made outside of the entity holding the protected health information.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
+   "heading": "Accounting of disclosures"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c020",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Electronic protected health information",
+  "back": "Individually identifiable health information that is transmitted by electronic media or maintained in electronic media.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Electronic protected health information"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c021",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Federal Rules of Civil Procedure",
+  "back": "The guidelines that govern the procedures for civil trials.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
+   "heading": "Federal Rules of Civil Procedure"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u10-c022",
+  "event_id": "health-informatics",
+  "unit_id": "u10",
+  "level": 1,
+  "front": "Define: Vulnerability",
+  "back": "An inherent weakness or absence of a safeguard that could be exploited by a threat.",
+  "tags": [
+   "o-priv",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-priv",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
+   "heading": "Vulnerability"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Placebo",
+  "back": "Does not contain the study medication/intervention.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Placebo"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Variable",
+  "back": "A characteristic or property that may take on different values.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Variable"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Dashboard",
+  "back": "Reports of process measures to help leaders follow progress to assist with strategic planning.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Dashboard"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Control group",
+  "back": "A comparison study group whose members do not undergo the treatment under study.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Control group"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Forecasting",
+  "back": "To calculate or predict some future event or condition through study and analysis of available pertinent data.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Forecasting"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Data analysis",
+  "back": "The science of examining raw data with the purpose of drawing conclusions about that information.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Data analysis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Sample",
+  "back": "A set of units selected for study that represents a population.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Sample"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Quantitative research",
+  "back": "A philosophy of research that assumes that there is a single truth across time and place and that researchers are able to adopt a neutral, unbiased stance and establish causation.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Quantitative research"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Data mart",
+  "back": "Well-organized user-centered searchable databases that contain information drawn from a data warehouse to meet the users needs.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Data mart"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Scatterplot",
+  "back": "A visual representation of data points on an interval or ratio level used to depict relationships between two variables.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Scatterplot"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Field studies",
+  "back": "Research done outside the laboratory or place of work.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Field studies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Independent variable",
+  "back": "The factors in experimental research that researchers manipulate directly.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Independent variable"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Cause and effect",
+  "back": "Where researcher can state with some confidence that the variable under study caused, or did not cause, the effect under study.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Cause and effect"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "Define: Nonexperimental research",
+  "back": "Where there is no random selection of participants nor is there any random assignment of participants to study groups.",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Nonexperimental research"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is the Common Rule?",
+  "back": "A set of regulations about human research and testing governed by the IRB",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "The Common Rule is a set of regulations regarding human research and testing governed by the IRB"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c016",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "When is a quantitative research approach indicated?",
+  "back": "To test a hypothesis where numerical data can be collected for statistical analysis",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "To test a hypothesis where numerical data can be collected for statistical analysis, a quantitative research approach is indicated"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c017",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is a population in research?",
+  "back": "The universe of phenomena, objects, people or data under investigation from which a sample is taken",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "The population is the universe of phenomena"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c018",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What is random sampling used for?",
+  "back": "To select an unbiased group of study participants",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Random sampling is a sampling method used to select an unbiased group of study participants"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u11-c019",
+  "event_id": "health-informatics",
+  "unit_id": "u11",
+  "level": 1,
+  "front": "What does quantitative research aim to do?",
+  "back": "Test a theory by defining measurable study variables and testing relationships among them",
+  "tags": [
+   "o-res",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-res",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
+   "heading": "Quantitative research aims to test a theory by defining specific, measurable study variables"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c001",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Temporal",
+  "back": "An issue with the widespread use of NLP in the real-time clinical domain.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "Temporal"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c002",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Telemedicine",
+  "back": "The remote delivery of healthcare services over a telecommunications network.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "Telemedicine"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c003",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Regional Extension Centers",
+  "back": "Established by the ONC to assist primary care providers in quickly becoming adept and meaningful users of EHRs.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "Regional Extension Centers"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c004",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Telehealth",
+  "back": "A telecommunications system that links healthcare organizations and patients from diverse geographic locations and transmits text and images for (medical) consultation and treatment.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "Telehealth"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c005",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Platform as a service",
+  "back": "At this intermediate level of capability consumers create or acquire applications using programming languages and tools supported by the cloud computing service provider.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "Platform as a service"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c006",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Accountable Care Organization",
+  "back": "An organization of healthcare providers accountable for the quality, cost, and overall care of Medicare beneficiaries who are assigned and enrolled in the traditional fee-for-service program.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "Accountable Care Organization"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c007",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Point-of-care testing",
+  "back": "Where the diagnostic tests are performed at or near where the patient care is taking place.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "Point-of-care testing"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c008",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Firewall",
+  "back": "Monitors and controls all communication into and out of an intranet.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "Firewall"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c009",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Health",
+  "back": "The state of being free from illness or injury.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "Health"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c010",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Define: Patient portal",
+  "back": "A secure method of communication between the healthcare provider and the patient.",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "Patient portal"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c011",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Which code of ethics outlines standards of practice for HI professionals in the workplace?",
+  "back": "The AHIMA Code of Ethics",
+  "tags": [
+   "o-eth",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-eth",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
+   "heading": "in accordance with the standards of practice clearly outlined in the AHIMA Code of Ethics"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c012",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What must an organization’s leadership strive for to promote ethics?",
+  "back": "An institutional culture that values ethical decision-making and demonstrates ethical behavior",
+  "tags": [
+   "o-eth",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-eth",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
+   "heading": "the leadership in an organization must strive for an institutional culture that values ethical decision-making"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c013",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What does role-based access control do?",
+  "back": "Determines a user’s access levels by their assigned role at work",
+  "tags": [
+   "o-eth",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-eth",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
+   "heading": "access levels for these systems will be determined by his assigned role at work, which is called role- based access control"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c014",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What does social networking refer to?",
+  "back": "Social communications through internet-based social media tools such as email, text messaging and Facebook",
+  "tags": [
+   "o-eth",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-eth",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
+   "heading": "Social networking refers to social communications conducted using internet-based social media tools"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c015",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What should AMIA members avoid when acquiring data?",
+  "back": "Means that risk inappropriate disclosure",
+  "tags": [
+   "o-eth",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-eth",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
+   "heading": "AMIA members should avoid acquiring data through means that run the risk of, or fail to prevent, inappropriate disclosure"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c016",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What does mobile health mean?",
+  "back": "The practice of medicine and public health supported by mobile devices",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "The practice of medicine and public health supported by mobile devices is known as mobile health"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c017",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What does mobile technology’s context sensitivity allow?",
+  "back": "Features like location can be used to deliver different interventions to match the patient’s situation",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "Mobile technology introduces context sensitivity, which means that features like location can be used"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c018",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "When are asynchronous telehealth efforts commonly used?",
+  "back": "When a patient’s information must be sent before a synchronous interaction, such as image transmission and remote monitoring",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "Asynchronous Telehealth efforts are commonly found in scenarios when a patient's information must be sent"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c019",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "How should telemedicine relate to in-person visits?",
+  "back": "It should not replace all in-person visits but complement them",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "Telemedicine should not replace all in-person visits"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c020",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What is the recommended technology for synchronous remote services?",
+  "back": "A videoconferencing system",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "A videoconferencing system is the recommended technology to deliver services"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c021",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What should digital health solutions improve?",
+  "back": "Access to care, rather than limiting patient choice of services",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
+   "heading": "Introduction of services delivered via digital health should improve access to care"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c022",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What can precision medicine detect, according to the text?",
+  "back": "Gene pattern activity that could lead to a blood test to detect sepsis quickly",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "detection of gene pattern activity that could lead to a blood test that will quickly and accurately detect the presence of sepsis"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c023",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Which is an example of an accountable care organization?",
+  "back": "The Department of Veterans Affairs",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "The Department of Veterans Affairs (VA) is an example of an ACO"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c024",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What does good cybersecurity combine?",
+  "back": "People, security processes and technologies",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "Good cybersecurity is a combination of people, security processes, and technologies"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c025",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Why do hospitals use storage area networks (SANs)?",
+  "back": "Restoration of data is faster, minimizing inconvenience to staff and patients",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "When SANs are used, restoration of data is faster and minimizes inconvenience"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c026",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Why is data archived in a separate system?",
+  "back": "Most patient data must be kept for decades while remaining available",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "Most patient data must be kept for decades so a solution to retaining data and still having it available is to use a separate archival system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c027",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What must members of society abide by at a minimum, according to the ethics chapter?",
+  "back": "The legal rules set forth by that society",
+  "tags": [
+   "o-eth",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-eth",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
+   "heading": "At a minimum, members of society must abide by the legal rules set forth by that society"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c028",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "Why must computer system inventories be kept up to date?",
+  "back": "So the location and security measures of each system can be tracked and older systems replaced on time",
+  "tags": [
+   "o-eth",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-eth",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
+   "heading": "Computer system inventories must be kept up to date so that the location and security measures in use on each system can be tracked"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c029",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What should a facility develop to use when selecting vendors?",
+  "back": "A security profile",
+  "tags": [
+   "o-eth",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-eth",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
+   "heading": "The facility should develop a security profile to be used when selecting vendors"
+  },
+  "support": "source"
+ }
+]
