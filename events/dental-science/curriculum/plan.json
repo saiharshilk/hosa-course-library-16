@@ -1,0 +1,1136 @@
+{
+ "event_id": "dental-science",
+ "parameters": {
+  "weeks": 12,
+  "days_per_week": 5,
+  "minutes_per_day": "30-45",
+  "review_day": 5,
+  "final_weeks_mocks_and_review": 2
+ },
+ "weeks": [
+  {
+   "week": 1,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u1",
+     "lesson": "lessons/u1.md",
+     "new_card_ids": [
+      "ds-u1-c001",
+      "ds-u1-c002",
+      "ds-u1-c003",
+      "ds-u1-c004",
+      "ds-u1-c005",
+      "ds-u1-c006"
+     ],
+     "quiz_question_ids": [
+      "ds-u1-q001",
+      "ds-u1-q002",
+      "ds-u1-q003",
+      "ds-u1-q004",
+      "ds-u1-q005",
+      "ds-u1-q006"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u1",
+     "lesson": "lessons/u1.md",
+     "new_card_ids": [
+      "ds-u1-c007",
+      "ds-u1-c008",
+      "ds-u1-c009",
+      "ds-u1-c010",
+      "ds-u1-c011",
+      "ds-u1-c012"
+     ],
+     "quiz_question_ids": [
+      "ds-u1-q007",
+      "ds-u1-q008",
+      "ds-u1-q009",
+      "ds-u1-q010",
+      "ds-u1-q011",
+      "ds-u1-q012"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u1",
+     "lesson": "lessons/u1.md",
+     "new_card_ids": [
+      "ds-u1-c013",
+      "ds-u1-c014",
+      "ds-u1-c015",
+      "ds-u1-c016",
+      "ds-u1-c017",
+      "ds-u1-c018"
+     ],
+     "quiz_question_ids": [
+      "ds-u1-q013",
+      "ds-u1-q014",
+      "ds-u1-q015",
+      "ds-u1-q016",
+      "ds-u1-q017",
+      "ds-u1-q018"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u1",
+     "lesson": "lessons/u1.md",
+     "new_card_ids": [
+      "ds-u1-c019",
+      "ds-u1-c020",
+      "ds-u1-c021",
+      "ds-u1-c022",
+      "ds-u1-c023",
+      "ds-u1-c024",
+      "ds-u1-c025"
+     ],
+     "quiz_question_ids": [
+      "ds-u1-q019",
+      "ds-u1-q020",
+      "ds-u1-q021",
+      "ds-u1-q022",
+      "ds-u1-q023",
+      "ds-u1-q024",
+      "ds-u1-q025"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 2,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u2",
+     "lesson": "lessons/u2.md",
+     "new_card_ids": [
+      "ds-u2-c001",
+      "ds-u2-c002",
+      "ds-u2-c003",
+      "ds-u2-c004",
+      "ds-u2-c005",
+      "ds-u2-c006",
+      "ds-u2-c007"
+     ],
+     "quiz_question_ids": [
+      "ds-u2-q001",
+      "ds-u2-q002",
+      "ds-u2-q003",
+      "ds-u2-q004",
+      "ds-u2-q005",
+      "ds-u2-q006",
+      "ds-u2-q007"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u2",
+     "lesson": "lessons/u2.md",
+     "new_card_ids": [
+      "ds-u2-c008",
+      "ds-u2-c009",
+      "ds-u2-c010",
+      "ds-u2-c011",
+      "ds-u2-c012",
+      "ds-u2-c013",
+      "ds-u2-c014"
+     ],
+     "quiz_question_ids": [
+      "ds-u2-q008",
+      "ds-u2-q009",
+      "ds-u2-q010",
+      "ds-u2-q011",
+      "ds-u2-q012",
+      "ds-u2-q013",
+      "ds-u2-q014"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u2",
+     "lesson": "lessons/u2.md",
+     "new_card_ids": [
+      "ds-u2-c015",
+      "ds-u2-c016",
+      "ds-u2-c017",
+      "ds-u2-c018",
+      "ds-u2-c019",
+      "ds-u2-c020",
+      "ds-u2-c021"
+     ],
+     "quiz_question_ids": [
+      "ds-u2-q015",
+      "ds-u2-q016",
+      "ds-u2-q017",
+      "ds-u2-q018",
+      "ds-u2-q019",
+      "ds-u2-q020",
+      "ds-u2-q021"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u2",
+     "lesson": "lessons/u2.md",
+     "new_card_ids": [
+      "ds-u2-c022",
+      "ds-u2-c023",
+      "ds-u2-c024",
+      "ds-u2-c025",
+      "ds-u2-c026",
+      "ds-u2-c027",
+      "ds-u2-c028",
+      "ds-u2-c029"
+     ],
+     "quiz_question_ids": [
+      "ds-u2-q022",
+      "ds-u2-q023",
+      "ds-u2-q024",
+      "ds-u2-q025",
+      "ds-u2-q026",
+      "ds-u2-q027",
+      "ds-u2-q028",
+      "ds-u2-q029"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 3,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u3",
+     "lesson": "lessons/u3.md",
+     "new_card_ids": [
+      "ds-u3-c001",
+      "ds-u3-c002",
+      "ds-u3-c003",
+      "ds-u3-c004"
+     ],
+     "quiz_question_ids": [
+      "ds-u3-q001",
+      "ds-u3-q002",
+      "ds-u3-q003",
+      "ds-u3-q004"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u3",
+     "lesson": "lessons/u3.md",
+     "new_card_ids": [
+      "ds-u3-c005",
+      "ds-u3-c006",
+      "ds-u3-c007",
+      "ds-u3-c008"
+     ],
+     "quiz_question_ids": [
+      "ds-u3-q005",
+      "ds-u3-q006",
+      "ds-u3-q007",
+      "ds-u3-q008"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u3",
+     "lesson": "lessons/u3.md",
+     "new_card_ids": [
+      "ds-u3-c009",
+      "ds-u3-c010",
+      "ds-u3-c011",
+      "ds-u3-c012"
+     ],
+     "quiz_question_ids": [
+      "ds-u3-q009",
+      "ds-u3-q010",
+      "ds-u3-q011",
+      "ds-u3-q012"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u3",
+     "lesson": "lessons/u3.md",
+     "new_card_ids": [
+      "ds-u3-c013",
+      "ds-u3-c014",
+      "ds-u3-c015",
+      "ds-u3-c016"
+     ],
+     "quiz_question_ids": [
+      "ds-u3-q013",
+      "ds-u3-q014",
+      "ds-u3-q015",
+      "ds-u3-q016"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 4,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u4",
+     "lesson": "lessons/u4.md",
+     "new_card_ids": [
+      "ds-u4-c001",
+      "ds-u4-c002",
+      "ds-u4-c003",
+      "ds-u4-c004",
+      "ds-u4-c005",
+      "ds-u4-c006",
+      "ds-u4-c007"
+     ],
+     "quiz_question_ids": [
+      "ds-u4-q001",
+      "ds-u4-q002",
+      "ds-u4-q003",
+      "ds-u4-q004",
+      "ds-u4-q005",
+      "ds-u4-q006",
+      "ds-u4-q007"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u4",
+     "lesson": "lessons/u4.md",
+     "new_card_ids": [
+      "ds-u4-c008",
+      "ds-u4-c009",
+      "ds-u4-c010",
+      "ds-u4-c011",
+      "ds-u4-c012",
+      "ds-u4-c013",
+      "ds-u4-c014",
+      "ds-u4-c015"
+     ],
+     "quiz_question_ids": [
+      "ds-u4-q008",
+      "ds-u4-q009",
+      "ds-u4-q010",
+      "ds-u4-q011",
+      "ds-u4-q012",
+      "ds-u4-q013",
+      "ds-u4-q014",
+      "ds-u4-q015"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u4",
+     "lesson": "lessons/u4.md",
+     "new_card_ids": [
+      "ds-u4-c016",
+      "ds-u4-c017",
+      "ds-u4-c018",
+      "ds-u4-c019",
+      "ds-u4-c020",
+      "ds-u4-c021",
+      "ds-u4-c022"
+     ],
+     "quiz_question_ids": [
+      "ds-u4-q016",
+      "ds-u4-q017",
+      "ds-u4-q018",
+      "ds-u4-q019",
+      "ds-u4-q020",
+      "ds-u4-q021",
+      "ds-u4-q022"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u4",
+     "lesson": "lessons/u4.md",
+     "new_card_ids": [
+      "ds-u4-c023",
+      "ds-u4-c024",
+      "ds-u4-c025",
+      "ds-u4-c026",
+      "ds-u4-c027",
+      "ds-u4-c028",
+      "ds-u4-c029",
+      "ds-u4-c030"
+     ],
+     "quiz_question_ids": [
+      "ds-u4-q023",
+      "ds-u4-q024",
+      "ds-u4-q025",
+      "ds-u4-q026",
+      "ds-u4-q027",
+      "ds-u4-q028",
+      "ds-u4-q029",
+      "ds-u4-q030"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 5,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u5",
+     "lesson": "lessons/u5.md",
+     "new_card_ids": [
+      "ds-u5-c001",
+      "ds-u5-c002",
+      "ds-u5-c003",
+      "ds-u5-c004"
+     ],
+     "quiz_question_ids": [
+      "ds-u5-q001",
+      "ds-u5-q002",
+      "ds-u5-q003",
+      "ds-u5-q004"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u5",
+     "lesson": "lessons/u5.md",
+     "new_card_ids": [
+      "ds-u5-c005",
+      "ds-u5-c006",
+      "ds-u5-c007",
+      "ds-u5-c008",
+      "ds-u5-c009"
+     ],
+     "quiz_question_ids": [
+      "ds-u5-q005",
+      "ds-u5-q006",
+      "ds-u5-q007",
+      "ds-u5-q008",
+      "ds-u5-q009"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u5",
+     "lesson": "lessons/u5.md",
+     "new_card_ids": [
+      "ds-u5-c010",
+      "ds-u5-c011",
+      "ds-u5-c012",
+      "ds-u5-c013",
+      "ds-u5-c014"
+     ],
+     "quiz_question_ids": [
+      "ds-u5-q010",
+      "ds-u5-q011",
+      "ds-u5-q012",
+      "ds-u5-q013",
+      "ds-u5-q014"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u5",
+     "lesson": "lessons/u5.md",
+     "new_card_ids": [
+      "ds-u5-c015",
+      "ds-u5-c016",
+      "ds-u5-c017",
+      "ds-u5-c018",
+      "ds-u5-c019"
+     ],
+     "quiz_question_ids": [
+      "ds-u5-q015",
+      "ds-u5-q016",
+      "ds-u5-q017",
+      "ds-u5-q018",
+      "ds-u5-q019"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 6,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u6",
+     "lesson": "lessons/u6.md",
+     "new_card_ids": [
+      "ds-u6-c001",
+      "ds-u6-c002",
+      "ds-u6-c003",
+      "ds-u6-c004",
+      "ds-u6-c005",
+      "ds-u6-c006"
+     ],
+     "quiz_question_ids": [
+      "ds-u6-q001",
+      "ds-u6-q002",
+      "ds-u6-q003",
+      "ds-u6-q004",
+      "ds-u6-q005",
+      "ds-u6-q006"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u6",
+     "lesson": "lessons/u6.md",
+     "new_card_ids": [
+      "ds-u6-c007",
+      "ds-u6-c008",
+      "ds-u6-c009",
+      "ds-u6-c010",
+      "ds-u6-c011",
+      "ds-u6-c012"
+     ],
+     "quiz_question_ids": [
+      "ds-u6-q007",
+      "ds-u6-q008",
+      "ds-u6-q009",
+      "ds-u6-q010",
+      "ds-u6-q011",
+      "ds-u6-q012"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u6",
+     "lesson": "lessons/u6.md",
+     "new_card_ids": [
+      "ds-u6-c013",
+      "ds-u6-c014",
+      "ds-u6-c015",
+      "ds-u6-c016",
+      "ds-u6-c017",
+      "ds-u6-c018"
+     ],
+     "quiz_question_ids": [
+      "ds-u6-q013",
+      "ds-u6-q014",
+      "ds-u6-q015",
+      "ds-u6-q016",
+      "ds-u6-q017",
+      "ds-u6-q018"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u6",
+     "lesson": "lessons/u6.md",
+     "new_card_ids": [
+      "ds-u6-c019",
+      "ds-u6-c020",
+      "ds-u6-c021",
+      "ds-u6-c022",
+      "ds-u6-c023",
+      "ds-u6-c024",
+      "ds-u6-c025"
+     ],
+     "quiz_question_ids": [
+      "ds-u6-q019",
+      "ds-u6-q020",
+      "ds-u6-q021",
+      "ds-u6-q022",
+      "ds-u6-q023",
+      "ds-u6-q024",
+      "ds-u6-q025"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 7,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u7",
+     "lesson": "lessons/u7.md",
+     "new_card_ids": [
+      "ds-u7-c001",
+      "ds-u7-c002",
+      "ds-u7-c003",
+      "ds-u7-c004",
+      "ds-u7-c005",
+      "ds-u7-c006"
+     ],
+     "quiz_question_ids": [
+      "ds-u7-q001",
+      "ds-u7-q002",
+      "ds-u7-q003",
+      "ds-u7-q004",
+      "ds-u7-q005",
+      "ds-u7-q006"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u7",
+     "lesson": "lessons/u7.md",
+     "new_card_ids": [
+      "ds-u7-c007",
+      "ds-u7-c008",
+      "ds-u7-c009",
+      "ds-u7-c010",
+      "ds-u7-c011",
+      "ds-u7-c012",
+      "ds-u7-c013"
+     ],
+     "quiz_question_ids": [
+      "ds-u7-q007",
+      "ds-u7-q008",
+      "ds-u7-q009",
+      "ds-u7-q010",
+      "ds-u7-q011",
+      "ds-u7-q012",
+      "ds-u7-q013"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u7",
+     "lesson": "lessons/u7.md",
+     "new_card_ids": [
+      "ds-u7-c014",
+      "ds-u7-c015",
+      "ds-u7-c016",
+      "ds-u7-c017",
+      "ds-u7-c018",
+      "ds-u7-c019"
+     ],
+     "quiz_question_ids": [
+      "ds-u7-q014",
+      "ds-u7-q015",
+      "ds-u7-q016",
+      "ds-u7-q017",
+      "ds-u7-q018",
+      "ds-u7-q019"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u7",
+     "lesson": "lessons/u7.md",
+     "new_card_ids": [
+      "ds-u7-c020",
+      "ds-u7-c021",
+      "ds-u7-c022",
+      "ds-u7-c023",
+      "ds-u7-c024",
+      "ds-u7-c025",
+      "ds-u7-c026"
+     ],
+     "quiz_question_ids": [
+      "ds-u7-q020",
+      "ds-u7-q021",
+      "ds-u7-q022",
+      "ds-u7-q023",
+      "ds-u7-q024",
+      "ds-u7-q025",
+      "ds-u7-q026"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 8,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u8",
+     "lesson": "lessons/u8.md",
+     "new_card_ids": [
+      "ds-u8-c001",
+      "ds-u8-c002",
+      "ds-u8-c003",
+      "ds-u8-c004",
+      "ds-u8-c005",
+      "ds-u8-c006"
+     ],
+     "quiz_question_ids": [
+      "ds-u8-q001",
+      "ds-u8-q002",
+      "ds-u8-q003",
+      "ds-u8-q004",
+      "ds-u8-q005",
+      "ds-u8-q006"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u8",
+     "lesson": "lessons/u8.md",
+     "new_card_ids": [
+      "ds-u8-c007",
+      "ds-u8-c008",
+      "ds-u8-c009",
+      "ds-u8-c010",
+      "ds-u8-c011",
+      "ds-u8-c012",
+      "ds-u8-c013"
+     ],
+     "quiz_question_ids": [
+      "ds-u8-q007",
+      "ds-u8-q008",
+      "ds-u8-q009",
+      "ds-u8-q010",
+      "ds-u8-q011",
+      "ds-u8-q012",
+      "ds-u8-q013"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u8",
+     "lesson": "lessons/u8.md",
+     "new_card_ids": [
+      "ds-u8-c014",
+      "ds-u8-c015",
+      "ds-u8-c016",
+      "ds-u8-c017",
+      "ds-u8-c018",
+      "ds-u8-c019"
+     ],
+     "quiz_question_ids": [
+      "ds-u8-q014",
+      "ds-u8-q015",
+      "ds-u8-q016",
+      "ds-u8-q017",
+      "ds-u8-q018",
+      "ds-u8-q019"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u8",
+     "lesson": "lessons/u8.md",
+     "new_card_ids": [
+      "ds-u8-c020",
+      "ds-u8-c021",
+      "ds-u8-c022",
+      "ds-u8-c023",
+      "ds-u8-c024",
+      "ds-u8-c025",
+      "ds-u8-c026"
+     ],
+     "quiz_question_ids": [
+      "ds-u8-q020",
+      "ds-u8-q021",
+      "ds-u8-q022",
+      "ds-u8-q023",
+      "ds-u8-q024",
+      "ds-u8-q025",
+      "ds-u8-q026"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 9,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u9",
+     "lesson": "lessons/u9.md",
+     "new_card_ids": [
+      "ds-u9-c001",
+      "ds-u9-c002",
+      "ds-u9-c003",
+      "ds-u9-c004",
+      "ds-u9-c005"
+     ],
+     "quiz_question_ids": [
+      "ds-u9-q001",
+      "ds-u9-q002",
+      "ds-u9-q003",
+      "ds-u9-q004",
+      "ds-u9-q005"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u9",
+     "lesson": "lessons/u9.md",
+     "new_card_ids": [
+      "ds-u9-c006",
+      "ds-u9-c007",
+      "ds-u9-c008",
+      "ds-u9-c009",
+      "ds-u9-c010",
+      "ds-u9-c011"
+     ],
+     "quiz_question_ids": [
+      "ds-u9-q006",
+      "ds-u9-q007",
+      "ds-u9-q008",
+      "ds-u9-q009",
+      "ds-u9-q010",
+      "ds-u9-q011"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u9",
+     "lesson": "lessons/u9.md",
+     "new_card_ids": [
+      "ds-u9-c012",
+      "ds-u9-c013",
+      "ds-u9-c014",
+      "ds-u9-c015",
+      "ds-u9-c016"
+     ],
+     "quiz_question_ids": [
+      "ds-u9-q012",
+      "ds-u9-q013",
+      "ds-u9-q014",
+      "ds-u9-q015",
+      "ds-u9-q016"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u9",
+     "lesson": "lessons/u9.md",
+     "new_card_ids": [
+      "ds-u9-c017",
+      "ds-u9-c018",
+      "ds-u9-c019",
+      "ds-u9-c020",
+      "ds-u9-c021",
+      "ds-u9-c022"
+     ],
+     "quiz_question_ids": [
+      "ds-u9-q017",
+      "ds-u9-q018",
+      "ds-u9-q019",
+      "ds-u9-q020",
+      "ds-u9-q021",
+      "ds-u9-q022"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 10,
+   "days": [
+    {
+     "day": 1,
+     "kind": "lesson",
+     "unit_id": "u10",
+     "lesson": "lessons/u10.md",
+     "new_card_ids": [
+      "ds-u10-c001",
+      "ds-u10-c002",
+      "ds-u10-c003",
+      "ds-u10-c004"
+     ],
+     "quiz_question_ids": [
+      "ds-u10-q001",
+      "ds-u10-q002",
+      "ds-u10-q003",
+      "ds-u10-q004"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 2,
+     "kind": "lesson",
+     "unit_id": "u10",
+     "lesson": "lessons/u10.md",
+     "new_card_ids": [
+      "ds-u10-c005",
+      "ds-u10-c006",
+      "ds-u10-c007",
+      "ds-u10-c008"
+     ],
+     "quiz_question_ids": [
+      "ds-u10-q005",
+      "ds-u10-q006",
+      "ds-u10-q007",
+      "ds-u10-q008"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 3,
+     "kind": "lesson",
+     "unit_id": "u10",
+     "lesson": "lessons/u10.md",
+     "new_card_ids": [
+      "ds-u10-c009",
+      "ds-u10-c010",
+      "ds-u10-c011",
+      "ds-u10-c012"
+     ],
+     "quiz_question_ids": [
+      "ds-u10-q009",
+      "ds-u10-q010",
+      "ds-u10-q011",
+      "ds-u10-q012"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 4,
+     "kind": "lesson",
+     "unit_id": "u10",
+     "lesson": "lessons/u10.md",
+     "new_card_ids": [
+      "ds-u10-c013",
+      "ds-u10-c014",
+      "ds-u10-c015",
+      "ds-u10-c016",
+      "ds-u10-c017"
+     ],
+     "quiz_question_ids": [
+      "ds-u10-q013",
+      "ds-u10-q014",
+      "ds-u10-q015",
+      "ds-u10-q016",
+      "ds-u10-q017"
+     ],
+     "minutes": 35
+    },
+    {
+     "day": 5,
+     "kind": "review",
+     "unit_id": null,
+     "lesson": null,
+     "new_card_ids": [],
+     "quiz_question_ids": [],
+     "minutes": 30,
+     "note": "Review day: the app schedules spaced-repetition reviews of this week's cards."
+    }
+   ]
+  },
+  {
+   "week": 11,
+   "days": [
+    {
+     "day": 1,
+     "kind": "weak-area-review",
+     "minutes": 40
+    },
+    {
+     "day": 2,
+     "kind": "mock-test",
+     "mock_id": "ds-mock-1",
+     "minutes": 60
+    },
+    {
+     "day": 3,
+     "kind": "weak-area-review",
+     "minutes": 40
+    },
+    {
+     "day": 4,
+     "kind": "mock-test",
+     "mock_id": "ds-mock-2",
+     "minutes": 60
+    },
+    {
+     "day": 5,
+     "kind": "weak-area-review",
+     "minutes": 40
+    }
+   ]
+  },
+  {
+   "week": 12,
+   "days": [
+    {
+     "day": 1,
+     "kind": "weak-area-review",
+     "minutes": 40
+    },
+    {
+     "day": 2,
+     "kind": "weak-area-review",
+     "minutes": 40
+    },
+    {
+     "day": 3,
+     "kind": "mock-test",
+     "mock_id": "ds-mock-3",
+     "minutes": 60
+    },
+    {
+     "day": 4,
+     "kind": "weak-area-review",
+     "minutes": 40
+    },
+    {
+     "day": 5,
+     "kind": "weak-area-review",
+     "minutes": 30
+    }
+   ]
+  }
+ ],
+ "note": "Weeks 11-12 introduce no new cards. Spaced-repetition reviews are calculated by the app."
+}

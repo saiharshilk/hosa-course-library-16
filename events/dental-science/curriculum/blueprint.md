@@ -1,0 +1,6 @@
+# Blueprint: Dental Science
+Official test plan (HOSA Dental Science guidelines 2026-2027): The Dental Team, Dental Specialties and History 10%; Dental Anatomy and Physiology 10%; Dental Pathology 10%; Tooth Morphology 10%; Infection Control and Occupational Health and Safety 10%; Chairside Assisting and Instruments (including restorative and laboratory materials) 30%; Radiology 10%; Medical Emergencies in the Dental Office 10%.
+Round One is 50 questions in 60 minutes; Round Two is a skills assessment (not covered here).
+Units (10): u1 team and specialties; u2 anatomy; u3 morphology; u4 pathology; u5 infection control; u6-u8 chairside assisting, instruments and materials; u9 radiology; u10 medical emergencies.
+Mocks: 50 questions each: The Dental Team, Dental Specialties and History 5, Dental Anatomy and Physiology 5, Dental Pathology 5, Tooth Morphology 5, Infection Control and Occupational Health and Safety 5, Chairside Assisting and Instruments (including Restorative and Laboratory Materials) 15, Radiology 5, Medical Emergencies in the Dental Office 5 (no reuse across the 3 mocks).
+Plan: 40 content days (4 lesson days plus 1 review day per week for 10 weeks), then 2 weeks of mocks and weak-area review.
