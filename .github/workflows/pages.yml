@@ -1,8 +1,10 @@
 # Builds the study app as a static site and publishes it to GitHub Pages.
-# Course content comes from the course library branch (LIBRARY_REF): its backend exports every
-# finished course to JSON, which the site reads; progress stays in each visitor's browser.
-# Runs on every push to this branch; run it by hand (Actions > Deploy to GitHub Pages) after the
-# course library changes.
+# Course content comes from the course library (LIBRARY_REF, where new courses land). The backend's
+# export script (from BACKEND_REF) writes every finished course to JSON, and the event list is
+# regenerated from it, so a new course appears on the next deploy with no code change.
+# Progress stays in each visitor's browser.
+# Runs on every push to this branch, when a workflow on main dispatches it after a course change,
+# and by hand (Actions > Deploy to GitHub Pages > Run workflow).
 name: Deploy to GitHub Pages
 
 on:
@@ -20,8 +22,10 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # The branch holding events/ and backend/. Switch to main once the backend is merged there.
-  LIBRARY_REF: claude/elegant-wozniak-ma3y0l
+  # The branch holding the finished courses (events/*/curriculum and curriculum_status.csv).
+  LIBRARY_REF: main
+  # The branch holding backend/. Switch to main once the backend is merged there.
+  BACKEND_REF: claude/elegant-wozniak-ma3y0l
 
 jobs:
   build:
@@ -37,10 +41,17 @@ jobs:
           lfs: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /backend/
             /events/*/curriculum/
             /events.json
             /curriculum_status.csv
+
+      - name: Check out the course export script
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ env.BACKEND_REF }}
+          path: tools
+          lfs: false
+          sparse-checkout: backend
 
       - uses: actions/setup-node@v4
         with:
@@ -48,10 +59,11 @@ jobs:
           cache: npm
 
       - name: Export the courses to JSON
-        # The library checkout is removed afterwards so the Next.js type check doesn't pick up its backend code.
+        # The checkouts are removed afterwards so the Next.js type check doesn't pick up their code.
         run: |
-          node --disable-warning=ExperimentalWarning library/backend/src/export.ts library public/courses
-          rm -rf library
+          node --disable-warning=ExperimentalWarning tools/backend/src/export.ts library public/courses
+          node scripts/sync-course-events.mjs public/courses
+          rm -rf library tools
 
       - run: npm ci
 

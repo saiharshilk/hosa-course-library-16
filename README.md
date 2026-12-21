@@ -43,7 +43,7 @@ See `ROOMS.md`. Skills Lab, Exam Hall, Rounds Ward, Terminology Buzzer, Flashcar
 ## Where the data comes from
 
 - `data/events/*.json`: event facts and skill rating sheets (steps, points, time limits) extracted from each event's 2026-2027 guidelines in the course library. Verify against the official PDFs before relying on them.
-- Forensic Science, Life Support Skills, Nursing Assisting, Physician Assistant: Medical Case Challenge and Veterinary Science have courses but no guidelines or rating sheets in the app yet, so they have no skills and an assumed 50-question, 60-minute test format.
+- `data/course-events.json`: every finished course in the course library, written by `scripts/sync-course-events.mjs` from the exported courses. Each deploy regenerates it, so a course your course agent finishes on `main` appears on the next deploy with no code change. Courses without rating sheets are listed with no skills and an assumed 50-question, 60-minute test format.
 - `src/lib/hosa-config.ts`: events, levels, the 70% Round Two mark, score bands.
 
 ## What comes from the course library

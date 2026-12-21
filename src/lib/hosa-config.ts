@@ -15,6 +15,8 @@ import physicalTherapy from "../../data/events/physical-therapy.json";
 import respiratoryTherapy from "../../data/events/respiratory-therapy.json";
 import sportsMedicine from "../../data/events/sports-medicine.json";
 import surgicalTech from "../../data/events/surgical-technologist.json";
+// Every finished course in the course library, written by scripts/sync-course-events.mjs at each deploy.
+import courseEvents from "../../data/course-events.json";
 
 export interface Step {
   text: string;
@@ -61,28 +63,16 @@ const placeholder = (slug: string, name: string): HosaEvent => ({
   placeholder: true,
 });
 
-export const EVENTS: HosaEvent[] = [
-  biotechnology,
-  clinicalLab,
-  cpr,
-  emt,
-  placeholder("forensic-science", "Forensic Science"),
-  genetics,
-  placeholder("life-support-skills", "Life Support Skills"),
-  medicalAssisting,
-  placeholder("nursing-assisting", "Nursing Assisting"),
-  occupationalTherapy,
-  personalCare,
-  phlebotomy,
-  physicalTherapy,
-  placeholder("physician-assistant-medical-case-challenge", "Physician Assistant: Medical Case Challenge"),
-  respiratoryTherapy,
-  sportsMedicine,
-  surgicalTech,
-  placeholder("veterinary-science", "Veterinary Science"),
-] as HosaEvent[];
+/** Events with rating sheets extracted from their guidelines. */
+const SHEET_EVENTS = [biotechnology, clinicalLab, cpr, emt, genetics, medicalAssisting, occupationalTherapy, personalCare, phlebotomy, physicalTherapy, respiratoryTherapy, sportsMedicine, surgicalTech] as HosaEvent[];
 
-export const eventBySlug = (s: string) => EVENTS.find((e) => e.slug === s) ?? EVENTS[2];
+/** Every event with rating sheets or a finished course, by name. A course without rating sheets gets a placeholder entry. */
+export const EVENTS: HosaEvent[] = [
+  ...SHEET_EVENTS,
+  ...courseEvents.filter((c) => !SHEET_EVENTS.some((e) => e.slug === c.slug)).map((c) => placeholder(c.slug, c.name)),
+].sort((a, b) => a.name.localeCompare(b.name));
+
+export const eventBySlug = (s: string) => EVENTS.find((e) => e.slug === s) ?? EVENTS.find((e) => e.slug === "cpr-first-aid") ?? EVENTS[0];
 
 /** Competition levels. // TODO(content): confirm the names your chapter uses. */
 export const LEVELS = [

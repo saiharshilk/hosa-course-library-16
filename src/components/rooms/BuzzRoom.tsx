@@ -15,16 +15,23 @@ import { useCourse, useCourseCards, type Card } from "@/lib/api";
 /** One round: the host reads `meaning`, and `term` is the right one of `choices`. */
 interface Term { term: string; meaning: string; choices: string[] }
 
-const TERM_FRONT = /^(?:what (?:is|are|does) (?:an? |the )?|define |what do(?:es)? (?:the )?(?:abbreviation |term )?)(.+?)(?: mean| stand for)?\?$/i;
+/** "What is X?", "Define X?", or "What does X mean / stand for?" (not "What does X do?", which isn't a term). */
+const TERM_FRONT = /^(?:what (?:is|are) (?:an? |the )?(.+?)|define (.+?)|what does (?:the )?(?:word part |abbreviation |term |symbol )?(.+?) (?:mean|stand for(?: in this unit)?))\?$/i;
+const termOf = (front: string) => {
+  const m = TERM_FRONT.exec(front.trim());
+  return m ? (m[1] ?? m[2] ?? m[3]) : "";
+};
+/** Card types that hold one term and its meaning (courses name them differently). */
+const TERM_TYPES = new Set(["term", "abbreviation", "wordpart", "word-part", "definition"]);
 /** Below this many term cards, a course's buzzer uses its questions instead. */
 const MIN_TERMS = 20;
 
 /** Clues from the event's course: its term cards (meaning, then pick the term) when it has enough, else its questions. */
 function buildClues(cards: Card[], questions: Question[]): { termMode: boolean; clues: Term[] } {
   const terms = cards
-    .filter((c) => c.type === "term" || c.type === "abbreviation" || c.type === "wordpart")
-    .map((c) => ({ term: TERM_FRONT.exec(c.front.trim())?.[1] ?? "", meaning: c.back }))
-    .filter((t) => t.term && t.term.length <= 60);
+    .filter((c) => TERM_TYPES.has(c.type))
+    .map((c) => ({ term: termOf(c.front), meaning: c.back }))
+    .filter((t) => t.term && t.term.length <= 40); // longer captures are questions ("What are the four groups ...?"), not terms
   if (terms.length >= MIN_TERMS) {
     return { termMode: true, clues: terms.map((t) => ({ ...t, choices: [t.term, ...shuffle(terms.filter((o) => o.term !== t.term)).slice(0, 3).map((o) => o.term)] })) };
   }
