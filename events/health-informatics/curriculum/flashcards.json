@@ -285,6 +285,63 @@
   "support": "source"
  },
  {
+  "id": "hi-u1-c016",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "When did health informatics emerge as a discipline?",
+  "back": "In the 1960s",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "The field emerged as a discipline in the 1960s, at which time it played only a niche role"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c017",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "How has the role of health informatics changed with current healthcare challenges?",
+  "back": "It has taken on a more central role",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "current challenges faced by the healthcare system have led to it taking on a more central role"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-c018",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "front": "What did the meaningful use legislation offer providers?",
+  "back": "Monetary incentives for being meaningful users of certified EHR systems",
+  "tags": [
+   "o-hist",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-hist",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "This legislation offered monetary incentives to healthcare providers qualified as meaningful users of certified EHR systems"
+  },
+  "support": "source"
+ },
+ {
   "id": "hi-u2-c001",
   "event_id": "health-informatics",
   "unit_id": "u2",
@@ -4195,6 +4252,25 @@
   "source": {
    "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
    "heading": "The facility should develop a security profile to be used when selecting vendors"
+  },
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-c030",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "front": "What must the supply of HI professionals align with, according to the trends chapter?",
+  "back": "The growth of health data",
+  "tags": [
+   "o-emerg",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-emerg",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "The need for HI professionals to handle this growth must align with the growth"
   },
   "support": "source"
  }

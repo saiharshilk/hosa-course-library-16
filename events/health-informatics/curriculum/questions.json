@@ -315,6 +315,69 @@
   "support": "source"
  },
  {
+  "id": "hi-u1-q016",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "When did health informatics emerge as a discipline?",
+  "choices": [
+   "In the 1990s",
+   "In the 1860s",
+   "In the 2010s",
+   "In the 1960s"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "The field emerged as a discipline in the 1960s, at which time it played only a niche role"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-q017",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How has the role of health informatics changed with current healthcare challenges?",
+  "choices": [
+   "It has taken on a more central role",
+   "It has become less important",
+   "It has stayed a niche role",
+   "It has moved outside healthcare"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "current challenges faced by the healthcare system have led to it taking on a more central role"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
+  "id": "hi-u1-q018",
+  "event_id": "health-informatics",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What did the meaningful use legislation offer providers?",
+  "choices": [
+   "Fines for any use of paper",
+   "Monetary incentives for being meaningful users of certified EHR systems",
+   "Tax cuts for patients",
+   "Free hardware for any clinic"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch01-overview-of-health-informatics-and-healthcare-data.md",
+   "heading": "This legislation offered monetary incentives to healthcare providers qualified as meaningful users of certified EHR systems"
+  },
+  "objective_id": "o-hist",
+  "support": "source"
+ },
+ {
   "id": "hi-u2-q001",
   "event_id": "health-informatics",
   "unit_id": "u2",
@@ -323,10 +386,10 @@
   "choices": [
    "Discrete data",
    "Institute of Medicine",
-   "Computer-based patient record",
-   "Clinical information systems"
+   "Clinical information systems",
+   "Computer-based patient record"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -342,12 +405,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A central database that focuses on clinical information.",
   "choices": [
-   "Clinical data repository",
    "Institute of Medicine",
    "Computer-based patient record",
-   "Laboratory information system"
+   "Laboratory information system",
+   "Clinical data repository"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -363,12 +426,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Designed to bring together multiple information systems and allow them to communicate in a timely and effective manner and work together as one system.",
   "choices": [
-   "Certification",
    "Integrated",
+   "Certification",
    "Discrete data",
    "Interfaces"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -385,11 +448,11 @@
   "stem": "Which term is defined as follows? An independent, nonprofit organization that works outside of government to provide unbiased and authoritative advice to decision makers and the public.",
   "choices": [
    "Discrete data",
-   "Clinical data repository",
    "Institute of Medicine",
+   "Clinical data repository",
    "Clinical information systems"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -407,10 +470,10 @@
   "choices": [
    "Certification",
    "Interfaces",
-   "Integrated",
-   "Discrete data"
+   "Discrete data",
+   "Integrated"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -426,12 +489,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Hardware or software that enable disparate CIS and HIS software systems to communicate with each other.",
   "choices": [
-   "Interfaces",
    "Integrated",
    "Discrete data",
-   "Certification"
+   "Certification",
+   "Interfaces"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -447,12 +510,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Use of technology and bar coding to track medications from when ordered to when given to the patient.",
   "choices": [
-   "Laboratory information system",
    "Electronic medication administration records",
+   "Laboratory information system",
    "Health Information and Management Systems Society",
    "Computer-based patient record"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -469,11 +532,11 @@
   "stem": "Which term is defined as follows? A cause-based not-for-profit organization exclusively focused on providing global leadership for the optimal use of IT and management systems for the betterment of healthcare.",
   "choices": [
    "Electronic medication administration records",
-   "Clinical data repository",
    "Health Information and Management Systems Society",
+   "Clinical data repository",
    "Computer-based patient record"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -491,10 +554,10 @@
   "choices": [
    "Discrete data",
    "Integrated",
-   "Interfaces",
-   "Certification"
+   "Certification",
+   "Interfaces"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -510,12 +573,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A system that provides a hub to integrate laboratory information, including orders with results: there may be user access to the information.",
   "choices": [
-   "Laboratory information system",
    "Clinical data repository",
    "Computer-based patient record",
-   "Institute of Medicine"
+   "Institute of Medicine",
+   "Laboratory information system"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -531,12 +594,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A historical term for an electronic patient record that provides complete and accurate data, alerts. reminders, clinical decision support, links to medical knowledge, and other aids.",
   "choices": [
-   "Clinical information systems",
    "Computer-based patient record",
+   "Clinical information systems",
    "Clinical data repository",
    "Laboratory information system"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -553,11 +616,11 @@
   "stem": "What does CPOE stand for in the examples of EHR functions?",
   "choices": [
    "Central pharmacy order entry used for supplies",
-   "Clinical patient order exchange used for billing",
    "Computerized provider order entry used for medications and tests",
+   "Clinical patient order exchange used for billing",
    "Care plan outcome evaluation used for research"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -575,10 +638,10 @@
   "choices": [
    "The data warehouse",
    "The billing office",
-   "The patient portal",
-   "CPOE and pharmacy"
+   "CPOE and pharmacy",
+   "The patient portal"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -594,12 +657,12 @@
   "level": 1,
   "stem": "What do EHR platforms integrate?",
   "choices": [
-   "The data and functions of specialized CIS solutions",
    "Only the paper charts that a clinic keeps on file",
    "Only the billing data that an insurer sends to the clinic",
-   "Only the image files that a radiology unit produces"
+   "Only the image files that a radiology unit produces",
+   "The data and functions of specialized CIS solutions"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -615,12 +678,12 @@
   "level": 1,
   "stem": "What can providers do with comprehensive EHR functions?",
   "choices": [
-   "Replace all of the clinicians who work in the hospital wards",
    "Document care and use business intelligence at the point of medication orders and tests",
+   "Replace all of the clinicians who work in the hospital wards",
    "Print every record on paper for the patient’s family to keep",
    "Avoid using computers whenever the clinic is very busy"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch02-electronic-health-records-and-clinical-information-systems.md",
@@ -637,11 +700,11 @@
   "stem": "Which term is defined as follows? A model for HIE that allows for a predetermined set of data to be automatically included in an HIE. but a patient may still deny access to information in the exchange.",
   "choices": [
    "RxNORM",
-   "No-consent",
    "Opt-out",
+   "No-consent",
    "Morbidity"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -659,10 +722,10 @@
   "choices": [
    "Vocabulary",
    "Population",
-   "No-consent",
-   "Morbidity"
+   "Morbidity",
+   "No-consent"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -678,12 +741,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Any set of codes used for encoding data elements, such as tables of terms, medical concepts, medical diagnostic codes, or medical procedure codes.",
   "choices": [
-   "Healthcare code sets",
    "Opt-in with restrictions",
    "Vital statistics",
-   "Classification system"
+   "Classification system",
+   "Healthcare code sets"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -699,12 +762,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The universe of phenomena, objects, people, or data under investigation from which a sample is taken.",
   "choices": [
-   "Terminology",
    "Population",
+   "Terminology",
    "No-consent",
    "Vocabulary"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -721,11 +784,11 @@
   "stem": "Which term is defined as follows? A system created by the National Library of Medicine, for describing clinical drugs.",
   "choices": [
    "Opt-out",
-   "Population",
    "RxNORM",
+   "Population",
    "Morbidity"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -743,10 +806,10 @@
   "choices": [
    "Healthcare code sets",
    "Opt-in with restrictions",
-   "Vital statistics",
-   "Classification system"
+   "Classification system",
+   "Vital statistics"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -762,12 +825,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Standards that allow different health information systems to work together within and across organizational boundaries in order to advance the effective delivery of healthcare for individuals and communities.",
   "choices": [
-   "Interoperability",
    "Healthcare code sets",
    "Vital statistics",
-   "Terminology"
+   "Terminology",
+   "Interoperability"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -783,12 +846,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A dictionary of laboratory codes and clinical test descriptors, originated by Regenstrief Institute and funded by federal support grants as a public resource for the common good.",
   "choices": [
-   "Health Information Exchange",
    "Logical Observation Identifiers Names and Codes",
+   "Health Information Exchange",
    "Opt-in with restrictions",
    "Healthcare Common Procedure Coding System"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -805,11 +868,11 @@
   "stem": "Which term is defined as follows? A system in which the systems processing functions occur on a single computer.",
   "choices": [
    "Population",
-   "Terminology",
    "Centralized",
+   "Terminology",
    "Vocabulary"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -827,10 +890,10 @@
   "choices": [
    "Centralized",
    "No-consent",
-   "Vocabulary",
-   "Terminology"
+   "Terminology",
+   "Vocabulary"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -846,12 +909,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Statistics on events such as birth and death: important enough that a government collects information on them through certain registration procedures.",
   "choices": [
-   "Vital statistics",
    "Healthcare code sets",
    "Centralized",
-   "Interoperability"
+   "Interoperability",
+   "Vital statistics"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -867,12 +930,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A model for HIE that allows patients to make all or some defined amount of their data available for electronic exchange.",
   "choices": [
-   "Health Information Exchange",
    "Opt-in with restrictions",
+   "Health Information Exchange",
    "Healthcare code sets",
    "Classification system"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -889,11 +952,11 @@
   "stem": "Which term is defined as follows? A model for HIE that does not require any agreement on the part of the patient to participate in an HIE. HIEs that have adopted this model operate in states that explicitly allow this model via legislation.",
   "choices": [
    "Population",
-   "Vocabulary",
    "No-consent",
+   "Vocabulary",
    "Terminology"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -911,10 +974,10 @@
   "choices": [
    "Healthcare code sets",
    "Opt-in with restrictions",
-   "Classification system",
-   "Health Information Exchange"
+   "Health Information Exchange",
+   "Classification system"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -930,12 +993,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Consists of two levels or systems.",
   "choices": [
-   "Healthcare Common Procedure Coding System",
    "Health Information Exchange",
    "Logical Observation Identifiers Names and Codes",
-   "Opt-in with restrictions"
+   "Opt-in with restrictions",
+   "Healthcare Common Procedure Coding System"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -951,12 +1014,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A dictionary of terms; that is, words and phrases with their meanings.",
   "choices": [
-   "Centralized",
    "Vocabulary",
+   "Centralized",
    "Population",
    "No-consent"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch03-healthcare-standards-classification-systems-and-healthcare-information.md",
@@ -973,11 +1036,11 @@
   "stem": "Which term is defined as follows? The field of information science concerned with the management of all aspects of health data and information through the application of computers and computer technologies.",
   "choices": [
    "Clinical analytics",
-   "Physician champion",
    "Health informatics",
+   "Physician champion",
    "Unintended consequences"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch15-public-health-informatics.md",
@@ -995,10 +1058,10 @@
   "choices": [
    "Use case",
    "Blue Button",
-   "Legacy data",
-   "C-suite"
+   "C-suite",
+   "Legacy data"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1014,12 +1077,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Existing data, some of which are on paper, and some of which may already be digital.",
   "choices": [
-   "Legacy data",
    "Blue Button",
    "C-suite",
-   "Use case"
+   "Use case",
+   "Legacy data"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1035,12 +1098,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Mining discrete patient healthcare data such as laboratory results, medication, and genetics to make clinical decisions or to aid in translating data for research or further healthcare treatment.",
   "choices": [
-   "Health informatics",
    "Clinical analytics",
+   "Health informatics",
    "Physician champion",
    "Unintended consequences"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1057,11 +1120,11 @@
   "stem": "Which term is defined as follows? A special subcategory of clinical information systems that is designed to help healthcare providers make knowledge-based clinical decisions.",
   "choices": [
    "Electronic patient portals",
-   "Computerized provider order entry",
    "Clinical decision support system",
+   "Computerized provider order entry",
    "Natural language processing"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1079,10 +1142,10 @@
   "choices": [
    "Electronic patient portals",
    "Public health informatics",
-   "Clinical decision support",
-   "Natural language processing"
+   "Natural language processing",
+   "Clinical decision support"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1098,12 +1161,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A technique that develops scenarios based on how users will use information to assist in developing information systems that support the information requirements.",
   "choices": [
-   "Use case",
    "C-suite",
    "Blue Button",
-   "Legacy data"
+   "Legacy data",
+   "Use case"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1119,12 +1182,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Software that extracts and translates transcribed or computer-generated free-text data into diagnosis and procedural codes for billing and coding purposes.",
   "choices": [
-   "Public health informatics",
    "Computer-assisted coding",
+   "Public health informatics",
    "Clinical decision support",
    "Unintended consequences"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1141,11 +1204,11 @@
   "stem": "Which term is defined as follows? The process in which individual data elements are represented in the computer by a special code to be used in making comparisons, trending results, and supplying clinical reminders and alerts.",
   "choices": [
    "Electronic patient portals",
-   "Computer-assisted coding",
    "Clinical decision support",
+   "Computer-assisted coding",
    "Public health informatics"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1163,10 +1226,10 @@
   "choices": [
    "Clinical decision support",
    "Computer-assisted coding",
-   "Public health informatics",
-   "Unintended consequences"
+   "Unintended consequences",
+   "Public health informatics"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1182,12 +1245,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A big, virtual button on existing patient portals in order to give patients access to their health information.",
   "choices": [
-   "Blue Button",
    "Legacy data",
    "C-suite",
-   "Use case"
+   "Use case",
+   "Blue Button"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1203,12 +1266,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Applications that allow providers to write orders for medications or other treatments and transmit them electronically.",
   "choices": [
-   "Natural language processing",
    "Computerized provider order entry",
+   "Natural language processing",
    "Clinical decision support system",
    "Electronic patient portals"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1225,11 +1288,11 @@
   "stem": "Which term is defined as follows? The systematic application of information and utilization of computer technology to support public health initiatives as related to research, education, and delivery of public health services.",
   "choices": [
    "Clinical decision support",
-   "Electronic patient portals",
    "Public health informatics",
+   "Electronic patient portals",
    "Computer-assisted coding"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch15-public-health-informatics.md",
@@ -1247,10 +1310,10 @@
   "choices": [
    "Unintended consequences",
    "Health informatics",
-   "Clinical analytics",
-   "Physician champion"
+   "Physician champion",
+   "Clinical analytics"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch04-implementing-healthcare-information-systems.md",
@@ -1266,12 +1329,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Provide access to personal health information from a patient’s healthcare organization.",
   "choices": [
-   "Electronic patient portals",
    "Clinical decision support",
    "Public health informatics",
-   "Natural language processing"
+   "Natural language processing",
+   "Electronic patient portals"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch06-healthcare-informatics-and-decision-support.md",
@@ -1287,12 +1350,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A tool that provides metadata or information about data.",
   "choices": [
-   "Relational database",
    "Data dictionary",
+   "Relational database",
    "Foreign key",
    "Data warehouse"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1309,11 +1372,11 @@
   "stem": "Which term is defined as follows? A fourth-generation computer language that includes both DDL and DML components and is used to create and manipulate relational databases.",
   "choices": [
    "Database management system",
-   "Clinical data warehouse",
    "Structured Query Language",
+   "Clinical data warehouse",
    "Object-oriented databases"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1331,10 +1394,10 @@
   "choices": [
    "Clinical data warehouse",
    "Comma-separated values",
-   "Column-delimited data",
-   "Relational database"
+   "Relational database",
+   "Column-delimited data"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1350,12 +1413,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Snapshots of a variety of clinical databases found throughout a healthcare organization that are combined for the purpose of reporting and analysis.",
   "choices": [
-   "Clinical data warehouse",
    "Column-delimited data",
    "Comma-separated values",
-   "Structured Query Language"
+   "Structured Query Language",
+   "Clinical data warehouse"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1371,12 +1434,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A processable collection of medical terminology covering most areas of clinical information such as lab results, nonlab interventions and procedures, anatomy, diagnosis and problems, and nursing.",
   "choices": [
-   "Entity relationship diagram",
    "Systematized Nomenclature of Medicine Clinical Terms",
+   "Entity relationship diagram",
    "Extract, transform, and load",
    "Database management system"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1393,11 +1456,11 @@
   "stem": "Which term is defined as follows? A database that makes it possible to access data from multiple databases and combine the results into a single query and reporting interface.",
   "choices": [
    "Data dictionary",
-   "Primary key",
    "Data warehouse",
+   "Primary key",
    "Foreign key"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1415,10 +1478,10 @@
   "choices": [
    "Database management system",
    "Entity relationship diagram",
-   "Structured Query Language",
-   "Object-oriented databases"
+   "Object-oriented databases",
+   "Structured Query Language"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1434,12 +1497,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Data elements representing attributes of the information being collected.",
   "choices": [
-   "Field",
    "Data table",
    "Data model",
-   "Join"
+   "Join",
+   "Field"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1455,12 +1518,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Displays the relationship between tables in a relational database.",
   "choices": [
-   "Database management system",
    "Entity relationship diagram",
+   "Database management system",
    "Extract, transform, and load",
    "Object-oriented databases"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1477,11 +1540,11 @@
   "stem": "Which term is defined as follows? A variable in one table that is a primary key in another table.",
   "choices": [
    "Primary key",
-   "Data table",
    "Foreign key",
+   "Data table",
    "Cardinality"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1499,10 +1562,10 @@
   "choices": [
    "Foreign key",
    "Data table",
-   "Cardinality",
-   "Primary key"
+   "Primary key",
+   "Cardinality"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1518,12 +1581,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A flat file database format where information is stored in text files as columns of data.",
   "choices": [
-   "Column-delimited data",
    "Relational database",
    "Comma-separated values",
-   "Clinical data warehouse"
+   "Clinical data warehouse",
+   "Column-delimited data"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1539,12 +1602,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A flat file database format where fields are delimited by a comma.",
   "choices": [
-   "Column-delimited data",
    "Comma-separated values",
+   "Column-delimited data",
    "Relational database",
    "Clinical data warehouse"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1561,11 +1624,11 @@
   "stem": "Which term is defined as follows? A system installed locally on each machine that is designed to keep track of data locations and coordinate data modifications: creates and maintains a database.",
   "choices": [
    "Object-oriented databases",
-   "Entity relationship diagram",
    "Database management system",
+   "Entity relationship diagram",
    "Structured Query Language"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1583,10 +1646,10 @@
   "choices": [
    "Primary key",
    "Foreign key",
-   "Data model",
-   "Data table"
+   "Data table",
+   "Data model"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1602,12 +1665,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Describes the relationship between two data tables by referring to the number of elements in each table of a database.",
   "choices": [
-   "Cardinality",
    "Primary key",
    "Data table",
-   "Foreign key"
+   "Foreign key",
+   "Cardinality"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1623,12 +1686,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A representation of the data to be stored in a database and the relationships between the tables and data fields.",
   "choices": [
-   "Data table",
    "Data model",
+   "Data table",
    "Primary key",
    "Cardinality"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1645,11 +1708,11 @@
   "stem": "Which term is defined as follows? Combine data from two or more tables in a database.",
   "choices": [
    "Data table",
-   "Data model",
    "Join",
+   "Data model",
    "Field"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch05-understanding-databases.md",
@@ -1667,10 +1730,10 @@
   "choices": [
    "Imputation",
    "Metadata",
-   "Big data",
-   "Crosstabs"
+   "Crosstabs",
+   "Big data"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1686,12 +1749,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A hypothesis that states there is no association between the independent and dependent variables in a research study.",
   "choices": [
-   "Null hypothesis",
    "Primary data use",
    "Structured data",
-   "Categorical data"
+   "Categorical data",
+   "Null hypothesis"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1707,12 +1770,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Data where the names or labels have an order to them with meaning attached.",
   "choices": [
-   "Imputation",
    "Ordinal data",
+   "Imputation",
    "Interval data",
    "Nominal data"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1729,11 +1792,11 @@
   "stem": "Which term is defined as follows? Use of healthcare data for direct patient care.",
   "choices": [
    "Null hypothesis",
-   "Structured data",
    "Primary data use",
+   "Structured data",
    "Categorical data"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1751,10 +1814,10 @@
   "choices": [
    "Categorical data",
    "Primary data use",
-   "Structured data",
-   "Secondary data use"
+   "Secondary data use",
+   "Structured data"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1770,12 +1833,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Data elements that represent mutually exclusive categories or labels.",
   "choices": [
-   "Categorical data",
    "Null hypothesis",
    "Structured data",
-   "Primary data use"
+   "Primary data use",
+   "Categorical data"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1791,12 +1854,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? “High-volume, high-velocity and high-variety information assets that demand cost- effective. innovative forms of information processing for enhanced insight and decision making” (Gartner 2016).",
   "choices": [
-   "Metadata",
    "Big data",
+   "Metadata",
    "T-test",
    "Crosstabs"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1813,11 +1876,11 @@
   "stem": "Which term is defined as follows? A category of continuous data that do not have a true zero and can have negative numbers.",
   "choices": [
    "Structured data",
-   "Nominal data",
    "Interval data",
+   "Nominal data",
    "Ordinal data"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1835,10 +1898,10 @@
   "choices": [
    "Big data",
    "Crosstabs",
-   "Nominal data",
-   "Imputation"
+   "Imputation",
+   "Nominal data"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1854,12 +1917,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Binary, machine-readable data in discrete fields, with limitations on what can be entered into the field.",
   "choices": [
-   "Structured data",
    "Null hypothesis",
    "Categorical data",
-   "Primary data use"
+   "Primary data use",
+   "Structured data"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1875,12 +1938,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Used to compare current data to a company benchmark.",
   "choices": [
-   "Big data",
    "T-test",
+   "Big data",
    "Metadata",
    "Crosstabs"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1897,11 +1960,11 @@
   "stem": "Which term is defined as follows? Those data where the categories are simply names.",
   "choices": [
    "Imputation",
-   "Interval data",
    "Nominal data",
+   "Interval data",
    "Ordinal data"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1919,10 +1982,10 @@
   "choices": [
    "Crosstabs",
    "Big data",
-   "Imputation",
-   "Metadata"
+   "Metadata",
+   "Imputation"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1938,12 +2001,12 @@
   "level": 1,
   "stem": "What does nominal data mean?",
   "choices": [
-   "A type of qualitative data where the categories are simply names",
    "A type of ranked data with equal gaps between each rank",
    "A type of numerical data that has a true zero point value",
-   "A type of continuous measurement data with equal intervals"
+   "A type of continuous measurement data with equal intervals",
+   "A type of qualitative data where the categories are simply names"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1959,12 +2022,12 @@
   "level": 1,
   "stem": "What is ratio data?",
   "choices": [
-   "A type of category name data",
    "A type of continuous numerical data",
+   "A type of category name data",
    "A type of ranked data",
    "A type of text data"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -1981,11 +2044,11 @@
   "stem": "Why are continuous data called continuous?",
   "choices": [
    "They are collected every day without any breaks in time",
-   "They are always whole numbers such as 1, 2 or 3",
    "There is an infinite number of possible measurement values",
+   "They are always whole numbers such as 1, 2 or 3",
    "They have only two possible values, such as yes or no"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -2003,10 +2066,10 @@
   "choices": [
    "A way to encrypt text so only staff can read the messages",
    "A kind of database language used to query tables of data",
-   "A kind of coding standard used to bill insurance companies",
-   "A branch of AI that converts human free text into structured data"
+   "A branch of AI that converts human free text into structured data",
+   "A kind of coding standard used to bill insurance companies"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -2022,12 +2085,12 @@
   "level": 1,
   "stem": "What is the first differentiator of big data?",
   "choices": [
-   "Its sheer size, or volume, of the databases",
    "Its variety, or the mix of the different data types",
    "Its value, or the knowledge that can be extracted",
-   "Its velocity, or the speed at which new data arrive"
+   "Its velocity, or the speed at which new data arrive",
+   "Its sheer size, or volume, of the databases"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -2043,12 +2106,12 @@
   "level": 1,
   "stem": "What is the fifth characteristic of big data?",
   "choices": [
-   "Volume: the sheer size of the databases involved in big data",
    "Value: being able to extract information and knowledge from big data",
+   "Volume: the sheer size of the databases involved in big data",
    "Velocity: the speed at which new data arrive in big data",
    "Variety: the mix of different types of data in big data"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -2065,11 +2128,11 @@
   "stem": "When are structured data recommended for data entry?",
   "choices": [
    "When no standard exists for any of the entries to use",
-   "Never, since structured data are not suited for data entry",
    "When the options are limited or must conform to a specific standard",
+   "Never, since structured data are not suited for data entry",
    "When every entry needs free text written by the clinician"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -2087,10 +2150,10 @@
   "choices": [
    "Only the final result",
    "Nothing",
-   "Only the number of missing records",
-   "All procedures used to replace the missing data"
+   "All procedures used to replace the missing data",
+   "Only the number of missing records"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -2106,12 +2169,12 @@
   "level": 1,
   "stem": "What question does prescriptive analytics answer?",
   "choices": [
-   "What should we do?",
    "What happened?",
    "Why did it happen?",
-   "What will happen?"
+   "What will happen?",
+   "What should we do?"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2127,12 +2190,12 @@
   "level": 1,
   "stem": "What is a data lake?",
   "choices": [
-   "A table of patient demographics",
    "A large collection of unstructured or structured raw data",
+   "A table of patient demographics",
    "A backup of the EHR",
    "A repository of data processed for a specific purpose"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2149,11 +2212,11 @@
   "stem": "What is a data warehouse?",
   "choices": [
    "A large collection of unstructured or structured raw data",
-   "A tool that encrypts data before it is sent over a network",
    "A repository for data processed for a specific purpose",
+   "A tool that encrypts data before it is sent over a network",
    "A tool that draws graphs and charts from a data table"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2171,10 +2234,10 @@
   "choices": [
    "Presenting the results of an analysis as graphs and tables",
    "Deleting data from the database after the analysis is done",
-   "Collecting raw data from patients at the time of their visits",
-   "Transforming incomplete, inconsistent and imbalanced data into a usable form"
+   "Transforming incomplete, inconsistent and imbalanced data into a usable form",
+   "Collecting raw data from patients at the time of their visits"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2190,12 +2253,12 @@
   "level": 1,
   "stem": "What is data cleaning?",
   "choices": [
-   "Preparing raw data for analysis by removing data errors",
    "Copying data to a backup server on a daily schedule",
    "Selling data to outside companies that request the records",
-   "Making data unreadable so that it cannot be read by others"
+   "Making data unreadable so that it cannot be read by others",
+   "Preparing raw data for analysis by removing data errors"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2211,12 +2274,12 @@
   "level": 1,
   "stem": "What is mean substitution?",
   "choices": [
-   "Using zero for all missing values",
    "Using the mean of a variable in place of its missing values",
+   "Using zero for all missing values",
    "Asking the patient to fill in missing values",
    "Deleting every record with a missing value"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2233,11 +2296,11 @@
   "stem": "What are features in a data set?",
   "choices": [
    "The servers that store each file in the data set",
-   "The reports that are written from the data set",
    "The variables or attributes of the data set",
+   "The reports that are written from the data set",
    "The patients who are enrolled in the data set"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2255,10 +2318,10 @@
   "choices": [
    "A type of database that stores patient records in tables",
    "A method of data entry that uses a keyboard and a screen",
-   "Computers that follow fixed rules typed by programmers for each case",
-   "Computers trained to make decisions or predictions based on given data"
+   "Computers trained to make decisions or predictions based on given data",
+   "Computers that follow fixed rules typed by programmers for each case"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2274,12 +2337,12 @@
   "level": 1,
   "stem": "When is regression used?",
   "choices": [
-   "When the target variable is numerical, such as income or age",
    "When data are unlabeled",
    "When the target is a category such as cancer or no cancer",
-   "When no data exist"
+   "When no data exist",
+   "When the target variable is numerical, such as income or age"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2295,12 +2358,12 @@
   "level": 1,
   "stem": "When is classification used?",
   "choices": [
-   "When no target is known and no data have been collected",
    "When the target is nominal or categorical, such as cancer versus no cancer",
+   "When no target is known and no data have been collected",
    "When the target is a number such as income or age or weight",
    "When the data are unlabeled and have no known target at all"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2317,11 +2380,11 @@
   "stem": "What is logistic regression used for?",
   "choices": [
    "Predicting a numerical target such as income, age or weight",
-   "Grouping unlabeled data into clusters of similar patients",
    "Classification, usually with a binary outcome such as alive or dead",
+   "Grouping unlabeled data into clusters of similar patients",
    "Cleaning data by removing errors and missing values"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2339,10 +2402,10 @@
   "choices": [
    "Using labeled data to predict a category",
    "Learning from a teacher only",
-   "Learning by interacting with an environment",
-   "Using algorithms to identify patterns from unlabeled data"
+   "Using algorithms to identify patterns from unlabeled data",
+   "Learning by interacting with an environment"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2358,12 +2421,12 @@
   "level": 1,
   "stem": "What is K-means clustering?",
   "choices": [
-   "An unsupervised learning algorithm in which each cluster has a centroid",
    "A method for encrypting the data that are stored",
    "A supervised learning algorithm that is used for regression",
-   "A method for replacing missing values with the mean"
+   "A method for replacing missing values with the mean",
+   "An unsupervised learning algorithm in which each cluster has a centroid"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2379,12 +2442,12 @@
   "level": 1,
   "stem": "What is patient segmentation, as an example of unsupervised learning?",
   "choices": [
-   "A supervised learning task that always uses labeled data",
    "A simple use case of unsupervised learning in healthcare",
+   "A supervised learning task that always uses labeled data",
    "A method of manual data entry used by clinic staff",
    "A coding standard for billing used by insurance plans"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2401,11 +2464,11 @@
   "stem": "How do training data differ from testing data?",
   "choices": [
    "Both are used only after the model has been deployed",
-   "Training data and testing data are exactly the same data",
    "Training data are used to train the model; testing data evaluate it",
+   "Training data and testing data are exactly the same data",
    "Training data are used to evaluate the model; testing data train it"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2423,10 +2486,10 @@
   "choices": [
    "A way to store data in a lake before it is processed",
    "A type of learning that uses only labeled data to predict labels",
-   "A way to clean data that has errors and missing values",
-   "A type of machine learning that learns by interacting with its environment"
+   "A type of machine learning that learns by interacting with its environment",
+   "A way to clean data that has errors and missing values"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2442,12 +2505,12 @@
   "level": 1,
   "stem": "What does PCA do?",
   "choices": [
-   "Reduces the dimensionality of data by combining features into fewer components",
    "Labels the data so that it can be used in supervised learning",
    "Adds more features to the data set so that it grows larger",
-   "Deletes outliers from the data set before it is analyzed"
+   "Deletes outliers from the data set before it is analyzed",
+   "Reduces the dimensionality of data by combining features into fewer components"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch09-data-analytics-and-machine-learning.md",
@@ -2463,12 +2526,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Part of the Data Quality Management Model from AHIMA. The 10 characteristics are accessibility, accuracy, consistency, comprehensiveness, currency, definition, granularity. relevancy, precision, and timeliness.",
   "choices": [
-   "Clinical information systems",
    "Characteristics of data quality",
+   "Clinical information systems",
    "Laboratory information system",
    "Computer-based patient record"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2485,11 +2548,11 @@
   "stem": "Which term is defined as follows? An attribute of a study's design that contributes to the accuracy of its findings.",
   "choices": [
    "Interoperability",
-   "Classification system",
    "Internal validity",
+   "Classification system",
    "Healthcare code sets"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -2507,10 +2570,10 @@
   "choices": [
    "Healthcare code sets",
    "Interoperability",
-   "Certification",
-   "External validity"
+   "External validity",
+   "Certification"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -2526,12 +2589,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Sometimes termed data scrubbing, this involves examining the data thoroughly to detect wrong or inconsistent data.",
   "choices": [
-   "Data cleaning",
    "Certification",
    "Centralized",
-   "Discrete data"
+   "Discrete data",
+   "Data cleaning"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -2547,12 +2610,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A model presented by AHIMA covering the different processes of data handling during which data quality should be addressed.",
   "choices": [
-   "Laboratory information system",
    "Data Quality Management Model",
+   "Laboratory information system",
    "Computer-based patient record",
    "Clinical information systems"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2569,11 +2632,11 @@
   "stem": "Which term is defined as follows? Under the HIPAA Security Rule, this means that electronic protected health information is not altered or destroyed in an unauthorized manner.",
   "choices": [
    "Morbidity",
-   "Interfaces",
    "Integrity",
+   "Interfaces",
    "Integrated"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -2591,10 +2654,10 @@
   "choices": [
    "Application, collection, warehousing and analysis are the data handling processes",
    "Confidentiality, integrity and availability are the three security goals of data",
-   "Volume, variety, velocity, veracity and value are the five big data characteristics",
-   "Accessibility, accuracy, consistency, comprehensiveness, currency, definition, granularity, relevancy, precision and timeliness"
+   "Accessibility, accuracy, consistency, comprehensiveness, currency, definition, granularity, relevancy, precision and timeliness",
+   "Volume, variety, velocity, veracity and value are the five big data characteristics"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2610,12 +2673,12 @@
   "level": 1,
   "stem": "Into which four data handling processes does the AHIMA Data Quality Management Model group data work?",
   "choices": [
-   "Application, collection, warehousing and analysis",
    "Policy, procedure, charter and audit",
    "Volume, variety, velocity and veracity",
-   "Accessibility, accuracy, consistency and currency"
+   "Accessibility, accuracy, consistency and currency",
+   "Application, collection, warehousing and analysis"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2631,12 +2694,12 @@
   "level": 1,
   "stem": "At what levels can poor data quality affect an organization?",
   "choices": [
-   "Only the operational level",
    "Both operational and strategic levels",
+   "Only the operational level",
    "Only the clinical level",
    "Only the strategic level"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2653,11 +2716,11 @@
   "stem": "Why must newborn weights be recorded in ounces?",
   "choices": [
    "For consistency across hospitals",
-   "For timeliness",
    "For accuracy",
+   "For timeliness",
    "For privacy"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2675,10 +2738,10 @@
   "choices": [
    "ePHI is stored only on paper in a locked room",
    "ePHI is shared with the public in a de-identified form",
-   "ePHI is made available to every user who asks for it",
-   "ePHI is not altered or destroyed in an unauthorized manner"
+   "ePHI is not altered or destroyed in an unauthorized manner",
+   "ePHI is made available to every user who asks for it"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2694,12 +2757,12 @@
   "level": 1,
   "stem": "Who must a professional assessing data quality first understand?",
   "choices": [
-   "Who the data consumers are",
    "Which vendor made the system",
    "Which law applies to the data",
-   "Which software is used"
+   "Which software is used",
+   "Who the data consumers are"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2715,12 +2778,12 @@
   "level": 1,
   "stem": "What are the Five Vs of big data?",
   "choices": [
-   "Accuracy, accessibility, currency, precision and timeliness",
    "Volume, variety, velocity, veracity and value",
+   "Accuracy, accessibility, currency, precision and timeliness",
    "Privacy, security, integrity, availability and ethics",
    "Input, output, storage, process and display"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2737,11 +2800,11 @@
   "stem": "What does data cleaning involve?",
   "choices": [
    "Encrypting all of the stored data so that no one can read it",
-   "Deleting all of the older records from the database each year",
    "Examining data thoroughly to detect wrong or inconsistent data",
+   "Deleting all of the older records from the database each year",
    "Copying the data to a new server and deleting the first copy"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2759,10 +2822,10 @@
   "choices": [
    "The names and addresses of the patients in the data set",
    "The work schedule of the physicians who treat patients",
-   "A list of the drug prices that the pharmacy charges",
-   "Information on special processing uses in producing the data set"
+   "Information on special processing uses in producing the data set",
+   "A list of the drug prices that the pharmacy charges"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch08-introduction-to-data-science.md",
@@ -2778,12 +2841,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The accountability framework and decision rights to achieve enterprise information management (EIM).",
   "choices": [
-   "Information governance",
    "Clinical data repository",
    "Institute of Medicine",
-   "Classification system"
+   "Classification system",
+   "Information governance"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2799,12 +2862,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Making decisions and exercising authority for data-related matters; establishing a culture where quality data is obtained and valued to drive the business.",
   "choices": [
-   "Certification",
    "Data governance",
+   "Certification",
    "Interoperability",
    "Discrete data"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2821,11 +2884,11 @@
   "stem": "How does AHIMA define data governance?",
   "choices": [
    "The act of storing large amounts of data on servers at a hospital",
-   "A law that protects the privacy of patient health information",
    "The overall administration, through defined procedures and plans, assuring the availability, integrity, security and usability of data",
+   "A law that protects the privacy of patient health information",
    "A method of coding diagnoses and procedures for insurance claims"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2843,10 +2906,10 @@
   "choices": [
    "They are the same thing",
    "Governance applies only to paper records",
-   "Governance makes and implements decisions; management decides what decisions are needed",
-   "Governance is concerned with what decisions should be made; management makes and implements decisions"
+   "Governance is concerned with what decisions should be made; management makes and implements decisions",
+   "Governance makes and implements decisions; management decides what decisions are needed"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2862,12 +2925,12 @@
   "level": 1,
   "stem": "Who should the data governance support team include?",
   "choices": [
-   "The data owner, steward, architect, modeler and analyst",
    "Only the help desk staff of the IT department",
    "Only the patients who receive care at the facility",
-   "Only the chief executive officer of the organization"
+   "Only the chief executive officer of the organization",
+   "The data owner, steward, architect, modeler and analyst"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2883,12 +2946,12 @@
   "level": 1,
   "stem": "Who should data governance teams include, besides IT experts?",
   "choices": [
-   "Only physicians",
    "Business experts",
+   "Only physicians",
    "Only lawyers",
    "Only students"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2905,11 +2968,11 @@
   "stem": "What should the data governance working group create based on the program goals?",
   "choices": [
    "New hardware",
-   "A patient survey",
    "Policies in the charter",
+   "A patient survey",
    "A vendor contract"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2927,10 +2990,10 @@
   "choices": [
    "After the Common Rule was passed by the federal government",
    "After the first telehealth visit was done by a physician",
-   "Before computers were invented and used in any hospital",
-   "After transaction systems and coding technologies led to structured data with high integrity"
+   "After transaction systems and coding technologies led to structured data with high integrity",
+   "Before computers were invented and used in any hospital"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2946,12 +3009,12 @@
   "level": 1,
   "stem": "How should a data governance strategy relate to an information governance strategy?",
   "choices": [
-   "It should be integrated with it",
    "It should be kept separate from it",
    "It should replace it",
-   "It should be hidden from it"
+   "It should be hidden from it",
+   "It should be integrated with it"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2967,12 +3030,12 @@
   "level": 1,
   "stem": "What does the data governance office do?",
   "choices": [
-   "Trains patients to use the patient portal at home",
    "Enforces data governance in the organization",
+   "Trains patients to use the patient portal at home",
    "Builds the computer hardware that the hospital will use",
    "Writes clinical notes for the physicians at the bedside"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -2989,11 +3052,11 @@
   "stem": "Who typically makes up the data governance working group?",
   "choices": [
    "Only the IT help desk staff who answer the phones",
-   "Only vendors who sell the software to the organization",
    "Manager-level or higher leaders who link business and IT",
+   "Only vendors who sell the software to the organization",
    "Only patients who receive care from the organization"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -3011,10 +3074,10 @@
   "choices": [
    "A clinical team",
    "A marketing team",
-   "A legal defense team",
-   "A skilled IT team"
+   "A skilled IT team",
+   "A legal defense team"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -3030,12 +3093,12 @@
   "level": 1,
   "stem": "What is step 7 of setting up data governance?",
   "choices": [
-   "Select the data governance support team",
    "Choose the data governance working group",
    "Establish a skilled IT team",
-   "Set up the data governance office"
+   "Set up the data governance office",
+   "Select the data governance support team"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -3051,12 +3114,12 @@
   "level": 1,
   "stem": "What is step 8 of setting up data governance?",
   "choices": [
-   "Establishing a skilled business team of the organization",
    "Policy and procedure development and enforcement",
+   "Establishing a skilled business team of the organization",
    "Selecting the data governance support team members",
    "Setting up the data governance office of the organization"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -3073,11 +3136,11 @@
   "stem": "What is step 9 of setting up data governance?",
   "choices": [
    "Set up the governance office",
-   "Policy development",
    "Establish a skilled business team",
+   "Policy development",
    "Choose the working group"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -3095,10 +3158,10 @@
   "choices": [
    "Write policies",
    "Select the support team",
-   "Choose the working group",
-   "Set up the data governance office"
+   "Set up the data governance office",
+   "Choose the working group"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -3114,12 +3177,12 @@
   "level": 1,
   "stem": "What is step 6 of setting up data governance?",
   "choices": [
-   "Choose the data governance working group",
    "Set up the data governance office for the organization",
    "Establish a skilled IT team for the organization",
-   "Select the data governance support team members"
+   "Select the data governance support team members",
+   "Choose the data governance working group"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -3135,12 +3198,12 @@
   "level": 1,
   "stem": "How are data governance and stewardship described in healthcare?",
   "choices": [
-   "Aspects that no longer apply",
    "Relatively new aspects of data management",
+   "Aspects that no longer apply",
    "Aspects limited to paper records",
    "Long-established aspects of data management"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -3157,11 +3220,11 @@
   "stem": "How is data governance described in the field of health informatics?",
   "choices": [
    "An outdated practice that is no longer used in healthcare",
-   "A purely clinical practice that only physicians carry out",
    "An essential component of data management and an emerging practice",
+   "A purely clinical practice that only physicians carry out",
    "A legal penalty that is given to organizations for violations"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch12-data-governance.md",
@@ -3179,10 +3242,10 @@
   "choices": [
    "Breach",
    "Warm site",
-   "Red flags",
-   "Pre-empt"
+   "Pre-empt",
+   "Red flags"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
@@ -3198,12 +3261,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The attempted or successful unauthorized access, use, disclosure. modification, or destruction of information or interference with system operations in an information system.",
   "choices": [
-   "Security incident",
    "Limited data set",
    "Criminal penalties",
-   "Minimum necessary"
+   "Minimum necessary",
+   "Security incident"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3219,12 +3282,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? An agency of the US Department of Commerce, founded in 1901 as the nation’s first federal physical science research laboratory.",
   "choices": [
-   "Required implementation specifications",
    "National Institute of Standards and Technology",
+   "Required implementation specifications",
    "Electronic protected health information",
    "Addressable implementation specifications"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3241,11 +3304,11 @@
   "stem": "Which term is defined as follows? The output and release upon request of appropriate health record documents.",
   "choices": [
    "Warm site",
-   "Transaction",
    "Disclosure",
+   "Transaction",
    "Legal hold"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
@@ -3263,10 +3326,10 @@
   "choices": [
    "Accounting of disclosures",
    "Office for Civil Rights",
-   "Business impact analysis",
-   "Recovery point objective"
+   "Recovery point objective",
+   "Business impact analysis"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3282,12 +3345,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A healthcare provider, health plan, or healthcare clearinghouse that transmits health information in electronic form in connection with healthcare transactions.",
   "choices": [
-   "Covered entity",
    "Confidentiality",
    "Vulnerability",
-   "Break the glass"
+   "Break the glass",
+   "Covered entity"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
@@ -3303,12 +3366,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Protected health information from which certain specified direct identifiers of individuals and their relatives, household members, and employers have been removed.",
   "choices": [
-   "Security incident",
    "Limited data set",
+   "Security incident",
    "Confidentiality",
    "Minimum necessary"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
@@ -3325,11 +3388,11 @@
   "stem": "Which term is defined as follows? Provides covered entities and business associates with the structural framework upon which to build their HIPAA Security Plan.",
   "choices": [
    "Recovery time objective",
-   "HIPAA Enforcement Rule",
    "Security Risk Analysis",
+   "HIPAA Enforcement Rule",
    "Office for Civil Rights"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3347,10 +3410,10 @@
   "choices": [
    "Disclosure",
    "Vulnerability",
-   "Transaction",
-   "Availability"
+   "Availability",
+   "Transaction"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3366,12 +3429,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Physical measures, policies, and procedures to protect a covered entity's electronic information systems and related buildings and equipment, from natural and environmental hazards, and unauthorized intrusion.",
   "choices": [
-   "Physical safeguards",
    "Healthcare provider",
    "Security incident",
-   "Criminal penalties"
+   "Criminal penalties",
+   "Physical safeguards"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3387,12 +3450,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Requires covered entities to evaluate their practices and enhance safeguards as needed to limit unnecessary or inappropriate access to and disclosure of protected health information.",
   "choices": [
-   "Security incident",
    "Minimum necessary",
+   "Security incident",
    "Criminal penalties",
    "Limited data set"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
@@ -3409,11 +3472,11 @@
   "stem": "Which term is defined as follows? A legal concept that requires special, tracked handling of patient records to ensure no changes can be made to a record involved in litigation.",
   "choices": [
    "Transaction",
-   "Warm site",
    "Legal hold",
+   "Warm site",
    "Disclosure"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
@@ -3431,10 +3494,10 @@
   "choices": [
    "National Institute of Standards and Technology",
    "Electronic protected health information",
-   "Federal Rules of Civil Procedure",
-   "Addressable implementation specifications"
+   "Addressable implementation specifications",
+   "Federal Rules of Civil Procedure"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3450,12 +3513,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Standards under the HIPAA Security Rule that are not optional, but must be implemented in conformance with the regulation.",
   "choices": [
-   "Required implementation specifications",
    "Deidentified health information",
    "Electronic protected health information",
-   "Federal Rules of Civil Procedure"
+   "Federal Rules of Civil Procedure",
+   "Required implementation specifications"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3471,12 +3534,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Includes the recovery and use of the technology as in disaster recovery planning as well as the ability of the organization to continue the processes required for ongoing business operations.",
   "choices": [
-   "Protected health information",
    "Business continuity planning",
+   "Protected health information",
    "Accounting of disclosures",
    "Deidentified health information"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3493,11 +3556,11 @@
   "stem": "Which term is defined as follows? A type of data backup facility.",
   "choices": [
    "Red flags",
-   "Legal hold",
    "Warm site",
+   "Legal hold",
    "Pre-empt"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3515,10 +3578,10 @@
   "choices": [
    "Threat",
    "Pre-empt",
-   "Breach",
-   "Backup"
+   "Backup",
+   "Breach"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3534,12 +3597,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The technology and the policy and procedures for its use that protect electronic protected health information and control access to it.",
   "choices": [
-   "Technical safeguards",
    "Security Risk Analysis",
    "Criminal penalties",
-   "Healthcare provider"
+   "Healthcare provider",
+   "Technical safeguards"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3555,12 +3618,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A listing of all of the disclosures made outside of the entity holding the protected health information.",
   "choices": [
-   "Business impact analysis",
    "Accounting of disclosures",
+   "Business impact analysis",
    "Disaster recovery planning",
    "Recovery point objective"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
@@ -3577,11 +3640,11 @@
   "stem": "Which term is defined as follows? Individually identifiable health information that is transmitted by electronic media or maintained in electronic media.",
   "choices": [
    "National Institute of Standards and Technology",
-   "Addressable implementation specifications",
    "Electronic protected health information",
+   "Addressable implementation specifications",
    "Required implementation specifications"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3599,10 +3662,10 @@
   "choices": [
    "Protected health information",
    "Deidentified health information",
-   "Business continuity planning",
-   "Federal Rules of Civil Procedure"
+   "Federal Rules of Civil Procedure",
+   "Business continuity planning"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch10-privacy-of-health-information.md",
@@ -3618,12 +3681,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? An inherent weakness or absence of a safeguard that could be exploited by a threat.",
   "choices": [
-   "Vulnerability",
    "Availability",
    "Covered entity",
-   "Transaction"
+   "Transaction",
+   "Vulnerability"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch11-security-for-health-information.md",
@@ -3639,12 +3702,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Does not contain the study medication/intervention.",
   "choices": [
-   "Dashboard",
    "Placebo",
+   "Dashboard",
    "Sample",
    "Variable"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3661,11 +3724,11 @@
   "stem": "Which term is defined as follows? A characteristic or property that may take on different values.",
   "choices": [
    "Dashboard",
-   "Placebo",
    "Variable",
+   "Placebo",
    "Data mart"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3683,10 +3746,10 @@
   "choices": [
    "Data mart",
    "Variable",
-   "Forecasting",
-   "Dashboard"
+   "Dashboard",
+   "Forecasting"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3702,12 +3765,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A comparison study group whose members do not undergo the treatment under study.",
   "choices": [
-   "Control group",
    "Data analysis",
    "Data retrieval",
-   "Field studies"
+   "Field studies",
+   "Control group"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3723,12 +3786,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? To calculate or predict some future event or condition through study and analysis of available pertinent data.",
   "choices": [
-   "Scatterplot",
    "Forecasting",
+   "Scatterplot",
    "Data mining",
    "Reliability"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3745,11 +3808,11 @@
   "stem": "Which term is defined as follows? The science of examining raw data with the purpose of drawing conclusions about that information.",
   "choices": [
    "Field studies",
-   "Control group",
    "Data analysis",
+   "Control group",
    "Basic research"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3767,10 +3830,10 @@
   "choices": [
    "ANOVA",
    "Placebo",
-   "Variable",
-   "Sample"
+   "Sample",
+   "Variable"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3786,12 +3849,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A philosophy of research that assumes that there is a single truth across time and place and that researchers are able to adopt a neutral, unbiased stance and establish causation.",
   "choices": [
-   "Quantitative research",
    "Natural experiments",
    "Alternate hypothesis",
-   "Independent variable"
+   "Independent variable",
+   "Quantitative research"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3807,12 +3870,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Well-organized user-centered searchable databases that contain information drawn from a data warehouse to meet the users needs.",
   "choices": [
-   "Dashboard",
    "Data mart",
+   "Dashboard",
    "Variable",
    "Forecasting"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3829,11 +3892,11 @@
   "stem": "Which term is defined as follows? A visual representation of data points on an interval or ratio level used to depict relationships between two variables.",
   "choices": [
    "Data mining",
-   "Forecasting",
    "Scatterplot",
+   "Forecasting",
    "Reliability"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3851,10 +3914,10 @@
   "choices": [
    "Data analysis",
    "Basic research",
-   "Control group",
-   "Field studies"
+   "Field studies",
+   "Control group"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3870,12 +3933,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The factors in experimental research that researchers manipulate directly.",
   "choices": [
-   "Independent variable",
    "Alternate hypothesis",
    "Natural experiments",
-   "Qualitative research"
+   "Qualitative research",
+   "Independent variable"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3891,12 +3954,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Where researcher can state with some confidence that the variable under study caused, or did not cause, the effect under study.",
   "choices": [
-   "Data retrieval",
    "Cause and effect",
+   "Data retrieval",
    "Quasi-experimental",
    "Applied research"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3913,11 +3976,11 @@
   "stem": "Which term is defined as follows? Where there is no random selection of participants nor is there any random assignment of participants to study groups.",
   "choices": [
    "Independent variable",
-   "Alternate hypothesis",
    "Nonexperimental research",
+   "Alternate hypothesis",
    "Predictive analysis"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3935,10 +3998,10 @@
   "choices": [
    "A standard for exchanging data between health systems",
    "A rule for coding diagnoses and procedures in claims",
-   "A law about billing and payment for the health services",
-   "A set of regulations about human research governed by the IRB"
+   "A set of regulations about human research governed by the IRB",
+   "A law about billing and payment for the health services"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3954,12 +4017,12 @@
   "level": 1,
   "stem": "When is a quantitative research approach indicated?",
   "choices": [
-   "To test a hypothesis with numerical data and statistical analysis",
    "To build a theory from the stories that are told by patients",
    "To work when no data can be collected from the participants",
-   "To gather opinions in interviews and describe personal stories"
+   "To gather opinions in interviews and describe personal stories",
+   "To test a hypothesis with numerical data and statistical analysis"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3975,12 +4038,12 @@
   "level": 1,
   "stem": "What is a population in research?",
   "choices": [
-   "The staff members who work in a hospital or clinic setting",
    "The universe of phenomena, people or data under investigation from which a sample is taken",
+   "The staff members who work in a hospital or clinic setting",
    "A small group chosen from a larger group to test a new system",
    "The data that are stored in a hospital’s clinical database"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -3997,11 +4060,11 @@
   "stem": "What is random sampling used for?",
   "choices": [
    "To select the sickest patients for the study group",
-   "To select volunteers only, without any other criteria",
    "To select an unbiased group of study participants",
+   "To select volunteers only, without any other criteria",
    "To select people by their income level and their age"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -4019,10 +4082,10 @@
   "choices": [
    "Describe cultural beliefs of a group without using any numbers",
    "Tell personal stories that describe how people feel about care",
-   "Avoid numbers and measurements in every part of the study",
-   "Test a theory by defining measurable variables and testing relationships among them"
+   "Test a theory by defining measurable variables and testing relationships among them",
+   "Avoid numbers and measurements in every part of the study"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch07-introduction-to-research.md",
@@ -4038,12 +4101,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? An issue with the widespread use of NLP in the real-time clinical domain.",
   "choices": [
-   "Temporal",
    "Firewall",
    "Genome",
-   "Health"
+   "Health",
+   "Temporal"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4059,12 +4122,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The remote delivery of healthcare services over a telecommunications network.",
   "choices": [
-   "Seamless care",
    "Telemedicine",
+   "Seamless care",
    "Nonmaleficence",
    "Social media"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4081,11 +4144,11 @@
   "stem": "Which term is defined as follows? Established by the ONC to assist primary care providers in quickly becoming adept and meaningful users of EHRs.",
   "choices": [
    "Patient-centered medical home",
-   "Personal health record",
    "Regional Extension Centers",
+   "Personal health record",
    "Accountable Care Organization"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4103,10 +4166,10 @@
   "choices": [
    "Social media",
    "Telemedicine",
-   "Firewall",
-   "Telehealth"
+   "Telehealth",
+   "Firewall"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4122,12 +4185,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? At this intermediate level of capability consumers create or acquire applications using programming languages and tools supported by the cloud computing service provider.",
   "choices": [
-   "Platform as a service",
    "Point-of-care testing",
    "Predictive modeling",
-   "Personal health record"
+   "Personal health record",
+   "Platform as a service"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4143,12 +4206,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? An organization of healthcare providers accountable for the quality, cost, and overall care of Medicare beneficiaries who are assigned and enrolled in the traditional fee-for-service program.",
   "choices": [
-   "Regional Extension Centers",
    "Accountable Care Organization",
+   "Regional Extension Centers",
    "Personal health record",
    "Patient-centered medical home"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4165,11 +4228,11 @@
   "stem": "Which term is defined as follows? Where the diagnostic tests are performed at or near where the patient care is taking place.",
   "choices": [
    "Predictive modeling",
-   "Platform as a service",
    "Point-of-care testing",
+   "Platform as a service",
    "Personal health record"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4187,10 +4250,10 @@
   "choices": [
    "Temporal",
    "Telehealth",
-   "Genome",
-   "Firewall"
+   "Firewall",
+   "Genome"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4206,12 +4269,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The state of being free from illness or injury.",
   "choices": [
-   "Health",
    "Temporal",
    "Genome",
-   "Firewall"
+   "Firewall",
+   "Health"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4227,12 +4290,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A secure method of communication between the healthcare provider and the patient.",
   "choices": [
-   "Nonmaleficence",
    "Patient portal",
+   "Nonmaleficence",
    "Seamless care",
    "Health literacy"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4249,11 +4312,11 @@
   "stem": "Which code of ethics outlines standards of practice for HI professionals in the workplace?",
   "choices": [
    "The Common Rule",
-   "The Hippocratic Oath only",
    "The AHIMA Code of Ethics",
+   "The Hippocratic Oath only",
    "The HIPAA Privacy Rule"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
@@ -4271,10 +4334,10 @@
   "choices": [
    "A culture with no written policies for staff members to follow",
    "A culture of strict secrecy about errors and about problems",
-   "A culture that is focused on making profit above other goals",
-   "An institutional culture that values ethical decision-making and ethical behavior"
+   "An institutional culture that values ethical decision-making and ethical behavior",
+   "A culture that is focused on making profit above other goals"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
@@ -4290,12 +4353,12 @@
   "level": 1,
   "stem": "What does role-based access control do?",
   "choices": [
-   "Determines a user’s access levels by their assigned role at work",
    "Lets patients choose the access level of each staff member",
    "Gives every user the same full access to all of the systems",
-   "Removes the need for passwords for all of the staff members"
+   "Removes the need for passwords for all of the staff members",
+   "Determines a user’s access levels by their assigned role at work"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
@@ -4311,12 +4374,12 @@
   "level": 1,
   "stem": "What does social networking refer to?",
   "choices": [
-   "Communication that is carried out by paper mail between offices",
    "Social communications through internet-based social media tools such as email and text messaging",
+   "Communication that is carried out by paper mail between offices",
    "Meetings that are held in a hospital cafeteria with other staff",
    "Training sessions that are offered by a software vendor on site"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
@@ -4333,11 +4396,11 @@
   "stem": "What should AMIA members avoid when acquiring data?",
   "choices": [
    "Any use of computers in the course of clinical work",
-   "Any teamwork with other members of the health care team",
    "Means that risk inappropriate disclosure of data",
+   "Any teamwork with other members of the health care team",
    "Contact with patients during the course of their care"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
@@ -4355,10 +4418,10 @@
   "choices": [
    "The use of ambulances to carry patients in rural areas",
    "A hospital that is built on wheels for use in disasters",
-   "A program that moves patients between different hospitals",
-   "The practice of medicine and public health supported by mobile devices"
+   "The practice of medicine and public health supported by mobile devices",
+   "A program that moves patients between different hospitals"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4374,12 +4437,12 @@
   "level": 1,
   "stem": "What does mobile technology’s context sensitivity allow?",
   "choices": [
-   "Features like location can be used to deliver interventions that match the patient’s situation",
    "Doctors can avoid scheduling visits with their patients",
    "Hospitals can send their bills faster to the patients’ insurers",
-   "Patients can see their laboratory results on the screen of a phone"
+   "Patients can see their laboratory results on the screen of a phone",
+   "Features like location can be used to deliver interventions that match the patient’s situation"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4395,12 +4458,12 @@
   "level": 1,
   "stem": "When are asynchronous telehealth efforts commonly used?",
   "choices": [
-   "When no data of any kind are collected from the patient",
    "When a patient’s information must be sent before a synchronous interaction",
+   "When no data of any kind are collected from the patient",
    "When a patient is a hospital inpatient in a room with a nurse",
    "When a live video call is required between a patient and a provider"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4417,11 +4480,11 @@
   "stem": "How should telemedicine relate to in-person visits?",
   "choices": [
    "It should be avoided because it cannot help in any treatment",
-   "It should replace all in-person visits whenever it is possible",
    "It should not replace all in-person visits but should complement them",
+   "It should replace all in-person visits whenever it is possible",
    "It should be used only in emergencies and in no other cases"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4439,10 +4502,10 @@
   "choices": [
    "A telegram sent to the home of the patient",
    "A fax machine used at the nursing station",
-   "A paper letter sent by regular mail to the patient",
-   "A videoconferencing system for live visits"
+   "A videoconferencing system for live visits",
+   "A paper letter sent by regular mail to the patient"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4458,12 +4521,12 @@
   "level": 1,
   "stem": "What should digital health solutions improve?",
   "choices": [
-   "Access to care, rather than limiting patient choice of services",
    "The look of the building, with no change in the care given",
    "Staff schedules, with no change in services for patients",
-   "The cost of drugs, with no change in access to care"
+   "The cost of drugs, with no change in access to care",
+   "Access to care, rather than limiting patient choice of services"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch14-technology-for-digital-health-telemedicine-and-mobile-health-systems.md",
@@ -4479,12 +4542,12 @@
   "level": 1,
   "stem": "What can precision medicine detect, according to the text?",
   "choices": [
-   "The age of a patient from a sample of their blood alone",
    "Gene pattern activity that could lead to a blood test to detect sepsis quickly",
+   "The age of a patient from a sample of their blood alone",
    "The home address of a patient from their health records",
    "The color of a patient’s eyes and their hair from their genes"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4501,11 +4564,11 @@
   "stem": "Which is an example of an accountable care organization?",
   "choices": [
    "A national pharmacy chain with many stores",
-   "A software vendor that sells EHR systems",
    "The Department of Veterans Affairs (VA)",
+   "A software vendor that sells EHR systems",
    "A medical school that trains new physicians"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4523,10 +4586,10 @@
   "choices": [
    "Only encryption of the data that are stored on servers",
    "Only strong passwords that are changed often by the staff",
-   "Only firewalls that are placed on the network of a hospital",
-   "People, security processes and technologies working together"
+   "People, security processes and technologies working together",
+   "Only firewalls that are placed on the network of a hospital"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4542,12 +4605,12 @@
   "level": 1,
   "stem": "Why do hospitals use storage area networks (SANs)?",
   "choices": [
-   "Restoration of data is faster, minimizing inconvenience to staff and patients",
    "They make data restoration slower and more costly for staff",
    "They replace the EHR system with a simpler system for staff",
-   "They make passwords unnecessary for all the users of a system"
+   "They make passwords unnecessary for all the users of a system",
+   "Restoration of data is faster, minimizing inconvenience to staff and patients"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4563,12 +4626,12 @@
   "level": 1,
   "stem": "Why is data archived in a separate system?",
   "choices": [
-   "Patient data are deleted from all systems after one year",
    "Most patient data must be kept for decades while remaining available",
+   "Patient data are deleted from all systems after one year",
    "It is cheaper to print the data and store the paper records",
    "Archives are not needed because the EHR keeps all data live"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
@@ -4585,11 +4648,11 @@
   "stem": "What must members of society abide by at a minimum, according to the ethics chapter?",
   "choices": [
    "Only their personal beliefs",
-   "Only professional association guidelines",
    "The legal rules set forth by that society",
+   "Only professional association guidelines",
    "Only the rules of their employer"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
@@ -4607,10 +4670,10 @@
   "choices": [
    "So the inventory can be sold",
    "So staff can take home old systems",
-   "So the vendors can raise their prices",
-   "So the location and security measures of each system can be tracked and older systems replaced on time"
+   "So the location and security measures of each system can be tracked and older systems replaced on time",
+   "So the vendors can raise their prices"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
@@ -4626,18 +4689,39 @@
   "level": 1,
   "stem": "What should a facility develop to use when selecting vendors?",
   "choices": [
-   "A security profile",
    "A parking policy",
    "A marketing plan",
-   "A staff social club"
+   "A staff social club",
+   "A security profile"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/health-informatics/sources/markdown/ch13-ethics.md",
    "heading": "The facility should develop a security profile to be used when selecting vendors"
   },
   "objective_id": "o-eth",
+  "support": "source"
+ },
+ {
+  "id": "hi-u12-q030",
+  "event_id": "health-informatics",
+  "unit_id": "u12",
+  "level": 1,
+  "stem": "What must the supply of HI professionals align with, according to the trends chapter?",
+  "choices": [
+   "The growth of health data",
+   "The number of hospital beds",
+   "The price of software",
+   "The number of patients per clinic"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/health-informatics/sources/markdown/ch16-trends-and-emerging-technologies.md",
+   "heading": "The need for HI professionals to handle this growth must align with the growth"
+  },
+  "objective_id": "o-emerg",
   "support": "source"
  }
 ]

@@ -20,7 +20,7 @@
   "category": "coverage",
   "severity": "high",
   "status": "open",
-  "issue": "Careers and roles in health informatics (part of the 8% history topic) have no items because no clean passage was found; history items cover only the overview chapter.",
+  "issue": "Careers and roles (part of the 8% history topic) have no items because the book has no clean passage on them; history items cover the overview chapter (emergence in the 1960s, EHR, meaningful use, data to wisdom). A second source is needed for careers and roles.",
   "affects": "u1"
  },
  {
@@ -46,5 +46,13 @@
   "status": "open",
   "issue": "Glossary terms were assigned to units by frequency, so a few may sit in a neighboring unit; vague definitions (for example usability, functionality) were excluded by hand but others were not each verified. Distractors are other terms chosen by similar length.",
   "affects": "all"
+ },
+ {
+  "id": "hi07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Searched the converted chapters again for careers and roles: none found, so added history items instead (1960s emergence, central role, meaningful use incentives, workforce need). Spot-checked card text for OCR errors with a spell checker; one error repaired.",
+  "affects": "u1"
  }
 ]
