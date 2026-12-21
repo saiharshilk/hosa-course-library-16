@@ -75,12 +75,13 @@ function loadCourse(root: string, slug: string, name: string): Course {
     title: u.title,
     level: u.level,
     topics: u.objective_ids,
-    lessons: u.lessons ?? (u.lesson ? [u.lesson] : []),
+    // Lessons are file paths ("lessons/u1.md"), or in the older layout bare ids ("lesson-word-parts").
+    lessons: (u.lessons ?? (u.lesson ? [u.lesson] : [])).map((l) => (l.endsWith(".md") ? l : `lessons/${l}.md`)),
   }));
   const topicOfUnit = new Map(units.map((u) => [u.id, u.topics[0] ?? ""]));
 
   const questions = new Map<string, Question>();
-  for (const q of readJson(join(dir, "questions.json"))) {
+  const addQuestion = (q: any) =>
     questions.set(q.id, {
       id: q.id,
       topic: q.objective_id ?? topicOfUnit.get(q.unit_id) ?? "",
@@ -93,7 +94,7 @@ function loadCourse(root: string, slug: string, name: string): Course {
       level: q.level,
       source: q.source ?? null,
     });
-  }
+  readJson(join(dir, "questions.json")).forEach(addQuestion);
 
   const cards = new Map<string, Card>();
   for (const c of readJson(join(dir, "flashcards.json"))) {
@@ -108,16 +109,27 @@ function loadCourse(root: string, slug: string, name: string): Course {
     });
   }
 
-  const mocks: Mock[] = (readJson(join(dir, "mock_tests.json")) as { id: string; title: string; time_limit_minutes: number; question_ids: string[] }[]).map((m) => ({
+  // mock_tests.json is a list of tests, or in the older layout { questions, tests } with the mocks' own questions.
+  const rawMocks = readJson(join(dir, "mock_tests.json"));
+  const testList = (Array.isArray(rawMocks) ? rawMocks : rawMocks.tests) as { id: string; title: string; time_limit_minutes?: number; question_ids: string[] }[];
+  if (!Array.isArray(rawMocks)) rawMocks.questions.forEach(addQuestion);
+  const mocks: Mock[] = testList.map((m) => ({
     id: m.id,
     title: m.title,
-    minutes: m.time_limit_minutes,
+    minutes: m.time_limit_minutes ?? DEFAULT_MOCK_MINUTES,
     questionIds: m.question_ids,
   }));
 
+  const rawPlan = readJson(join(dir, "plan.json"));
   const plan: PlanDay[] = [];
-  for (const w of readJson(join(dir, "plan.json")).weeks) {
+  let unitNow: string | null = null;
+  for (const w of rawPlan.weeks) {
     for (const d of w.days) {
+      if (!d.kind) {
+        plan.push(olderPlanDay(w.week, d, units, cards, questions, unitNow));
+        unitNow = plan[plan.length - 1].unit ?? unitNow;
+        continue;
+      }
       plan.push({
         week: w.week,
         day: d.day,
@@ -130,6 +142,15 @@ function loadCourse(root: string, slug: string, name: string): Course {
         note: d.note ?? null,
       });
     }
+  }
+
+  // The older layout lists its mock tests on the plan without scheduling them: they go in a final week.
+  if (rawPlan.mock_test_ids && !plan.some((d) => d.kind === "mock-test")) {
+    const week = Math.max(...plan.map((d) => d.week)) + 1;
+    (rawPlan.mock_test_ids as string[]).forEach((id, i) => {
+      const m = mocks.find((x) => x.id === id);
+      if (m) plan.push({ week, day: i + 1, kind: "mock-test", minutes: m.minutes, unit: null, cardIds: [], questionIds: [], mock: id, note: null });
+    });
   }
 
   const flags = readJson(join(dir, "review_flags.json")) as { status?: string }[];
@@ -147,6 +168,23 @@ function loadCourse(root: string, slug: string, name: string): Course {
     openFlags,
     dir,
   };
+}
+
+/** Mock tests that don't state a time limit get this many minutes. */
+const DEFAULT_MOCK_MINUTES = 60;
+
+/** A day from the older plan layout ({ review, lesson_ids, new_flashcard_ids, quiz }), which has no kind or unit. */
+function olderPlanDay(week: number, d: any, units: Unit[], cards: Map<string, Card>, questions: Map<string, Question>, unitNow: string | null): PlanDay {
+  const cardIds: string[] = d.new_flashcard_ids ?? [];
+  const questionIds: string[] = d.quiz ?? [];
+  if (d.review) return { week, day: d.day, kind: "review", minutes: d.minutes, unit: null, cardIds: [], questionIds, mock: null, note: null };
+  const lessonPath = d.lesson_ids?.[0] ? `lessons/${d.lesson_ids[0]}.md` : null;
+  const unit =
+    units.find((u) => lessonPath && u.lessons.includes(lessonPath))?.id ??
+    cards.get(cardIds[0])?.unit ??
+    questions.get(questionIds[0])?.unit ??
+    unitNow;
+  return { week, day: d.day, kind: "lesson", minutes: d.minutes, unit, cardIds, questionIds, mock: null, note: null };
 }
 
 /** Loads every done course under the library root (the folder holding events/ and curriculum_status.csv). */
