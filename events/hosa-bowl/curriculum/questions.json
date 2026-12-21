@@ -1,0 +1,4412 @@
+[
+ {
+  "id": "hb-u1-q001",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which division is composed of students in grades 6-8?",
+  "choices": [
+   "The Middle School Division",
+   "The Secondary Division",
+   "The Postsecondary/Collegiate Division",
+   "The Alumni Division"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "Middle School Division shall be composed of middle school students who are in grades 6-8"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q002",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who is the Alumni Division composed of?",
+  "choices": [
+   "Current high school students only",
+   "Persons who have been a member of HOSA",
+   "Professionals who teach health science",
+   "Advisors only"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "The Alumni Division shall be composed of persons who have been a member of HOSA"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q003",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who is the Professional Division composed of?",
+  "choices": [
+   "Persons who have been members of HOSA and now wish to give back",
+   "Elected national officers who serve on the Executive Council",
+   "Persons associated with or participating in Health Science Education in professional capacities",
+   "Students enrolled in grades six through eight in a middle school"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "The Professional Division shall be composed of persons who are associated with or participating in Health Science Education in professional capacities"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q004",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How may honorary membership be conferred?",
+  "choices": [
+   "For life, by the decision of the President alone",
+   "For one year, by a majority vote of the voting delegates",
+   "For a term, by the approval of the state advisor",
+   "For life, by a three-fourths vote of the Board of Directors of HOSA, Inc."
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "Honorary membership may be conferred for life by a threefourths vote of the Board of Directors of HOSA, Inc."
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q005",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What are the lifetime membership fees?",
+  "choices": [
+   "$150",
+   "$15",
+   "$50",
+   "$500"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "Lifetime membership affiliation fees shall be $150"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q006",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "By what date must affiliation fees for fall semester students be received by National HOSA?",
+  "choices": [
+   "March 1 of the membership year",
+   "January 1 of the membership year",
+   "December 31 of the membership year",
+   "June 1 of the membership year"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "Affiliation fees for Fall semester students must be received by National HOSA on or before January 1 of the membership year"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q007",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "By what date must fees for students who enroll after January 1 be received?",
+  "choices": [
+   "December 31 of the same year",
+   "May 15 of the same year",
+   "March 1 of the same year",
+   "January 1 of the same year"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "Affiliation fees for students who enroll after January 1 must be received by National HOSA on or before March 1"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q008",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who elects the President-Elect?",
+  "choices": [
+   "The HOSA, Inc. Board of Directors at its yearly meeting",
+   "The state advisors at the national advisor meeting",
+   "The Executive Council at its meeting before the conference",
+   "The voting delegates of the combined Secondary and Postsecondary/Collegiate Divisions"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "A President-Elect shall be elected by the voting delegates of the combined Secondary and Postsecondary/Collegiate Divisions at the National HOSA Conference"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q009",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How many elected officers are there in total?",
+  "choices": [
+   "8",
+   "12",
+   "10",
+   "5"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "president-elect, and president for a total of 8"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q010",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who is appointed by the HOSA, Inc. Board of Directors?",
+  "choices": [
+   "The President-Elect",
+   "A National Officer Advisor",
+   "The Region Vice-Presidents",
+   "The Board Representatives"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "A National Officer Advisor shall be appointed by the HOSA, Inc. Board of Directors"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q011",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who presides at the National HOSA Conference and all HOSA officer meetings?",
+  "choices": [
+   "The Board Representative",
+   "The Region Vice-President",
+   "The President",
+   "The President-Elect"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "The President shall preside at the National HOSA Conference and all HOSA officer meetings"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q012",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who assumes the duties of the President in the President’s absence?",
+  "choices": [
+   "The Secondary Vice President",
+   "The Board Chairman",
+   "The National Officer Advisor",
+   "The President-Elect"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "shall assume the duties of the President in his/her absence"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q013",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who succeeds the President at the end of each term?",
+  "choices": [
+   "The President-Elect",
+   "The Region Vice-President",
+   "The Board Chairman",
+   "The state president"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "The President-Elect shall succeed the President at the end of each term of office"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q014",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What must officer candidates pass?",
+  "choices": [
+   "A health science course final given by the school each year",
+   "The HOSA Information and Parliamentary Procedure Examinations",
+   "A written interview given by the nominating committee alone",
+   "A driving test and a physical examination before the conference"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "Officer candidates shall be required to pass the HOSA Information and Parliamentary Procedure Examinations"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q015",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How many candidates may a state association submit for secondary offices?",
+  "choices": [
+   "No more than five",
+   "No limit",
+   "No more than two",
+   "No more than one"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "A state association shall submit no more than two secondary and two postsecondary/collegiate candidates for office"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q016",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How many candidates may the nominating committee nominate per office?",
+  "choices": [
+   "No more than two",
+   "Exactly three",
+   "No more than ten",
+   "No more than five"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "shall nominate no more than five candidates for each secondary and postsecondary/collegiate office"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q017",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "For how long are student officers elected, except the President?",
+  "choices": [
+   "One year",
+   "Two years",
+   "Three years",
+   "Six months"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "Student officers, except President, shall be elected by ballot at the annual National HOSA Conference to serve one year"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q018",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What happens if no candidate secures a majority vote?",
+  "choices": [
+   "The Board of Directors appoints a winner from the list",
+   "A run-off begins immediately during the Business Session",
+   "The candidate who is the oldest wins the office",
+   "The vote is repeated at the conference held next year"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "In the event a majority vote is not secured by any candidate, a run-off shall begin immediately during the Business Session"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q019",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What happens when the President’s office is vacant?",
+  "choices": [
+   "The advisor serves as President",
+   "The Board holds a new election",
+   "The President-Elect succeeds to that office",
+   "The office remains empty"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "In the event of a vacancy in the office of President, the President-Elect shall succeed to that office"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q020",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How are voting delegates apportioned?",
+  "choices": [
+   "By the Board of Directors at its meeting each fall",
+   "Equally among all of the chartered state associations",
+   "By the age of each chartered state association in the nation",
+   "By membership reported sixty (60) days prior to the National Conference"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "The apportionment of delegates shall be made according to membership reported sixty (60) days prior to the National Conference"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q021",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does the Credentials/Tellers Committee do?",
+  "choices": [
+   "Reviews the delegate list, supervises registration and tallies ballots",
+   "Hires the staff members who work at the National Conference",
+   "Proposes the rules, the order of business and a code of conduct",
+   "Plans the competitive events held at the National Conference"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "The Credentials/Tellers Committee shall review and approve the list of delegates"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q022",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does the Rules/Arbitration Committee propose to the convention?",
+  "choices": [
+   "A list of the delegates from each state association",
+   "A list of rules, an order of business and a code of conduct",
+   "A budget for the National Conference of the organization",
+   "A list of candidates for each elected national office"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "propose to the convention a list of rules, an order of business and a code of conduct for the conference"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q023",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How often must the Executive Council meet?",
+  "choices": [
+   "Never between conferences",
+   "Monthly",
+   "At least two times per year",
+   "Once a year"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "The Executive Council shall meet at least two times per year"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u1-q024",
+  "event_id": "hosa-bowl",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Members-at-large are not eligible to serve in which roles?",
+  "choices": [
+   "Event competitor or chapter member",
+   "Chapter member or advisor positions",
+   "Affiliated state association roles",
+   "Voting delegates or elected office"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/hosa-bylaws.md",
+   "heading": "Members-at-large are not eligible to serve as voting delegates to the National Conference or seek elected office"
+  },
+  "objective_id": "o-hosa",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q001",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is a main motion?",
+  "choices": [
+   "A motion whose introduction brings business before the assembly",
+   "A motion to take a short break of a few minutes in the meeting",
+   "A motion to end a meeting and close the business for the day",
+   "A motion to ask the chair a question about the rules of order"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-04-ch-iii-description-of-motions-in-all-classifications.md",
+   "heading": "a main motion is a motion whose introduction brings business before the assembly"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q002",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "When can a main motion be made?",
+  "choices": [
+   "Only by the chair",
+   "Only while no other motion is pending",
+   "At any time, even while other motions are pending",
+   "Only after the meeting is adjourned"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-06-ch-v-the-main-motion.md",
+   "heading": "such a motion can be made only while no other motion is pending"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q003",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is a plurality vote?",
+  "choices": [
+   "All of the votes that are cast by the members who are present",
+   "Two-thirds of all of the votes that are cast by the members",
+   "The largest number of votes given to any choice when there are three or more choices",
+   "More than half of all of the votes that are cast by the members"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-14-ch-xiii-voting.md",
+   "heading": "A plurality vote is the largest number of votes to be given any candidate or proposition when three or more choices are possible"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q004",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Does a plurality that is not a majority elect anyone or adopt a proposal?",
+  "choices": [
+   "Yes, always, in every case when there are three or more choices",
+   "Yes, but only when a vote is taken in a committee",
+   "Yes, but only when officers are elected to office",
+   "Not, except by virtue of a special rule that was previously adopted"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-14-ch-xiii-voting.md",
+   "heading": "A plurality that is not a majority never chooses a proposition or elects anyone to office except by virtue of a special rule previously adopted"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q005",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What does a majority or tie vote do to the chair’s decision on an appeal?",
+  "choices": [
+   "Sustains it",
+   "Reverses it",
+   "Tables it",
+   "Postpones it"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-09-ch-viii-incidental-motions.md",
+   "heading": "A majority or a tie vote sustains the decision of the chair"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q006",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the call for a division of the assembly?",
+  "choices": [
+   "A call to recess the meeting for a short time before voting",
+   "A call for verification of a voting result by an uncounted rising vote",
+   "A call to end the debate and take a vote on the question",
+   "A call to split the group into two groups with separate meetings"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-22-charts-tables-and-lists.md",
+   "heading": "Division of the Assembly (call for verification of a voting result by an uncounted rising vote)"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q007",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the chairman pro tem?",
+  "choices": [
+   "The parliamentarian who advises the chair on rules of order",
+   "The secretary who records the minutes of the meeting",
+   "A temporary chairman appointed when the president leaves the chair and no vice-president is available",
+   "The permanent vice-president who serves in the absence of the president"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-16-ch-xv-officers-minutes-and-officers-reports.md",
+   "heading": "a temporary chairman who is called the chairman pro tempore, or chairman pro tem"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q008",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What does the secretary write when words are expunged from the minutes?",
+  "choices": [
+   "\"Deleted by order of the chair,\" with the date and a time",
+   "\"Void,\" with the date and the initials of the president",
+   "\"Struck at the request of a member,\" with the date only",
+   "\"Rescinded and Ordered Expunged,\" with the date and signature"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-10-ch-ix-motions-that-bring-a-question-again-before-the-assembly.md",
+   "heading": "writes across them the words, “Rescinded and Ordered Expunged,” with the date and his signature"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q009",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Must expunged words in the recorded minutes be unreadable?",
+  "choices": [
+   "No; they must not be blotted or cut out so they cannot be read",
+   "Yes; they must be blotted out so that no one can read them",
+   "Yes; the whole page of the minutes must be removed and burned",
+   "Yes; they must be cut out of the page of the recorded minutes"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-10-ch-ix-motions-that-bring-a-question-again-before-the-assembly.md",
+   "heading": "the words that are expunged must not be blotted or cut out so that they cannot be read"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q010",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the object of the motion to Take from the Table?",
+  "choices": [
+   "To close the debate and take an immediate vote on it",
+   "To make pending again a motion that was laid on the table earlier",
+   "To delay a vote on the question for one week at least",
+   "To end the meeting after all of the business is finished"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-10-ch-ix-motions-that-bring-a-question-again-before-the-assembly.md",
+   "heading": "The object of the motion to Take from the Table is to make pending again before the assembly a motion or a series of adhering motions that previously has been laid on the table"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q011",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Who may second a motion to reconsider?",
+  "choices": [
+   "Only a member who voted on the prevailing side",
+   "Only the secretary",
+   "Any member, regardless of how he voted",
+   "Only the chair"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-10-ch-ix-motions-that-bring-a-question-again-before-the-assembly.md",
+   "heading": "the seconding can be done by any member regardless of how he voted on the motion to be reconsidered"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q012",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Who must make a motion to reconsider?",
+  "choices": [
+   "Any visitor who attends the meeting of the assembly",
+   "The secretary, who records the minutes of the meeting",
+   "The chair, who is presiding over the meeting",
+   "A person who voted with the prevailing side"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-10-ch-ix-motions-that-bring-a-question-again-before-the-assembly.md",
+   "heading": "must be done by a person who voted with the prevailing side"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q013",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "When can a presiding officer who is a member vote?",
+  "choices": [
+   "As any other member when the vote is by ballot",
+   "Only on bylaws",
+   "Never",
+   "Only to break a tie by voice vote"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-14-ch-xiii-voting.md",
+   "heading": "If the presiding officer is a member of the assembly, he can vote as any other member when the vote is by ballot"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q014",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Who should not appoint or serve on the nominating committee in an organized society?",
+  "choices": [
+   "The vice-president",
+   "The president",
+   "The secretary",
+   "The treasurer"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-15-ch-xiv-nominations-and-elections.md",
+   "heading": "in an organized society the president should not appoint this committee or be a member of it"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q015",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What does a motion to rescind or amend bylaws follow?",
+  "choices": [
+   "The decision of the chair made at the time of the vote",
+   "A voice vote taken by the chair of the meeting",
+   "The requirements for amendment given in the bylaws",
+   "A simple majority vote of the members who are present"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-10-ch-ix-motions-that-bring-a-question-again-before-the-assembly.md",
+   "heading": "A motion to rescind or amend provisions of a constitution or bylaws is subject to the requirements for amendment as contained in the constitution or bylaws"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q016",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "How is a standing rule of a convention suspended?",
+  "choices": [
+   "Only by the decision of the chair of the convention",
+   "Only by unanimous consent of all the members present",
+   "It can never be suspended during the convention",
+   "For a specified purpose by a majority vote, except a rule prescribing the parliamentary authority"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-20-ch-xix-conventions.md",
+   "heading": "can be suspended for a particular specified purpose by a majority vote"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q017",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the usual quorum if bylaws do not prescribe one at a convention?",
+  "choices": [
+   "A majority of the voting members registered as in attendance",
+   "Ten members, no matter how many are registered",
+   "All of the members who are registered in the assembly",
+   "One-third of the voting members who are registered"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-20-ch-xix-conventions.md",
+   "heading": "the quorum is a majority of the number of voting members who have actually registered at the convention as in attendance"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u2-q018",
+  "event_id": "hosa-bowl",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Is an ex-officio board member counted for a quorum if not obligated to participate?",
+  "choices": [
+   "Yes",
+   "No",
+   "Only on bylaws votes",
+   "Only the chair is counted"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/rrr-17-ch-xvi-boards-and-committees.md",
+   "heading": "who has no obligation to participate, is not counted in determining the number required for a quorum"
+  },
+  "objective_id": "o-parl",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q001",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Transmitted from parents to child genetically; examples include color blindness, hemophilia, cystic fibrosis, and Down syndrome.",
+  "choices": [
+   "Depressed",
+   "Cytoplasm",
+   "Inherited",
+   "Nucleolus"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Inherited"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q002",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Or cell structures that help a cell to function, are located in the cytoplasm.",
+  "choices": [
+   "Nucleolus",
+   "Vacuoles",
+   "Cytoplasm",
+   "Organelles"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Organelles"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q003",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? A semifluid inside the cell but outside the nucleus.",
+  "choices": [
+   "Cytoplasm",
+   "Nucleolus",
+   "Vacuoles",
+   "Organelles"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Cytoplasm"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q004",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? A stack of membrane layers located in the cytoplasm.",
+  "choices": [
+   "Cytoplasm",
+   "Golgi apparatus",
+   "Nucleolus",
+   "Organelles"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Golgi apparatus"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q005",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Blisters, or fluid-filled sacs, such as those seen in chickenpox.",
+  "choices": [
+   "Wheals",
+   "Pustules",
+   "Vesicles",
+   "Crusts"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Vesicles"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q006",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Pus-filled sacs such as those seen in acne, or pimples.",
+  "choices": [
+   "Crusts",
+   "Wheals",
+   "Vesicles",
+   "Pustules"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Pustules"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q007",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Areas of dried pus and blood, commonly called scabs.",
+  "choices": [
+   "Crusts",
+   "Wheals",
+   "Vesicles",
+   "Ulcer"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Crusts"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q008",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Itchy, elevated areas with an irregular shape; hives and insect bites are examples.",
+  "choices": [
+   "Ulcer",
+   "Wheals",
+   "Cyst",
+   "Crusts"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Wheals"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q009",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? A deep loss of skin surface that may extend into the dermis; may cause periodic bleeding and the formation of scars.",
+  "choices": [
+   "Wheals",
+   "Crusts",
+   "Ulcer",
+   "Cyst"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Ulcer"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q010",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? A closed sac with a distinct membrane that develops abnormally in a body structure; usually filled with a semisolid material.",
+  "choices": [
+   "Crusts",
+   "Ulcer",
+   "Wheals",
+   "Cyst"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Cyst"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q011",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Muscles attach to bones to help provide movement.",
+  "choices": [
+   "Levers",
+   "Wheals",
+   "Spiral",
+   "Crusts"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Levers"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q012",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Freely movable; examples include the ball-and-socket joints of the shoulder and hip, or the hinge joints of the elbow and knee.",
+  "choices": [
+   "Simple or closed",
+   "Diarthrosis or synovial",
+   "Compound or open",
+   "Production of blood cells"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Diarthrosis or synovial"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q013",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Slightly movable; examples include the attachment of the ribs to the thoracic vertebrae and the symphysis pubis, or joint between the two pelvic bones.",
+  "choices": [
+   "Golgi apparatus",
+   "Simple or closed",
+   "Amphiarthrosis",
+   "Compound or open"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Amphiarthrosis"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q014",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Immovable; examples are the suture joints of the cranium.",
+  "choices": [
+   "Greenstick",
+   "Congenital",
+   "Organelles",
+   "Synarthrosis"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Synarthrosis"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q015",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Bone is bent and splits, causing a crack or incomplete break; common in children.",
+  "choices": [
+   "Greenstick",
+   "Comminuted",
+   "Impacted",
+   "Depressed"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Greenstick"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q016",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Complete break of the bone with no damage to the skin.",
+  "choices": [
+   "Greenstick",
+   "Simple or closed",
+   "Comminuted",
+   "Compound or open"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Simple or closed"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q017",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Bone breaks and ruptures through the skin; creates an increased chance of infection.",
+  "choices": [
+   "Simple or closed",
+   "Comminuted",
+   "Compound or open",
+   "Greenstick"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Compound or open"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q018",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Broken bone ends jam into each other.",
+  "choices": [
+   "Comminuted",
+   "Greenstick",
+   "Depressed",
+   "Impacted"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Impacted"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q019",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Bone fragments or splinters into more than two pieces.",
+  "choices": [
+   "Comminuted",
+   "Depressed",
+   "Impacted",
+   "Greenstick"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Comminuted"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q020",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Bone twists, resulting in one or more breaks; common in skiing and skating accidents.",
+  "choices": [
+   "Depressed",
+   "Spiral",
+   "Comminuted",
+   "Impacted"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Spiral"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u3-q021",
+  "event_id": "hosa-bowl",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? A broken piece of skull bone moves inward; common with severe head injuries.",
+  "choices": [
+   "Greenstick",
+   "Impacted",
+   "Depressed",
+   "Comminuted"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Depressed"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q001",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Irritability, the ability to respond to a stimulus such as a nerve impulse.",
+  "choices": [
+   "Circumduction",
+   "Dorsiflexion",
+   "Eosinophils",
+   "Excitability"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Excitability"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q002",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? The ability to be stretched.",
+  "choices": [
+   "Extensibility",
+   "Circumduction",
+   "Excitability",
+   "Dorsiflexion"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Extensibility"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q003",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Allows the muscle to return to its original shape after it has contracted or stretched.",
+  "choices": [
+   "Cerebellum",
+   "Elasticity",
+   "Supination",
+   "Retention"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Elasticity"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q004",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Moving a body part toward the midline.",
+  "choices": [
+   "Pronation",
+   "Extension",
+   "Adduction",
+   "Abduction"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Adduction"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q005",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Moving a body part away from the midline.",
+  "choices": [
+   "Pronation",
+   "Adduction",
+   "Extension",
+   "Abduction"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Abduction"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q006",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Decreasing the angle between two bones, or bending a body part.",
+  "choices": [
+   "Flexion",
+   "Rotation",
+   "Adduction",
+   "Abduction"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Flexion"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q007",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Increasing the angle between two bones, or straightening a body part.",
+  "choices": [
+   "Adduction",
+   "Extension",
+   "Abduction",
+   "Pronation"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Extension"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q008",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Turning a body part around its own axis; for example, turning the head from side to side.",
+  "choices": [
+   "Adduction",
+   "Pronation",
+   "Rotation",
+   "Flexion"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Rotation"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q009",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Moving in a circle at a joint, or moving one end of a body part in a circle while the other end remains stationary, such as swinging an arm in a circle.",
+  "choices": [
+   "Dorsiflexion",
+   "Supination",
+   "Adduction",
+   "Circumduction"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Circumduction"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q010",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Turning a body part downward.",
+  "choices": [
+   "Pronation",
+   "Adduction",
+   "Extension",
+   "Abduction"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Pronation"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q011",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Turning a body part upward.",
+  "choices": [
+   "Adduction",
+   "Supination",
+   "Abduction",
+   "Extension"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Supination"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q012",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Bending backward or bending the foot toward the knee.",
+  "choices": [
+   "Supination",
+   "Abduction",
+   "Dorsiflexion",
+   "Circumduction"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Dorsiflexion"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q013",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? The section located below the cerebrum at the top of the brainstem.",
+  "choices": [
+   "Retention",
+   "Rotation",
+   "Pronation",
+   "Midbrain"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Midbrain"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q014",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Phagocytize bacteria by secreting an enzyme called lysozyme.",
+  "choices": [
+   "Neutrophils",
+   "Basophils",
+   "Eosinophils",
+   "Monocytes"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Neutrophils"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q015",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Remove toxins and defend the body from allergic reactions by producing antihistamines.",
+  "choices": [
+   "Basophils",
+   "Eosinophils",
+   "Neutrophils",
+   "Monocytes"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Eosinophils"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q016",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Participate in the body’s inflammatory response; produce histamine, a vasodilator, and heparin, an anticoagulant Plasma (55% of total volume).",
+  "choices": [
+   "Neutrophils",
+   "Eosinophils",
+   "Basophils",
+   "Monocytes"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Basophils"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q017",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Phagocytize bacteria and foreign materials.",
+  "choices": [
+   "Eosinophils",
+   "Neutrophils",
+   "Basophils",
+   "Monocytes"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Monocytes"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q018",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? A chronic, inherited anemia.",
+  "choices": [
+   "Sickle cell anemia",
+   "Circumduction",
+   "Extensibility",
+   "Palatine tonsils"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Sickle cell anemia"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q019",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Results from injury to or destruction of the bone marrow, leading to poor or no formation of red blood cells.",
+  "choices": [
+   "Extensibility",
+   "Aplastic anemia",
+   "Circumduction",
+   "Palatine tonsils"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Aplastic anemia"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u4-q020",
+  "event_id": "hosa-bowl",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Inability to empty the bladder.",
+  "choices": [
+   "Monocytes",
+   "Extension",
+   "Retention",
+   "Pronation"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch07-anatomy-and-physiology.md",
+   "heading": "Retention"
+  },
+  "objective_id": "o-ap",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q001",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root cephal/o mean?",
+  "choices": [
+   "heart",
+   "large intestine",
+   "lung",
+   "head"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "cephal/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q002",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root crani/o mean?",
+  "choices": [
+   "skull",
+   "head",
+   "urinary bladder",
+   "mouth"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "crani/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q003",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root cerebr/o mean?",
+  "choices": [
+   "rectum",
+   "brain",
+   "chest",
+   "heart"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "cerebr/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q004",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root encephal/o mean?",
+  "choices": [
+   "pancreas",
+   "rectum",
+   "brain",
+   "joint"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "encephal/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q005",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root blephar/o mean?",
+  "choices": [
+   "neck",
+   "rib",
+   "pancreas",
+   "eyelid"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "blephar/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q006",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root rhin/o mean?",
+  "choices": [
+   "nose",
+   "thyroid gland",
+   "head",
+   "mouth"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "rhin/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q007",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root myel/o mean?",
+  "choices": [
+   "skull",
+   "spinal cord",
+   "spleen",
+   "eyelid"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "myel/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q008",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root stomat/o mean?",
+  "choices": [
+   "urinary bladder",
+   "pancreas",
+   "mouth",
+   "muscle"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "stomat/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q009",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root pharyng/o mean?",
+  "choices": [
+   "fat",
+   "vermiform appendix",
+   "skin",
+   "throat"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "pharyng/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q010",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root esophag/o mean?",
+  "choices": [
+   "esophagus",
+   "large intestine",
+   "throat",
+   "lung"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "esophag/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q011",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root trache/o mean?",
+  "choices": [
+   "eye",
+   "windpipe (trachea)",
+   "eyelid",
+   "lung"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "trache/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q012",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root pneum/o mean?",
+  "choices": [
+   "chest",
+   "vermiform appendix",
+   "lung",
+   "armpit"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "pneum/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q013",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root cervic/o mean?",
+  "choices": [
+   "small intestine",
+   "pancreas",
+   "spleen",
+   "neck"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "cervic/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q014",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root thyroid/o mean?",
+  "choices": [
+   "thyroid gland",
+   "liver",
+   "rib",
+   "small intestine"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "thyroid/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q015",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root arthr/o mean?",
+  "choices": [
+   "stomach",
+   "joint",
+   "skull",
+   "muscle"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "arthr/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q016",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root oste/o mean?",
+  "choices": [
+   "neck",
+   "throat",
+   "bone",
+   "diaphragm"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "oste/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q017",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root thorac/o mean?",
+  "choices": [
+   "gallbladder",
+   "muscle",
+   "bone",
+   "chest"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "thorac/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q018",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root cost/o mean?",
+  "choices": [
+   "rib",
+   "urinary bladder",
+   "spinal cord",
+   "esophagus"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "cost/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q019",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root card/io mean?",
+  "choices": [
+   "mouth",
+   "heart",
+   "urinary bladder",
+   "liver"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "card/io"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q020",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root axill/o mean?",
+  "choices": [
+   "spinal cord",
+   "lung",
+   "armpit",
+   "small intestine"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "axill/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q021",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root my/o mean?",
+  "choices": [
+   "vermiform appendix",
+   "gallbladder",
+   "skull",
+   "muscle"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "my/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q022",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root cholecyst/o mean?",
+  "choices": [
+   "gallbladder",
+   "esophagus",
+   "eyelid",
+   "small intestine"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "cholecyst/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q023",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root splen/o mean?",
+  "choices": [
+   "stomach",
+   "spleen",
+   "pancreas",
+   "eyelid"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "splen/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q024",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root phren/o mean?",
+  "choices": [
+   "armpit",
+   "rib",
+   "diaphragm",
+   "eyelid"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "phren/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q025",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root gastr/o mean?",
+  "choices": [
+   "gallbladder",
+   "spinal cord",
+   "head",
+   "stomach"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "gastr/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q026",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root hepat/o mean?",
+  "choices": [
+   "liver",
+   "throat",
+   "eyelid",
+   "joint"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "hepat/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q027",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root col/o mean?",
+  "choices": [
+   "small intestine",
+   "large intestine",
+   "muscle",
+   "heart"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "col/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q028",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root pancreat/o mean?",
+  "choices": [
+   "eyelid",
+   "diaphragm",
+   "pancreas",
+   "lung"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "pancreat/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q029",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root adip/o mean?",
+  "choices": [
+   "liver",
+   "spleen",
+   "windpipe (trachea)",
+   "fat"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "adip/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q030",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root enter/o mean?",
+  "choices": [
+   "small intestine",
+   "throat",
+   "large intestine",
+   "rectum"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "enter/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q031",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root appendic/o mean?",
+  "choices": [
+   "small intestine",
+   "vermiform appendix",
+   "rib",
+   "armpit"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "appendic/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q032",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root derm/o mean?",
+  "choices": [
+   "small intestine",
+   "heart",
+   "skin",
+   "gallbladder"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "derm/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q033",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root rect/o mean?",
+  "choices": [
+   "gallbladder",
+   "head",
+   "diaphragm",
+   "rectum"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "rect/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q034",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root cyst/o mean?",
+  "choices": [
+   "urinary bladder",
+   "spleen",
+   "skull",
+   "fat"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "cyst/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q035",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the word root ophthalm/o mean?",
+  "choices": [
+   "nose",
+   "eye",
+   "windpipe (trachea)",
+   "large intestine"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "ophthalm/o"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q036",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is a prefix?",
+  "choices": [
+   "The main word part to which parts are added",
+   "A syllable or word placed at the end of a word",
+   "A syllable or word placed at the beginning of a word",
+   "A name used for a medical sign"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "A prefix can be defined as a syllable or word placed at the beginning of a word"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q037",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is a suffix?",
+  "choices": [
+   "A term named after a person",
+   "A syllable or word placed at the beginning of a word",
+   "The main word part of a term",
+   "A syllable or word placed at the end of a word"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "A suffix can be defined as a syllable or word placed at the end of the word"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q038",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What are word roots?",
+  "choices": [
+   "Main words or parts to which prefixes and suffixes can be added",
+   "Terms that are named after people, places or things",
+   "Parts placed at the end of a word to describe what is happening",
+   "Parts placed at the front of a word to add to its meaning"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "Word roots can be defined as main words or parts to which prefixes and suffixes can be added"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q039",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the suffix itis mean?",
+  "choices": [
+   "False",
+   "Inflammation of",
+   "Enlarged",
+   "Tracing or record"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "the suffix itis means “inflammation of.”"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q040",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the prefix pseudo- mean?",
+  "choices": [
+   "Before",
+   "True",
+   "False",
+   "Large"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "pseudo-, which means “false,”"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q041",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the suffix megaly mean?",
+  "choices": [
+   "Inflammation of",
+   "Removal",
+   "Tracing or record",
+   "Enlarged"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "megaly, meaning “enlarged,”"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q042",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the suffix gram mean?",
+  "choices": [
+   "Tracing or record",
+   "Enlarged",
+   "Inflammation of",
+   "Study of"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "gram, meaning “tracing” or “record,”"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q043",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is an eponym?",
+  "choices": [
+   "A term meaning inflammation of a body structure",
+   "A term named after a person, place or thing",
+   "A kind of prefix that is used for the number of parts",
+   "A word root that is used for a part of the body"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "Eponyms are terms used in medicine that are named after people, places, or things"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q044",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which is an eponym for a disease?",
+  "choices": [
+   "Tonsillitis",
+   "Hepatitis",
+   "Alzheimer’s disease",
+   "Appendicitis"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "Diseases: Alzheimer’s disease, Down syndrome, Parkinson’s disease"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q045",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which is an eponymous diagnostic test?",
+  "choices": [
+   "The pulse count",
+   "The blood pressure check",
+   "The height measurement",
+   "The Papanicolaou (Pap) test"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "Diagnostic tests: Coombs test, Papanicolaou (Pap) test"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q046",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Why is the vowel dropped when the root encephal(o) is joined with itis?",
+  "choices": [
+   "The suffix begins with a vowel",
+   "The root is short",
+   "The prefix is missing",
+   "The word is a disease"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "When it is combined with itis, meaning “inflammation of,” the vowel is not used for encephalitis"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u5-q047",
+  "event_id": "hosa-bowl",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does tonsillitis mean?",
+  "choices": [
+   "An enlarged tonsil",
+   "An inflammation of the tonsils",
+   "Removal of the tonsils",
+   "A record of the tonsils"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch06-medical-terminology.md",
+   "heading": "Tonsillitis means “an inflammation of the tonsils,”"
+  },
+  "objective_id": "o-term",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q001",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A December 2026 headline reads \"CDC issues first measles health alert in more than a year.\" Which topic does it address?",
+  "choices": [
+   "Ebola",
+   "Raw milk",
+   "Measles",
+   "Influenza"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-06-health-news-headlines-and-video-on-healthcare-drug-prices-vaccines-and.md",
+   "heading": "CDC issues first measles health alert in more than a year"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q002",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reads \"Hospitalizations for flu, Covid and RSV are spiking.\" What topic does it address?",
+  "choices": [
+   "Measles outbreaks",
+   "Food safety",
+   "Weight-loss drugs",
+   "Seasonal respiratory viruses"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-06-health-news-headlines-and-video-on-healthcare-drug-prices-vaccines-and.md",
+   "heading": "Hospitalizations for flu, Covid and RSV are spiking"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q003",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A CNN headline reads \"Trump administration unveils plan to overhaul school meals, first proposed US definition of ultraprocessed foods.\" What topic is it?",
+  "choices": [
+   "School nutrition",
+   "Telehealth",
+   "Sleep",
+   "Vaccines"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "Trump administration unveils plan to overhaul school meals, first proposed US definition of ultraprocessed foods"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q004",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reads \"A new Covid-19 variant is driving up cases in the US.\" What topic is it?",
+  "choices": [
+   "Pertussis",
+   "COVID-19",
+   "Tuberculosis",
+   "Measles"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "A new Covid-19 variant is driving up cases in the US"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q005",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reads \"GLP-1 patients who lost eyesight say weight loss came at a devastating cost.\" What topic is it?",
+  "choices": [
+   "A study of how screen time affects the eyes of children",
+   "A new type of surgery to restore sight after an injury",
+   "A possible side effect of GLP-1 weight-loss medicines",
+   "A new kind of contact lens that is made of soft plastic"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-06-health-news-headlines-and-video-on-healthcare-drug-prices-vaccines-and.md",
+   "heading": "GLP-1 patients who lost eyesight say weight loss came at a devastating cost"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q006",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline asks \"Do the claims hold up to science?\" about benefits of which food?",
+  "choices": [
+   "Plant-based meat",
+   "Kale",
+   "Honey",
+   "Raw milk"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "RFK Jr. and a number of influencers tout raw milk’s benefits. Do the claims hold up to science?"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q007",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reads \"Drowsy driving can kill.\" Which topic is it?",
+  "choices": [
+   "Sleep and safety",
+   "Air pollution",
+   "Seat belts",
+   "Drunk driving"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "Drowsy driving can kill"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q008",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A CNN item explains \"why it can be so complicated for cancer patients to take part in\" what?",
+  "choices": [
+   "Online therapy",
+   "Clinical trials",
+   "Insurance appeals",
+   "Support groups"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "why it can be so complicated for cancer patients to take part in clinical trials"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q009",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reads \"Olivia Munn, Sen. Mark Kelly Talk Early Breast Cancer Detection.\" Which topic is it?",
+  "choices": [
+   "Diabetes",
+   "Heart disease",
+   "Cancer screening",
+   "Vaccines"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-06-health-news-headlines-and-video-on-healthcare-drug-prices-vaccines-and.md",
+   "heading": "Olivia Munn, Sen. Mark Kelly Talk Early Breast Cancer Detection"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q010",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reads \"Second child dies of congenital measles in the U.S.\" Which vaccine-preventable disease is it?",
+  "choices": [
+   "Chickenpox",
+   "Rubella",
+   "Mumps",
+   "Measles"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-06-health-news-headlines-and-video-on-healthcare-drug-prices-vaccines-and.md",
+   "heading": "Second child dies of congenital measles in the U.S."
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q011",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A doctor’s guide to holiday feasting is written for people taking which type of medication?",
+  "choices": [
+   "GLP-1 medication",
+   "Antibiotics",
+   "Blood thinners",
+   "Antidepressants"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "A doctor’s guide to surviving — and enjoying — holiday feasting while on GLP‑1 medication"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q012",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reports a WHO chief saying relief supply workers were killed in an attack in which country, in the context of which disease?",
+  "choices": [
+   "Dengue, in Brazil",
+   "Ebola, in Congo",
+   "Polio, in Pakistan",
+   "Cholera, in Haiti"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-06-health-news-headlines-and-video-on-healthcare-drug-prices-vaccines-and.md",
+   "heading": "Ebola relief supply workers killed in Congo armed attack, WHO chief says"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q013",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A CNN item asks \"Is it better to take several short walks or one long walk?\" Which topic is it?",
+  "choices": [
+   "Hand washing",
+   "Vitamin intake",
+   "Physical activity",
+   "Dental care"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "Is it better to take several short walks or one long walk?"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q014",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which publication does the HOSA Bowl guideline list for current health topics?",
+  "choices": [
+   "Taber’s Cyclopedic Medical Dictionary and nothing else",
+   "The HOSA bylaws, which are reprinted each school year",
+   "Any daily newspaper that is sold in the home of the team",
+   "NIH MedlinePlus Magazine (current school year editions)"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-01-hosa-bowl-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "NIH Medline Plus Magazine: Publications (current school year editions)"
+  },
+  "objective_id": "o-curr",
+  "support": "guidelines"
+ },
+ {
+  "id": "hb-u6-q015",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A CNN headline asks \"Why does your body store fat in your butt?\" Which topic is it?",
+  "choices": [
+   "Body fat storage",
+   "Vaccines",
+   "Sleep",
+   "Bone growth"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "Why does your body store fat in your butt?"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q016",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A CNN item says bears put on up to how many additional pounds of body fat to survive hibernation?",
+  "choices": [
+   "Up to 4 pounds",
+   "Up to 400 pounds (180 kilograms)",
+   "Up to 4,000 pounds",
+   "Up to 40 pounds"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "Bears put on up to 400 pounds (180 kilograms) of additional body fat to survive hibernation"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q017",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reads \"What to Know About Common Pains and Genetics.\" Which topic is it?",
+  "choices": [
+   "Vaccination",
+   "Allergies",
+   "Genetics and pain",
+   "Nutrition"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-06-health-news-headlines-and-video-on-healthcare-drug-prices-vaccines-and.md",
+   "heading": "What to Know About Common Pains and Genetics"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q018",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "An item says an Ozempic injection pen contains which drug?",
+  "choices": [
+   "Metformin",
+   "Insulin glargine",
+   "Atorvastatin",
+   "Semaglutide"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-06-health-news-headlines-and-video-on-healthcare-drug-prices-vaccines-and.md",
+   "heading": "An Ozempic (semaglutide) injection pen"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q019",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reads \"How to go plastic-free — starting with your bathroom routine.\" Which topic is it?",
+  "choices": [
+   "Environmental health habits",
+   "Vaccination",
+   "Blood pressure",
+   "Cancer screening"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "How to go plastic-free — starting with your bathroom routine"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u6-q020",
+  "event_id": "hosa-bowl",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "A headline reads \"Tracking measles cases in the United States.\" Which topic is it?",
+  "choices": [
+   "Influenza",
+   "Measles",
+   "Whooping cough",
+   "Lyme disease"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-05-health-cnn.md",
+   "heading": "Tracking measles cases in the United States"
+  },
+  "objective_id": "o-curr",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q001",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Blood, phlegm, black bile, and yellow bile.",
+  "choices": [
+   "National Institutes of Health",
+   "Surgical clinics or surgicenters",
+   "Body regulated by four fluids or humors",
+   "Food and Drug Administration"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "Body regulated by four fluids or humors"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q002",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Treat a wide range of conditions and age groups; usually provide diagnostic, medical, surgical, and emergency care services.",
+  "choices": [
+   "Specialty clinics",
+   "Outpatient clinics",
+   "Medical center clinics",
+   "General hospitals"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch02-health-care-systems.md",
+   "heading": "General hospitals"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q003",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Amounts that must be paid by the patient for medical services before the policy begins to pay.",
+  "choices": [
+   "Deductibles",
+   "Specialty clinics",
+   "General hospitals",
+   "Outpatient clinics"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch02-health-care-systems.md",
+   "heading": "Deductibles"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q004",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "According to the DHO text, which people were the first to keep health records?",
+  "choices": [
+   "The ancient Greeks",
+   "The ancient Egyptians",
+   "The ancient Romans",
+   "The Aztecs"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "The ancient Egyptians were the first people to keep health records"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q005",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Who developed a vaccine to prevent smallpox at the end of the 18th century?",
+  "choices": [
+   "Louis Pasteur",
+   "Joseph Lister",
+   "Edward Jenner",
+   "Robert Koch"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "Edward Jenner developed a vaccine to prevent smallpox"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q006",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Who established sanitary nursing care units for injured soldiers during the Crimean War?",
+  "choices": [
+   "Clara Barton",
+   "Mary Seacole",
+   "Dorothea Dix",
+   "Florence Nightingale"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "Florence Nightingale established sanitary nursing care units for injured soldiers during the Crimean War"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q007",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Who invented the stethoscope?",
+  "choices": [
+   "René Laënnec",
+   "Hippocrates",
+   "William Harvey",
+   "Andreas Vesalius"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "René Laënnec invented the stethoscope"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q008",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "How are Diagnostic Related Groups (DRGs) used?",
+  "choices": [
+   "As a diet plan for patients who are admitted to hospitals",
+   "As a way Congress tries to control costs for government plans such as Medicare",
+   "As a schedule of vaccines for children and for adults",
+   "As a way to rank hospitals by the number of beds they have"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "Diagnostic related groups (DRGs): This is one way Congress is trying to control costs for government insurance plans such as Medicare and Medicaid"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q009",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What was The Joint Commission created to ensure?",
+  "choices": [
+   "That medicines are given to patients free of charge",
+   "That all hospitals charge exactly the same price for care",
+   "That patients receive the safest, highest quality care",
+   "That every nurse is licensed in the state of employment"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch02-health-care-systems.md",
+   "heading": "The Joint Commission is a nonprofit, U.S.-based organization that was created to ensure that patients receive the safest, highest quality care"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q010",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is a disadvantage of an HMO?",
+  "choices": [
+   "The insured pays nothing at all",
+   "The insured must pay full price for every service",
+   "The insured cannot see a doctor",
+   "The insured must use only HMO-affiliated providers"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch02-health-care-systems.md",
+   "heading": "The disadvantage of an HMO is that the insured is required to use only HMOaffiliated health care providers"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q011",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What percent of approved medical services does Medicare pay?",
+  "choices": [
+   "80 percent",
+   "20 percent",
+   "100 percent",
+   "50 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch02-health-care-systems.md",
+   "heading": "Medicare pays for only 80 percent of these medical services"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q012",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is a Medigap policy?",
+  "choices": [
+   "A health insurance plan that is made for military families",
+   "A health insurance plan that pays medical expenses Medicare does not cover",
+   "A health insurance plan that is for workers hurt on the job",
+   "A health insurance plan that is for children and teenagers"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch02-health-care-systems.md",
+   "heading": "A Medigap policy is a health insurance plan that helps pay medical expenses not covered by Medicare"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q013",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "How is Medicaid funded and operated?",
+  "choices": [
+   "Funded and operated by the federal government alone",
+   "Funded by patients and operated by individual hospitals",
+   "Jointly funded by federal and state governments but operated by the states",
+   "Funded by employers and operated by insurance companies"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch02-health-care-systems.md",
+   "heading": "Medicaid is a medical assistance program that is jointly funded by the federal government and state governments but operated by individual states"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q014",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is workers’ compensation?",
+  "choices": [
+   "A health insurance plan that is made for the unemployed",
+   "A health insurance plan that is made for retired workers",
+   "A health insurance plan that covers only dental care",
+   "A health insurance plan that treats workers injured on the job"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch02-health-care-systems.md",
+   "heading": "Workers’ compensation is a health insurance plan providing treatment for workers injured on the job"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q015",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Who does TRICARE cover?",
+  "choices": [
+   "All military personnel",
+   "Only veterans",
+   "Only children",
+   "Only retired teachers"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch02-health-care-systems.md",
+   "heading": "TRICARE is a U.S. government health insurance plan for all military personnel"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q016",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Who was the first female physician in the United States?",
+  "choices": [
+   "Florence Nightingale",
+   "Elizabeth Blackwell",
+   "Marie Curie",
+   "Clara Barton"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "Elizabeth Blackwell was the first female physician in the United States"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q017",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Whose discoveries are the basis for microbiology today?",
+  "choices": [
+   "Robert Koch",
+   "Louis Pasteur",
+   "Anton van Leeuwenhoek",
+   "Edward Jenner"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "Anton van Leeuwenhoek’s discoveries are the basis for microbiology today"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u7-q018",
+  "event_id": "hosa-bowl",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is bioterrorism?",
+  "choices": [
+   "The development of a new type of vaccine for public use",
+   "A kind of insurance fraud that is committed against Medicare",
+   "A natural disaster that leads to the spread of disease",
+   "The use of microorganisms or biologic agents as weapons to infect humans"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "Bioterrorism, the use of microorganisms or biologic agents as weapons to infect humans"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q001",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Alignment or straightening of the teeth.",
+  "choices": [
+   "Orthodontics",
+   "Oral Surgery",
+   "Endodontics",
+   "Periodontics"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Orthodontics"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q002",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Treatment of diseases of the pulp, nerves, blood vessels, and roots of the teeth; often called root canal treatment.",
+  "choices": [
+   "Pedodontics",
+   "Endodontics",
+   "Periodontics",
+   "Oral Surgery"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Endodontics"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q003",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Surgery on the teeth, mouth, jaw, and facial bones; often called maxillofacial surgery.",
+  "choices": [
+   "Orthodontics",
+   "Periodontics",
+   "Oral Surgery",
+   "Endodontics"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Oral Surgery"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q004",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Dental treatment of children and adolescents.",
+  "choices": [
+   "Orthodontics",
+   "Oral Surgery",
+   "Endodontics",
+   "Pedodontics"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Pedodontics"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q005",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Diagnoses, treats, and prevents diseases or disorders; may specialize as noted in.",
+  "choices": [
+   "Doctor of Medicine",
+   "Nurse anesthetists",
+   "Nurse educators",
+   "Nurse practitioners"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Doctor of Medicine (MD)"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q006",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Examines, diagnoses, and treats diseases/disorders of the feet or of the leg below the knee.",
+  "choices": [
+   "Nurse educators",
+   "Doctor of Podiatric Medicine",
+   "Nurse anesthetists",
+   "Nurse practitioners"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Doctor of Podiatric Medicine (DPM)"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q007",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Administer anesthesia, monitor patients during surgery, and assist anesthesiologists (who are physicians).",
+  "choices": [
+   "Doctor of Osteopathic Medicine",
+   "Doctor of Podiatric Medicine",
+   "Nurse anesthetists",
+   "Doctor of Medicine"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Nurse anesthetists (CRNAs)"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q008",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Chemical analysis of body fluids.",
+  "choices": [
+   "Molecular biology",
+   "Blood bank technology",
+   "Cytotechnology",
+   "Biochemistry or clinical chemistry"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Biochemistry or clinical chemistry"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q009",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Study of human body cells and cellular abnormalities.",
+  "choices": [
+   "Cytotechnology",
+   "Blood bank technology",
+   "Molecular biology",
+   "Histology"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Cytotechnology"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q010",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Study of human body tissue.",
+  "choices": [
+   "Molecular biology",
+   "Histology",
+   "Blood bank technology",
+   "Cytotechnology"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Histology"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q011",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Complex protein and nucleic acid testing on cell samples.",
+  "choices": [
+   "Blood bank technology",
+   "Cytotechnology",
+   "Molecular biology",
+   "Histology"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Molecular biology"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q012",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Take X-rays of the body for diagnostic purposes.",
+  "choices": [
+   "Radiation therapists",
+   "Computer tomography technologists",
+   "Mammographer",
+   "Radiographers"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Radiographers"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q013",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Study the chemical composition of living things.",
+  "choices": [
+   "Biochemists",
+   "Physiologists",
+   "Microbiologists",
+   "Forensic scientists"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Biochemists"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q014",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Study the life functions of plants and animals.",
+  "choices": [
+   "Microbiologists",
+   "Physiologists",
+   "Forensic scientists",
+   "Biochemists"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Physiologists"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q015",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Study cells, fibers, and other evidence to obtain information about a crime.",
+  "choices": [
+   "Biochemists",
+   "Physiologists",
+   "Forensic scientists",
+   "Microbiologists"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Forensic scientists"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q016",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is an entrepreneur?",
+  "choices": [
+   "A student who works in a health care facility for credit",
+   "A government inspector who checks the safety of a facility",
+   "An employee who works for a large hospital or a clinic",
+   "A person who organizes and manages a business and assumes its risks"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "An entrepreneur is an individual who organizes and manages a business and assumes its risks"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q017",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Who is a first responder?",
+  "choices": [
+   "The first person to arrive at the scene of an illness or injury",
+   "The doctor who is on duty in the hospital emergency room",
+   "The hospital administrator who runs the emergency department",
+   "The ambulance driver who takes the patient to a hospital"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "A first responder is the first person to arrive at the scene of an illness or injury"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q018",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What are assistants who work for physicians who specialize called?",
+  "choices": [
+   "Floor assistants",
+   "Specialty assistants",
+   "General assistants",
+   "Billing assistants"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Assistants working for physicians who specialize are called specialty assistants"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u8-q019",
+  "event_id": "hosa-bowl",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What resource gives current information about health care careers?",
+  "choices": [
+   "Taber’s Cyclopedic Medical Dictionary",
+   "The Physicians’ Desk Reference",
+   "The Occupational Outlook Handbook",
+   "The HOSA bylaws"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "Another excellent resource for current information about health care careers is the Occupational Outlook Handbook"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q001",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is described this way? Speaking harshly, swearing or shouting, using inappropriate words to describe a person’s race or nationality, and writing threats or abusive statements.",
+  "choices": [
+   "Civil law",
+   "Acceptance",
+   "Offer",
+   "Verbal abuse"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Verbal abuse"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q002",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is described this way? Threatening harm; denying rights; belittling, intimidating, or ridiculing the person; and threatening to reveal information about the person.",
+  "choices": [
+   "Psychological abuse",
+   "Acceptance",
+   "Civil law",
+   "Offer"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Psychological abuse"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q003",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is described this way? Condition in which bones become porous (full of tiny openings) and break easily; one cause is long-term deficiencies of calcium, magnesium, and vitamin D.",
+  "choices": [
+   "Hypertension",
+   "Osteoporosis",
+   "Acceptance",
+   "Verbal abuse"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "Osteoporosis"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q004",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which term is described this way? High blood pressure; may be caused by an excess amount of fat or salt in the diet; can lead to diseases of the heart, blood vessels, and kidneys.",
+  "choices": [
+   "Physical abuse",
+   "Verbal abuse",
+   "Hypertension",
+   "Osteoporosis"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "Hypertension"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q005",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What are carbohydrates the major source of?",
+  "choices": [
+   "Body insulation",
+   "Bone growth",
+   "Blood clotting",
+   "Readily usable human energy"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "Carbohydrates are the major source of readily usable human energy"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q006",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Why are carbohydrates a cheaper energy source than proteins and fats?",
+  "choices": [
+   "They are mainly produced by plants",
+   "They have no calories",
+   "They are made in factories only",
+   "They are made by animals"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "Carbohydrates are a cheaper source of energy than proteins and fats because they are mainly produced by plants"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q007",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "How are vitamins usually classified?",
+  "choices": [
+   "As major or minor",
+   "As water soluble or fat soluble",
+   "As natural or processed",
+   "As animal or plant"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "Vitamins are usually classified as water soluble or fat soluble"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q008",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What do fats do besides provide energy?",
+  "choices": [
+   "Make bones hard and strong so that they can bear weight",
+   "Clean the blood and move waste to the kidneys for removal",
+   "Insulate, cushion organs and bones, aid in absorbing fat-soluble vitamins and add flavor",
+   "Build muscle and repair tissue after an injury has occurred"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "Fats also maintain body temperature by providing insulation, cushion organs and bones, aid in the absorption of fat-soluble vitamins"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q009",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is a tort?",
+  "choices": [
+   "A written contract between a patient and a physician",
+   "A kind of insurance policy that pays for medical errors",
+   "A crime against the state that is tried by a prosecutor",
+   "A harm or injury caused when a provider does not meet standards of care"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "A tort occurs when a person is harmed or injured because a health care provider does not meet the established or expected standards of care"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q010",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is scope of practice?",
+  "choices": [
+   "The procedures and actions a provider is legally permitted to perform under a license",
+   "A type of insurance plan that covers care in a clinic",
+   "The size and number of beds that a hospital is licensed to have",
+   "A list of the rights that each patient has while in care"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "the scope of practice, or the procedures, processes, and actions that health care providers are legally permitted to perform"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q011",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What do living wills allow?",
+  "choices": [
+   "Families to sell the property of a patient who is dying",
+   "Individuals to state what measures should or should not be taken to prolong life when terminal",
+   "Hospitals to decide on the treatment for a patient who is ill",
+   "Doctors to bill an insurance plan earlier than is allowed"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Living wills are documents that allow individuals to state what measures should or should not be taken to prolong life"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q012",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Why is military time used in health care?",
+  "choices": [
+   "To save paper",
+   "To keep time secret",
+   "To avoid the confusion created by am and pm",
+   "To match legal rules"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch13-medical-math.md",
+   "heading": "Military time is frequently used in health care to avoid the confusion created by the am and pm used in the traditional system"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q013",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Why must health care workers know Roman numerals?",
+  "choices": [
+   "They replace the numbers on patient charts in all hospitals",
+   "They are required for billing codes that are sent to insurers",
+   "They are used only in old history books about medicine",
+   "They are used for some medications, solutions and ordering systems"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch13-medical-math.md",
+   "heading": "it is necessary to know Roman numerals because they are used for some medications, solutions, and ordering systems"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q014",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "How are conversions within the metric system calculated?",
+  "choices": [
+   "By multiplying or dividing by 10, 100, 1,000 and so on",
+   "By adding 5",
+   "By multiplying by 12",
+   "By dividing by 7"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch13-medical-math.md",
+   "heading": "conversions within the metric system are calculated by multiplying or dividing by 10, 100, 1,000, and so on"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q015",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Who is the principal when a person works under the direction of another?",
+  "choices": [
+   "The witness",
+   "The employer",
+   "The patient",
+   "The employee"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "the employer is called the principal, and the person working under the employer is called the agent"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q016",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "How should errors in a record be corrected?",
+  "choices": [
+   "Erased completely so that no trace of the error remains",
+   "Torn out of the record and replaced with a fresh page",
+   "Crossed out with a single line so the material is still readable",
+   "Covered with correction fluid so that the page is clean"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Errors should be crossed out with a single line so the material is still readable"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q017",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does the HIPAA Privacy Rule require every provider to do?",
+  "choices": [
+   "Post records in a public place for patients to see",
+   "Share records with employers who ask for them in writing",
+   "Charge patients a fee each time that they ask for a copy",
+   "Inform patients about how their health information is used"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "HIPAA regulations in the Privacy Rule require every health care provider to inform patients about how their health information is used"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q018",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does confidentiality mean?",
+  "choices": [
+   "Patient information must remain private and be shared only with the care team",
+   "Patient information can be shared with anyone who asks for it",
+   "Patient information can be given to the news media",
+   "Patient information should be posted for all staff to read"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Confidentiality means that information about the patient must remain private"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q019",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does a complete protein contain?",
+  "choices": [
+   "All vitamins",
+   "All nine essential amino acids",
+   "Only one amino acid",
+   "No amino acids"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "The proteins that contain all nine essential amino acids are called complete proteins"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q020",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is body mass index (BMI)?",
+  "choices": [
+   "A measure of the density of the bones in the spine",
+   "A measure of the number of heartbeats in one minute",
+   "A calculation that relates weight to height and correlates with body fat",
+   "A measure of the pressure of the blood inside the arteries"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "Body mass index (BMI) is a calculation that measures weight in relation to height and correlates this with body fat"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q021",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is a soft diet?",
+  "choices": [
+   "A diet of raw foods only that are eaten whole by the patient",
+   "A diet that has no salt added to any of the foods at all",
+   "A diet of liquids only that is given through a straw or tube",
+   "A diet like the regular diet with foods that need little chewing and are easy to digest"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "A soft diet is similar to the regular diet, but foods must require little chewing and be easy to digest"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q022",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is obesity?",
+  "choices": [
+   "A form of malnutrition caused by excess food consumption",
+   "A food allergy",
+   "A vitamin deficiency",
+   "A form of malnutrition caused by lack of food"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "Obesity is a form of malnutrition caused by excess food consumption"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q023",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is the most concentrated form of energy?",
+  "choices": [
+   "Proteins",
+   "Fats",
+   "Carbohydrates",
+   "Vitamins"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch11-nutrition-and-diets.md",
+   "heading": "Fats provide the most concentrated form of energy"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ }
+]

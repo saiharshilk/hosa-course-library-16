@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hb01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The DHO, Robert's Rules and other PDFs are `copyrighted` in the manifest and card text follows them closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "hb02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "Several official references are not in the repo or are not usable: Scott and Bell, Taber's (not converted), MedlinePlus Magazine, The First Fifty Years, the current HOSA website and ILC guide, and the In Brief edition of Robert's Rules (the full 12th edition was used). DHO chapters on safety and infection control (14-15) are missing, so the safety and infection part of the 40% topic has no items.",
+  "affects": "all"
+ },
+ {
+  "id": "hb03",
+  "category": "currency",
+  "severity": "high",
+  "status": "open",
+  "issue": "HOSA-related items come from bylaws revised in June 2015; officer numbers, fees and divisions may have changed. Current health topics come from two news-page snapshots dated December 2026 that change daily and are not the guideline's listed source (MedlinePlus Magazine); the news items test headlines, not verified health facts.",
+  "affects": "u1,u6"
+ },
+ {
+  "id": "hb04",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Parliamentary procedure items come from the full 12th edition and cover a small part of it; the In Brief rules students use (motion precedence, vote requirements) are not covered systematically.",
+  "affects": "u2"
+ },
+ {
+  "id": "hb05",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Many items are bullet definitions from DHO with distractors from the same group (for example other fractures or joints); the buzzer-round style (short answers, multi-answer items) is not covered. Answer options were lengthened by hand for many fact items.",
+  "affects": "all"
+ },
+ {
+  "id": "hb06",
+  "category": "medical",
+  "severity": "low",
+  "status": "open",
+  "issue": "Medical terminology items use the word-part figure only; prefixes and suffixes lists did not convert as text. Facts follow one edition of one textbook.",
+  "affects": "u5"
+ }
+]
