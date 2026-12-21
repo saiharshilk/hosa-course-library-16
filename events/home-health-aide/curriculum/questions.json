@@ -1,0 +1,3971 @@
+[
+ {
+  "id": "hh-u1-q001",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Legal term that means someone can be held responsible for harming someone else.",
+  "choices": [
+   "Liability",
+   "Assault",
+   "Battery",
+   "DNR order"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Liability"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q002",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Course of action that should be taken every time a certain situation occurs.",
+  "choices": [
+   "Ethics",
+   "Policy",
+   "Battery",
+   "Assault"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Policy"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q003",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Knowledge of right and wrong.",
+  "choices": [
+   "Assault",
+   "Battery",
+   "Ethics",
+   "Policy"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Ethics"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q004",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Use of spoken or written words, pictures, or gestures that threaten, embarrass, or insult a person.",
+  "choices": [
+   "Liability",
+   "Healthcare system",
+   "DNR order",
+   "Verbal abuse"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Verbal abuse"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q005",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Failure to provide needed care that results in physical, mental, or emotional harm to a person.",
+  "choices": [
+   "Neglect",
+   "Ethics",
+   "Battery",
+   "Assault"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Neglect"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q006",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Threat to harm a person, resulting in the person feeling fearful that she will be harmed.",
+  "choices": [
+   "Ethics",
+   "Assault",
+   "Battery",
+   "Neglect"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Assault"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q007",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Intentional touching of a person without her consent.",
+  "choices": [
+   "Ethics",
+   "Neglect",
+   "Battery",
+   "Assault"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Battery"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q008",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Improper or illegal use of a person’s money, possessions, prop- erty, or other assets.",
+  "choices": [
+   "Sexual harassment",
+   "Liability",
+   "Healthcare system",
+   "Financial abuse"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Financial abuse"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q009",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Repeated use of legal or illegal drugs, cigarettes, or alcohol in a way that harms oneself or others.",
+  "choices": [
+   "Substance abuse",
+   "Healthcare system",
+   "Sexual harassment",
+   "Liability"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Substance abuse"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q010",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Medical order that tells medical professionals not to perform cardiopulmonary resuscitation (CPR).",
+  "choices": [
+   "Liability",
+   "DNR order",
+   "Neglect",
+   "Battery"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "DNR order"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q011",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is the difference between ethics and laws?",
+  "choices": [
+   "Ethics and laws mean the same thing",
+   "Ethics apply to clients only; laws apply to aides only",
+   "Ethics tell people what they should do; laws tell them what they must do",
+   "Ethics are written by the government; laws are personal beliefs"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "If ethics tell people what they should do, laws tell them what they must do"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q012",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Who are mandated reporters?",
+  "choices": [
+   "People who investigate crimes for the police department",
+   "People who may report abuse if they decide that it is serious enough",
+   "People who work only in hospitals and long-term care facilities",
+   "People required to report suspected or observed abuse because they have regular contact with vulnerable people"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Mandated reporters are people who are required to report suspected or observed abuse or neglect"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q013",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What kinds of acts count as sexual abuse?",
+  "choices": [
+   "Unwanted touching, exposing oneself to a person and sharing pornographic material",
+   "Only unwanted touching of a child by an adult",
+   "Only physical force that is used against a person",
+   "Only rude remarks that are made about a person"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Unwanted touching, exposing oneself to a person, and sharing pornographic material are also considered sexual abuse"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q014",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What rules must HHAs comply with regarding bloodborne pathogens, Standard Precautions and tuberculosis?",
+  "choices": [
+   "Internal Revenue Service (IRS) tax rules on wages",
+   "Occupational Safety and Health Administration (OSHA) rules",
+   "Medicare billing rules on home health services",
+   "Department of Education rules on training programs"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "HHAs must comply with Occupational Safety and Health Administration (OSHA) rules about bloodborne pathogens"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q015",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is an incident report?",
+  "choices": [
+   "A report of the aide’s hours of work for the week",
+   "A weekly report of the client’s weight and appetite",
+   "A report that documents an incident and the response to it",
+   "A report of the meals that the client has eaten"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "An incident report (also called an occurrence, accident, accident/incident, or event report) is a report that documents the incident and the response to it"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q016",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "To whom should all falls be reported?",
+  "choices": [
+   "Only the physician, who sees the client at the next visit",
+   "Only the client’s family, who then decide what to do",
+   "No one, if the client is not hurt by the fall",
+   "The supervisor, even if the client feels fine"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "All falls should be reported to the supervisor, even if the client says she feels fine"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q017",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does psychological abuse of a child include?",
+  "choices": [
+   "Withholding affection, constantly criticizing or ridiculing a child",
+   "Only leaving a child alone at home for a short time",
+   "Only missing school or being late to school for any reason",
+   "Only hitting or striking a child with the hand or an object"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Psychological abuse includes withholding affection, constantly criticizing, or ridiculing a child"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q018",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What should the HHA do when a client’s condition changes?",
+  "choices": [
+   "Ignore it unless asked",
+   "Report it",
+   "Tell the neighbors",
+   "Wait until the next visit"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "When the client’s condition changes, the HHA should report it"
+  },
+  "objective_id": "o-resp",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q019",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Process of exchanging information with others.",
+  "choices": [
+   "Prefix",
+   "Culture",
+   "Communication",
+   "Neuropathy"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Communication"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q020",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? System of learned beliefs and behaviors that is practiced by a group of people.",
+  "choices": [
+   "Neuropathy",
+   "Suffix",
+   "Prefix",
+   "Culture"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Culture"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q021",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Word part that precedes the root to help form a new word.",
+  "choices": [
+   "Prefix",
+   "Suffix",
+   "Neuropathy",
+   "Culture"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Prefix"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q022",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Word part added to the end of a root that helps form a new word.",
+  "choices": [
+   "Neuropathy",
+   "Suffix",
+   "Culture",
+   "Prefix"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Suffix"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q023",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which term is described this way? Nerve disease or disease of the nervous system.",
+  "choices": [
+   "Culture",
+   "Communication",
+   "Neuropathy",
+   "Prefix"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Neuropathy"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q024",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How can an HHA introduce an opinion when reporting?",
+  "choices": [
+   "With, \"The doctor said...\"",
+   "With no introduction",
+   "With, \"It is a fact that...\"",
+   "With, \"I think...\""
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "When reporting opinions, the HHA can introduce them with, “I think...”"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q025",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is verbal communication?",
+  "choices": [
+   "Transmission of attitudes, thoughts and feelings using spoken or written words",
+   "Communication that uses only facial expressions and gestures",
+   "Communication that uses only body language and posture",
+   "Communication that uses only touch to show feelings"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Oral reports are an example of verbal communication"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q026",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which kind of communication is an oral report an example of?",
+  "choices": [
+   "Written documentation",
+   "Verbal communication",
+   "Body language",
+   "Nonverbal communication"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "Oral reports are an example of verbal communication"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q027",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What is active listening?",
+  "choices": [
+   "Thinking about the next task that must be done for the client",
+   "Waiting for your turn to talk while thinking of an answer",
+   "Focusing on the person sending the message and giving feedback",
+   "Looking at the clock to keep track of how long you are there"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Active listening means focusing on the person sending the message and giving feedback"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u1-q028",
+  "event_id": "home-health-aide",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What should HHAs do when communicating with a client who has a mental health disorder?",
+  "choices": [
+   "Speak very loudly so the client can hear every word",
+   "Avoid eye contact with the client during the conversation",
+   "Stand far away from the client so that he is not upset",
+   "Maintain eye contact and sit at a normal distance"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Home health aides should maintain eye contact and sit at a normal distance when communicating with a client who has a mental health disorder"
+  },
+  "objective_id": "o-comm",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q001",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is described this way? Process that destroys most, but not all, pathogens.",
+  "choices": [
+   "Disinfection",
+   "Sterilization",
+   "Staphylococcus aureus",
+   "Spore-forming microorganisms"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Disinfection"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q002",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is described this way? Cleaning measure that destroys all microorganisms, including those that form spores.",
+  "choices": [
+   "Staphylococcus aureus",
+   "Sterilization",
+   "Disinfection",
+   "Spore-forming microorganisms"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Sterilization"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q003",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is described this way? Common type of bacteria that can cause infection.",
+  "choices": [
+   "Sterilization",
+   "Spore-forming microorganisms",
+   "Staphylococcus aureus",
+   "Disinfection"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Staphylococcus aureus"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q004",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the most important way to stop the spread of infection?",
+  "choices": [
+   "Wearing a mask",
+   "Staying away from clients",
+   "Using bleach on skin",
+   "Handwashing"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Handwashing is the most important way to stop the spread of infection"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q005",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "When can hand rubs be used?",
+  "choices": [
+   "In addition to handwashing when hands are not visibly soiled",
+   "Instead of handwashing when hands are visibly soiled",
+   "Never",
+   "Only before meals"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Hand rubs can be used in addition to handwashing anytime hands are not visibly soiled"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q006",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "When are Contact Precautions used?",
+  "choices": [
+   "When the client has only a mild cold sore on the lip",
+   "When the client may spread an infection by direct contact with a person or an object",
+   "When the infection spreads only through the air from a cough",
+   "When the client has no signs of any infection at all"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Contact Precautions are used when the client may spread an infection by direct contact with another person or an object"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q007",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What should the HHA do after removing and discarding gloves?",
+  "choices": [
+   "Touch the client",
+   "Leave the home",
+   "Wash her hands",
+   "Put on another pair of gloves"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Then the HHA should remove and discard her gloves and wash her hands"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q008",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What bacteria usually found in the gastrointestinal tract commonly cause urinary tract infection?",
+  "choices": [
+   "Clostridium difficile",
+   "Streptococcus pyogenes",
+   "Staphylococcus aureus",
+   "Escherichia coli (E. coli)"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "The infection is commonly caused by Escherichia coli (E. coli)"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q009",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What are early signs of COVID-19?",
+  "choices": [
+   "Fever, cough, fatigue and shortness of breath",
+   "Rash, itching and swelling of the joints",
+   "Joint swelling, stiffness and pain in the hands",
+   "Hair loss, dry skin and weight gain over time"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Early signs and symptoms of COVID-19 include fever, cough, fatigue, and shortness of breath"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q010",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What do viral or bacterial infections in young children commonly cause?",
+  "choices": [
+   "Changes in vision, hearing and balance only",
+   "Fever, runny nose, coughing, rash, vomiting or diarrhea",
+   "Broken bones, bruises and swelling of the joints",
+   "Hair loss, weight gain and a rise in appetite"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Viral or bacterial infections can cause fever, runny nose, coughing, rash, vomiting, diarrhea, or secondary infections"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q011",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is described this way? Way the parts of the body work together when a person moves.",
+  "choices": [
+   "Oxygen",
+   "Posture",
+   "Body mechanics",
+   "Shock"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Body mechanics"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q012",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is described this way? Way a person holds and positions his body.",
+  "choices": [
+   "Oxygen",
+   "Shock",
+   "Body mechanics",
+   "Posture"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Posture"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q013",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is described this way? Dangerous, life-threatening situation.",
+  "choices": [
+   "Shock",
+   "Oxygen",
+   "Posture",
+   "Body mechanics"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Shock"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q014",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is described this way? Sudden drop in blood pressure that occurs when a person stands or sits up.",
+  "choices": [
+   "Body mechanics",
+   "Orthostatic hypotension",
+   "Posture",
+   "Oxygen"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Orthostatic hypotension"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q015",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which term is described this way? Very dangerous fire hazard because it makes other things burn (supports combus- tion).",
+  "choices": [
+   "Shock",
+   "Posture",
+   "Oxygen",
+   "Body mechanics"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Oxygen"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q016",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Why are older people often more seriously injured by falls?",
+  "choices": [
+   "They have thicker skin",
+   "They fall more slowly",
+   "Their bones are stronger",
+   "Their bones are more fragile"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Older people are often more seriously injured by falls because their bones are more fragile"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q017",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What must never be allowed in a room where oxygen is used or stored?",
+  "choices": [
+   "Smoking",
+   "Water",
+   "Fresh air",
+   "Television"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Never allow smoking in the room or area where oxygen is used or stored"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q018",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Why must an HHA use proper body mechanics when positioning residents?",
+  "choices": [
+   "To change the bed faster",
+   "To help prevent injury",
+   "To lift without help",
+   "To save time"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "HHAs must use proper body mechanics to help prevent injury"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q019",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What are signs of shock?",
+  "choices": [
+   "A flushed face, a headache and a high fever",
+   "Warm red skin, a slow pulse and a high blood pressure",
+   "Pale or bluish skin, staring, fast pulse and breathing, low blood pressure and extreme thirst",
+   "A normal pulse, normal skin color and no thirst at all"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Signs of shock include pale or bluish skin, staring, increased pulse and respiration rates, low blood pressure, and extreme thirst"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q020",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "How should a person in shock lying flat be positioned if there are no head, neck, back, spinal or abdominal injuries?",
+  "choices": [
+   "Turned onto the stomach",
+   "Head elevated on pillows",
+   "Sitting upright",
+   "Legs elevated about 12 inches"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "If the person is lying flat on his back, and there are no head, neck, back, spinal, or abdominal injuries; breathing difficulties; or fractures, elevate his legs about 12 inches"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q021",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "How should infants sleep to reduce the risk of SIDS?",
+  "choices": [
+   "On their backs",
+   "On their stomachs",
+   "Sitting up",
+   "On their sides"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Infants should sleep on their backs to reduce the risk of sudden infant death syndrome (SIDS)"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q022",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What should not be performed on an infant who is choking?",
+  "choices": [
+   "Checking the mouth",
+   "Abdominal thrusts",
+   "Calling for help",
+   "Back blows"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Abdominal thrusts should not be performed on an infant"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u2-q023",
+  "event_id": "home-health-aide",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Where on an infant are back blows given?",
+  "choices": [
+   "On the head",
+   "On the lower back",
+   "Between the shoulder blades",
+   "On the stomach"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Back blows are performed by striking the infant between the shoulder blades"
+  },
+  "objective_id": "o-infect",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q001",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Long passageway extending from the mouth to the anus, the opening of the rectum.",
+  "choices": [
+   "Rectal suppository",
+   "Urinary incontinence",
+   "Ulcerative colitis",
+   "Gastrointestinal tract"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Gastrointestinal tract"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q002",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Process of preparing food physically and chemically so that it can be absorbed into the cells.",
+  "choices": [
+   "Digestion",
+   "Colostomy",
+   "Ileostomy",
+   "Heartburn"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Digestion"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q003",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Transfer of nutrients from the intestines to the cells.",
+  "choices": [
+   "Ileostomy",
+   "Absorption",
+   "Colostomy",
+   "Heartburn"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Absorption"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q004",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Process of expelling wastes (made up of the waste products of food and fluids) that are not absorbed into the cells.",
+  "choices": [
+   "Heartburn",
+   "Absorption",
+   "Elimination",
+   "Digestion"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Elimination"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q005",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Specific amount of water, with or without an additive, that is introduced into the colon to stimulate the elimination of stool.",
+  "choices": [
+   "Urostomy",
+   "Heartburn",
+   "Digestion",
+   "Enema"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Enema"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q006",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Most common symptom of GERD.",
+  "choices": [
+   "Heartburn",
+   "Ileostomy",
+   "Colostomy",
+   "Digestion"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Heartburn"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q007",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Serious illness that can cause intestinal bleeding and death if left untreated.",
+  "choices": [
+   "Urinary incontinence",
+   "Ulcerative colitis",
+   "Straight catheter",
+   "Rectal suppository"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Ulcerative colitis"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q008",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Type of urinary catheter that is inserted to drain urine from the bladder and is removed after urine is drained.",
+  "choices": [
+   "Urinary incontinence",
+   "Rectal suppository",
+   "Straight catheter",
+   "Ulcerative colitis"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Straight catheter"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q009",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Surgically created opening into the large intestine to allow stool to be expelled.",
+  "choices": [
+   "Digestion",
+   "Heartburn",
+   "Ileostomy",
+   "Colostomy"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Colostomy"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q010",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Surgically created opening into the end of the small intestine to allow stool to be expelled.",
+  "choices": [
+   "Ileostomy",
+   "Digestion",
+   "Colostomy",
+   "Heartburn"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Ileostomy"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q011",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which term is described this way? Surgically created opening to divert urinary flow away from the bladder.",
+  "choices": [
+   "Colostomy",
+   "Urostomy",
+   "Digestion",
+   "Ileostomy"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Urostomy"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q012",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What is incontinence?",
+  "choices": [
+   "The inability to see clearly in dim light at night",
+   "The inability to swallow food or fluids safely",
+   "The inability to control the bladder or the bowels",
+   "The inability to walk without a cane or walker"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part02-pdf-pages-55-94.md",
+   "heading": "Incontinence (inKON-ti-nens) is the inability to control the bladder or bowels"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q013",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What are signs and symptoms of hemorrhoids?",
+  "choices": [
+   "Joint stiffness and swelling in the hands and the knees",
+   "Chest pain and shortness of breath with exertion",
+   "Headache, fever and a sore throat with the cough",
+   "Rectal itching, burning, pain and bleeding during bowel elimination"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Rectal itching, burning, pain, and bleeding during bowel elimination are signs and symptoms of hemorrhoids"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q014",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Why can people become dehydrated?",
+  "choices": [
+   "They do not drink enough, or they have diarrhea or are vomiting",
+   "They drink too much water over the course of the day",
+   "They eat too much salt at only one meal each day",
+   "They sleep for too many hours at night in a warm bed"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part10-pdf-pages-375-414.md",
+   "heading": "People can become dehydrated if they do not drink enough or if they have diarrhea or are vomiting"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q015",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What should an HHA do if a client is not drinking fluids?",
+  "choices": [
+   "Force the client to drink large amounts of fluids",
+   "Report to the supervisor about it",
+   "Ignore it since clients drink when thirsty",
+   "Wait a week before telling anyone about the problem"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Report to your supervisor if the client is not drinking fluids"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u3-q016",
+  "event_id": "home-health-aide",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which liquids are thickened liquids?",
+  "choices": [
+   "Apple juice, lemonade and sports drinks at room temperature",
+   "Clear broth, plain seltzer and diet soda over ice",
+   "Milkshakes, sherbet, gelatin, thin hot cereal, cream soups and frozen juices",
+   "Water, clear tea and black coffee served hot"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part10-pdf-pages-375-414.md",
+   "heading": "Thickened liquids include milkshakes, sherbet, gelatin, thin hot cereal, cream soups, and fruit juices that have been frozen"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q001",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Disease or condition that is long-term or long-lasting, even lasting over a lifetime.",
+  "choices": [
+   "Stasis dermatitis",
+   "Muscular dystrophy",
+   "Puncture wound",
+   "Chronic illness"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Chronic illness"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q002",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Irregular wound caused by ripping or blunt trauma, such as tearing of skin during childbirth.",
+  "choices": [
+   "Laceration",
+   "Foot drop",
+   "Contracture",
+   "Pediculosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Laceration"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q003",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Wound in which the top layer of skin is scraped or worn off, often by coming into moving contact with a rough surface.",
+  "choices": [
+   "Laceration",
+   "Abrasion",
+   "Pediculosis",
+   "Foot drop"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Abrasion"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q004",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Break in the skin caused by a sharp object such as a nail or a needle.",
+  "choices": [
+   "Stasis ulcer",
+   "Chronic illness",
+   "Puncture wound",
+   "Contracture"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Puncture wound"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q005",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Skin condition that commonly affects the lower legs and ankles.",
+  "choices": [
+   "Puncture wound",
+   "Chronic illness",
+   "Muscular dystrophy",
+   "Stasis dermatitis"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Stasis dermatitis"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q006",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Open wound resulting from inadequate oxygen and other nutrients to the tissues due to edema and decreased blood circulation.",
+  "choices": [
+   "Stasis ulcer",
+   "Contracture",
+   "Laceration",
+   "Pediculosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Stasis ulcer"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q007",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Ular dystrophy refers to a number of progressive diseases that cause a variety of physical disabilities due to muscle weakness.",
+  "choices": [
+   "Stasis dermatitis",
+   "Muscular dystrophy",
+   "Puncture wound",
+   "Chronic illness"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Muscular dystrophy"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q008",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Weakness of muscles in the feet and ankles that causes difficulty with the ability to flex the ankles and walk normally.",
+  "choices": [
+   "Laceration",
+   "Abrasion",
+   "Foot drop",
+   "Pediculosis"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Foot drop"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q009",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Medical term for an infestation of lice.",
+  "choices": [
+   "Contracture",
+   "Laceration",
+   "Stasis ulcer",
+   "Pediculosis"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Pediculosis"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q010",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which term is described this way? Permanent and often painful shortening of a muscle, tendon, or ligament.",
+  "choices": [
+   "Contracture",
+   "Laceration",
+   "Stasis ulcer",
+   "Pediculosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Contracture"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q011",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "How often should clients who are confined to bed change positions to prevent pressure injuries?",
+  "choices": [
+   "Only when asked",
+   "At least every two hours",
+   "Every 8 hours",
+   "Once a day"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Assist clients to change positions at least every two hours to prevent pressure injuries"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q012",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What is a major risk factor for pressure injuries?",
+  "choices": [
+   "Eating vegetables",
+   "Drinking water",
+   "Urinary incontinence",
+   "Regular exercise"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Urinary incontinence is a major risk factor for pressure injuries"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q013",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What are pressure injuries also called?",
+  "choices": [
+   "Cold sores, canker sores or fever blisters of the mouth",
+   "Burns, scalds or blisters from heat or hot water",
+   "Stasis ulcers or varicose ulcers of the lower leg",
+   "Pressure ulcers, pressure sores, decubitus ulcers or bed sores"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "also called pressure ulcers, pressure sores, decubitus [dee-K YOO-bi-tus] ulcers, or bed sores"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q014",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "In stage 1 of a pressure injury, what does the skin look like?",
+  "choices": [
+   "Intact but red, and the redness does not go away after pressure is removed",
+   "Black and dead, with a hard scab over the wound",
+   "Open with deep tissue and bone showing in the wound",
+   "Blistered and draining with a foul smell from the wound"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Stage 1: Skin is intact, but it may look red, and the redness is not relieved after removing pressure"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q015",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What can cause osteoporosis?",
+  "choices": [
+   "Eating too much calcium and drinking too much milk",
+   "Lack of calcium, loss of estrogen, too little exercise or reduced mobility, or age",
+   "Too much exercise and too much activity each day",
+   "Eating too many vegetables and too much fruit each day"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Osteoporosis is caused by any one (or a combination) of the following: a lack of calcium in the diet, the loss of estrogen"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q016",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What are signs of osteoporosis?",
+  "choices": [
+   "Dry skin, itching and a rash on the arms or legs",
+   "Fever, chills and a cough that brings up mucus",
+   "Low back pain, stooped posture, loss of height and fractures",
+   "Weight gain, tiredness and a feeling of thirst"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Signs and symptoms of osteoporosis include low back pain, stooped posture, becoming shorter over time, and fractures"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u4-q017",
+  "event_id": "home-health-aide",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which fractures are among the most common from falls?",
+  "choices": [
+   "Toe fractures",
+   "Finger fractures",
+   "Rib fractures",
+   "Hip fractures"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "Hip fractures are one of the most common types of fractures from falls"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q001",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is described this way? Most common type of stroke.",
+  "choices": [
+   "Ischemic stroke",
+   "Pill-rolling",
+   "Phantom sensation",
+   "Multiple sclerosis"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Ischemic stroke"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q002",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is described this way? Progressive, incurable disease that causes a section of the brain to degenerate.",
+  "choices": [
+   "Multiple sclerosis",
+   "Parkinson’s disease",
+   "Phantom sensation",
+   "Ischemic stroke"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Parkinson’s disease"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q003",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is described this way? Circular movement of the tips of the thumb and the index finger when brought together, which looks like rolling a pill.",
+  "choices": [
+   "Multiple sclerosis",
+   "Ischemic stroke",
+   "Pill-rolling",
+   "Phantom sensation"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Pill-rolling"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q004",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is described this way? Unpredictable disease that causes varying symptoms and abilities.",
+  "choices": [
+   "Parkinson’s disease",
+   "Ischemic stroke",
+   "Phantom sensation",
+   "Multiple sclerosis"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Multiple sclerosis"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q005",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is described this way? Term used when a person feels that the body part is still there.",
+  "choices": [
+   "Phantom sensation",
+   "Multiple sclerosis",
+   "Parkinson’s disease",
+   "Ischemic stroke"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Phantom sensation"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q006",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which term is described this way? Pump of the circulatory system.",
+  "choices": [
+   "Ischemic stroke",
+   "Heart",
+   "Pill-rolling",
+   "Lymph"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Heart"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q007",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "How do strokes on the right side of the brain affect the body?",
+  "choices": [
+   "They affect both sides equally",
+   "They do not affect the body",
+   "They affect functioning on the left side of the body",
+   "They affect functioning on the right side of the body"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Strokes that occur on the right side of the brain affect functioning on the left side of the body"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q008",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What term should the HHA use for the side with paralysis after a stroke?",
+  "choices": [
+   "Bad side",
+   "Dead side",
+   "Useless side",
+   "Weaker or involved"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Use the term weaker or involved to refer to the side with paralysis"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q009",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "When dressing a client with a weaker side, which side is dressed first?",
+  "choices": [
+   "The weaker side",
+   "Either side",
+   "Neither side",
+   "The stronger side"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Dress the weaker side first"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q010",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "When undressing a client with a weaker side, which side is undressed first?",
+  "choices": [
+   "Either side",
+   "The stronger side",
+   "Neither side",
+   "The weaker side"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Undress the stronger side first, then remove the weaker arm or leg from clothing"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q011",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is emotional lability?",
+  "choices": [
+   "A loss of hearing in one ear that comes on suddenly",
+   "A loss of all emotion, so the client shows no feelings",
+   "Inappropriate or unprovoked emotional responses such as laughing, crying and anger",
+   "A constant state of calm, regardless of what is happening"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Inappropriate or unprovoked emotional responses, including laughing, crying, and anger, called emotional lability"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q012",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What are risk factors for peripheral vascular disease (PVD)?",
+  "choices": [
+   "Taking vitamins and eating plenty of fresh fruit",
+   "Eating a low-sodium diet and drinking plenty of water",
+   "Youth, regular exercise and a low body weight",
+   "Smoking, diabetes, high cholesterol, hypertension, inactivity and obesity"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Risk factors for PVD include smoking, diabetes, high cholesterol, hypertension, inactivity, and obesity"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q013",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "How should clients with heart failure approach activity?",
+  "choices": [
+   "They must avoid vigorous activity or exercise",
+   "They should exercise vigorously every day to stay strong",
+   "They have no limits on activity if they feel well enough",
+   "They should stay in bed all day and never get up at all"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Clients with heart conditions, particularly heart failure, must avoid vigorous activity or exercise"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q014",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is the first sound heard when measuring blood pressure?",
+  "choices": [
+   "The diastolic pressure (bottom number)",
+   "The systolic pressure (top number)",
+   "The pulse pressure",
+   "The apical pulse"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "When measuring blood pressure, the first sound heard is the systolic pressure (top number)"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q015",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What do speech-language pathologists evaluate and decide?",
+  "choices": [
+   "Whether a client needs surgery on the throat or the neck",
+   "Which medicine the client should take with each meal",
+   "A client’s swallowing ability, and whether therapy or thickened liquids are needed",
+   "Whether a client is able to drive a car safely again"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Speech-language pathologists will also evaluate a client’s swallowing ability. They will decide if swallowing therapy or thickened liquids are needed"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u5-q016",
+  "event_id": "home-health-aide",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What may range of motion exercises do for clients after a stroke?",
+  "choices": [
+   "Raise the blood pressure and slow the pulse",
+   "Replace the need for any therapy from a therapist",
+   "Cure the stroke and restore all lost function",
+   "Strengthen muscles and keep joints mobile"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Range of motion exercises will help strengthen muscles and keep joints mobile"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q001",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is described this way? Chronic disease of the lungs _ that usually results from cigarette smoking.",
+  "choices": [
+   "Emphysema",
+   "Diabetes",
+   "Bronchitis",
+   "Sleep apnea"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Emphysema"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q002",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is described this way? Growth of abnormal cells or tumors in the lungs.",
+  "choices": [
+   "Bronchitis",
+   "Lung cancer",
+   "Prediabetes",
+   "Sleep apnea"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Lung cancer"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q003",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is described this way? Hormone that works to move glucose (GLOO-kohs), or natural sugar, from the blood and into the cells for energy for the body.",
+  "choices": [
+   "Emphysema",
+   "Cancer",
+   "Insulin",
+   "Diabetes"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Insulin"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q004",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is described this way? Chronic disease that has two major types: type 1 and type 2.",
+  "choices": [
+   "Insulin",
+   "Emphysema",
+   "Bronchitis",
+   "Diabetes"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Diabetes"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q005",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is described this way? Condition in _ which blood glucose levels are above normal but are not high enough for a diagnosis of type 2 : diabetes.",
+  "choices": [
+   "Prediabetes",
+   "Lung cancer",
+   "Bronchitis",
+   "Sleep apnea"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Prediabetes"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q006",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is described this way? Sexually transmitted infection caused by human papillomavirus (HPV).",
+  "choices": [
+   "Sleep apnea",
+   "Genital HPV infection",
+   "Tracheostomy",
+   "Prediabetes"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Genital HPV infection"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q007",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is described this way? General term and refers to many individual situations.",
+  "choices": [
+   "Insulin",
+   "Diabetes",
+   "Cancer",
+   "Emphysema"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Cancer"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q008",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which term is described this way? Condition in which a person stops breathing for a short period of time while asleep.",
+  "choices": [
+   "Bronchitis",
+   "Prediabetes",
+   "Lung cancer",
+   "Sleep apnea"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part11-pdf-pages-415-454.md",
+   "heading": "Sleep apnea"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q009",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which two diseases are grouped under COPD?",
+  "choices": [
+   "Chronic bronchitis and emphysema",
+   "Lung cancer and tuberculosis",
+   "Allergies and colds",
+   "Asthma and pneumonia"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "There are two chronic lung diseases that are grouped under COPD: chronic bronchitis and emphysema"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q010",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "How is asthma described?",
+  "choices": [
+   "An acute infection",
+   "A chronic, episodic disorder",
+   "A cancer of the lungs",
+   "A fungal disease"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Asthma is a chronic, episodic disorder"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q011",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What should clients with asthma avoid?",
+  "choices": [
+   "Drinking water, juice and any other fluid at meals",
+   "Fresh air and sunshine when outdoors on a mild day",
+   "Triggers such as allergens, smoke, strong odors and strenuous exercise",
+   "All activity of any kind, including walking in the home"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Clients with asthma should avoid triggers that bring on asthma attacks, such as allergens, smoke, strong odors, and strenuous exercise"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q012",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What should clients with asthma be encouraged to do?",
+  "choices": [
+   "Avoid taking medication",
+   "Stay indoors",
+   "Leave their inhalers at home",
+   "Carry their inhalers at all times"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Clients with asthma should be encouraged to carry their inhalers at all times"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q013",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Who is type 1 diabetes usually diagnosed in?",
+  "choices": [
+   "Children and young adults",
+   "Only pregnant women",
+   "Only infants",
+   "Only older adults"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Type 1 diabetes is usually diagnosed in children and young adults"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q014",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Who is type 2 diabetes common in?",
+  "choices": [
+   "Only athletes who train for many hours each week",
+   "Obese people or those with a family history of the disease",
+   "Only children under the age of five years old",
+   "Only underweight people who do not eat enough"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Type 2 diabetes often occurs in obese people or those with a family history of the disease"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q015",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is chemotherapy?",
+  "choices": [
+   "Surgery that is done to remove a tumor from the body",
+   "Beams of radiation that are aimed at a tumor in the body",
+   "Medications, usually given intravenously, to fight cancer",
+   "A screening test that is used to find cancer early on"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Chemotherapy refers to medications given, usually intravenously, to fight cancer"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q016",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is hormone therapy used to treat?",
+  "choices": [
+   "Colds, coughs and other infections of the nose and throat",
+   "Broken bones and sprains that do not heal as they should",
+   "Skin rashes and itching that come on after a bath",
+   "Cancers that use hormones to grow, such as breast and prostate cancers"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Hormone therapy is used to treat cancers that use hormones to grow, like breast and prostate cancers"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q017",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What can undergoing chemotherapy cause?",
+  "choices": [
+   "Frequent vomiting in some clients",
+   "A better appetite and a faster pulse in all clients",
+   "Loss of hearing and sight in all clients",
+   "Weight gain and a large appetite in all clients"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "people with cancer who are undergoing chemotherapy, may vomit frequently as a result of treatment"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q018",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "How do sexually transmitted infections often present?",
+  "choices": [
+   "They only appear in older adults after the age of 65",
+   "They do not always have apparent signs and symptoms",
+   "They never spread from one person to another",
+   "They always have clear signs that are easy to see"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Sexually transmitted infections do not always have apparent signs and symptoms"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u6-q019",
+  "event_id": "home-health-aide",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is menopause?",
+  "choices": [
+   "The time after childbirth when the uterus shrinks back",
+   "The time of pregnancy that lasts about nine months",
+   "The end of menstruation, when a woman has not had a period for 12 months",
+   "The start of menstruation in a young girl at puberty"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "menopause (MEN-oh-paws) (the end of menstruation; occurs when a woman has not had a menstrual period for 12 months)"
+  },
+  "objective_id": "o-sys",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q001",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Most common cause of dementia in the elderly.",
+  "choices": [
+   "Terminal illness",
+   "PCA device",
+   "Viewing",
+   "Alzheimer’s disease"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part04-pdf-pages-135-174.md",
+   "heading": "Alzheimer’s disease"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q002",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Situation that leads to agitation.",
+  "choices": [
+   "Trigger",
+   "PCA device",
+   "Viewing",
+   "Terminal illness"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Trigger"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q003",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Disease or condition that will eventually cause death.",
+  "choices": [
+   "Trigger",
+   "Terminal illness",
+   "Alzheimer’s disease",
+   "PCA device"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Terminal illness"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q004",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Method of pain control that allows patients to administer pain medication to themselves.",
+  "choices": [
+   "Trigger",
+   "Viewing",
+   "PCA device",
+   "Terminal illness"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "PCA device"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q005",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Period of time during which a deceased person’s body may be visited by mourners.",
+  "choices": [
+   "Trigger",
+   "Terminal illness",
+   "PCA device",
+   "Viewing"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Viewing"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q006",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is palliative care?",
+  "choices": [
+   "Care for dying people that stresses relieving pain and controlling symptoms",
+   "Care that is meant to cure the illness of the dying person",
+   "Care that avoids all forms of pain relief and comfort",
+   "Care that is given only in hospitals by the physician"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Palliative (PAL-ce-ey-tiv) care is a type of care given to people who are dying that emphasizes relieving pain"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q007",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which stage of grief is a dying client in who says, \"Please leave me alone, I just want to be by myself\"?",
+  "choices": [
+   "Anger",
+   "Depression",
+   "Acceptance",
+   "Bargaining"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/ch01-01-home-health-aide-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "A dying client tells the home health aide \"Please leave me alone"
+  },
+  "objective_id": "o-spec",
+  "support": "guidelines"
+ },
+ {
+  "id": "hh-u7-q008",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is the general term for a serious loss of mental abilities such as thinking, remembering and reasoning?",
+  "choices": [
+   "Alzheimer’s disease",
+   "Parkinson’s disease",
+   "Dementia",
+   "Vascular stroke"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/ch01-01-home-health-aide-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "What is the general term that refers to a serious loss of mental abilities"
+  },
+  "objective_id": "o-spec",
+  "support": "guidelines"
+ },
+ {
+  "id": "hh-u7-q009",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Can people with Alzheimer’s disease control their words and actions?",
+  "choices": [
+   "Always",
+   "Only with medication",
+   "Only in the morning",
+   "Not always"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "People with Alzheimer’s disease do not always have control over their words and actions"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q010",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What can reach people with dementia even after verbal abilities are lost?",
+  "choices": [
+   "Signs, labels and gestures",
+   "Loud voices",
+   "Long explanations",
+   "Written essays"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Even after verbal abilities are lost, signs, labels, and gestures can reach people with dementia"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q011",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is a legal right of dying clients?",
+  "choices": [
+   "The right to leave the state",
+   "The right to refuse treatment",
+   "The right to any medicine",
+   "The right to decide the aide’s pay"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "These are some legal rights to remember when caring for people who are dying: The right to refuse treatment"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q012",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which reactions may family and friends have after a death?",
+  "choices": [
+   "No reaction at all, since death is a natural event",
+   "Only relief, since the suffering has now ended",
+   "Shock, even when death is expected",
+   "Only joy, since the person is now at rest"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Family members or friends may have any of the following reactions to the death of a loved one: Shock"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q013",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is obsessive-compulsive disorder (OCD)?",
+  "choices": [
+   "A disorder of sleep in which a person stops breathing for a short time",
+   "A disorder of the heart in which the beat is irregular and fast",
+   "A disorder of memory in which the person forgets recent events",
+   "A disorder with recurring intrusive behavior or thoughts that cause anxiety or stress"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Obsessive-compulsive disorder (OCD) is a disorder characterized by recurring intrusive behavior or thoughts that cause anxiety or stress"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q014",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What does being mentally healthy usually allow a person to do?",
+  "choices": [
+   "Control of emotions and responses",
+   "Never feeling anger, fear or sadness at any time",
+   "Freedom from all stress and from all sad feelings",
+   "Avoiding other people so that no conflict can occur"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "People who are mentally healthy are usually able to control their emotions and responses"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q015",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What should the HHA do if a client is depressed?",
+  "choices": [
+   "Wait to see whether the feeling passes in a few weeks",
+   "Report signs of depression to the supervisor right away",
+   "Avoid the client until the sad mood has gone away",
+   "Tell the client to cheer up and to think about happy things"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "If a client is depressed, the HHA should - Report signs of depression to your supervisor immediately"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q016",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is important for managing many mental health disorders?",
+  "choices": [
+   "Isolation",
+   "Constant change",
+   "A stable home environment",
+   "No routine"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "a stable home environment is important in managing many forms of mental health disorders"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q017",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What are physical disabilities that are not developmental the result of?",
+  "choices": [
+   "Birth defects only",
+   "Normal aging only",
+   "Poor diet only",
+   "Diseases or accidents"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Physical disabilities that are not developmentally related are the result of diseases or accidents"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q018",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What type of formula provides the nutrition babies need?",
+  "choices": [
+   "Commercially prepared infant formula",
+   "Cow’s milk that is poured straight from a carton",
+   "Water that has a small amount of sugar mixed in it",
+   "Homemade formula that is mixed from milk and sugar"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Infant formula is commercially prepared and provides the nutrition babies need"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q019",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is child abuse?",
+  "choices": [
+   "A time-out given to a child who has misbehaved at home",
+   "The physical, sexual or psychological mistreatment of a child",
+   "Teaching a child good manners and rules at the table",
+   "A normal part of growing up in most families and homes"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Child abuse is the physical, sexual, or psychological mistreatment of a child"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q020",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "How may family and friends grieve for a person who is dying or has died?",
+  "choices": [
+   "By staying away from other people for a long time",
+   "By avoiding all talk about the person who has died",
+   "By looking at photos and sharing stories about the person",
+   "By forgetting about the person as quickly as they can"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Looking at photos and sharing stories about a person who is dying or who has died is one way family and friends may grieve"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q021",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Are alcohol and cigarettes legal for adults?",
+  "choices": [
+   "No, they are illegal",
+   "Only at home",
+   "Only with a prescription",
+   "Yes, but they are often abused"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Alcohol and cigarettes are legal for adults but are often abused"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q022",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Branch of medicine that deals with the diagnosis, treatment, and prevention of disease in older and elderly adults, as well as problems related to aging.",
+  "choices": [
+   "Geriatrics",
+   "Child neglect",
+   "Lochia",
+   "Gerontology"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Geriatrics"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q023",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Study of the aging process in people from midlife through old age.",
+  "choices": [
+   "Child neglect",
+   "Gerontology",
+   "Lochia",
+   "Geriatrics"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Gerontology"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q024",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Normal process, not a disease.",
+  "choices": [
+   "Gerontology",
+   "Geriatrics",
+   "Aging",
+   "Lochia"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Aging"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q025",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Vaginal flow that occurs after giving birth.",
+  "choices": [
+   "Geriatrics",
+   "Gerontology",
+   "Aging",
+   "Lochia"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Lochia"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q026",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Purposeful or unintentional failure to provide for the needs of a child.",
+  "choices": [
+   "Child neglect",
+   "Geriatrics",
+   "Gerontology",
+   "Lochia"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Child neglect"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q027",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What do changes in older adulthood often include?",
+  "choices": [
+   "Only growth, new careers and more energy each year",
+   "Loss of strength and health, death of loved ones, retirement and preparing for death",
+   "Only a new career, a new home and a new family",
+   "No changes at all, since aging does not affect people"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "These changes can include the loss of physical strength and health, the death of loved ones, retirement"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q028",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Why do premature or low-birthweight infants often wear apnea monitors?",
+  "choices": [
+   "They have no pulse that can be felt by the parents",
+   "They are not able to sleep for more than an hour at a time",
+   "SIDS is more common among them, and the monitor alerts parents if breathing stops",
+   "They are too small to cry for food when they are hungry"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Because SIDS is more common among premature or low-birthweight babies, these infants often wear apnea"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q029",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What should the HHA do if a new mother has trouble breastfeeding?",
+  "choices": [
+   "Give formula only",
+   "Stop the feeding",
+   "Tell her to try later",
+   "Report to the supervisor"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "an HHA should report to her supervisor if a mother is having difficulties"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q030",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is it extremely important to prevent around a newborn baby?",
+  "choices": [
+   "The spread of bacteria",
+   "Sunlight",
+   "Quiet voices",
+   "Soft toys"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "It is extremely important to prevent the"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q031",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is circumcision?",
+  "choices": [
+   "Cutting of the umbilical cord soon after the birth",
+   "Removal of part of the foreskin of the penis",
+   "A test of the newborn’s hearing before leaving the hospital",
+   "A vaccine that is given to a newborn baby at birth"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Circumcision (sir-kum-SI-zjun) is the removal of part of the foreskin of the penis"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q032",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Genetic abnormality that causes physical and mental disabilities.",
+  "choices": [
+   "Psychotherapy",
+   "Clinical depression",
+   "Down syndrome",
+   "Panic attack"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Down syndrome"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q033",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Chronic condition that restricts physical and/or mental ability.",
+  "choices": [
+   "Down syndrome",
+   "Clinical depression",
+   "Psychotherapy",
+   "Developmental disability"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Developmental disability"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q034",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Developmental disability that causes below-average mental func- be.",
+  "choices": [
+   "Intellectual disability",
+   "Psychotherapy",
+   "Down syndrome",
+   "Clinical depression"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Intellectual disability"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q035",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Episode of intense fear that occurs along with physical symptoms, such as rapid heartbeat, chest pain, dizziness, and shortness of breath.",
+  "choices": [
+   "Clinical depression",
+   "Panic attack",
+   "Psychotherapy",
+   "Down syndrome"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Panic attack"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q036",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Illness and must be treated as such.",
+  "choices": [
+   "Down syndrome",
+   "Developmental disability",
+   "Clinical depression",
+   "Intellectual disability"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Clinical depression"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u7-q037",
+  "event_id": "home-health-aide",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which term is described this way? Method of treating mental health disorders that involves talking about one’s problems with mental health professionals.",
+  "choices": [
+   "Down syndrome",
+   "Panic attack",
+   "Clinical depression",
+   "Psychotherapy"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part09-pdf-pages-335-374.md",
+   "heading": "Psychotherapy"
+  },
+  "objective_id": "o-spec",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q001",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Extra sheet placed on top of the bottom sheet when the bed is made.",
+  "choices": [
+   "Draw sheet",
+   "Respiration",
+   "Metabolism",
+   "Graduate"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "Draw sheet"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q002",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Type of walking aid used when the client can bear some weight on both legs.",
+  "choices": [
+   "Pulse",
+   "Walker",
+   "Nutrient",
+   "Water"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Walker"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q003",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Special kind of string used to clean between teeth.",
+  "choices": [
+   "Pulse oximeter",
+   "Respiration",
+   "Dental floss",
+   "Occupied bed"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Dental floss"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q004",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Number of heartbeats per minute.",
+  "choices": [
+   "Walker",
+   "Water",
+   "Cane",
+   "Pulse"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Pulse"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q005",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Pulse inside the elbow, about 1 to 1 1/2 inches above the elbow.",
+  "choices": [
+   "Brachial pulse",
+   "Calorie balance",
+   "Unoccupied bed",
+   "Occupied bed"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Brachial pulse"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q006",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Device that uses a light to determine the amount of oxygen in the blood.",
+  "choices": [
+   "Calorie balance",
+   "Pulse oximeter",
+   "Unoccupied bed",
+   "Occupied bed"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Pulse oximeter"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q007",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Process of inhaling air into the lungs, or inspiration, and exhaling air out of the lungs, or expiration.",
+  "choices": [
+   "Dental floss",
+   "Draw sheet",
+   "Respiration",
+   "Metabolism"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Respiration"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q008",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Measuring container for measuring fluid volume.",
+  "choices": [
+   "Walker",
+   "Specimen",
+   "Nutrient",
+   "Graduate"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Graduate"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q009",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Able to support some body weight on one or both legs.",
+  "choices": [
+   "Partial weight-bearing",
+   "Medication nebulizer",
+   "Calorie balance",
+   "Aneroid sphygmomanometer"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Partial weight-bearing"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q010",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Unable to touch the floor or support any weight on one or both legs.",
+  "choices": [
+   "Unoccupied bed",
+   "Non-weight-bearing",
+   "Medication nebulizer",
+   "Calorie balance"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part08-pdf-pages-295-334.md",
+   "heading": "Non-weight-bearing"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q011",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Bed made while the client is still in the bed.",
+  "choices": [
+   "Unoccupied bed",
+   "Dental floss",
+   "Occupied bed",
+   "Respiration"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part10-pdf-pages-375-414.md",
+   "heading": "Occupied bed"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q012",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Bed made while no client is in the bed.",
+  "choices": [
+   "Pulse oximeter",
+   "Brachial pulse",
+   "Calorie balance",
+   "Unoccupied bed"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part10-pdf-pages-375-414.md",
+   "heading": "Unoccupied bed"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q013",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Necessary substance that provides energy, promotes growth and health, and helps regulate metabolism.",
+  "choices": [
+   "Nutrient",
+   "Metabolism",
+   "Graduate",
+   "Specimen"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part10-pdf-pages-375-414.md",
+   "heading": "Nutrient"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q014",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Process by which nutrients are broken down and transformed to be used by the body for energy, growth, and maintenance.",
+  "choices": [
+   "Respiration",
+   "Metabolism",
+   "Dental floss",
+   "Draw sheet"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part10-pdf-pages-375-414.md",
+   "heading": "Metabolism"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q015",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which term is described this way? Most essential nutrient for life; it is needed by every cell in the body.",
+  "choices": [
+   "Cane",
+   "Pulse",
+   "Water",
+   "Walker"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part10-pdf-pages-375-414.md",
+   "heading": "Water"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q016",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Why should a thermometer used to take a rectal temperature never be used orally?",
+  "choices": [
+   "It reads too high when it is used in the mouth of an adult",
+   "It is too small to be placed under the tongue of an adult",
+   "It is made of glass that may break inside of the mouth",
+   "It has a blunt bulb that was used to take a rectal temperature"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "a thermometer with a blunt bulb that has been used to take a rectal temperature should never be used to take an oral temperature"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q017",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which part of the stethoscope is used to hear a pulse and measure blood pressure?",
+  "choices": [
+   "The diaphragm (the larger side)",
+   "The tubing",
+   "The earpiece",
+   "The bell (the smaller side)"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "The diaphragm (the larger side) of the stethoscope is used to hear a pulse and to measure blood pressure"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q018",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "When is blood pressure considered low?",
+  "choices": [
+   "Above 140 mm Hg systolic",
+   "Below 90 mm Hg systolic",
+   "Above 100 mm Hg systolic",
+   "Exactly 120 mm Hg systolic"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "When blood pressure is low (below 90 mm Hg"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q019",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "When should the respiratory rate be counted?",
+  "choices": [
+   "After the temperature has been taken and recorded",
+   "During the bath, while the client is being washed",
+   "Directly after counting the radial pulse",
+   "Before the radial pulse is counted by the aide"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "Count the respiratory rate directly after"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q020",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What can an HHA observe while bathing a client?",
+  "choices": [
+   "The client’s laboratory test results and x-ray reports",
+   "The client’s blood pressure and the pulse at the wrist",
+   "The client’s complete medical history and past surgeries",
+   "The skin’s color, texture and temperature, and whether it is dry or moist"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "as she bathes a client, the HHA can observe the skin for color, texture, temperature, and whether it is dry or moist"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q021",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is the HHA’s role on the care team?",
+  "choices": [
+   "Performs assigned tasks such as measuring vital signs and assisting with personal care and meals",
+   "Performs surgery and manages the care of the hospital",
+   "Prescribes medication and adjusts the dose of the medicine",
+   "Diagnoses diseases and decides on the treatment plan"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "The home health aide performs assigned tasks, such as measuring vital signs, and provides or assists with personal care"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q022",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which is a wound caused by ripping or blunt trauma?",
+  "choices": [
+   "Abrasion",
+   "Laceration",
+   "Puncture wound",
+   "Burn"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part03-pdf-pages-95-134.md",
+   "heading": "is an irregular wound caused by ripping or blunt trauma"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q023",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "How often is oral care performed at a minimum?",
+  "choices": [
+   "Once a month",
+   "Only when the client asks",
+   "At least twice each day",
+   "Once a week"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Oral care, or care of the mouth, teeth, and"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q024",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which tasks does oral care include?",
+  "choices": [
+   "Only rinsing with water",
+   "Only flossing",
+   "Only brushing the teeth",
+   "Brushing teeth, tongue and gums; flossing; caring for lips; and caring for dentures"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Oral care includes brushing teeth, tongue, and gums; flossing teeth with dental floss; caring for lips; and caring for dentures"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q025",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What should the HHA do if a client’s dentures are chipped, missing or do not fit?",
+  "choices": [
+   "Notify the supervisor",
+   "Ignore it",
+   "Throw them away",
+   "Glue them"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "The HHA should notify his supervisor if a client’s dentures do not fit properly, are chipped, or are missing"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q026",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "How should dentures be stored when cleaned?",
+  "choices": [
+   "Dry, on a tissue",
+   "In denture solution or in clean, moderate or cool water, not hot water",
+   "In hot water",
+   "In bleach"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "they should either be returned to the client or stored in denture solution or in clean, moderate/cool water (not hot water)"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q027",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Where should dentures be stored when the client is not wearing them?",
+  "choices": [
+   "In the trash",
+   "On the bedside table",
+   "In a labeled denture cup",
+   "Wrapped in a napkin"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "always store them in a labeled denture cup when the client is not wearing them"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q028",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is a client in the supine position doing?",
+  "choices": [
+   "Sitting upright",
+   "Lying on the side",
+   "Lying on the stomach",
+   "Lying flat on the back"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "A person in the supine position is lying flat on her back"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q029",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is a client in the lateral position doing?",
+  "choices": [
+   "Lying on either side",
+   "Lying flat on the back",
+   "Lying on the stomach",
+   "Standing"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part05-pdf-pages-175-214.md",
+   "heading": "A client in the lateral position is"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q030",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Why should the same scale be used each time to weigh a client?",
+  "choices": [
+   "To avoid writing it down",
+   "Scales can differ, and using one scale helps identify weight gain or loss to report",
+   "To save time",
+   "To keep the scale clean"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part07-pdf-pages-255-294.md",
+   "heading": "using the same scale each time to weigh the client will help identify weight gain or loss that must be reported"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q031",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is inhaling food, fluid or a foreign material into the lungs called?",
+  "choices": [
+   "Elimination",
+   "Digestion",
+   "Aspiration",
+   "Absorption"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part10-pdf-pages-375-414.md",
+   "heading": "Inhaling food, fluid, or foreign material into the lungs is called aspiration"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q032",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Is a daily bath or shower necessary for every client?",
+  "choices": [
+   "Yes, every day without exception",
+   "Only after exercise",
+   "Only for older adults",
+   "No, many prefer one but it is not really necessary"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part06-pdf-pages-215-254.md",
+   "heading": "Many people prefer a daily bath or shower, but this is not really necessary"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ },
+ {
+  "id": "hh-u8-q033",
+  "event_id": "home-health-aide",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is an example of negligence?",
+  "choices": [
+   "An HHA forgetting to lock a client’s wheelchair before transferring her",
+   "An HHA greeting the client at the door",
+   "An HHA writing down a client’s weight",
+   "An HHA washing a client’s hands before a meal"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/home-health-aide/sources/markdown/part01-pdf-pages-15-54.md",
+   "heading": "An example of negligence is an HHA forgetting to lock a client’s wheelchair before transferring her"
+  },
+  "objective_id": "o-skill",
+  "support": "source"
+ }
+]
