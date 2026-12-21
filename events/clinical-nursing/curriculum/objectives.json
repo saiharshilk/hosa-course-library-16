@@ -1,0 +1,22 @@
+{
+ "event_id": "clinical-nursing",
+ "derived": false,
+ "authority": "HOSA Clinical Nursing Guidelines 2026-2027, Written Test Plan",
+ "objectives": [
+  {
+   "id": "o-basic",
+   "title": "Basic Care",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-life",
+   "title": "Clinical Care Through the Life Span",
+   "weight_percent": 20
+  },
+  {
+   "id": "o-sys",
+   "title": "Clinical Care for Systems Diseases and Disorders",
+   "weight_percent": 60
+  }
+ ]
+}
