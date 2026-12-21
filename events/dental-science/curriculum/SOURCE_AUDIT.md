@@ -13,4 +13,4 @@
 | Radiology | Robinson ch. 38, 39, 41, 42 |
 | Medical emergencies | Robinson ch. 26, 27, 31 |
 
-Items are of two kinds: "which term is defined as follows" built from the Key Terms of each Robinson chapter, and short facts written from specific passages. Boyd's pocket guide (instrument names, uses, sterilization notes) is lightly used. The Round Two skills are not covered.
+Items are of two kinds: "which term is defined as follows" built from the Key Terms of each Robinson chapter, and short facts written from specific passages. Boyd's pocket guide supplies the instrument-function items (about 55); its photos and tray tables are not used. The Round Two skills are not covered.

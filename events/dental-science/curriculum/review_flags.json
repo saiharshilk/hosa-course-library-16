@@ -11,8 +11,8 @@
   "id": "ds02",
   "category": "coverage",
   "severity": "high",
-  "status": "open",
-  "issue": "Instruments (Boyd) are only lightly covered: the pocket guide's tables and photos of instruments did not convert to usable text, so instrument identification, uses and sterilization notes need a second pass. Chairside is 30% of the test.",
+  "status": "partly resolved",
+  "issue": "The Boyd pocket guide did parse (instrument name, function, characteristics, sterilization notes), so 55 instrument-function items were added. Photos, instrument numbers and setup tables are not covered, and functions shared by several instruments (for example all chisels) were left out to avoid ambiguous answers. Chairside is 30% of the test, so more instrument items (tray setups, sterilization notes) would still help.",
   "affects": "u6,u7,u8"
  },
  {
@@ -38,5 +38,13 @@
   "status": "open",
   "issue": "Facts follow one edition of the textbook; infection control and radiation safety guidance can change.",
   "affects": "u5,u9"
+ },
+ {
+  "id": "ds06",
+  "category": "quality",
+  "severity": "low",
+  "status": "open",
+  "issue": "Instrument-function questions ask which instrument has a function; a few functions overlap with other instruments in the distractors (for example removing caries by excavator or bur). Distractors were chosen from other instruments with different names, not checked one by one.",
+  "affects": "u5,u6,u7,u8,u9,u10"
  }
 ]

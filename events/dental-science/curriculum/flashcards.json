@@ -2261,6 +2261,63 @@
   "support": "source"
  },
  {
+  "id": "ds-u5-c020",
+  "event_id": "dental-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Which instrument or device: To use for instruments as tray setup To use for precleaning and sterilization of instruments",
+  "back": "Cassette — To use for instruments as tray setup To use for precleaning and sterilization of instruments",
+  "tags": [
+   "o-inf",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inf",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch18-sterilization-and-protective-equipment.md",
+   "heading": "Cassette"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u5-c021",
+  "event_id": "dental-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Which instrument or device: To wear over examination gloves when leaving each treatment area To wear as a protective barrier over examination gloves as not to cross-contaminate",
+  "back": "Overgloves — To wear over examination gloves when leaving each treatment area To wear as a protective barrier over examination gloves as not to cross-contaminate",
+  "tags": [
+   "o-inf",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inf",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch18-sterilization-and-protective-equipment.md",
+   "heading": "Overgloves"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u5-c022",
+  "event_id": "dental-science",
+  "unit_id": "u5",
+  "level": 1,
+  "front": "Which instrument or device: To wear during patient care To wear as a protective barrier",
+  "back": "Examination gloves — To wear during patient care To wear as a protective barrier",
+  "tags": [
+   "o-inf",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-inf",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch18-sterilization-and-protective-equipment.md",
+   "heading": "Examination gloves"
+  },
+  "support": "source"
+ },
+ {
   "id": "ds-u6-c001",
   "event_id": "dental-science",
   "unit_id": "u6",
@@ -2493,6 +2550,272 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
+  "front": "Which instrument or device: To contour restorations To polish or smooth restorative material use extra-fine grit",
+  "back": "Composite disc — To contour restorations To polish or smooth restorative material use extra-fine grit",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Composite disc"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c014",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To clean and smooth floor and walls in cavity preparation",
+  "back": "Enamel hoe — To clean and smooth floor and walls in cavity preparation",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch02-enamel-cutting-instruments.md",
+   "heading": "Enamel hoe"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c015",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To fit shank part of bur into handpiece",
+  "back": "Bur shanks — To fit shank part of bur into handpiece",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Bur shanks"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c016",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To polish restorations, amalgam, composite, and gold",
+  "back": "Rubber points — To polish restorations, amalgam, composite, and gold",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Rubber points"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c017",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To open tooth for a restoration To remove caries",
+  "back": "Pear-shaped bur — To open tooth for a restoration To remove caries",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Pear-shaped bur"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c018",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To examine teeth for decay (caries), calculus, furcations, or other abnormalities",
+  "back": "Explorers — To examine teeth for decay (caries), calculus, furcations, or other abnormalities",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch01-basic-dental-instruments.md",
+   "heading": "Explorers"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c019",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To administer anesthetic by infiltration injection on maxillary arch",
+  "back": "Short needle — To administer anesthetic by infiltration injection on maxillary arch",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch03-local-anesthesia-and-nitrous-oxide-sedation.md",
+   "heading": "Short needle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c020",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To accentuate line and point angles in internal outline and retention in cavity preparation",
+  "back": "Angle former — To accentuate line and point angles in internal outline and retention in cavity preparation",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch02-enamel-cutting-instruments.md",
+   "heading": "Angle former"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c021",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To use providing treatment to a patient",
+  "back": "Dental stools — To use providing treatment to a patient",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch04-evacuation-devices-air-water-syringe-tip-and-dental-unit.md",
+   "heading": "Dental stools"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c022",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To administer anesthetic by block injection on mandibular arch",
+  "back": "Long needle — To administer anesthetic by block injection on mandibular arch",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch03-local-anesthesia-and-nitrous-oxide-sedation.md",
+   "heading": "Long needle"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c023",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To remove carious dentin Secondary functions: To remove temporary crowns To remove temporary cement in temporary restoration To remove permanent crown during try-in",
+  "back": "Spoon excavators — To remove carious dentin Secondary functions: To remove temporary crowns To remove temporary cement in temporary restoration To remove permanent crown during try-in",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch02-enamel-cutting-instruments.md",
+   "heading": "Spoon excavators"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c024",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To isolate teeth for dental procedures",
+  "back": "Preframed dental dam — To isolate teeth for dental procedures",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch07-dental-dam-instruments.md",
+   "heading": "Preframed dental dam"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c025",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To grasp or transfer items and/or material into and out of the oral cavity",
+  "back": "Cotton forceps (pliers) — To grasp or transfer items and/or material into and out of the oral cavity",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch01-basic-dental-instruments.md",
+   "heading": "Cotton forceps (pliers)"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c026",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "front": "Which instrument or device: To remove caries To establish retention in tooth for cavity preparation",
+  "back": "Inverted cone bur — To remove caries To establish retention in tooth for cavity preparation",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Inverted cone bur"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-c027",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
   "front": "Which instruments are best suited for examining teeth for caries, calculus, furcations or other abnormalities?",
   "back": "Explorers",
   "tags": [
@@ -2508,7 +2831,7 @@
   "support": "guidelines"
  },
  {
-  "id": "ds-u6-c014",
+  "id": "ds-u6-c028",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2527,7 +2850,7 @@
   "support": "guidelines"
  },
  {
-  "id": "ds-u6-c015",
+  "id": "ds-u6-c029",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2546,7 +2869,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c016",
+  "id": "ds-u6-c030",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2565,7 +2888,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c017",
+  "id": "ds-u6-c031",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2584,7 +2907,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c018",
+  "id": "ds-u6-c032",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2603,7 +2926,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c019",
+  "id": "ds-u6-c033",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2622,7 +2945,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c020",
+  "id": "ds-u6-c034",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2641,7 +2964,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c021",
+  "id": "ds-u6-c035",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2660,7 +2983,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c022",
+  "id": "ds-u6-c036",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2679,7 +3002,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c023",
+  "id": "ds-u6-c037",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2698,7 +3021,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c024",
+  "id": "ds-u6-c038",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -2717,7 +3040,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u6-c025",
+  "id": "ds-u6-c039",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
@@ -3230,6 +3553,272 @@
   "support": "source"
  },
  {
+  "id": "ds-u7-c027",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To apply conditioning, primer, and bonding material to cavity preparation To use with bonding procedures, sealants, and orthodontic band brackets",
+  "back": "Applicator — To apply conditioning, primer, and bonding material to cavity preparation To use with bonding procedures, sealants, and orthodontic band brackets",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch09-composite-restorative-instruments.md",
+   "heading": "Applicator"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c028",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To help condense gutta-percha vertically in canal To use for final filling of canal",
+  "back": "Endodontic plugger — To help condense gutta-percha vertically in canal To use for final filling of canal",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Endodontic plugger"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c029",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To remove permanent crown from tooth during try-in phase To remove provisional crown",
+  "back": "Trial crown remover — To remove permanent crown from tooth during try-in phase To remove provisional crown",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch10-fixed-prosthodontics-restorative-instruments.md",
+   "heading": "Trial crown remover"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c030",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To use for separating impressions from model(s) To use for hand-trimming models To use on any type of appliance for hand trimming",
+  "back": "Laboratory knife — To use for separating impressions from model(s) To use for hand-trimming models To use on any type of appliance for hand trimming",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch19-dental-materials-equipment.md",
+   "heading": "Laboratory knife"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c031",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To dry pulp chambers of canal—New points inserted repeatedly until pulp chamber is completely dry",
+  "back": "Sterile absorbent paper points — To dry pulp chambers of canal—New points inserted repeatedly until pulp chamber is completely dry",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Sterile absorbent paper points"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c032",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To help condense gutta-percha laterally in canal To use for final filling of canal",
+  "back": "Endodontic spreader — To help condense gutta-percha laterally in canal To use for final filling of canal",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Endodontic spreader"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c033",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To mix dental materials",
+  "back": "Flexible mixing spatula — To mix dental materials",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch19-dental-materials-equipment.md",
+   "heading": "Flexible mixing spatula"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c034",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To mix all types of dental materials",
+  "back": "Paper mixing pads — To mix all types of dental materials",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch19-dental-materials-equipment.md",
+   "heading": "Paper mixing pads"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c035",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To trim plaster, stone, or die stone models",
+  "back": "Model trimmer — To trim plaster, stone, or die stone models",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch19-dental-materials-equipment.md",
+   "heading": "Model trimmer"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c036",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To hold material: Etchant, primers, bonding, and composite",
+  "back": "Well for composite material — To hold material: Etchant, primers, bonding, and composite",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch09-composite-restorative-instruments.md",
+   "heading": "Well for composite material"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c037",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To reach deep into the canal to remove coronal pulp tissue, decay, and temporary cements",
+  "back": "Endodontic long-shank spoon excavator — To reach deep into the canal to remove coronal pulp tissue, decay, and temporary cements",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Endodontic long-shank spoon excavator"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c038",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To cut and smooth dentinal walls of canal To enlarge inner walls of canal",
+  "back": "Reamer — To cut and smooth dentinal walls of canal To enlarge inner walls of canal",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Reamer"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c039",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To carry amalgam to surgical site of apicoectomy",
+  "back": "Micro retro amalgam carrier — To carry amalgam to surgical site of apicoectomy",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Micro retro amalgam carrier"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-c040",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "front": "Which instrument or device: To place onto an intracanal instrument such as a file or reamer to help determine length of canal",
+  "back": "Endodontic stoppers — To place onto an intracanal instrument such as a file or reamer to help determine length of canal",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Endodontic stoppers"
+  },
+  "support": "source"
+ },
+ {
   "id": "ds-u8-c001",
   "event_id": "dental-science",
   "unit_id": "u8",
@@ -3724,6 +4313,310 @@
   "support": "source"
  },
  {
+  "id": "ds-u8-c027",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To loosen root To separate and lift root from socket To use on posterior teeth",
+  "back": "Root elevators — To loosen root To separate and lift root from socket To use on posterior teeth",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch17-oral-surgery-extraction-instruments-and-dental-implants.md",
+   "heading": "Root elevators"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c028",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To separate tissue from tooth or bone To hold tissue away from surgical site",
+  "back": "Periosteal elevator — To separate tissue from tooth or bone To hold tissue away from surgical site",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch15-universal-surgical-instruments.md",
+   "heading": "Periosteal elevator"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c029",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To grasp tissue or bone fragments To hold and grasp material in and out of the oral cavity",
+  "back": "Hemostat — To grasp tissue or bone fragments To hold and grasp material in and out of the oral cavity",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch15-universal-surgical-instruments.md",
+   "heading": "Hemostat"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c030",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To loosen tooth from periodontal ligaments before extraction To separate tooth from alveolus To use on posterior teeth",
+  "back": "T-Bar elevators — To loosen tooth from periodontal ligaments before extraction To separate tooth from alveolus To use on posterior teeth",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch17-oral-surgery-extraction-instruments-and-dental-implants.md",
+   "heading": "T-Bar elevators"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c031",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To remove orthodontic bands from teeth",
+  "back": "Posterior band remover — To remove orthodontic bands from teeth",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch14-orthodontic-instruments.md",
+   "heading": "Posterior band remover"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c032",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To grasp and manipulate suture needle during use",
+  "back": "Surgical needle holder — To grasp and manipulate suture needle during use",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch15-universal-surgical-instruments.md",
+   "heading": "Surgical needle holder"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c033",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To aid in the detection of caries within the tooth structure To detect caries in the structure of the tooth before placing sealants",
+  "back": "DIAGNOdent — To aid in the detection of caries within the tooth structure To detect caries in the structure of the tooth before placing sealants",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch13-preventive-and-sealant-instruments-and-whitening-trays.md",
+   "heading": "DIAGNOdent"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c034",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To split or section a tooth for easier removal by tapping on chisel with mallet To reshape or contour alveolar bone",
+  "back": "Surgical chisel — To split or section a tooth for easier removal by tapping on chisel with mallet To reshape or contour alveolar bone",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch17-oral-surgery-extraction-instruments-and-dental-implants.md",
+   "heading": "Surgical chisel"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c035",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To lighten the color of dark or discolored teeth",
+  "back": "Custom-fitted whitening tray — To lighten the color of dark or discolored teeth",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch13-preventive-and-sealant-instruments-and-whitening-trays.md",
+   "heading": "Custom-fitted whitening tray"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c036",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To place and remove arch wires To check for loose bands",
+  "back": "How (howe) pliers — To place and remove arch wires To check for loose bands",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch14-orthodontic-instruments.md",
+   "heading": "How (howe) pliers"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c037",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To retract lips, allowing for intraoral access for bonding brackets To retract lips for intraoral orthodontic photographs",
+  "back": "Lip retractors — To retract lips, allowing for intraoral access for bonding brackets To retract lips for intraoral orthodontic photographs",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch14-orthodontic-instruments.md",
+   "heading": "Lip retractors"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c038",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To secure the arch wire to the band or bracket",
+  "back": "Ligatures ties — To secure the arch wire to the band or bracket",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch14-orthodontic-instruments.md",
+   "heading": "Ligatures ties"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c039",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To remove bone adjacent to teeth without causing trauma",
+  "back": "Back-action hoe — To remove bone adjacent to teeth without causing trauma",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch16-periodontal-instruments-and-periodontal-surgical-instruments.md",
+   "heading": "Back-action hoe"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c040",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To lift and remove fragments of root",
+  "back": "Root-tip elevators — To lift and remove fragments of root",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch17-oral-surgery-extraction-instruments-and-dental-implants.md",
+   "heading": "Root-tip elevators"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c041",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: Handle: To hold blade in place Blades: To cut tissue with blade To trim interproximal restorations",
+  "back": "Scalpel handle with blades — Handle: To hold blade in place Blades: To cut tissue with blade To trim interproximal restorations",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch15-universal-surgical-instruments.md",
+   "heading": "Scalpel handle with blades"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-c042",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "front": "Which instrument or device: To crush and remove heavy deposits of plaque and calculus from subgingival and supragingival interproximal areas",
+  "back": "Interdental file — To crush and remove heavy deposits of plaque and calculus from subgingival and supragingival interproximal areas",
+  "tags": [
+   "o-chair",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-chair",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch16-periodontal-instruments-and-periodontal-surgical-instruments.md",
+   "heading": "Interdental file"
+  },
+  "support": "source"
+ },
+ {
   "id": "ds-u9-c001",
   "event_id": "dental-science",
   "unit_id": "u9",
@@ -3956,6 +4849,120 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
+  "front": "Which instrument or device: To provide enough illumination in the darkroom to process films safely without exposing or damaging the film",
+  "back": "Safelight — To provide enough illumination in the darkroom to process films safely without exposing or damaging the film",
+  "tags": [
+   "o-rad",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-rad",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "Safelight"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-c014",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Which instrument or device: To expose film with radiation that is generated in the imaging unit",
+  "back": "Dental imaging unit — To expose film with radiation that is generated in the imaging unit",
+  "tags": [
+   "o-rad",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-rad",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "Dental imaging unit"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-c015",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Which instrument or device: To read and produce diagnostic intraoral digital images",
+  "back": "SCANX digital imaging system — To read and produce diagnostic intraoral digital images",
+  "tags": [
+   "o-rad",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-rad",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "SCANX digital imaging system"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-c016",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Which instrument or device: To view traditional radiographs for diagnosis",
+  "back": "View luminator — To view traditional radiographs for diagnosis",
+  "tags": [
+   "o-rad",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-rad",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "View luminator"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-c017",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Which instrument or device: To place on patient for protection against scattered radiation during exposure of x-ray film",
+  "back": "Lead aprons — To place on patient for protection against scattered radiation during exposure of x-ray film",
+  "tags": [
+   "o-rad",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-rad",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "Lead aprons"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-c018",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "front": "Which instrument or device: To place undeveloped film on the rack in the darkroom with only the safelight before putting rack in the developer To place film on rack without touching each other",
+  "back": "Film rack — To place undeveloped film on the rack in the darkroom with only the safelight before putting rack in the developer To place film on rack without touching each other",
+  "tags": [
+   "o-rad",
+   "fact"
+  ],
+  "type": "fact",
+  "objective_id": "o-rad",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "Film rack"
+  },
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-c019",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
   "front": "What does the ALARA concept state?",
   "back": "All radiation exposure must be kept to a minimum, as low as reasonably achievable",
   "tags": [
@@ -3971,7 +4978,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u9-c014",
+  "id": "ds-u9-c020",
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
@@ -3990,7 +4997,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u9-c015",
+  "id": "ds-u9-c021",
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
@@ -4009,7 +5016,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u9-c016",
+  "id": "ds-u9-c022",
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
@@ -4028,7 +5035,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u9-c017",
+  "id": "ds-u9-c023",
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
@@ -4047,7 +5054,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u9-c018",
+  "id": "ds-u9-c024",
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
@@ -4066,7 +5073,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u9-c019",
+  "id": "ds-u9-c025",
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
@@ -4085,7 +5092,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u9-c020",
+  "id": "ds-u9-c026",
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
@@ -4104,7 +5111,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u9-c021",
+  "id": "ds-u9-c027",
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
@@ -4123,7 +5130,7 @@
   "support": "source"
  },
  {
-  "id": "ds-u9-c022",
+  "id": "ds-u9-c028",
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,

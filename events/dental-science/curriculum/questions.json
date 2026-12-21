@@ -2499,6 +2499,69 @@
   "support": "source"
  },
  {
+  "id": "ds-u5-q020",
+  "event_id": "dental-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To use for instruments as tray setup To use for precleaning and sterilization of instruments",
+  "choices": [
+   "Hemostat",
+   "Rongeurs",
+   "Bone file",
+   "Cassette"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch18-sterilization-and-protective-equipment.md",
+   "heading": "Cassette"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ds-u5-q021",
+  "event_id": "dental-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To wear over examination gloves when leaving each treatment area To wear as a protective barrier over examination gloves as not to cross-contaminate",
+  "choices": [
+   "Overgloves",
+   "Periotomes",
+   "Applicator",
+   "DIAGNOdent"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch18-sterilization-and-protective-equipment.md",
+   "heading": "Overgloves"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
+  "id": "ds-u5-q022",
+  "event_id": "dental-science",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To wear during patient care To wear as a protective barrier",
+  "choices": [
+   "Root-tip elevators",
+   "Examination gloves",
+   "Endodontic plugger",
+   "Trial crown remover"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch18-sterilization-and-protective-equipment.md",
+   "heading": "Examination gloves"
+  },
+  "objective_id": "o-inf",
+  "support": "source"
+ },
+ {
   "id": "ds-u6-q001",
   "event_id": "dental-science",
   "unit_id": "u6",
@@ -2507,10 +2570,10 @@
   "choices": [
    "Mandrel",
    "Fulcrum",
-   "Torque",
-   "Console"
+   "Console",
+   "Torque"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
@@ -2526,12 +2589,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Dental dam material located between the holes of the punched dam.",
   "choices": [
-   "Septum",
    "Torque",
    "Stylus",
-   "Rotary"
+   "Rotary",
+   "Septum"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch35-dental-handpieces-and-accessories.md",
@@ -2547,12 +2610,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The process of mechanically mixing a material, as when an amalgamator is used to mix an alloy and mercury to create dental amalgam.",
   "choices": [
-   "Mandrel",
    "Triturate",
+   "Mandrel",
    "Rheostat",
    "Malaligned"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch32-the-dental-office.md",
@@ -2569,11 +2632,11 @@
   "stem": "Which term is defined as follows? Twisting or turning force.",
   "choices": [
    "Rotary",
-   "Septum",
    "Torque",
+   "Septum",
    "Stylus"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
@@ -2591,10 +2654,10 @@
   "choices": [
    "Mandrel",
    "Triturate",
-   "Console",
-   "Rheostat"
+   "Rheostat",
+   "Console"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch32-the-dental-office.md",
@@ -2610,12 +2673,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Part or device that rotates around an axis.",
   "choices": [
-   "Rotary",
    "Torque",
    "Septum",
-   "Stylus"
+   "Stylus",
+   "Rotary"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
@@ -2631,12 +2694,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Metal shaft on which a sandpaper disc or other abrasive materials are mounted.",
   "choices": [
-   "Torque",
    "Mandrel",
+   "Torque",
    "Console",
    "Fulcrum"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
@@ -2653,11 +2716,11 @@
   "stem": "Which term is defined as follows? Dental treatment room and control center of the clinical area.",
   "choices": [
    "Malaligned",
-   "Key Terms Aspirate",
    "Dental operatory",
+   "Key Terms Aspirate",
    "Triturate"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch32-the-dental-office.md",
@@ -2675,10 +2738,10 @@
   "choices": [
    "Mandrel",
    "Rheostat",
-   "Console",
-   "Fulcrum"
+   "Fulcrum",
+   "Console"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch33-delivering-dental-care.md",
@@ -2694,12 +2757,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Displaced out of line, especially teeth displaced from normal relation to the line of the dental arch; also called malposed.",
   "choices": [
-   "Malaligned",
    "Triturate",
    "Fulcrum",
-   "Rheostat"
+   "Rheostat",
+   "Malaligned"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch35-dental-handpieces-and-accessories.md",
@@ -2715,12 +2778,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Sharp, pointed tool used for cutting.",
   "choices": [
-   "Rotary",
    "Stylus",
+   "Rotary",
    "Torque",
    "Septum"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch35-dental-handpieces-and-accessories.md",
@@ -2737,11 +2800,11 @@
   "stem": "Which term is defined as follows? To draw back or to draw within.",
   "choices": [
    "Dental operatory",
-   "Triturate",
    "Key Terms Aspirate",
+   "Triturate",
    "Malaligned"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch35-dental-handpieces-and-accessories.md",
@@ -2755,60 +2818,60 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "Which instruments are best suited for examining teeth for caries, calculus, furcations or other abnormalities?",
+  "stem": "Which instrument or device is described by this function? To contour restorations To polish or smooth restorative material use extra-fine grit",
   "choices": [
-   "Scalpels",
-   "Ball burnishers",
-   "Dull chisels",
-   "Explorers"
+   "Lip retractors",
+   "Root-tip picks",
+   "Composite disc",
+   "View luminator"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch01-01-dental-science-hosa-competitive-event-guidelines-2026-2027.md",
-   "heading": "Which instruments are best suited for examining teeth for caries, calculus, furcations or"
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Composite disc"
   },
   "objective_id": "o-chair",
-  "support": "guidelines"
+  "support": "source"
  },
  {
   "id": "ds-u6-q014",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "In the dental unit, what does the rheostat control?",
+  "stem": "Which instrument or device is described by this function? To clean and smooth floor and walls in cavity preparation",
   "choices": [
-   "Speed of the handpiece",
-   "Position of the headrest",
-   "Light intensity",
-   "Air-water syringe"
+   "Periotomes",
+   "DIAGNOdent",
+   "Bur shanks",
+   "Enamel hoe"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch01-01-dental-science-hosa-competitive-event-guidelines-2026-2027.md",
-   "heading": "In the dental unit, what does the rheostat control"
+   "file": "events/dental-science/sources/markdown/ch02-enamel-cutting-instruments.md",
+   "heading": "Enamel hoe"
   },
   "objective_id": "o-chair",
-  "support": "guidelines"
+  "support": "source"
  },
  {
   "id": "ds-u6-q015",
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "What is the shank of an instrument?",
+  "stem": "Which instrument or device is described by this function? To fit shank part of bur into handpiece",
   "choices": [
-   "The handle of the instrument that is held by the operator",
-   "The part that attaches the working end to the handle",
-   "The tip of the instrument that touches the tissues",
-   "The working end of the instrument that is used on the tooth"
+   "Bur shanks",
+   "Periotomes",
+   "Applicator",
+   "Enamel hoe"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
-   "heading": "The shank refers to the part of the instrument that attaches the working end to the handle"
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Bur shanks"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -2818,18 +2881,18 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "Which are the first three instruments on a basic tray setup?",
+  "stem": "Which instrument or device is described by this function? To polish restorations, amalgam, composite, and gold",
   "choices": [
-   "Excavator, hatchet and condenser",
-   "Probe, scaler and curette",
-   "Mouth mirror, explorer and cotton forceps",
-   "Carver, burnisher and spatula"
+   "Wooden wedges",
+   "Rubber points",
+   "Dental stools",
+   "Model trimmer"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
-   "heading": "explorer, and the cotton forceps (pliers) are the first three instruments"
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Rubber points"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -2839,18 +2902,18 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "Which are common types of explorers?",
+  "stem": "Which instrument or device is described by this function? To open tooth for a restoration To remove caries",
   "choices": [
-   "Hatchet, hoe and chisel",
-   "Condenser, plugger and carver",
-   "Spoon, black and Hollenback",
-   "Right angle, pigtail and shepherd’s hook"
+   "Back-action hoe",
+   "Film duplicator",
+   "Pear-shaped bur",
+   "Surgical chisel"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
-   "heading": "Common types of explorers are the right angle (1), pig tail (2), and shepherd’s hook (3)"
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Pear-shaped bur"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -2860,18 +2923,18 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "What are the two most commonly used excavators?",
+  "stem": "Which instrument or device is described by this function? To examine teeth for decay (caries), calculus, furcations, or other abnormalities",
   "choices": [
-   "The spoon excavator and the black spoon",
-   "The explorer and the probe",
-   "The carver and the burnisher",
-   "The hatchet and the hoe"
+   "Bone file",
+   "Safelight",
+   "Round bur",
+   "Explorers"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
-   "heading": "The two most commonly used excavators are the spoon excavator and the black spoon"
+   "file": "events/dental-science/sources/markdown/ch01-basic-dental-instruments.md",
+   "heading": "Explorers"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -2881,18 +2944,18 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "What are hatchets used for?",
+  "stem": "Which instrument or device is described by this function? To administer anesthetic by infiltration injection on maxillary arch",
   "choices": [
-   "To pack freshly placed amalgam into the preparation of a tooth",
-   "To cut enamel and smooth the walls and floors of the preparation",
-   "To hold and carry articulating paper into the mouth",
-   "To carve the anatomy of a newly placed filling material"
+   "Short needle",
+   "Angle former",
+   "Wooden wedges",
+   "Gutta-percha"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
-   "heading": "Hatchets are used to cut enamel and to smooth the walls and floors of the tooth preparation"
+   "file": "events/dental-science/sources/markdown/ch03-local-anesthesia-and-nitrous-oxide-sedation.md",
+   "heading": "Short needle"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -2902,18 +2965,18 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "What is an amalgam condenser also called?",
+  "stem": "Which instrument or device is described by this function? To accentuate line and point angles in internal outline and retention in cavity preparation",
   "choices": [
-   "A burnisher",
-   "A spatula",
-   "A plugger",
-   "A carver"
+   "Gutta-percha",
+   "Angle former",
+   "Rubber points",
+   "Short needle"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
-   "heading": "The amalgam condenser, also known as a plugger"
+   "file": "events/dental-science/sources/markdown/ch02-enamel-cutting-instruments.md",
+   "heading": "Angle former"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -2923,18 +2986,18 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "What is the amalgam condenser used for?",
+  "stem": "Which instrument or device is described by this function? To use providing treatment to a patient",
   "choices": [
-   "To polish the teeth at the end of an appointment",
-   "To remove decay from the tooth before it is filled",
-   "To measure the depth of pockets around the teeth",
-   "To pack freshly placed amalgam into the preparation"
+   "Wooden wedges",
+   "Rubber points",
+   "Dental stools",
+   "Model trimmer"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
-   "heading": "is used to condense (pack down) freshly placed amalgam into the preparation"
+   "file": "events/dental-science/sources/markdown/ch04-evacuation-devices-air-water-syringe-tip-and-dental-unit.md",
+   "heading": "Dental stools"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -2944,18 +3007,18 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "What is a Hollenback carver used for?",
+  "stem": "Which instrument or device is described by this function? To administer anesthetic by block injection on mandibular arch",
   "choices": [
-   "To contour or remove excess material interproximally",
-   "To measure the depth of a pocket around the tooth",
-   "To pack freshly placed amalgam into a tooth preparation",
-   "To cut enamel at the walls of a tooth preparation"
+   "Overgloves",
+   "Lead aprons",
+   "DIAGNOdent",
+   "Long needle"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
-   "heading": "Hollenback carver is used to contour or remove excess material interproximally"
+   "file": "events/dental-science/sources/markdown/ch03-local-anesthesia-and-nitrous-oxide-sedation.md",
+   "heading": "Long needle"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -2965,18 +3028,18 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "What does an articulating paper holder do?",
+  "stem": "Which instrument or device is described by this function? To remove carious dentin Secondary functions: To remove temporary crowns To remove temporary cement in temporary restoration To remove permanent crown during try-in",
   "choices": [
-   "Holds the patient’s napkin around the neck of the patient",
-   "Holds and carries articulating paper to the mouth",
-   "Holds the saliva ejector in the mouth of the patient",
-   "Holds the dental film in the mouth for an x-ray image"
+   "Spoon excavators",
+   "Interdental file",
+   "Laboratory knife",
+   "Bird beak pliers"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
-   "heading": "Articulating paper holder is used to hold and carry"
+   "file": "events/dental-science/sources/markdown/ch02-enamel-cutting-instruments.md",
+   "heading": "Spoon excavators"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -2986,18 +3049,18 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "How must a cotton forceps be handled before sterilizing?",
+  "stem": "Which instrument or device is described by this function? To isolate teeth for dental procedures",
   "choices": [
-   "Soaked in bleach for one hour",
-   "Wrapped while wet",
-   "Precleaned, open and unlocked",
-   "Closed and locked"
+   "Trial crown remover",
+   "Preframed dental dam",
+   "Periosteal elevator",
+   "Endodontic spreader"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch01-basic-dental-instruments.md",
-   "heading": "Cotton Forceps must be precleaned open and unlocked"
+   "file": "events/dental-science/sources/markdown/ch07-dental-dam-instruments.md",
+   "heading": "Preframed dental dam"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -3007,14 +3070,308 @@
   "event_id": "dental-science",
   "unit_id": "u6",
   "level": 1,
-  "stem": "Which instrument is used on most tray setups, according to practice notes?",
+  "stem": "Which instrument or device is described by this function? To grasp or transfer items and/or material into and out of the oral cavity",
   "choices": [
-   "The carver",
-   "The scaler",
-   "The elevator",
-   "The explorer"
+   "Surgical needle holder",
+   "Flexible mixing spatula",
+   "Cotton forceps (pliers)",
+   "Micro retro mouth mirror"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch01-basic-dental-instruments.md",
+   "heading": "Cotton forceps (pliers)"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q026",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To remove caries To establish retention in tooth for cavity preparation",
+  "choices": [
+   "Paper mixing pads",
+   "How (howe) pliers",
+   "Luxating elevator",
+   "Inverted cone bur"
   ],
   "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch06-burs-and-rotary-attachments-for-handpieces.md",
+   "heading": "Inverted cone bur"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q027",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which instruments are best suited for examining teeth for caries, calculus, furcations or other abnormalities?",
+  "choices": [
+   "Explorers",
+   "Dull chisels",
+   "Scalpels",
+   "Ball burnishers"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch01-01-dental-science-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "Which instruments are best suited for examining teeth for caries, calculus, furcations or"
+  },
+  "objective_id": "o-chair",
+  "support": "guidelines"
+ },
+ {
+  "id": "ds-u6-q028",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "In the dental unit, what does the rheostat control?",
+  "choices": [
+   "Light intensity",
+   "Speed of the handpiece",
+   "Position of the headrest",
+   "Air-water syringe"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch01-01-dental-science-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "In the dental unit, what does the rheostat control"
+  },
+  "objective_id": "o-chair",
+  "support": "guidelines"
+ },
+ {
+  "id": "ds-u6-q029",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is the shank of an instrument?",
+  "choices": [
+   "The working end of the instrument that is used on the tooth",
+   "The handle of the instrument that is held by the operator",
+   "The part that attaches the working end to the handle",
+   "The tip of the instrument that touches the tissues"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
+   "heading": "The shank refers to the part of the instrument that attaches the working end to the handle"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q030",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which are the first three instruments on a basic tray setup?",
+  "choices": [
+   "Carver, burnisher and spatula",
+   "Excavator, hatchet and condenser",
+   "Probe, scaler and curette",
+   "Mouth mirror, explorer and cotton forceps"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
+   "heading": "explorer, and the cotton forceps (pliers) are the first three instruments"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q031",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which are common types of explorers?",
+  "choices": [
+   "Right angle, pigtail and shepherd’s hook",
+   "Condenser, plugger and carver",
+   "Hatchet, hoe and chisel",
+   "Spoon, black and Hollenback"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
+   "heading": "Common types of explorers are the right angle (1), pig tail (2), and shepherd’s hook (3)"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q032",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What are the two most commonly used excavators?",
+  "choices": [
+   "The explorer and the probe",
+   "The spoon excavator and the black spoon",
+   "The hatchet and the hoe",
+   "The carver and the burnisher"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
+   "heading": "The two most commonly used excavators are the spoon excavator and the black spoon"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q033",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What are hatchets used for?",
+  "choices": [
+   "To pack freshly placed amalgam into the preparation of a tooth",
+   "To carve the anatomy of a newly placed filling material",
+   "To cut enamel and smooth the walls and floors of the preparation",
+   "To hold and carry articulating paper into the mouth"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
+   "heading": "Hatchets are used to cut enamel and to smooth the walls and floors of the tooth preparation"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q034",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is an amalgam condenser also called?",
+  "choices": [
+   "A carver",
+   "A burnisher",
+   "A spatula",
+   "A plugger"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
+   "heading": "The amalgam condenser, also known as a plugger"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q035",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is the amalgam condenser used for?",
+  "choices": [
+   "To pack freshly placed amalgam into the preparation",
+   "To polish the teeth at the end of an appointment",
+   "To measure the depth of pockets around the teeth",
+   "To remove decay from the tooth before it is filled"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
+   "heading": "is used to condense (pack down) freshly placed amalgam into the preparation"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q036",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is a Hollenback carver used for?",
+  "choices": [
+   "To pack freshly placed amalgam into a tooth preparation",
+   "To contour or remove excess material interproximally",
+   "To measure the depth of a pocket around the tooth",
+   "To cut enamel at the walls of a tooth preparation"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
+   "heading": "Hollenback carver is used to contour or remove excess material interproximally"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q037",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What does an articulating paper holder do?",
+  "choices": [
+   "Holds the saliva ejector in the mouth of the patient",
+   "Holds the patient’s napkin around the neck of the patient",
+   "Holds and carries articulating paper to the mouth",
+   "Holds the dental film in the mouth for an x-ray image"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch34-dental-hand-instruments.md",
+   "heading": "Articulating paper holder is used to hold and carry"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q038",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "How must a cotton forceps be handled before sterilizing?",
+  "choices": [
+   "Soaked in bleach for one hour",
+   "Wrapped while wet",
+   "Closed and locked",
+   "Precleaned, open and unlocked"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch01-basic-dental-instruments.md",
+   "heading": "Cotton Forceps must be precleaned open and unlocked"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u6-q039",
+  "event_id": "dental-science",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Which instrument is used on most tray setups, according to practice notes?",
+  "choices": [
+   "The explorer",
+   "The carver",
+   "The scaler",
+   "The elevator"
+  ],
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch01-basic-dental-instruments.md",
@@ -3030,12 +3387,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? An object that is moved vertically to pound or pulverize a material.",
   "choices": [
-   "Pestle",
    "Matrix",
+   "Pestle",
    "Hybrid",
    "Retard"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3052,11 +3409,11 @@
   "stem": "Which term is defined as follows? To restore or bring back to its natural appearance.",
   "choices": [
    "Elastomeric",
-   "Restorative",
    "AutoMatrix",
+   "Restorative",
    "Percolation"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3074,10 +3431,10 @@
   "choices": [
    "Matrix",
    "Retard",
-   "Hybrid",
-   "Pestle"
+   "Pestle",
+   "Hybrid"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch48-restorative-and-esthetic-dental-materials.md",
@@ -3093,12 +3450,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The ability of a material to withstand permanent deformation under compressive stress without sustaining permanent damage.",
   "choices": [
+   "Malleability",
    "Percolation",
    "Elastomeric",
-   "Obliterating",
-   "Malleability"
+   "Obliterating"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3114,12 +3471,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Loss of water, causing something to shrink.",
   "choices": [
-   "Syneresis",
    "Viscosity",
+   "Syneresis",
    "Desiccate",
    "Porcelain"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch46-impression-materials.md",
@@ -3136,11 +3493,11 @@
   "stem": "Which term is defined as follows? Substance that modifies or increases the rate of a chemical reaction.",
   "choices": [
    "Palodent",
-   "Catalyst",
    "Platinum",
+   "Catalyst",
    "Galvanic"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch46-impression-materials.md",
@@ -3158,10 +3515,10 @@
   "choices": [
    "Tempering",
    "AutoMatrix",
-   "Polymerize",
-   "Porcelain"
+   "Porcelain",
+   "Polymerize"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch48-restorative-and-esthetic-dental-materials.md",
@@ -3177,12 +3534,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A suspension of particles in a dispersion medium such as water.",
   "choices": [
+   "Colloid",
    "Amalgam",
    "Centric",
-   "Etching",
-   "Colloid"
+   "Etching"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch46-impression-materials.md",
@@ -3198,12 +3555,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Physical property of fluids responsible for resistance to flow.",
   "choices": [
-   "Viscosity",
    "Palladium",
+   "Viscosity",
    "Desiccate",
    "Porcelain"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3220,11 +3577,11 @@
   "stem": "Which term is defined as follows? Means by which a material and a structure lock onto one another through minute cuttings.",
   "choices": [
    "Elastomeric",
-   "Micromechanical",
    "Malleability",
+   "Micromechanical",
    "Obliterating"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch48-restorative-and-esthetic-dental-materials.md",
@@ -3242,10 +3599,10 @@
   "choices": [
    "Pestle",
    "Retard",
-   "Matrix",
-   "Hybrid"
+   "Hybrid",
+   "Matrix"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3261,12 +3618,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Gelatin-type material derived from seaweed.",
   "choices": [
+   "Agar",
    "Mylar",
    "Hybrid",
-   "Retard",
-   "Agar"
+   "Retard"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch46-impression-materials.md",
@@ -3282,12 +3639,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Silver-white noble metal that does not corrode in air.",
   "choices": [
-   "Platinum",
    "Alginate",
+   "Platinum",
    "Catalyst",
    "Palodent"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3304,11 +3661,11 @@
   "stem": "Which term is defined as follows? An alloy, with one of the constituents being mercury.",
   "choices": [
    "Etching",
-   "Amalgam",
    "Colloid",
+   "Amalgam",
    "Centric"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3326,10 +3683,10 @@
   "choices": [
    "Colloid",
    "Centric",
-   "Etching",
-   "Amalgam"
+   "Amalgam",
+   "Etching"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch48-restorative-and-esthetic-dental-materials.md",
@@ -3345,12 +3702,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Removing something completely.",
   "choices": [
+   "Obliterating",
    "Restorative",
    "Malleability",
-   "Percolation",
-   "Obliterating"
+   "Percolation"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch48-restorative-and-esthetic-dental-materials.md",
@@ -3366,12 +3723,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Irreversible hydrocolloid material used for taking preliminary impressions.",
   "choices": [
-   "Alginate",
    "Platinum",
+   "Alginate",
    "Galvanic",
    "Palodent"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch46-impression-materials.md",
@@ -3388,11 +3745,11 @@
   "stem": "Which term is defined as follows? Colorless liquid made from clove oil and used for its soothing qualities.",
   "choices": [
    "Etchant",
-   "Eugenol",
    "Etching",
+   "Eugenol",
    "Colloid"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch48-restorative-and-esthetic-dental-materials.md",
@@ -3410,10 +3767,10 @@
   "choices": [
    "Restorative",
    "AutoMatrix",
-   "Elastomeric",
-   "Percolation"
+   "Percolation",
+   "Elastomeric"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch46-impression-materials.md",
@@ -3429,12 +3786,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Adhere To stick or glue two items together.",
   "choices": [
+   "Palladium",
    "Viscosity",
    "Retention",
-   "Porcelain",
-   "Palladium"
+   "Porcelain"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3450,12 +3807,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The act of holding something by means of an adhesive, or mechanical locking, or both.",
   "choices": [
-   "Retention",
    "Palladium",
+   "Retention",
    "Syneresis",
    "Porcelain"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3472,11 +3829,11 @@
   "stem": "Which term is defined as follows? Bringing a material to a desired consistency.",
   "choices": [
    "Syneresis",
-   "Tempering",
    "Porcelain",
+   "Tempering",
    "Retention"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch46-impression-materials.md",
@@ -3494,10 +3851,10 @@
   "choices": [
    "Colloid",
    "Amalgam",
-   "Etchant",
-   "Eugenol"
+   "Eugenol",
+   "Etchant"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch48-restorative-and-esthetic-dental-materials.md",
@@ -3513,12 +3870,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? An electrical current that takes place when two different or dissimilar metals come together.",
   "choices": [
+   "Galvanic",
    "Palodent",
    "Catalyst",
-   "Platinum",
-   "Galvanic"
+   "Platinum"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
@@ -3534,12 +3891,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? To slow down a process. * Remove cement from permanent and temporary permanent.",
   "choices": [
-   "Retard",
    "Hybrid",
+   "Retard",
    "Pestle",
    "Matrix"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch44-dental-liners-bases-and-bonding-systems.md",
@@ -3556,15 +3913,309 @@
   "stem": "Which term is defined as follows? The process of a liquid substance passing through a porous substance.",
   "choices": [
    "Obliterating",
-   "Percolation",
    "Elastomeric",
+   "Percolation",
    "Restorative"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch43-restorative-and-esthetic-dental-materials.md",
    "heading": "Percolation"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q027",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To apply conditioning, primer, and bonding material to cavity preparation To use with bonding procedures, sealants, and orthodontic band brackets",
+  "choices": [
+   "Periotomes",
+   "Enamel hoe",
+   "Bur shanks",
+   "Applicator"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch09-composite-restorative-instruments.md",
+   "heading": "Applicator"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q028",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To help condense gutta-percha vertically in canal To use for final filling of canal",
+  "choices": [
+   "Endodontic plugger",
+   "How (howe) pliers",
+   "Examination gloves",
+   "Root-tip elevators"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Endodontic plugger"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q029",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To remove permanent crown from tooth during try-in phase To remove provisional crown",
+  "choices": [
+   "Endodontic spreader",
+   "Trial crown remover",
+   "Endodontic stoppers",
+   "Periosteal elevator"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch10-fixed-prosthodontics-restorative-instruments.md",
+   "heading": "Trial crown remover"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q030",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To use for separating impressions from model(s) To use for hand-trimming models To use on any type of appliance for hand trimming",
+  "choices": [
+   "Bird beak pliers",
+   "Spoon excavators",
+   "Laboratory knife",
+   "Interdental file"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch19-dental-materials-equipment.md",
+   "heading": "Laboratory knife"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q031",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To dry pulp chambers of canal—New points inserted repeatedly until pulp chamber is completely dry",
+  "choices": [
+   "Endodontic irrigating syringe",
+   "Magnetostrictive power scaler",
+   "SCANX digital imaging system",
+   "Sterile absorbent paper points"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Sterile absorbent paper points"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q032",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To help condense gutta-percha laterally in canal To use for final filling of canal",
+  "choices": [
+   "Endodontic spreader",
+   "Dental imaging unit",
+   "Periosteal elevator",
+   "Trial crown remover"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Endodontic spreader"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q033",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To mix dental materials",
+  "choices": [
+   "Posterior band remover",
+   "Flexible mixing spatula",
+   "Cotton forceps (pliers)",
+   "Micro retro mouth mirror"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch19-dental-materials-equipment.md",
+   "heading": "Flexible mixing spatula"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q034",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To mix all types of dental materials",
+  "choices": [
+   "Luxating elevator",
+   "Inverted cone bur",
+   "Paper mixing pads",
+   "How (howe) pliers"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch19-dental-materials-equipment.md",
+   "heading": "Paper mixing pads"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q035",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To trim plaster, stone, or die stone models",
+  "choices": [
+   "Wooden wedges",
+   "Rubber points",
+   "Dental stools",
+   "Model trimmer"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch19-dental-materials-equipment.md",
+   "heading": "Model trimmer"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q036",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To hold material: Etchant, primers, bonding, and composite",
+  "choices": [
+   "Well for composite material",
+   "Custom-fitted whitening tray",
+   "Micro retro amalgam carrier",
+   "Scalpel handle with blades"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch09-composite-restorative-instruments.md",
+   "heading": "Well for composite material"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q037",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To reach deep into the canal to remove coronal pulp tissue, decay, and temporary cements",
+  "choices": [
+   "Sterile absorbent paper points",
+   "Endodontic long-shank spoon excavator",
+   "SCANX digital imaging system",
+   "Magnetostrictive power scaler"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Endodontic long-shank spoon excavator"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q038",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To cut and smooth dentinal walls of canal To enlarge inner walls of canal",
+  "choices": [
+   "Cassette",
+   "Rongeurs",
+   "Reamer",
+   "Broach"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Reamer"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q039",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To carry amalgam to surgical site of apicoectomy",
+  "choices": [
+   "Custom-fitted whitening tray",
+   "Scalpel handle with blades",
+   "Well for composite material",
+   "Micro retro amalgam carrier"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Micro retro amalgam carrier"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u7-q040",
+  "event_id": "dental-science",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To place onto an intracanal instrument such as a file or reamer to help determine length of canal",
+  "choices": [
+   "Endodontic stoppers",
+   "Dental imaging unit",
+   "Periosteal elevator",
+   "Trial crown remover"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch11-endodontic-instruments.md",
+   "heading": "Endodontic stoppers"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -3577,11 +4228,11 @@
   "stem": "Which term is defined as follows? To remove or clean out the pulpal canal.",
   "choices": [
    "Apicoectomy",
-   "Hemisection",
    "Debridement",
+   "Hemisection",
    "Alveoplasty"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3599,10 +4250,10 @@
   "choices": [
    "Microleakage",
    "Filled resin",
-   "Full denture",
-   "Gutta-percha"
+   "Gutta-percha",
+   "Full denture"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3618,12 +4269,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Thin metal covering or cap placed over a prepared tooth.",
   "choices": [
-   "Coping",
    "Acute",
    "Flange",
-   "Pulpitis"
+   "Pulpitis",
+   "Coping"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch51-provisional-coverage.md",
@@ -3639,12 +4290,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Process offilling a root canal.",
   "choices": [
-   "Tuberosity",
    "Obturation",
+   "Tuberosity",
    "Protrusion",
    "Percussion"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3661,11 +4312,11 @@
   "stem": "Which term is defined as follows? Attachments located on brackets and bands = CACESSIVE DFOTFL LTTE C d SOFS Positioner An appliance used to retain teeth in-their desired position.",
   "choices": [
    "Retrusion",
-   "Pulpotomy",
    "Auxiliary",
+   "Pulpotomy",
    "Endosteal"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch59-dental-sealants.md",
@@ -3683,10 +4334,10 @@
   "choices": [
    "Hemisection",
    "Alveoplasty",
-   "Apicoectomy",
-   "Transosteal"
+   "Transosteal",
+   "Apicoectomy"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch52-removable-prosthodontics.md",
@@ -3702,12 +4353,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The process of introducing visits certain metals, such as titanium, into living bone and forming a biocom- patible bond with living bone.",
   "choices": [
-   "Osseointegration",
    "Lateral excursion",
    "Apical curettage",
-   "Root amputation"
+   "Root amputation",
+   "Osseointegration"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch52-removable-prosthodontics.md",
@@ -3723,12 +4374,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Inflammation of the dental pulp.",
   "choices": [
-   "Relining",
    "Pulpitis",
+   "Relining",
    "Rebasing",
    "Retainer"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3745,11 +4396,11 @@
   "stem": "Which term is defined as follows? Position of the mandible placed forward as related to the maxilla.",
   "choices": [
    "Pulpectomy",
-   "Percussion",
    "Protrusion",
+   "Percussion",
    "Tuberosity"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch51-provisional-coverage.md",
@@ -3767,10 +4418,10 @@
   "choices": [
    "Retainer",
    "Coping",
-   "Acute",
-   "Flange"
+   "Flange",
+   "Acute"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch51-provisional-coverage.md",
@@ -3786,12 +4437,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Pertaining to a traumatic, pathologic, or physiologic occurrence or process that has a short and relatively severe course.",
   "choices": [
-   "Acute",
    "Flange",
    "Coping",
-   "Relining"
+   "Relining",
+   "Acute"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3807,12 +4458,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Rounded bony protrusion behind the last molar in the maxilla.",
   "choices": [
-   "Percussion",
    "Tuberosity",
+   "Percussion",
    "Protrusion",
    "Pulpectomy"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch51-provisional-coverage.md",
@@ -3829,11 +4480,11 @@
   "stem": "Which term is defined as follows? Referring to the area of nerves, blood vessels, and tissues that surrounds the root of a tooth.",
   "choices": [
    "Gutta-percha",
-   "Microabrasion",
    "Periradicular",
+   "Microabrasion",
    "Subperiosteal"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3851,10 +4502,10 @@
   "choices": [
    "Hemisection",
    "Debridement",
-   "Alveoplasty",
-   "Apicoectomy"
+   "Apicoectomy",
+   "Alveoplasty"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3870,12 +4521,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Complete removal of vital pulp from a tooth.",
   "choices": [
-   "Pulpectomy",
    "Protrusion",
    "Obturation",
-   "Percussion"
+   "Percussion",
+   "Pulpectomy"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3891,12 +4542,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Device used to hold attachments and abutments of a removable prosthesis in place.",
   "choices": [
-   "Rebasing",
    "Retainer",
+   "Rebasing",
    "Titanium",
    "Pulpitis"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch51-provisional-coverage.md",
@@ -3913,11 +4564,11 @@
   "stem": "Which term is defined as follows? Small restoration placed at the apex of a root.",
   "choices": [
    "Irreversible pulpitis",
-   "Lateral excursion",
    "Retrograde restoration",
+   "Lateral excursion",
    "Apical curettage"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3935,10 +4586,10 @@
   "choices": [
    "Endosteal",
    "Auxiliary",
-   "Retrusion",
-   "Pulpotomy"
+   "Pulpotomy",
+   "Retrusion"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -3954,12 +4605,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Type of implant that is surgically embedded into the bone.",
   "choices": [
-   "Endosteal",
    "Auxiliary",
    "Pulpotomy",
-   "Retrusion"
+   "Retrusion",
+   "Endosteal"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch52-removable-prosthodontics.md",
@@ -3975,12 +4626,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Sliding the position of the mandible to the left or right of the centric position.",
   "choices": [
-   "Root amputation",
    "Lateral excursion",
+   "Root amputation",
    "Apical curettage",
    "Osseointegration"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch51-provisional-coverage.md",
@@ -3997,11 +4648,11 @@
   "stem": "Which term is defined as follows? Type of metal used for implants.",
   "choices": [
    "Template",
-   "Retainer",
    "Titanium",
+   "Retainer",
    "Pulpitis"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch52-removable-prosthodontics.md",
@@ -4019,10 +4670,10 @@
   "choices": [
    "Microabrasion",
    "Periradicular",
-   "Full denture",
-   "Subperiosteal"
+   "Subperiosteal",
+   "Full denture"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch52-removable-prosthodontics.md",
@@ -4038,12 +4689,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Infectious condition in which the pulp is incapable of healing, which would then require root canal therapy.",
   "choices": [
-   "Irreversible pulpitis",
    "Apical curettage",
    "Retrograde restoration",
-   "Lateral excursion"
+   "Lateral excursion",
+   "Irreversible pulpitis"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -4059,12 +4710,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Surgical separation of a multirooted tooth through the furcation area.",
   "choices": [
-   "Debridement",
    "Hemisection",
+   "Debridement",
    "Apicoectomy",
    "Alveoplasty"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -4081,11 +4732,11 @@
   "stem": "Which term is defined as follows? Removal of one or more roots without removal of the crown of the tooth.",
   "choices": [
    "Unfilled resin",
-   "Polymerization",
    "Root amputation",
+   "Polymerization",
    "Apical curettage"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch53-dentallmplants.md",
@@ -4103,14 +4754,350 @@
   "choices": [
    "Microabrasion",
    "Periradicular",
-   "Unfilled resin",
-   "Polymerization"
+   "Polymerization",
+   "Unfilled resin"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch58-coronal-polishing.md",
    "heading": "Polymerization"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q027",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To loosen root To separate and lift root from socket To use on posterior teeth",
+  "choices": [
+   "Lip retractors",
+   "View luminator",
+   "Composite disc",
+   "Root elevators"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch17-oral-surgery-extraction-instruments-and-dental-implants.md",
+   "heading": "Root elevators"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q028",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To separate tissue from tooth or bone To hold tissue away from surgical site",
+  "choices": [
+   "Periosteal elevator",
+   "Trial crown remover",
+   "Dental imaging unit",
+   "Endodontic spreader"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch15-universal-surgical-instruments.md",
+   "heading": "Periosteal elevator"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q029",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To grasp tissue or bone fragments To hold and grasp material in and out of the oral cavity",
+  "choices": [
+   "Explorers",
+   "Hemostat",
+   "Cassette",
+   "Rongeurs"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch15-universal-surgical-instruments.md",
+   "heading": "Hemostat"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q030",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To loosen tooth from periodontal ligaments before extraction To separate tooth from alveolus To use on posterior teeth",
+  "choices": [
+   "Pear-shaped bur",
+   "Surgical chisel",
+   "T-Bar elevators",
+   "Film duplicator"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch17-oral-surgery-extraction-instruments-and-dental-implants.md",
+   "heading": "T-Bar elevators"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q031",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To remove orthodontic bands from teeth",
+  "choices": [
+   "Flexible mixing spatula",
+   "Cotton forceps (pliers)",
+   "Surgical needle holder",
+   "Posterior band remover"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch14-orthodontic-instruments.md",
+   "heading": "Posterior band remover"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q032",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To grasp and manipulate suture needle during use",
+  "choices": [
+   "Surgical needle holder",
+   "Flexible mixing spatula",
+   "Posterior band remover",
+   "Cotton forceps (pliers)"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch15-universal-surgical-instruments.md",
+   "heading": "Surgical needle holder"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q033",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To aid in the detection of caries within the tooth structure To detect caries in the structure of the tooth before placing sealants",
+  "choices": [
+   "Applicator",
+   "DIAGNOdent",
+   "Overgloves",
+   "Periotomes"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch13-preventive-and-sealant-instruments-and-whitening-trays.md",
+   "heading": "DIAGNOdent"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q034",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To split or section a tooth for easier removal by tapping on chisel with mallet To reshape or contour alveolar bone",
+  "choices": [
+   "Film duplicator",
+   "Pear-shaped bur",
+   "Surgical chisel",
+   "T-Bar elevators"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch17-oral-surgery-extraction-instruments-and-dental-implants.md",
+   "heading": "Surgical chisel"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q035",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To lighten the color of dark or discolored teeth",
+  "choices": [
+   "Magnetostrictive power scaler",
+   "SCANX digital imaging system",
+   "Endodontic irrigating syringe",
+   "Custom-fitted whitening tray"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch13-preventive-and-sealant-instruments-and-whitening-trays.md",
+   "heading": "Custom-fitted whitening tray"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q036",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To place and remove arch wires To check for loose bands",
+  "choices": [
+   "How (howe) pliers",
+   "Inverted cone bur",
+   "Paper mixing pads",
+   "Luxating elevator"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch14-orthodontic-instruments.md",
+   "heading": "How (howe) pliers"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q037",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To retract lips, allowing for intraoral access for bonding brackets To retract lips for intraoral orthodontic photographs",
+  "choices": [
+   "Composite disc",
+   "Lip retractors",
+   "Root elevators",
+   "View luminator"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch14-orthodontic-instruments.md",
+   "heading": "Lip retractors"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q038",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To secure the arch wire to the band or bracket",
+  "choices": [
+   "Root elevators",
+   "View luminator",
+   "Ligatures ties",
+   "Lip retractors"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch14-orthodontic-instruments.md",
+   "heading": "Ligatures ties"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q039",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To remove bone adjacent to teeth without causing trauma",
+  "choices": [
+   "Film duplicator",
+   "T-Bar elevators",
+   "Pear-shaped bur",
+   "Back-action hoe"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch16-periodontal-instruments-and-periodontal-surgical-instruments.md",
+   "heading": "Back-action hoe"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q040",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To lift and remove fragments of root",
+  "choices": [
+   "Root-tip elevators",
+   "Examination gloves",
+   "How (howe) pliers",
+   "Endodontic plugger"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch17-oral-surgery-extraction-instruments-and-dental-implants.md",
+   "heading": "Root-tip elevators"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q041",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? Handle: To hold blade in place Blades: To cut tissue with blade To trim interproximal restorations",
+  "choices": [
+   "Crown and bridge scissors",
+   "Scalpel handle with blades",
+   "Well for composite material",
+   "Micro retro amalgam carrier"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch15-universal-surgical-instruments.md",
+   "heading": "Scalpel handle with blades"
+  },
+  "objective_id": "o-chair",
+  "support": "source"
+ },
+ {
+  "id": "ds-u8-q042",
+  "event_id": "dental-science",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Which instrument or device is described by this function? To crush and remove heavy deposits of plaque and calculus from subgingival and supragingival interproximal areas",
+  "choices": [
+   "Laboratory knife",
+   "Bird beak pliers",
+   "Interdental file",
+   "Spoon excavators"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch16-periodontal-instruments-and-periodontal-surgical-instruments.md",
+   "heading": "Interdental file"
   },
   "objective_id": "o-chair",
   "support": "source"
@@ -4122,12 +5109,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The amount of energy absorbed by tissues.",
   "choices": [
-   "Dose",
    "Quality",
    "Cathode",
-   "Anode"
+   "Anode",
+   "Dose"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
@@ -4143,12 +5130,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The mean energy or penetrating ability of the x-ray beam.",
   "choices": [
-   "Penumbra",
    "Quality",
+   "Penumbra",
    "Cathode",
    "Emulsion"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
@@ -4165,11 +5152,11 @@
   "stem": "Which term is defined as follows? The blurred or indistinct area that surrounds an image.",
   "choices": [
    "Quality",
-   "Cathode",
    "Penumbra",
+   "Cathode",
    "Emulsion"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
@@ -4187,10 +5174,10 @@
   "choices": [
    "Radiograph",
    "Radiology",
-   "Penumbra",
-   "Periapical"
+   "Periapical",
+   "Penumbra"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch39-digital-imaging-dental-film-and-processing-radiographs.md",
@@ -4206,12 +5193,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A coating on the x-ray film that contains energysensitive crystals.",
   "choices": [
-   "Emulsion",
    "Cathode",
    "Penumbra",
-   "Radiology"
+   "Radiology",
+   "Emulsion"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch39-digital-imaging-dental-film-and-processing-radiographs.md",
@@ -4227,12 +5214,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? A solid-state image sensor used in intraoral digital imaging.",
   "choices": [
-   "Phosphor storage plates",
    "Charge-coupled device",
+   "Phosphor storage plates",
    "Radiograph",
    "Dental radiography"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch39-digital-imaging-dental-film-and-processing-radiographs.md",
@@ -4249,11 +5236,11 @@
   "stem": "Which term is defined as follows? The process of recording images of the teeth and adjacent structures by exposure to x-radiation.",
   "choices": [
    "Periapical",
-   "Charge-coupled device",
    "Dental radiography",
+   "Charge-coupled device",
    "Phosphor storage plates"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
@@ -4271,10 +5258,10 @@
   "choices": [
    "Cathode",
    "Quality",
-   "Dose",
-   "Anode"
+   "Anode",
+   "Dose"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
@@ -4290,12 +5277,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? The science or study of radiation as used in medicine.",
   "choices": [
-   "Radiology",
    "Emulsion",
    "Radiograph",
-   "Periapical"
+   "Periapical",
+   "Radiology"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
@@ -4311,12 +5298,12 @@
   "level": 1,
   "stem": "Which term is defined as follows? Image produced on photosensitive film by exposing the film to radiation and then processing it.",
   "choices": [
-   "Radiology",
    "Radiograph",
+   "Radiology",
    "Periapical",
    "Penumbra"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
@@ -4333,11 +5320,11 @@
   "stem": "Which term is defined as follows? The negative electrode in the x-ray tube.",
   "choices": [
    "Penumbra",
-   "Emulsion",
    "Cathode",
+   "Emulsion",
    "Quality"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
@@ -4355,10 +5342,10 @@
   "choices": [
    "Charge-coupled device",
    "Dental radiography",
-   "Periapical",
-   "Phosphor storage plates"
+   "Phosphor storage plates",
+   "Periapical"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch39-digital-imaging-dental-film-and-processing-radiographs.md",
@@ -4372,18 +5359,18 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "What does the ALARA concept state?",
+  "stem": "Which instrument or device is described by this function? To provide enough illumination in the darkroom to process films safely without exposing or damaging the film",
   "choices": [
-   "All radiation exposure must be kept to a minimum, as low as reasonably achievable",
-   "Exposure should be as high as possible to get clear images",
-   "Each patient must receive the same radiation dose at each visit",
-   "Radiation exposure does not need to be limited for adult patients"
+   "Peso file",
+   "Film rack",
+   "Round bur",
+   "Safelight"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
-   "heading": "The ALARA concept states that all exposure to radiation must be kept to a minimum"
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "Safelight"
   },
   "objective_id": "o-rad",
   "support": "source"
@@ -4393,18 +5380,18 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "Who discovered the x-ray on November 8, 1895?",
+  "stem": "Which instrument or device is described by this function? To expose film with radiation that is generated in the imaging unit",
   "choices": [
-   "Marie Curie",
-   "Wilhelm Conrad Roentgen",
-   "G. V. Black",
-   "C. Edmund Kells"
+   "Dental imaging unit",
+   "Endodontic spreader",
+   "Periosteal elevator",
+   "Trial crown remover"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
-   "heading": "Wilhelm Conrad Roentgen (RENT-guhn), a Bavarian physicist, discovered the x-ray on November 8, 1895"
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "Dental imaging unit"
   },
   "objective_id": "o-rad",
   "support": "source"
@@ -4414,18 +5401,18 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "What is a lead apron used for?",
+  "stem": "Which instrument or device is described by this function? To read and produce diagnostic intraoral digital images",
   "choices": [
-   "To keep the patient warm in a cold room during the x-ray",
-   "To hold the film in the correct place in the mouth",
-   "To protect reproductive and blood-forming tissues from scatter radiation",
-   "To protect the eyes of the operator from the light of the lamp"
+   "Well for composite material",
+   "SCANX digital imaging system",
+   "Endodontic irrigating syringe",
+   "Custom-fitted whitening tray"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
-   "heading": "Lead apron Device used to protect the reproductive and blood-forming tissues from scatter radiation"
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "SCANX digital imaging system"
   },
   "objective_id": "o-rad",
   "support": "source"
@@ -4435,18 +5422,18 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "What is a thyroid collar?",
+  "stem": "Which instrument or device is described by this function? To view traditional radiographs for diagnosis",
   "choices": [
-   "A type of dental film used to take full mouth surveys",
-   "A film holder used to hold bitewing films in the mouth",
-   "A kind of x-ray tube used in a panoramic machine",
-   "A flexible lead shield placed around the neck"
+   "Composite disc",
+   "Root elevators",
+   "View luminator",
+   "Root-tip picks"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
-   "heading": "Thyroid collar A flexible lead shield that is placed securely around the neck"
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "View luminator"
   },
   "objective_id": "o-rad",
   "support": "source"
@@ -4456,18 +5443,18 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "What does a dosimeter measure?",
+  "stem": "Which instrument or device is described by this function? To place on patient for protection against scattered radiation during exposure of x-ray film",
   "choices": [
-   "The amount of occupational radiation exposure",
-   "The time of exposure for each film that is taken",
-   "The temperature of the processing solutions in the unit",
-   "The strength of the film that is used in the mouth"
+   "Bur shanks",
+   "Angle former",
+   "Long needle",
+   "Lead aprons"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
-   "heading": "A dosimeter is used to measure the amount of occupational exposure"
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "Lead aprons"
   },
   "objective_id": "o-rad",
   "support": "source"
@@ -4477,18 +5464,18 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "How do structures that radiation passes through easily appear on an image?",
+  "stem": "Which instrument or device is described by this function? To place undeveloped film on the rack in the darkroom with only the safelight before putting rack in the developer To place film on rack without touching each other",
   "choices": [
-   "Blurred",
-   "Radiolucent (dark)",
-   "Radiopaque (light)",
-   "Distorted"
+   "Film rack",
+   "Safelight",
+   "Round bur",
+   "Bone file"
   ],
-  "correct_index": 1,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
-   "heading": "Body structures that radiation can easily pass through appear radiolucent (dark) on an image"
+   "file": "events/dental-science/sources/markdown/ch20-dental-imaging-and-diagnostic-equipment.md",
+   "heading": "Film rack"
   },
   "objective_id": "o-rad",
   "support": "source"
@@ -4498,18 +5485,18 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "What type of image is used for interproximal examination?",
+  "stem": "What does the ALARA concept state?",
   "choices": [
-   "Panoramic",
-   "Occlusal",
-   "Bitewing",
-   "Cephalometric"
+   "Exposure should be as high as possible to get clear images",
+   "All radiation exposure must be kept to a minimum, as low as reasonably achievable",
+   "Each patient must receive the same radiation dose at each visit",
+   "Radiation exposure does not need to be limited for adult patients"
   ],
-  "correct_index": 2,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch41-intraoral-imaging.md",
-   "heading": "Bitewing Type of image used for interproximal examination"
+   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
+   "heading": "The ALARA concept states that all exposure to radiation must be kept to a minimum"
   },
   "objective_id": "o-rad",
   "support": "source"
@@ -4519,18 +5506,18 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "What does an intraoral full-mouth survey (FMX) contain?",
+  "stem": "Who discovered the x-ray on November 8, 1895?",
   "choices": [
-   "Only occlusal images of the upper and lower jaws",
-   "Only panoramic images of the whole jaw",
-   "Only bitewing images of the posterior teeth",
-   "Both periapical and bitewing images"
+   "C. Edmund Kells",
+   "G. V. Black",
+   "Wilhelm Conrad Roentgen",
+   "Marie Curie"
   ],
-  "correct_index": 3,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch41-intraoral-imaging.md",
-   "heading": "An intraoral full-mouth survey (FMX) contains both periapical and bitewing images"
+   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
+   "heading": "Wilhelm Conrad Roentgen (RENT-guhn), a Bavarian physicist, discovered the x-ray on November 8, 1895"
   },
   "objective_id": "o-rad",
   "support": "source"
@@ -4540,18 +5527,18 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "What is the occlusal technique used to examine?",
+  "stem": "What is a lead apron used for?",
   "choices": [
-   "Large areas of the upper or lower jaw",
-   "Only the temporomandibular joint",
-   "Only root tips",
-   "Single interproximal areas"
+   "To hold the film in the correct place in the mouth",
+   "To keep the patient warm in a cold room during the x-ray",
+   "To protect the eyes of the operator from the light of the lamp",
+   "To protect reproductive and blood-forming tissues from scatter radiation"
   ],
-  "correct_index": 0,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
-   "file": "events/dental-science/sources/markdown/ch41-intraoral-imaging.md",
-   "heading": "Occlusal technique Used to examine large areas of the upper or lower jaw"
+   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
+   "heading": "Lead apron Device used to protect the reproductive and blood-forming tissues from scatter radiation"
   },
   "objective_id": "o-rad",
   "support": "source"
@@ -4561,14 +5548,140 @@
   "event_id": "dental-science",
   "unit_id": "u9",
   "level": 1,
-  "stem": "Which technique exposes both periapical and bitewing images with the film parallel to the tooth?",
+  "stem": "What is a thyroid collar?",
   "choices": [
-   "The occlusal technique",
-   "The paralleling technique",
-   "The bisecting technique",
-   "The panoramic technique"
+   "A flexible lead shield placed around the neck",
+   "A type of dental film used to take full mouth surveys",
+   "A film holder used to hold bitewing films in the mouth",
+   "A kind of x-ray tube used in a panoramic machine"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
+   "heading": "Thyroid collar A flexible lead shield that is placed securely around the neck"
+  },
+  "objective_id": "o-rad",
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-q023",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does a dosimeter measure?",
+  "choices": [
+   "The strength of the film that is used in the mouth",
+   "The amount of occupational radiation exposure",
+   "The temperature of the processing solutions in the unit",
+   "The time of exposure for each film that is taken"
   ],
   "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
+   "heading": "A dosimeter is used to measure the amount of occupational exposure"
+  },
+  "objective_id": "o-rad",
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-q024",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "How do structures that radiation passes through easily appear on an image?",
+  "choices": [
+   "Radiopaque (light)",
+   "Distorted",
+   "Radiolucent (dark)",
+   "Blurred"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch38-foundations-of-radiography-radiographic-equipment-and-radiation-safety.md",
+   "heading": "Body structures that radiation can easily pass through appear radiolucent (dark) on an image"
+  },
+  "objective_id": "o-rad",
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-q025",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What type of image is used for interproximal examination?",
+  "choices": [
+   "Occlusal",
+   "Panoramic",
+   "Cephalometric",
+   "Bitewing"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch41-intraoral-imaging.md",
+   "heading": "Bitewing Type of image used for interproximal examination"
+  },
+  "objective_id": "o-rad",
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-q026",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does an intraoral full-mouth survey (FMX) contain?",
+  "choices": [
+   "Both periapical and bitewing images",
+   "Only panoramic images of the whole jaw",
+   "Only occlusal images of the upper and lower jaws",
+   "Only bitewing images of the posterior teeth"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch41-intraoral-imaging.md",
+   "heading": "An intraoral full-mouth survey (FMX) contains both periapical and bitewing images"
+  },
+  "objective_id": "o-rad",
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-q027",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is the occlusal technique used to examine?",
+  "choices": [
+   "Single interproximal areas",
+   "Large areas of the upper or lower jaw",
+   "Only the temporomandibular joint",
+   "Only root tips"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/dental-science/sources/markdown/ch41-intraoral-imaging.md",
+   "heading": "Occlusal technique Used to examine large areas of the upper or lower jaw"
+  },
+  "objective_id": "o-rad",
+  "support": "source"
+ },
+ {
+  "id": "ds-u9-q028",
+  "event_id": "dental-science",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which technique exposes both periapical and bitewing images with the film parallel to the tooth?",
+  "choices": [
+   "The panoramic technique",
+   "The occlusal technique",
+   "The paralleling technique",
+   "The bisecting technique"
+  ],
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch41-intraoral-imaging.md",
@@ -4586,10 +5699,10 @@
   "choices": [
    "A signed financial agreement for the whole of the treatment",
    "A list of the patient’s insurance plans and benefits",
-   "Open communication and a completed, updated medical history",
-   "A new consent form that is signed again each year"
+   "A new consent form that is signed again each year",
+   "Open communication and a completed, updated medical history"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4605,12 +5718,12 @@
   "level": 1,
   "stem": "Why are signs considered more reliable than symptoms?",
   "choices": [
+   "Signs are observed by the dental team",
    "Signs are described by the patient",
    "Signs are always visible on x-rays",
-   "Signs are recorded by insurance",
-   "Signs are observed by the dental team"
+   "Signs are recorded by insurance"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4626,12 +5739,12 @@
   "level": 1,
   "stem": "When must CPR be started immediately?",
   "choices": [
-   "When the patient is not breathing and the heart is not beating",
    "When the patient is anxious about the procedure ahead",
+   "When the patient is not breathing and the heart is not beating",
    "When the patient has a headache after the procedure ends",
    "When the patient has a toothache that will not go away"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4648,11 +5761,11 @@
   "stem": "What is ventricular fibrillation (VF)?",
   "choices": [
    "A slow heartbeat that is seen in a person during sleep",
-   "An abnormal, chaotic heart rhythm that prevents the heart from pumping",
    "A fast but regular heart rhythm that is seen after exercise",
+   "An abnormal, chaotic heart rhythm that prevents the heart from pumping",
    "A normal heart rhythm that is seen in trained athletes"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4670,10 +5783,10 @@
   "choices": [
    "Worse chances of survival for the victim of the event",
    "A need for the CPR to stop for the victim of the event",
-   "Better chances of survival for the victim of the event",
-   "No change in survival for the victim of the event"
+   "No change in survival for the victim of the event",
+   "Better chances of survival for the victim of the event"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4689,12 +5802,12 @@
   "level": 1,
   "stem": "What may cause accidental aspiration of a foreign object during a procedure?",
   "choices": [
+   "A sudden coughing spasm or movement by the patient",
    "Local anesthesia given to the patient at the visit",
    "A quiet and still patient who is calm and relaxed",
-   "Slow speech by the patient during the procedure",
-   "A sudden coughing spasm or movement by the patient"
+   "Slow speech by the patient during the procedure"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4710,12 +5823,12 @@
   "level": 1,
   "stem": "How should unexplained chest pain be treated?",
   "choices": [
-   "As a potential acute myocardial infarction",
    "As a minor muscle strain of the chest wall",
+   "As a potential acute myocardial infarction",
    "As a sign of asthma that will pass quickly",
    "As a sign of a toothache that has spread"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4732,11 +5845,11 @@
   "stem": "What is a stroke?",
   "choices": [
    "A seizure that is caused by epilepsy in the patient",
-   "The interruption of blood flow to the brain",
    "A blocked airway that is caused by food or by a tooth",
+   "The interruption of blood flow to the brain",
    "A sudden drop in the level of blood sugar in the body"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4754,10 +5867,10 @@
   "choices": [
    "An allergy to drugs that causes a severe reaction",
    "A blood sugar disorder with very low glucose",
-   "A neurologic disorder with recurrent seizures",
-   "A heart rhythm disorder with an irregular beat"
+   "A heart rhythm disorder with an irregular beat",
+   "A neurologic disorder with recurrent seizures"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4773,12 +5886,12 @@
   "level": 1,
   "stem": "What is an antigen?",
   "choices": [
+   "A substance that causes an immune response by producing antibodies",
    "A drug that is given to stop an allergic reaction",
    "A cell that makes antibodies against a foreign substance",
-   "A white blood cell that fights infection in the body",
-   "A substance that causes an immune response by producing antibodies"
+   "A white blood cell that fights infection in the body"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4794,12 +5907,12 @@
   "level": 1,
   "stem": "How can the dental team help prevent or reduce hyperventilation?",
   "choices": [
-   "By being alert and helping the patient deal with severe apprehension",
    "By giving the patient more oxygen at the start of the visit",
+   "By being alert and helping the patient deal with severe apprehension",
    "By laying the patient flat in the chair for the whole visit",
    "By ending the visit as soon as the patient seems upset"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4816,11 +5929,11 @@
   "stem": "What should the emergency phone list include?",
   "choices": [
    "Only the number of the pharmacy near the office",
-   "Numbers for EMS, local police and firefighters",
    "Only the dentist’s home number and an office number",
+   "Numbers for EMS, local police and firefighters",
    "Only the numbers of the patient’s family members"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4838,10 +5951,10 @@
   "choices": [
    "They are needed only for new staff who start work",
    "They are optional and left to the dentist’s choice",
-   "They must be established and routinely practiced",
-   "They must be kept secret from the patients and staff"
+   "They must be kept secret from the patients and staff",
+   "They must be established and routinely practiced"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4857,12 +5970,12 @@
   "level": 1,
   "stem": "What is an important part of emergency preparedness?",
   "choices": [
+   "Ongoing observation of the patient",
    "Waiting for symptoms to appear",
    "Skipping the medical history",
-   "Avoiding emergency drills",
-   "Ongoing observation of the patient"
+   "Avoiding emergency drills"
   ],
-  "correct_index": 3,
+  "correct_index": 0,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4878,12 +5991,12 @@
   "level": 1,
   "stem": "What must be established and followed for emergencies in the office?",
   "choices": [
-   "A standardized procedure for management of emergencies",
    "A plan that is written only after an event",
+   "A standardized procedure for management of emergencies",
    "A different plan for each staff member",
    "No set plan"
   ],
-  "correct_index": 0,
+  "correct_index": 1,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4900,11 +6013,11 @@
   "stem": "What must be kept current at all times in preparation for emergencies?",
   "choices": [
    "The office parking sign",
-   "Routine drills and training",
    "The price list",
+   "Routine drills and training",
    "The patient waiting room magazines"
   ],
-  "correct_index": 1,
+  "correct_index": 2,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
@@ -4922,10 +6035,10 @@
   "choices": [
    "Not needed for children",
    "Always done with a machine",
-   "Similar, with changes to adapt to the smaller bodies of children",
-   "Completely different from CPR for adults"
+   "Completely different from CPR for adults",
+   "Similar, with changes to adapt to the smaller bodies of children"
   ],
-  "correct_index": 2,
+  "correct_index": 3,
   "explanation": "The source states this.",
   "source": {
    "file": "events/dental-science/sources/markdown/ch31-assisting-ina-medical-emergency.md",
