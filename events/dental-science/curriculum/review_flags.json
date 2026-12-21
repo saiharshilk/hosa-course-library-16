@@ -1,0 +1,50 @@
+[
+ {
+  "id": "ds01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The Robinson and Boyd PDFs are `copyrighted` in the manifest and card text follows them closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "ds02",
+  "category": "coverage",
+  "severity": "high",
+  "status": "partly resolved",
+  "issue": "The Boyd pocket guide did parse (instrument name, function, characteristics, sterilization notes), so 55 instrument-function items were added. Photos, instrument numbers and setup tables are not covered, and functions shared by several instruments (for example all chisels) were left out to avoid ambiguous answers. Chairside is 30% of the test, so more instrument items (tray setups, sterilization notes) would still help.",
+  "affects": "u6,u7,u8"
+ },
+ {
+  "id": "ds03",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Tooth morphology (10%) and medical emergencies (10%) rely on a few hand-written facts because the chapters' Key Terms did not parse. Tooth numbering, eruption dates and emergency-by-emergency signs and treatment are not covered. Round Two skills are not covered.",
+  "affects": "u3,u10"
+ },
+ {
+  "id": "ds04",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "About 80% of items are Key Term definitions parsed from the PDF; entries with merged text or page numbers were filtered, but not every definition was verified. Distractors are other terms from the same unit.",
+  "affects": "all"
+ },
+ {
+  "id": "ds05",
+  "category": "medical",
+  "severity": "low",
+  "status": "open",
+  "issue": "Facts follow one edition of the textbook; infection control and radiation safety guidance can change.",
+  "affects": "u5,u9"
+ },
+ {
+  "id": "ds06",
+  "category": "quality",
+  "severity": "low",
+  "status": "open",
+  "issue": "Instrument-function questions ask which instrument has a function; a few functions overlap with other instruments in the distractors (for example removing caries by excavator or bur). Distractors were chosen from other instruments with different names, not checked one by one.",
+  "affects": "u5,u6,u7,u8,u9,u10"
+ }
+]
