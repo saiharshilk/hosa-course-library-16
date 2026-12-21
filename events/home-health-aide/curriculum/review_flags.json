@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hh01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The Leahy and Balduzzi PDFs are `copyrighted` in the manifest and card text follows them closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "hh02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "The Balduzzi workbook (the first official reference) is mostly exercises with blanks and no answer keys, so it could not be used; the sample HOSA questions cite its pages. The Leahy text was converted as 40-page blocks without chapter boundaries, so source headings are phrases rather than chapter names.",
+  "affects": "all"
+ },
+ {
+  "id": "hh03",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Basic healthcare skills (10%) and special populations (24%) rely on definitions and a few facts; procedures (bathing, positioning, transfers, vital signs steps) are not covered, and Round Two skills are not covered.",
+  "affects": "u7,u8"
+ },
+ {
+  "id": "hh04",
+  "category": "conversion",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The PDF is a scan with OCR-like text; some sentences have stray characters or merged captions. Definition items with garbled text were removed or trimmed by hand, but a few may remain.",
+  "affects": "all"
+ },
+ {
+  "id": "hh05",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "About 60% of items are 'which term is described' items with other terms as distractors (a few of which could fit loosely); answer options were lengthened by hand for many fact items.",
+  "affects": "all"
+ },
+ {
+  "id": "hh06",
+  "category": "medical",
+  "severity": "low",
+  "status": "open",
+  "issue": "Facts follow one edition of one textbook (for example COVID-19 signs, blood pressure thresholds); check against current guidance before publishing.",
+  "affects": "u2,u8"
+ }
+]
