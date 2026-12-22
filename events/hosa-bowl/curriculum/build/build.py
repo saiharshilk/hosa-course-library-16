@@ -18,6 +18,7 @@ CODES = {
     "H01": MD + "ch01-history-and-trends-of-health-care.md",
     "H02": MD + "ch02-health-care-systems.md",
     "H03": MD + "ch03-careers-in-health-care.md",
+    "H04": MD + "ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
     "H05": MD + "ch05-legal-and-ethical-responsibilities.md",
     "H07": MD + "ch07-anatomy-and-physiology.md",
     "H11": MD + "ch11-nutrition-and-diets.md",

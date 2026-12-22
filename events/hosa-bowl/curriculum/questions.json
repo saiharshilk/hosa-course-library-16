@@ -4408,5 +4408,152 @@
   },
   "objective_id": "o-rest",
   "support": "source"
+ },
+ {
+  "id": "hb-u9-q024",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which agency established the Bloodborne Pathogen Standards that all health care facilities and workers must follow?",
+  "choices": [
+   "The FDA",
+   "The Joint Commission",
+   "OSHA",
+   "The CDC"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "OSHA established Bloodborne Pathogen Standards that must be followed by all health care facilities and health care workers"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q025",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which agency developed Standard Precautions and Transmission Based Precautions?",
+  "choices": [
+   "The FDA",
+   "The NIH",
+   "OSHA",
+   "The CDC"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "The CDC developed Standard Precautions and Transmission Based Precautions"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q026",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What is the exception to patient confidentiality regulations for reportable diseases or injuries?",
+  "choices": [
+   "Information that must be reported by law to protect the safety and welfare of the public",
+   "Information the patient’s family requests",
+   "Information that is interesting to staff",
+   "Information the employer asks for"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "The only exception to these regulations is for the release of information about diseases or injuries that must be reported by law to protect the safety and welfare of the public"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q027",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Why is jewelry usually not permitted with a uniform?",
+  "choices": [
+   "It distracts the patient",
+   "It can cause injury to the patient and transmit germs or pathogens",
+   "It is against the dress code only",
+   "It is too costly"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch04-personal-and-professional-qualities-of-a-health-care-worker.md",
+   "heading": "Jewelry is usually not permitted with a uniform because it can cause injury to the patient and transmit germs or pathogens"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q028",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What has helped decrease surgical infections that previously killed many patients?",
+  "choices": [
+   "Longer hospital stays",
+   "Larger hospitals",
+   "Infection control",
+   "New uniforms"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch01-history-and-trends-of-health-care.md",
+   "heading": "infection control has helped decrease surgical infections that previously killed many patients"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q029",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does a first responder maintain at the scene besides providing basic emergency care?",
+  "choices": [
+   "A sterile field",
+   "A fee schedule",
+   "A patient chart",
+   "Safety and infection control"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch03-careers-in-health-care.md",
+   "heading": "maintains safety and infection control at the scene, and provides basic emergency"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
+ },
+ {
+  "id": "hb-u9-q030",
+  "event_id": "hosa-bowl",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What should a health care worker do when alert to a safety hazard in any area?",
+  "choices": [
+   "Make every effort to correct or eliminate it as quickly as possible",
+   "Ignore it if it is small",
+   "Leave it for the next shift",
+   "Report it only at the end of the year"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/hosa-bowl/sources/markdown/ch05-legal-and-ethical-responsibilities.md",
+   "heading": "Be alert to safety hazards in any area and make every effort to correct or eliminate such hazards as quickly as possible"
+  },
+  "objective_id": "o-rest",
+  "support": "source"
  }
 ]

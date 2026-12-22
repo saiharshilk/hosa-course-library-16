@@ -12,7 +12,7 @@
   "category": "sources",
   "severity": "high",
   "status": "open",
-  "issue": "Several official references are not in the repo or are not usable: Scott and Bell, Taber's (not converted), MedlinePlus Magazine, The First Fifty Years, the current HOSA website and ILC guide, and the In Brief edition of Robert's Rules (the full 12th edition was used). DHO chapters on safety and infection control (14-15) are missing, so the safety and infection part of the 40% topic has no items.",
+  "issue": "Several official references are not in the repo or not usable: Scott and Bell, Taber's (not converted), MedlinePlus Magazine, The First Fifty Years, the current HOSA website and ILC guide, and the In Brief edition of Robert's Rules (the full 12th edition was used). DHO chapters on safety and infection control (14-15) are missing; seven safety and infection-control items were added from mentions in other chapters (OSHA bloodborne standards, CDC precautions, jewelry, first responders), but the topic is thin.",
   "affects": "all"
  },
  {
@@ -46,5 +46,13 @@
   "status": "open",
   "issue": "Medical terminology items use the word-part figure only; prefixes and suffixes lists did not convert as text. Facts follow one edition of one textbook.",
   "affects": "u5"
+ },
+ {
+  "id": "hb07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Searched all converted chapters for safety and infection-control content and added seven items; checked that each new item's heading exists in its source file.",
+  "affects": "u9"
  }
 ]
