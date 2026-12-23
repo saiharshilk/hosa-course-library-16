@@ -46,5 +46,13 @@
   "status": "open",
   "issue": "Medical facts (hypertension, CABG, DALY, birth weight limits, IL-6) were taken as stated by the author, not independently verified.",
   "affects": "u4,u5,u7"
+ },
+ {
+  "id": "wh07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Checked 14 numeric and risky facts against the source text (life expectancy, infant mortality, incomes, child percentages, hospital data shares, birth weight limits, DALY). All match. One item was corrected: the neighborhood heart-disease finding applies to white subjects only (for black subjects the risk was 24 percent greater), so the stem now says white subjects.",
+  "affects": "u4"
  }
 ]
