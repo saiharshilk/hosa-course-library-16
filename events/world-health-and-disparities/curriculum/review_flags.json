@@ -1,0 +1,58 @@
+[
+ {
+  "id": "wh01",
+  "category": "license",
+  "severity": "high",
+  "status": "open",
+  "issue": "The book and web pages are `copyrighted` in the manifest and card text follows them closely. Confirm rights before publishing in a public app.",
+  "affects": "all"
+ },
+ {
+  "id": "wh02",
+  "category": "sources",
+  "severity": "high",
+  "status": "open",
+  "issue": "Our World in Data, KFF, the full WHO health equity fact sheets and Q&A, and further NIMHD pages are not in the repo. Questions on the official test plan topics that depend on them (for example statistics, insurance, costs, global comparisons) have few or no items; only the three guideline sample questions touch them.",
+  "affects": "all"
+ },
+ {
+  "id": "wh03",
+  "category": "currency",
+  "severity": "high",
+  "status": "open",
+  "issue": "The repo book is Barr's *Health Disparities in the United States* with data to about 2018; its edition is not stated in the converted pages and may differ from the latest edition the guideline names. Statistics (percentages, dollar amounts) may be out of date. The NIMHD and WHO pages are snapshots that change.",
+  "affects": "u2,u3,u6"
+ },
+ {
+  "id": "wh04",
+  "category": "quality",
+  "severity": "medium",
+  "status": "open",
+  "issue": "Items are single-sentence facts taken from the chapters; the sources contain OCR slips. Chapters 8-10 (treatment, 20% of the test) are covered by 30 questions drawn mostly from the first part of each chapter. Answer options were lengthened by hand for many items.",
+  "affects": "all"
+ },
+ {
+  "id": "wh05",
+  "category": "coverage",
+  "severity": "medium",
+  "status": "open",
+  "issue": "The essay tiebreaker is not covered; no essay prompts or rubric are included.",
+  "affects": "all"
+ },
+ {
+  "id": "wh06",
+  "category": "medical",
+  "severity": "low",
+  "status": "open",
+  "issue": "Medical facts (hypertension, CABG, DALY, birth weight limits, IL-6) were taken as stated by the author, not independently verified.",
+  "affects": "u4,u5,u7"
+ },
+ {
+  "id": "wh07",
+  "category": "review",
+  "severity": "low",
+  "status": "resolved",
+  "issue": "Checked 14 numeric and risky facts against the source text (life expectancy, infant mortality, incomes, child percentages, hospital data shares, birth weight limits, DALY). All match. One item was corrected: the neighborhood heart-disease finding applies to white subjects only (for black subjects the risk was 24 percent greater), so the stem now says white subjects.",
+  "affects": "u4"
+ }
+]

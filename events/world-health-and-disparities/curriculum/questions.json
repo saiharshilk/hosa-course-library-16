@@ -1,0 +1,3278 @@
+[
+ {
+  "id": "wh-u1-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does infant mortality estimate?",
+  "choices": [
+   "Of a thousand babies born alive, how many die before their first birthday",
+   "How many mothers in a thousand die during childbirth",
+   "How many babies in a thousand are born to teenage mothers",
+   "How many babies in a thousand are born underweight each year"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-introduction-to-the-social-roots-of-health-disparities.md",
+   "heading": "Infant mortality estimates the following statistic: of a thousand babies born alive, how many will die before their first birthday"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which country in the countries listed in Chapter 1 had the highest infant mortality rate?",
+  "choices": [
+   "Switzerland",
+   "The United States",
+   "Japan",
+   "Canada"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-introduction-to-the-social-roots-of-health-disparities.md",
+   "heading": "We see that the United States has the highest infant mortality rate of any of the countries listed"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which country has the lowest infant mortality rate, according to 2016-2017 OECD data (sample question)?",
+  "choices": [
+   "Canada",
+   "The United States",
+   "Japan",
+   "Switzerland"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-01-world-health-and-disparities-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "According to 2016-2017 OECD data, which of the following countries has the lowest infant"
+  },
+  "objective_id": "o-what",
+  "support": "guidelines"
+ },
+ {
+  "id": "wh-u1-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How did US life expectancy change after rising every year since 1950, according to the National Center for Health Statistics?",
+  "choices": [
+   "It kept rising every year",
+   "It stayed the same for 10 years",
+   "It rose faster than ever",
+   "It fell for two consecutive years"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-introduction-to-the-social-roots-of-health-disparities.md",
+   "heading": "After rising consistently every year since 1950, life expectancy in the United States fell for two consecutive years"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Which agency is described as the principal government data source that tracks population health statistics?",
+  "choices": [
+   "The National Center for Health Statistics",
+   "The Census Bureau",
+   "The National Institutes of Health",
+   "The World Health Organization"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-introduction-to-the-social-roots-of-health-disparities.md",
+   "heading": "the National Center for Health Statistics, the principal government data source that tracks population health statistics"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How does the United States compare with other developed countries in the share of its economy spent on health care?",
+  "choices": [
+   "It spends the least of all of the developed nations",
+   "It spends much more than any other developed country",
+   "It spends much less than the average of all other nations",
+   "It spends about the same share as most of the other nations"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-introduction-to-the-social-roots-of-health-disparities.md",
+   "heading": "We spend much more of our national economy on health care than any other developed country in the world"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What did the expansion in access to health insurance under the ACA contribute to?",
+  "choices": [
+   "An end to the insurance premiums for working families",
+   "A decline in the number of people who seek care",
+   "Some of the most recent increases in health care costs",
+   "A drop in the overall cost of care for every patient"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-introduction-to-the-social-roots-of-health-disparities.md",
+   "heading": "Some of the most recent increases in health care costs are a result of the expansion in access to health insurance under the Affordable Care Act"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "How many people, mostly in low- to moderate-income working families, had no health insurance in 2012?",
+  "choices": [
+   "480 million",
+   "14 million",
+   "4.8 million",
+   "48 million"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-introduction-to-the-social-roots-of-health-disparities.md",
+   "heading": "in 2012, two years after the Affordable Care Act (ACA) was signed into law, 48 million people"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What are deaths of despair and the opioid epidemic strongly associated with?",
+  "choices": [
+   "Social, racial, economic and geographic differences among groups",
+   "Individual lifestyle choices only, with no group differences at all",
+   "Age differences among the members of a population only",
+   "Genetic differences among the members of a population only"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-introduction-to-the-social-roots-of-health-disparities.md",
+   "heading": "deaths of despair and the opioid epidemic are strongly associated with social, racial and ethnic, economic, as well as geographic differences among population groups"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "In the WHO health equity text, what shapes the distribution of power and resources?",
+  "choices": [
+   "Individual genetics and personal choices made by each person",
+   "Structural determinants with social norms and institutional processes",
+   "The weather and the climate of the place where people live",
+   "The size of the hospitals and clinics in each country"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "Structural determinants (political, legal, and economic) with social norms and institutional processes shape the distribution of power and resources"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "Where do people’s conditions that shape health occur, according to the WHO text?",
+  "choices": [
+   "Only at the doctor’s office during a scheduled visit",
+   "Only in the hospitals and clinics where people get care",
+   "Where people are born, grow, live, work, play and age",
+   "Only in the schools where children study each day"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "the conditions in which people are born, grow, live, work, play"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What can worsen people’s living conditions, according to the WHO text?",
+  "choices": [
+   "Only air quality and the weather in the place where people live",
+   "Only age and the number of hospitals found nearby their homes",
+   "Only a lack of exercise and a poor diet among the people in a place",
+   "Discrimination, stereotyping and prejudice based on race, sex or age"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "People’s living conditions are often made worse by discrimination, stereotyping, and prejudice"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "According to the WHO, how many years could be added to a person’s life expectancy if primary care interventions were increased in low and middle-income countries (sample question)?",
+  "choices": [
+   "3.7 years",
+   "3.4 years",
+   "2.7 years",
+   "2.4 years"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-01-world-health-and-disparities-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "how many years could be added to a person’s life expectancy if"
+  },
+  "objective_id": "o-what",
+  "support": "guidelines"
+ },
+ {
+  "id": "wh-u1-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What does the WHO text say is the backbone of actions needed to achieve equity?",
+  "choices": [
+   "Hospital construction and the purchase of new equipment",
+   "Data and evidence: knowledge, monitoring and analysis",
+   "Larger insurance plans and lower premiums for families",
+   "New vaccines and the research done in laboratories"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "Data and evidence Knowledge, monitoring, and analysis make up the backbone of actions needed to achieve equity"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u1-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u1",
+  "level": 1,
+  "stem": "What must be central to a country’s health information system, according to the WHO text?",
+  "choices": [
+   "Ranking doctors",
+   "Counting hospital beds",
+   "Monitoring health inequality",
+   "Tracking drug prices"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "must be central to a country’s health information system"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Who provided the definition of health that the US medical profession relied on for much of the twentieth century?",
+  "choices": [
+   "Hippocrates",
+   "President Kennedy",
+   "The WHO director",
+   "Sociologist Andrew Twaddle"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "Sociologist Andrew Twaddle provided a definition of health that the US medical profession relied on for much of the twentieth century"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What does the medical model of health focus on?",
+  "choices": [
+   "Physical health and the absence of abnormal signs and symptoms",
+   "Social health and the support given by friends",
+   "Mental health and the ability to perform social roles",
+   "Quality of life and a person’s perception of well-being"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "Physical Health: The Medical Model"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "According to the functional view, a person with abnormal signs who can perform customary roles and tasks should be considered what?",
+  "choices": [
+   "Disabled",
+   "Healthy",
+   "Hospitalized",
+   "Ill"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "a person with a medical condition that consistently has abnormal signs or symptoms who is nonetheless able to"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is the ultimate outcome that the three aspects of health affect, according to the text?",
+  "choices": [
+   "Life expectancy only",
+   "Insurance status",
+   "Quality of life",
+   "Hospital cost"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "the ultimate thing we should be measuring: quality of life"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Under the model discussed, what leads to a feeling of poor general health?",
+  "choices": [
+   "A low income and a lack of education in the household",
+   "Age and the number of years of work in the person’s life",
+   "Poor weather and the lack of fresh air in the home",
+   "The reduction of functional status in response to perceived illness"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "it is the reduction of functional status in response to perceived illness that leads to a feeling of poor general health"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "In the model described, what do biological and physical abnormalities represent?",
+  "choices": [
+   "The fundamental causes of poor health",
+   "Only the symptoms that patients choose to report",
+   "Only the billing codes used by a doctor’s office",
+   "The final outcomes of the model in a person’s life"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "In their model, biological and physical abnormalities are the fundamental causes of poor health"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which health behaviors are listed as associated with adverse outcomes and seemingly within an individual’s control?",
+  "choices": [
+   "Income, wealth and education, which measure the SES of a person",
+   "Obesity, smoking, poor diet, alcohol abuse and drug abuse",
+   "Age, sex and race, which are not behaviors that people choose",
+   "Housing, jobs and neighborhoods, which are environments for people"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "obesity smoking lack of exercise high cholesterol poor diet alcohol abuse drug abuse"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What hidden danger is raised about expecting people with unhealthy behaviors to overcome them?",
+  "choices": [
+   "Reducing the number of visits that patients make to doctors",
+   "Raising insurance costs and the rates charged to patients",
+   "Blaming the person for the behavior and the resulting ill health",
+   "Overusing drugs to treat the unhealthy behaviors seen"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "Should we then blame the person for that behavior and for the resulting ill health"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What is a principal contributor to reduced life expectancy in a state?",
+  "choices": [
+   "The number of doctors",
+   "The number of hospitals",
+   "The state’s weather",
+   "The rate of infant mortality"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "A principal contributor to reduced life expectancy is the rate of infant mortality within a state"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What must be true for an infant death to count in the infant mortality rate?",
+  "choices": [
+   "The infant must be born alive",
+   "The infant must be born at term",
+   "The infant must be a first child",
+   "The infant must live past one month"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "In order for the death of an infant to be seen as contributing to the infant mortality rate, the infant must be born alive"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "In Western countries, what does being born alive mean?",
+  "choices": [
+   "With a birth weight above 2,500 grams at the time of birth",
+   "With a spontaneous heartbeat and other signs of vital organ functioning",
+   "With a birth certificate that is signed by a physician",
+   "With a name that has been chosen by the parents"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "In Western countries this means with a spontaneous heartbeat and other signs of vital organ functioning"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What does DALY stand for?",
+  "choices": [
+   "Death-adjusted lifetime",
+   "Daily adjusted living year",
+   "Disability-adjusted life year",
+   "Disease-associated life year"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "disability-adjusted life year (DALY)"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "What does a DALY estimate?",
+  "choices": [
+   "The number of doctors available for each person in a country",
+   "The cost of a hospital stay for a patient with the disease",
+   "The share of a country’s people who have been vaccinated",
+   "The magnitude of the burden created by a disease or condition"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "DALY provides a means of estimating the magnitude of the burden created by a disease or condition"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Living one year with a disease that reduces functioning by 50 percent costs how many DALYs?",
+  "choices": [
+   "0.50 DALY",
+   "1 DALY",
+   "5 DALYs",
+   "0.05 DALY"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "living one year with a disease that reduces one’s level of functioning by 50 percent would mean the loss of 0.50 DALY"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which life expectancy values are given for male and female babies?",
+  "choices": [
+   "81.1 for males and 76.1 for females",
+   "76.1 years for males and 81.1 years for females",
+   "76.1 for both",
+   "70.1 for males and 75.1 for females"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "expectancy of 76.1 years for male babies and 81.1 years for female babies"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u2-q016",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u2",
+  "level": 1,
+  "stem": "Which agencies report standard indicators for comparing health status globally?",
+  "choices": [
+   "Only local hospitals and the doctors who work in them",
+   "Only schools and the teachers who work in them",
+   "Agencies such as the World Health Organization",
+   "Only insurance companies and the plans they offer"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch02-what-is-health-how-should-we-define-it-how-should-we-measure-it.md",
+   "heading": "standard indicators gathered and reported by agencies such as the World Health Organization (WHO)"
+  },
+  "objective_id": "o-what",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What are the three ways SES is often measured?",
+  "choices": [
+   "Race, age and sex",
+   "Insurance, diet and exercise",
+   "Weight, height and blood pressure",
+   "Income, occupational status and education"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "Beyond income and occupational status, the level of education one has completed is a third way in which SES is often measured"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Why are income and education described as two sides of the same SES coin?",
+  "choices": [
+   "They are strongly associated with each other",
+   "They are measured by the same agency",
+   "They are the same number",
+   "They are unrelated"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "we should view income and education as two sides of the same SES coin"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What is the usual relationship between education and health?",
+  "choices": [
+   "Only wealth, and not education, affects a person’s health",
+   "Those with higher levels of education will typically enjoy better health",
+   "Higher education has no relationship with a person’s health",
+   "Higher levels of education lead to worse health outcomes"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "Those with higher levels of education will typically enjoy better health"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What do the Whitehall study and the Black Report examine?",
+  "choices": [
+   "The effect of diet on the weight of workers in an office",
+   "The effect of weather and climate on the health of workers",
+   "The status of one’s occupation and its link to health",
+   "The cost of insurance for workers in the civil service"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "status of one’s occupation is also strongly"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What did the Whitehall study find about blue-collar and white-collar British Civil Service workers?",
+  "choices": [
+   "Only women differed between the groups of workers studied",
+   "There was no difference in death rates between the two groups",
+   "White-collar workers were more likely to die from many causes",
+   "Blue-collar workers were more likely to die from a variety of causes"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "blue-collar workers in the British Civil Service are more likely than white-collar workers to die"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What was notable about the setting of the Black Report and the Whitehall study?",
+  "choices": [
+   "Care was available to all under the British National Health Service",
+   "Care was provided only to those who could afford to pay",
+   "Insurance was required for every person who needed care",
+   "There was no health care available to the people studied"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "Both the Black Report and the Whitehall study were in a country that had health care available to all under the British National Health Service"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What does the downward gradient between income percentile and health describe?",
+  "choices": [
+   "Health is unrelated to the income of the people in the groups",
+   "Lower income percentiles report poor or fair health more often",
+   "Only the poorest group shows any change in its reported health",
+   "Higher income percentiles report poor or fair health more often"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "There is a consistent downward gradient for the relationship between income percentile and the percentage reporting poor or fair health"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Where was a long-term study of health and SES conducted in California?",
+  "choices": [
+   "Los Angeles County",
+   "Orange County",
+   "Alameda County",
+   "San Diego County"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "a long-term study conducted not in England and Wales, but in Alameda County"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What does long-term low social position eventually lead to?",
+  "choices": [
+   "Higher wealth and better access to care over a lifetime",
+   "No change in health and no change in SES for the person",
+   "Better health outcomes and a longer life for the person",
+   "Both low SES and poor health outcomes"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "It is the long-term effects of occupying a low position in the overall social hierarchy that eventually leads both to low SES and to poor health outcomes"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Is the association between social position and social outcomes limited to the poor?",
+  "choices": [
+   "No, it is continuous and spans all levels of social status",
+   "Yes, it appears only among the richest people in a society",
+   "Yes, it appears only among the poorest people in a society",
+   "No, it is random and does not follow any pattern at all"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "this association between social position and social outcomes is a continuous one that spans all levels of social status"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What did a study of adults over 50 find about pain and education or wealth?",
+  "choices": [
+   "Only education, and not wealth, was related to pain scores",
+   "Pain scores were lower with each increase in education or wealth",
+   "Pain scores did not vary by education or by wealth at all",
+   "Pain scores were higher with each increase in wealth"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "pain scores monotonically lower with each categorical increase in education or wealth"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What do cardiologists report about SES and cardiovascular disease outcomes (2018)?",
+  "choices": [
+   "No association between SES and the outcomes of CVD",
+   "An association only for wealth, and not for income or education",
+   "An association between SES and outcomes of CVD",
+   "An association only for age, and not for any SES measure"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "a group of leading cardiologists nationally published a report on the association between socioeconomic status (SES) and the outcomes of CVD"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "Which two countries did Martinson (2012) compare for the income gradient in health?",
+  "choices": [
+   "France and Germany",
+   "Canada and Japan",
+   "Mexico and Spain",
+   "The United States and England"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "Martinson (2012) made a direct comparison between the United States and England"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What does the author say about measuring SES by income?",
+  "choices": [
+   "Sometimes individual income, sometimes the household’s total income",
+   "Only the taxes a person pays are ever used for measuring SES",
+   "Only the income of the individual is ever used for SES",
+   "Only a person’s total wealth is ever used for measuring SES"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "Sometimes I use the income earned by an individual; sometimes, the total income earned by all the people in the household"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u3-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u3",
+  "level": 1,
+  "stem": "What must one be willing to do to succeed in getting an education that includes a college or graduate degree?",
+  "choices": [
+   "Avoid any investment of time and effort",
+   "Postpone the payoff for the investment of time and effort",
+   "Leave school after the first year of study",
+   "Receive the payoff for the work right away"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch03-the-relationship-between-socioeconomic-status-and-health.md",
+   "heading": "one must be willing to postpone the payoff for one’s investment of time and effort"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which part of the brain performs a thermostatic function and triggers the stress response?",
+  "choices": [
+   "The cerebellum",
+   "The occipital lobe",
+   "The hypothalamus",
+   "The brainstem"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "The part of the brain that performs this thermostatic function is the hypothalamus"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which hormone from the adrenal gland is slower to kick in and slower to turn off?",
+  "choices": [
+   "Thyroxine",
+   "Estrogen",
+   "Insulin",
+   "Cortisol"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "Cortisol is slower to kick in, but also slower to turn off"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "When does the stress system work best?",
+  "choices": [
+   "When stress comes in well-defined increments",
+   "When stress is constant and lasts for many years in a row",
+   "When stress arrives without warning and without any break",
+   "When stress is completely absent from a person’s daily life"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "This system works best when stress comes in well-defined increments"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Which cells are among the most important adversely affected by chronic stress?",
+  "choices": [
+   "Red blood cells that carry the oxygen around the whole body",
+   "Cells lining the arteries and arterioles",
+   "Bone cells that make up the skeleton of the whole body",
+   "Skin cells that cover the surface of the whole body"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "the cells that line the inside of the arteries and smaller arterioles"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What is interleukin-6 (IL-6)?",
+  "choices": [
+   "A food additive that is added to the processed foods we eat",
+   "A type of insurance plan that is for low-income families",
+   "A biochemical substance that is a biomarker",
+   "A kind of hospital that treats the patients with stress"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "A third biomarker that contributes to this process is a biochemical substance called interleukin-6 (IL-6)"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What does chronic inflammation within a cell release?",
+  "choices": [
+   "Vitamins that the body uses to build healthy tissue",
+   "Antibodies that protect the body against new infections",
+   "Insulin that is needed to lower the blood sugar level",
+   "Biochemical markers of cellular injury"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "Chronic inflammation within a cell in turn leads to the release of certain biochemical markers of cellular injury"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What can vascular inflammation lead to?",
+  "choices": [
+   "Scarring within the cell and the formation of calcium deposits",
+   "Faster healing of the vessels and stronger vessel walls",
+   "Stronger arteries that bring more blood to the heart",
+   "Lower blood pressure and a slower pulse in the person"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "This inflammation can cause injury to these vascular cells, which can then lead to scarring within the cell and the formation of calcium deposits"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What did the Whitehall study measure in high- and low-status workers?",
+  "choices": [
+   "Vision",
+   "Blood pressure",
+   "Weight",
+   "Height"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "measured the blood pressure of a group of high-status workers and a comparable group of lower-status workers"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What is hypertension strongly associated with?",
+  "choices": [
+   "Lower cholesterol and weight loss in the person with it",
+   "Better health and a longer life for the person with it",
+   "Heart attacks, stroke, kidney disease and other illnesses",
+   "Faster healing and stronger bones in the person with it"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "Elevated blood pressure (hypertension) is strongly associated with increased rates of heart attacks, stroke, kidney disease, and other illnesses"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What can social capital include?",
+  "choices": [
+   "Only the money a person keeps in the bank for the future",
+   "Only the years of education that a person has completed",
+   "Only the property that a person owns in the neighborhood",
+   "Community material resources and the strength of social networks"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "social capital can take many forms, including the material resources available within one’s community as well as the strength of the social networks"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What do neighborhoods commonly develop that affect behavior and connectedness?",
+  "choices": [
+   "Norms, sometimes formal and sometimes informal",
+   "Hospitals that treat the people who live in the area",
+   "Insurance plans that cover the people who live in the area",
+   "Taxes that are paid by the people who live in the area"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "Neighborhoods will commonly develop common"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "For white subjects, how did heart disease risk for a low-income person in a high-status neighborhood compare with a high-income person in a low-status neighborhood?",
+  "choices": [
+   "It did not exist for any group of people in the study",
+   "It was the same as for a high-income person in a low-status neighborhood",
+   "It was higher than for any other group in the study",
+   "It was lower than for any other group in the study"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "the risk of heart disease for a low-income subject living in a high-status neighborhood was the same as for a high-income individual living in a low-status neighborhood"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "What was found about the Jackson cold index and social networks?",
+  "choices": [
+   "It was used to measure income in a group of households",
+   "It was used to measure blood pressure in a group of workers",
+   "It was used to detect the presence of a cold in a study of social networks",
+   "It was used to measure education in a group of students"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "Subjects had an increased score on the Jackson cold index, a previously validated means of detecting the presence of a cold"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Where is the epidemic of deaths from prescription opioids occurring largely?",
+  "choices": [
+   "In hospitals, mostly affecting older adults with insurance",
+   "In large cities, mostly affecting young adults with high income",
+   "In schools, mostly affecting children of all backgrounds",
+   "In rural areas, affecting middle-aged whites with low education"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "the epidemic of deaths from prescription opioids is occurring largely in rural areas, and largely affecting middle-aged whites with low levels of education"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u4-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u4",
+  "level": 1,
+  "stem": "Who is at the top of the social ladder?",
+  "choices": [
+   "The people with the most money, most education and best jobs",
+   "The people with the most insurance plans and the best doctors",
+   "The people with the largest families and the most children",
+   "The people with the most hobbies and the most free time"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch04-understanding-how-low-social-status-leads-to-poor-health.md",
+   "heading": "At the top of the ladder are the people who are the best off, those who have the most money, most education, and best jobs"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What do the two definitions of race in the text describe?",
+  "choices": [
+   "A language group and a religious group that share a common custom",
+   "A common-ancestor family group and a physical appearance category",
+   "A country of birth and the city where a person now lives today",
+   "A weight and a height that are used to classify people at birth"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "race is “a group of people belonging to the same family and descended from a common ancestor.” The second concept approaches race as categorizing people based on differences in physical appearance"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Which federal agency is charged with measuring and categorizing the US population?",
+  "choices": [
+   "The National Institutes of Health",
+   "The Centers for Disease Control and Prevention",
+   "The US Census Bureau",
+   "The Food and Drug Administration"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "The US Census Bureau is the federal agency charged with measuring and categorizing the US population"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What does the Census Bureau treat race and ethnicity as?",
+  "choices": [
+   "The same category, with no difference between the two",
+   "Fixed biologic types that can be shown by a blood test",
+   "Unrelated categories that have no overlap in practice",
+   "Separate categories that substantially overlap in practice"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "Despite being approached as separate categories by the US Census Bureau, a close examination of the way race and ethnicity are defined and used reveals substantial overlap"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "How does the Census Bureau define race?",
+  "choices": [
+   "As a person’s self-identification with one or more social groups",
+   "As a genetic test result that places a person in a group",
+   "As a person’s country of birth, as shown on the census form",
+   "As a skin color chart that is used by the census workers"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "The Census Bureau defines race as a person’s self-identification"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What was the infant mortality rate for babies born to white mothers, for the year described?",
+  "choices": [
+   "0.49 per 1,000",
+   "4.9 per 1,000 live births",
+   "14.9 per 1,000",
+   "49 per 1,000"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "the infant mortality rate for babies born to white mothers was 4.9 per 1,000 live births"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is a main contributor to the difference in infant mortality between black and white mothers’ babies?",
+  "choices": [
+   "More prenatal visits among the black mothers in the group",
+   "Higher birth weights among babies born to black mothers",
+   "Much higher frequency of low birth weight among babies born to black mothers",
+   "More breastfeeding among the black mothers in the group"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "much higher frequency with which babies born to black mothers are underweight"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is low birth weight (LBW)?",
+  "choices": [
+   "Weighing less than 5,000 grams",
+   "Weighing more than 2,500 grams",
+   "Weighing less than 1,500 grams",
+   "Weighing less than 2,500 grams"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "low birth weight (LBW) (weighing less than 2,500 grams)"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What is very-low birth weight (VLBW)?",
+  "choices": [
+   "Weighing less than 1,500 grams",
+   "Weighing less than 3,500 grams",
+   "Weighing less than 500 grams",
+   "Weighing less than 2,500 grams"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "very-low birth weight (VLBW) (weighing less than 1,500 grams)"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "Does the sickle cell mutation define a person as belonging to a certain race?",
+  "choices": [
+   "Only in the US",
+   "No",
+   "Yes, always",
+   "Yes, for some groups"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "the presence of the sickle cell mutation does not define a person as belonging to a certain race"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What question does the chapter ask about disparities between racial/ethnic groups?",
+  "choices": [
+   "Are they due to the color of the hospital walls in a city?",
+   "Are they due to the age of the people in each of the groups?",
+   "Are they due to biologic factors or social or cultural factors?",
+   "Are they due to the weather in the places where groups live?"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "Are they due to biologic factors, or are they due to social or cultural factors"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "How is a person of Hispanic, Latino or Spanish origin identified on the census?",
+  "choices": [
+   "By a genetic test done on a sample from the person",
+   "By a language test given to the person in the home",
+   "By a skin tone check done by the census worker",
+   "By a separate question about origin"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "Is this person of Hispanic, Latino, or Spanish origin"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "If race is continent of origin and ethnicity is narrower roots with religious or cultural roots, which should be used for health status?",
+  "choices": [
+   "The text raises this as an unresolved question",
+   "Ethnicity only, since it is the narrower of the two categories",
+   "Neither one, since neither is useful for health data",
+   "Race only, since it is the broader of the two categories"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "which category should we use in evaluating the health status or health risks of the US population"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "How are New England Protestants and Russian Jews classified by common perception and government policy?",
+  "choices": [
+   "As Hispanic",
+   "As white",
+   "As black",
+   "As Asian"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "New England Protestants and Russian Jews, by both common perception and government policy, are white"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "How does the text describe the use of the concept of race?",
+  "choices": [
+   "As a fixed legal category that has not changed since the year 1700",
+   "As a biological certainty that is shown by genetic testing alone",
+   "As a social construction that is not grounded in science",
+   "As a category that is defined by blood tests and nothing else"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "this use of the concept of race is a social construction—that is, it is based on a common understanding that evolves over time among a particular social group, and that is not grounded in science"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "What did the genetics researchers find about the geographic patterning of groups?",
+  "choices": [
+   "It matched the recognized continents exactly in every case",
+   "It did not exist, since the groups were all mixed together",
+   "It matched the borders of countries exactly in every case",
+   "It overlapped substantially, but not completely, with the recognized continents"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "the patterning overlapped substantially (but not completely) with the recognized continents"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u5-q016",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u5",
+  "level": 1,
+  "stem": "In Shakespeare’s time, how were Moors, as in Othello, considered?",
+  "choices": [
+   "As black, in the same group as sub-Saharan Africans",
+   "As Asian, in the same group as people from East Asia",
+   "As Native American, in the same group as the first peoples",
+   "As white, in the same group as northern Europeans"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch05-race-ethnicity-and-health.md",
+   "heading": "was writing Othello, Moors were considered to be black—in the same group as sub-Saharan Africans"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is a principal measure of SES that is strongly associated with income and health?",
+  "choices": [
+   "Height",
+   "Educational attainment",
+   "Hair color",
+   "Birth month"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch06-race-ethnicity-socioeconomic-status-and-health.md",
+   "heading": "educational attainment is a principal measure of SES, and is strongly associated with other measures of SES, such as income, and with health status"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What was the 2017 median income for full-time workers with only a high school diploma?",
+  "choices": [
+   "$31,121",
+   "$59,005",
+   "$39,005",
+   "$19,005"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch06-race-ethnicity-socioeconomic-status-and-health.md",
+   "heading": "the median income for full-time workers with only a high school diploma was $39,005"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What was the 2017 median income for full-time workers who never finished high school?",
+  "choices": [
+   "$39,005",
+   "$21,121",
+   "$51,121",
+   "$31,121"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch06-race-ethnicity-socioeconomic-status-and-health.md",
+   "heading": "for those workers who never finished high school the median income was $31,121"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Why is household income lower, on average, for blacks and Hispanics?",
+  "choices": [
+   "Lower average education",
+   "Fewer children",
+   "More hours worked",
+   "Higher spending"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch06-race-ethnicity-socioeconomic-status-and-health.md",
+   "heading": "Given the lower level of education of blacks and Hispanics on average, their household income is correspondingly lower"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What does the fundamental cause model say about racism?",
+  "choices": [
+   "Racism is caused by SES and has no effect of its own on health",
+   "Racism causes health differences independent of SES",
+   "Racism affects only a person’s income and not a person’s health",
+   "Racism has no effect on health once SES has been considered"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch06-race-ethnicity-socioeconomic-status-and-health.md",
+   "heading": "racism is a fundamental cause of racial differences in health and mortality independent of SES"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What was consistently associated with preterm birth and low birth weight among black women?",
+  "choices": [
+   "The level of rainfall",
+   "The level of exercise",
+   "The level of racial segregation",
+   "The level of schooling alone"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch06-race-ethnicity-socioeconomic-status-and-health.md",
+   "heading": "a consistent association between the level of segregation experienced by black women and both preterm birth and low birth weight"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What share of children ages 0-17 lived in poverty in 2015?",
+  "choices": [
+   "75 percent",
+   "50 percent",
+   "2 percent",
+   "20 percent"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch07-children-s-health-disparities.md",
+   "heading": "In 2015 20 percent of all children ages 0-17 lived in poverty"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What share of children lived in counties with air pollution above national standards in 2015?",
+  "choices": [
+   "59 percent",
+   "99 percent",
+   "19 percent",
+   "9 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch07-children-s-health-disparities.md",
+   "heading": "59 percent of children lived in counties with air pollution above national standards"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What share of children lived in substandard housing in 2015?",
+  "choices": [
+   "3 percent",
+   "39 percent",
+   "73 percent",
+   "13 percent"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch07-children-s-health-disparities.md",
+   "heading": "39 percent of children lived in substandard housing"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Children below the poverty line are how likely to be exposed to high traffic density compared with children at three times poverty?",
+  "choices": [
+   "Equally likely",
+   "Half as likely",
+   "More than twice as likely",
+   "Not at all likely"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch07-children-s-health-disparities.md",
+   "heading": "Children living below the poverty line are more than twice as likely as children at or above three times the poverty line to be exposed to high traffic density"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What share of children had been diagnosed with asthma at some time in 2015?",
+  "choices": [
+   "33 percent",
+   "63 percent",
+   "3 percent",
+   "13 percent"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch07-children-s-health-disparities.md",
+   "heading": "In 2015 13 percent of children had been diagnosed with asthma at some time in their lives"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "How did black-white disparities in illnesses such as asthma change over time?",
+  "choices": [
+   "They grew significantly larger",
+   "They reversed",
+   "They disappeared",
+   "They stayed identical"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch07-children-s-health-disparities.md",
+   "heading": "for certain illnesses such as asthma, black-white disparities grew"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "What is infant mortality usually used as a measure of?",
+  "choices": [
+   "The health of schools",
+   "The health of women",
+   "The health of men",
+   "The health of hospitals"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch07-children-s-health-disparities.md",
+   "heading": "we usually use comparative rates of infant mortality as a measure of the health of women"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "Early child adversity has been linked to which conditions?",
+  "choices": [
+   "Only asthma and other lung diseases in the later years of life",
+   "Only broken bones and other injuries in the later years of life",
+   "Smoking, substance abuse, obesity, heart disease and depression",
+   "Only colds and other short infections in the later years of life"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch07-children-s-health-disparities.md",
+   "heading": "Early child adversity . . . has been linked to myriad chronic conditions associated with premature mortality: smoking, substance abuse, obesity, cardiovascular disease, depression, and attempted suicide"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u6-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u6",
+  "level": 1,
+  "stem": "For what share of children of Mexican immigrants in the 2009 study had neither parent finished high school?",
+  "choices": [
+   "29 percent",
+   "79 percent",
+   "9 percent",
+   "49 percent"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch07-children-s-health-disparities.md",
+   "heading": "For 49 percent, neither parent finished high school"
+  },
+  "objective_id": "o-dd",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What report did the IOM publish in 2003?",
+  "choices": [
+   "Unequal Treatment: Racial and Ethnic Disparities in Healthcare",
+   "Crossing the Quality Chasm: A New Health System for the 21st Century",
+   "The Black Report: Inequalities in Health in Britain after the War",
+   "To Err Is Human: Building a Safer Health System for the Nation"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "In 2003 the IOM published a report describing their findings titled Unequal Treatment: Confronting Racial and Ethnic Disparities in Healthcare"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is the National Academy of Medicine’s former name?",
+  "choices": [
+   "The National Institutes of Health",
+   "The Institute of Medicine",
+   "The Public Health Service",
+   "The Medical Board"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "the National Academy of Medicine (formerly the Institute of Medicine [IOM])"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What does the National Academy of Medicine do?",
+  "choices": [
+   "Sets the insurance premiums charged by the health plans of a state",
+   "Licenses the doctors who work in each of the states of the nation",
+   "Advises the government on medical science and health policy",
+   "Runs hospitals for the people who cannot pay for their own care"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "the government on the application of medical science to health policy"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What does CABG stand for?",
+  "choices": [
+   "Coronary angiogram balloon guide",
+   "Chronic artery blockage grade",
+   "Cardiac arterial blood gas",
+   "Coronary artery bypass graft"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "Coronary artery bypass graft (referred to by its acronym, CABG"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "In CABG, what does the surgeon do?",
+  "choices": [
+   "Grafts a piece of vein into the clogged artery to bypass the clog",
+   "Replaces the whole heart with a heart from a donor",
+   "Removes the clogged artery and leaves the space empty",
+   "Implants a pacemaker in the chest to keep the rhythm"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "a surgeon cuts out a small piece of a vein from the patient’s lower leg and grafts it into the clogged artery in such a way that it bypasses the clog"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What is angina?",
+  "choices": [
+   "A disease of the heart valves that is present at birth",
+   "Severe chest pain triggered when the heart is under increased workload",
+   "A kind of stroke that affects one side of the body",
+   "A type of irregular heartbeat that comes on at night"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "severe pains in the chest triggered when the heart is under an increased work load such as exercise (referred to as angina)"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What did Wong and colleagues find about black men with localized prostate cancer?",
+  "choices": [
+   "They had significantly shorter travel times for follow-up care",
+   "They did not travel at all for the follow-up monitoring",
+   "They had significantly longer travel times to see a physician for follow-up",
+   "They had travel times equal to the other men in the study"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "black patients experienced significantly longer travel times in order to see a physician for follow-up monitoring and care"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Why would minority groups be expected to have less ability to obtain care?",
+  "choices": [
+   "They live closer to the hospitals than the other groups do",
+   "They have more insurance than the other groups do",
+   "They have more doctors available in the places they live",
+   "They have substantially lower SES on average"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "Because many racial/ethnic minority groups, especially blacks and Hispanics, have substantially lower SES on average"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Did health insurance alone fully explain observed differences in care?",
+  "choices": [
+   "No",
+   "Yes",
+   "Only for some groups",
+   "Only for children"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "While the availability of health insurance was an important contributing factor, it alone did not fully explain observed differences"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "How many hospitals and patients did Hasnain-Wynia and colleagues study?",
+  "choices": [
+   "32,000 patients in 12 hospitals",
+   "320,000 patients in 123 hospitals",
+   "3,200,000 patients in 1,230 hospitals",
+   "3,200 patients in 12 hospitals"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "records of 320,000 patients who received care from one of 123 different hospitals"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What did Hasnain-Wynia and colleagues find about quality of care for minority patients?",
+  "choices": [
+   "Only black patients differed from the other patients in quality",
+   "There was no difference in quality between the groups",
+   "Minority patients experienced lower quality of care in hospitals",
+   "Minority patients received higher quality of care in hospitals"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "minority patients (defined as black, Hispanic, or Asian) experienced lower quality of care while in the hospital"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What kind of hospitals tended to be lower quality in that study?",
+  "choices": [
+   "The small rural hospitals in the least populated areas",
+   "The large teaching hospitals in the major cities",
+   "Those serving fewer minority patients than other hospitals",
+   "Those serving a larger proportion of minority patients"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "hospitals that served a larger proportion of minority patients tended to be lower quality"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Which conditions were used in the study of pain medication in emergency departments?",
+  "choices": [
+   "Toothache, back pain, abdominal pain, long-bone fracture or kidney stones",
+   "Headache and migraine pain that comes on without warning",
+   "Asthma and breathing problems that come on without warning",
+   "Cancer and the chronic pain that comes with the disease"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "toothache, back pain, abdominal pain, long-bone fracture, or kidney stones"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "What can hypertension and diabetes do to the kidneys over years?",
+  "choices": [
+   "Improve function",
+   "Cause permanent damage",
+   "Have no effect",
+   "Cure kidney stones"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "In chronic medical conditions such as hypertension and diabetes, the kidneys can sustain permanent damage over a period of years"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u7-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u7",
+  "level": 1,
+  "stem": "Lung cancer is a major cause of death especially for which group?",
+  "choices": [
+   "The higher SES groups, where smoking is now rare",
+   "Children and teenagers, where smoking is now rare",
+   "Lower SES groups where smoking remains high",
+   "Athletes and active adults, where smoking is now rare"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch08-all-things-being-equal-does-race-ethnicity-affect-how-physicians-treat.md",
+   "heading": "Lung cancer continues to be a major cause of death in the United States, especially for those in lower SES groups for which the rate of smoking remains high"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What is subconscious bias according to the text?",
+  "choices": [
+   "A kind of insurance denial that is made by a health plan for a patient’s care",
+   "A medical error that is made by a physician who is working in a hurry that day",
+   "A deliberate choice made by a physician to discriminate against one group of patients",
+   "A patient’s group membership automatically activates a stereotype, whatever the physician’s prejudice"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md",
+   "heading": "Subconscious bias occurs when a patient’s membership in a target group automatically activates a cultural stereotype in the physician’s memory"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "Who developed the Implicit Association Test (IAT)?",
+  "choices": [
+   "Greenwald and colleagues (1998)",
+   "Hasnain-Wynia (2007)",
+   "Marmot and Theorell (1988)",
+   "Smedley and colleagues (2003)"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md",
+   "heading": "Greenwald and colleagues (1998) developed an Implicit Association Test (IAT)"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What does the IAT measure?",
+  "choices": [
+   "How much a person earns each year compared with other people in the study",
+   "How quickly subjects match or separate concepts shown as words",
+   "How many years of education a person has completed by the age of thirty",
+   "How well a person scores on a test of anatomy and physiology in school"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md",
+   "heading": "shows subjects two sets of words and sees how quickly they can identify the similarity or difference in the concepts"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What do subjects with implicit associations usually say about personal race bias?",
+  "choices": [
+   "That they only see bias in others",
+   "That they cannot answer",
+   "That they have none",
+   "That they have a lot"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md",
+   "heading": "Subjects who demonstrate these implicit associations of white+good and black+bad will usually state that they have no personal race bias"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "In what situations are unconscious racial stereotypes most likely to have effects?",
+  "choices": [
+   "Long, unhurried visits in which all the facts are known",
+   "Group meetings in which all of the staff share their views",
+   "Routine well visits where there is plenty of time to talk",
+   "Acting under uncertainty, especially with time pressure"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md",
+   "heading": "Having to act in the face of uncertainty, particularly when time is an added constraint, is the situation in which unconscious racial stereotypes are most likely to exert their effects"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What do implicit attitudes affect, even among people with egalitarian explicit attitudes?",
+  "choices": [
+   "Verbal and nonverbal behaviors such as eye contact and blinking",
+   "Only the written notes that are placed in a patient’s chart by a doctor",
+   "Only the prescriptions that are written for the patient at the visit",
+   "Only the billing codes that are sent to an insurance plan for payment"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md",
+   "heading": "Implicit attitudes affect verbal communication and nonverbal behaviors, such as rates of blinking, eye contact, and indicators of friendliness"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What patient factors do treatment differences partly reflect?",
+  "choices": [
+   "Only the age and the sex of the patient in the examination room",
+   "Patient preferences about treatment options and trust in physicians",
+   "Only the insurance plan that the patient carries at the time of care",
+   "Only the weather on the day of the visit to the clinic or hospital"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md",
+   "heading": "factors pertaining to the patient, factors such as personal preferences about treatment options and trust in physicians’ recommendations"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What does the practice of medicine often involve?",
+  "choices": [
+   "Only paperwork and the filing of forms for the insurers of the patients",
+   "Only following the orders that are written by another physician at work",
+   "Clinical judgments and decisions made under great uncertainty",
+   "Only routine tasks that are the same for every patient who is seen"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md",
+   "heading": "The practice of medicine often involves making clinical judgments and treatment decisions under conditions of tremendous uncertainty"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What question has been debated since the IOM report?",
+  "choices": [
+   "Whether insurance companies should be allowed to exist in the nation",
+   "Whether doctors in the United States are paid enough for their work",
+   "Whether hospitals should close the least busy of their wards each year",
+   "Whether provider bias or prejudice affects treatment decisions"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch09-why-does-race-ethnicity-affect-the-way-physicians-treat-patients.md",
+   "heading": "whether doctors and other health care providers allow racial/ethnic bias or prejudice to affect their treatment decisions"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What higher rates explain much of the higher death rate from CHF in black patients?",
+  "choices": [
+   "High blood pressure, diabetes and kidney disease",
+   "High vaccination, good dental care and clean drinking water",
+   "Regular exercise, a healthy diet and good sleep habits",
+   "Low body weight, low cholesterol and low blood sodium"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch10-when-if-ever-is-it-appropriate-to-use-a-patient-s-race-ethnicity.md",
+   "heading": "The combination of higher rates of high blood pressure, diabetes, and kidney disease in blacks with CHF explains much of the higher death rate from CHF"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What substantially increases the chance of death from CHF?",
+  "choices": [
+   "Regular exercise and a diet that is low in fat",
+   "The presence of chronic kidney disease",
+   "Drinking plenty of water throughout each day",
+   "Vaccination against influenza in the fall each year"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch10-when-if-ever-is-it-appropriate-to-use-a-patient-s-race-ethnicity.md",
+   "heading": "The presence of chronic kidney disease substantially increases the chances of death from CHF"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "How have people with deeply pigmented skin in areas of India historically been classified?",
+  "choices": [
+   "As African, even though their ancestry is closer to East Asians",
+   "As Pacific Islander, even though their ancestry is the same",
+   "As Asian, although their genetic ancestry is closer to white Europeans",
+   "As Native American, even though their ancestry is the same"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch10-when-if-ever-is-it-appropriate-to-use-a-patient-s-race-ethnicity.md",
+   "heading": "those with deeply pigmented skin in areas of India have historically been considered to be Asian, even though their genetic ancestry is closer to that of white Europeans"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What have scientists tried to identify about breast cancer risk?",
+  "choices": [
+   "The role of the month of birth in a woman’s risk",
+   "The role of eye color and hair color in a woman’s risk",
+   "The role of height and weight in a woman’s risk",
+   "Specific genetic mutations passed from mother to daughter"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch10-when-if-ever-is-it-appropriate-to-use-a-patient-s-race-ethnicity.md",
+   "heading": "scientists have tried to identify specific genetic mutations that can be passed from mother to daughter, carrying with them an increased risk of breast cancer"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What are intraocular pressure medications used for?",
+  "choices": [
+   "Reducing the chance of blindness caused by glaucoma",
+   "Treating fractures and sprains in children and adults",
+   "Treating colds and sore throats in children and adults",
+   "Treating asthma and shortness of breath in adults"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch10-when-if-ever-is-it-appropriate-to-use-a-patient-s-race-ethnicity.md",
+   "heading": "medications can be used to reduce intraocular pressure, thereby reducing the chances of blindness caused by glaucoma"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u8-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u8",
+  "level": 1,
+  "stem": "What are the two aspects of drug questions in the chapter on race-guided care?",
+  "choices": [
+   "The dose of the drug and the time at which it is taken",
+   "The effectiveness of the drug and its chances of a side effect",
+   "The cost of the drug and the brand name of the drug",
+   "The color of the pill and the shape of the pill"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch10-when-if-ever-is-it-appropriate-to-use-a-patient-s-race-ethnicity.md",
+   "heading": "one having to do with the effectiveness of the drug and one having to do with its chances of permanent eye and skin darkening as a side effect"
+  },
+  "objective_id": "o-treat",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What did Section 4302 of the ACA start?",
+  "choices": [
+   "A new hospital tax on the profits of the large health systems in a state",
+   "A national vaccine program for the children of the country each year",
+   "National standards for collecting data on race, ethnicity, sex, language and disability",
+   "A ban on denials of coverage for the patients who have a prior condition"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "Section 4302 of the Affordable Care Act initiated a process of establishing national standards for the collection of patient data on race, ethnicity, sex, language, and disability status"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What share of hospitals collected data on the race and ethnicity of their patients in the 2011 study?",
+  "choices": [
+   "20 percent",
+   "100 percent",
+   "8 percent",
+   "80 percent"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "80 percent of hospitals nationally collected data on the race and ethnicity of the patients they served"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What share of hospitals collected data on language in that study?",
+  "choices": [
+   "60 percent",
+   "6 percent",
+   "20 percent",
+   "90 percent"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "while 60 percent collected data on language"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which organization designed a curriculum on cultural competence for medical students and physicians?",
+  "choices": [
+   "The Centers for Disease Control and Prevention, a federal agency",
+   "The Association of American Medical Colleges (AAMC)",
+   "The American Medical Association, a group of physicians",
+   "The World Health Organization, a group of nations"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "that sets national standards for medical education in the United States, designed a curriculum to provide medical students and physicians with the skills of cultural competence"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What did the AAMC develop in 2013?",
+  "choices": [
+   "A new national medical licensing examination for graduates",
+   "A new insurance form for use by the medical practices",
+   "A Tool for Assessing Cultural Competence Training",
+   "A ranking system for the hospitals in the country"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "The AAMC (2013) developed a “Tool for Assessing Cultural Competence Training”"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which organization certifies and inspects medical schools?",
+  "choices": [
+   "The Centers for Disease Control and Prevention",
+   "The National Institutes of Health in Bethesda",
+   "The Association of American Medical Colleges",
+   "The Liaison Committee on Medical Education"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "the Liaison Committee on Medical Education (2013), the organization tasked with inspecting and certifying medical schools"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What recommendation concerns the medical profession and other health professions?",
+  "choices": [
+   "Increase their racial and ethnic diversity",
+   "Reduce the size of the profession and the number of schools",
+   "Require more tests for those entering the professions",
+   "Raise the fees charged by the professionals to patients"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "Increase the racial and ethnic diversity of the medical profession and other health professions"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Does the text suggest assigning patients to a physician of the same race/ethnicity?",
+  "choices": [
+   "Yes, always, so that every patient has a doctor of the same race",
+   "No; it suggests a profession that reflects the diversity of the population",
+   "Yes, but only for patients who have no health insurance",
+   "Yes, but only for children and for the elderly patients"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "This is not to suggest that we should assign patients arbitrarily to a physician of the same race/ethnicity"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which committee published recommendations on incorporating social determinants into medical care?",
+  "choices": [
+   "The Senate Finance Committee of the United States Congress",
+   "The Public Health Committee of the Centers for Disease Control",
+   "The Health and Public Policy Committee of the American College of Physicians",
+   "The Council on Medical Education of the American Medical Association"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "The Health and Public Policy Committee of the American College of Physicians has published recommendations on how to incorporate consideration of the social determinants of health"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What can federally qualified health centers include in their approved budget?",
+  "choices": [
+   "The costs of advertising",
+   "The costs of lobbying",
+   "The costs of new buildings",
+   "The costs of civil legal services"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "federally qualified health centers that treat poor and uninsured patients to include the costs of civil legal services in their approved budget"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Which programs provide a basic level of care for vulnerable groups?",
+  "choices": [
+   "Medicare, Medicaid and the Children’s Health Insurance Program",
+   "Social Security, unemployment insurance and workers’ compensation",
+   "Private insurance, employer plans and health savings accounts",
+   "Workers’ compensation, TRICARE and veterans’ benefits alone"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "Federal and state programs such as Medicare, Medicaid, and the Children’s Health Insurance Program have provided for a basic level of care"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What recommendation is made about access to care?",
+  "choices": [
+   "Reduce the number of people who carry health insurance",
+   "Assure access to care through universal health insurance",
+   "Limit access to care by the age of the person seeking care",
+   "Remove public programs and rely on private insurance alone"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "Assure access to care through universal health insurance"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What authority does the Office for Civil Rights (OCR) have, rather than addressing discrimination through the courts?",
+  "choices": [
+   "To close the hospitals where discrimination is found by the investigators",
+   "To jail the providers who are found to have discriminated against patients",
+   "To recommend that a provider lose federal funds such as Medicare",
+   "To set the rates that insurers charge for the care given to patients"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "OCR has the authority to recommend that a provider—either an individual, hospital, or other health care organization—be denied federal funds"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "How should clinical performance measures be reported, according to the chapter?",
+  "choices": [
+   "Only by the cost of care and by the length of the stay in a hospital",
+   "As one national average that does not show any group separately",
+   "Only by hospital size and by the number of beds that each one has",
+   "Stratified by race, ethnicity and socioeconomic position"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "Clinical performance measures should be stratified by race/ethnicity and socioeconomic position for public reporting"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What does the text say is central to the quality of the physician-patient interaction?",
+  "choices": [
+   "Trust",
+   "Cost",
+   "Technology",
+   "Distance"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "Trust is central to the quality of the physician-patient interaction and is a major determinant of the treatment decisions"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q016",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "Who must hospital emergency rooms provide care to, as a matter of federal law?",
+  "choices": [
+   "Only citizens of the country who have a government issued photo ID",
+   "Anyone with a life-threatening condition, severe pain or active labor",
+   "Only adults who are able to pay the fees at the door of the hospital",
+   "Only the insured patients who can show proof of coverage at the door"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "all hospital emergency rooms are required, as a matter of federal law, to provide care to any person with a life-threatening condition, a condition causing severe pain, or a woman who is in active labor"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u9-q017",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u9",
+  "level": 1,
+  "stem": "What did the text say about payment strategies?",
+  "choices": [
+   "Payment should ignore race, ethnicity and SES entirely in all cases",
+   "Payment should be the same flat amount for all patients at all times",
+   "Adjusting payment for race, ethnicity and SES should be considered",
+   "Payment should be set by the hospitals alone for each of the patients"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "Strategies to adjust payment for race/ethnicity and socioeconomic position should be considered to reflect the known effects of both on morbidity"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q001",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What is the mission of NIMHD?",
+  "choices": [
+   "To run hospitals that serve minority patients in the territories",
+   "To set the insurance rates for minority families in the whole nation",
+   "To license the doctors who care for minority patients in the nation",
+   "To lead research to improve minority health and reduce health disparities"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-04-homepage-nimhd.md",
+   "heading": "The mission of NIMHD is to lead scientific research in humans to improve minority health and reduce health disparities in the United States and its territories"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q002",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What is SCHARE?",
+  "choices": [
+   "A cloud-based platform for population science and datasets",
+   "A type of insurance plan for the low-income families",
+   "A vaccine that is given to children in the early years of school",
+   "A hospital chain that operates in the rural parts of the nation"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-04-homepage-nimhd.md",
+   "heading": "SCHARE is a cloud-based platform for population science and datasets designed to fill critical health research and artificial intelligence gaps"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q003",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What is HDPulse?",
+  "choices": [
+   "A drug that is used to treat high blood pressure in adults",
+   "An online NIMHD resource for improving minority health and reducing disparities",
+   "A hospital rating system used by insurance companies",
+   "A heart monitor that is worn on the wrist by patients"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-04-homepage-nimhd.md",
+   "heading": "NIMHD developed HDPulse"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q004",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What does the PhenX SDOH Toolkit do?",
+  "choices": [
+   "Trains surgeons to use the new tools in the operating room today",
+   "Sets the premiums that insurers charge for the health plans offered",
+   "Expands data protocols to measure factors that shape health outcomes",
+   "Sells medical equipment to hospitals in the minority communities"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-04-homepage-nimhd.md",
+   "heading": "The PhenX Social Determinants of Health (SDOH) Collection, available in the PhenX Toolkit, expands data protocols"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q005",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What does the NIMHD diagram illustrate?",
+  "choices": [
+   "That medicine is one single field with no related fields at all",
+   "That insurers cooperate with each other to set the prices of care",
+   "That hospitals compete with each other for the patients in a city",
+   "That these factors interact to support whole-person health research"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-04-homepage-nimhd.md",
+   "heading": "The diagram illustrates that these factors interact to support whole-person health research"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q006",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What research approach is described for Native prison populations?",
+  "choices": [
+   "Community-engaged methods",
+   "Animal studies",
+   "Drug trials only",
+   "Mail surveys only"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-04-homepage-nimhd.md",
+   "heading": "Epidemiologist Uses Community-Engaged Methods to Understand Determinants of Health for Native Prison Populations"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q007",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What does the WHO text say progressively realizing the right to health means?",
+  "choices": [
+   "Building more hospitals and clinics in each of the districts of a nation",
+   "Systematically identifying and eliminating inequities in health",
+   "Training more nurses and doctors to work in the major cities of a nation",
+   "Lowering the taxes of the people who live in the poorest of the areas"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "Progressively realizing the right to health means systematically identifying and eliminating inequities"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q008",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "How should data be reported to monitor health inequality, according to the WHO text?",
+  "choices": [
+   "As a single national average with no breakdown by group",
+   "By the name of the doctor who treated each of the patients",
+   "Disaggregated by age, sex, education, income, disability and other factors",
+   "By the name of the hospital where each patient was seen"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "the collection, analysis and reporting of data disaggregated by age, sex, education, income, disability and other factors"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q009",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Why is qualitative data essential, according to the WHO text?",
+  "choices": [
+   "To replace all of the numbers in a report with stories",
+   "To save time in preparing the reports on the topic",
+   "To save money on the cost of collecting the information",
+   "To understand the how and why of inequities"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "Qualitative data is also essential to understand the how and why of inequities"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q010",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What should data be linked with, according to the WHO text?",
+  "choices": [
+   "Information on other determinants such as education",
+   "Only the age data and the birth records of the patients",
+   "Only the hospital bills and the insurance claims on file",
+   "Only the weather data and the air quality measures on file"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "Data must also be linked with information on other determinants such as education"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q011",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What gaps does inequality monitoring address?",
+  "choices": [
+   "Gaps in the funding of the programs for the poor families in a nation",
+   "Gaps created by gender and other biases in data collection and reporting",
+   "Gaps in the staffing of the clinics that serve the districts of a nation",
+   "Gaps in the number of hospital beds in each of the regions of a nation"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "Part of inequality monitoring includes addressing gaps created by gender and other biases"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q012",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "Which approaches should be used to systematically collect evidence on health inequalities?",
+  "choices": [
+   "Only phone surveys that are given to a group of random households",
+   "Only chart reviews that are done by a team of hospital staff members",
+   "Equity, gender and rights-based approaches, including participatory ones",
+   "Only random sampling that is done by a trained field team in the area"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "Equity, gender and rights-based assessment approaches"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q013",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What should be done with the findings from equity assessments?",
+  "choices": [
+   "Publish them with no plan for any actions to be taken",
+   "Keep them private within the agency that collected them",
+   "File them away without any further action being taken",
+   "Use them to design responses for improved equity and ongoing monitoring"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "The findings need to be used to design responses for improved equity and ongoing monitoring of health inequalities"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q014",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What discriminatory practices are described as embedded in institutions?",
+  "choices": [
+   "Those leading to groups being under-represented in decision-making or underserved",
+   "Practices found only in hospitals and not in other systems",
+   "Practices carried out only by individuals and not by systems",
+   "Practices found only in schools and not in other systems"
+  ],
+  "correct_index": 0,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-05-health-equity.md",
+   "heading": "Discriminatory practices are often embedded in institutional and systems processes"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q015",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What medical condition has been impacted by a phone-based intervention for Navajo patients (sample question)?",
+  "choices": [
+   "ALS",
+   "Heart failure",
+   "Diabetes",
+   "Parkinson’s disease"
+  ],
+  "correct_index": 1,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-01-world-health-and-disparities-hosa-competitive-event-guidelines-2026-2027.md",
+   "heading": "What medical condition has been impacted by a phone-based intervention program with"
+  },
+  "objective_id": "o-reduce",
+  "support": "guidelines"
+ },
+ {
+  "id": "wh-u10-q016",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What is one reason given for population-wide monitoring adjustment?",
+  "choices": [
+   "To remove the data on race and SES from all of the reports",
+   "To limit the access of the public to the health data kept",
+   "To incorporate adjustment for race/ethnicity and socioeconomic position",
+   "To reduce the costs of collecting the data on the population"
+  ],
+  "correct_index": 2,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch11-what-should-we-do-to-reduce-health-disparities.md",
+   "heading": "Population-wide monitoring should incorporate adjustment for race/ ethnicity and socioeconomic position"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ },
+ {
+  "id": "wh-u10-q017",
+  "event_id": "world-health-and-disparities",
+  "unit_id": "u10",
+  "level": 1,
+  "stem": "What does the NIMHD homepage call for regarding chronic disease disparities?",
+  "choices": [
+   "Lower prices for medicines in the minority communities",
+   "The closing of programs that have not met their goals",
+   "The building of new hospitals in the minority communities",
+   "Whole-person data integration, AI-ready research and innovative analytics"
+  ],
+  "correct_index": 3,
+  "explanation": "The source states this.",
+  "source": {
+   "file": "events/world-health-and-disparities/sources/markdown/ch01-04-homepage-nimhd.md",
+   "heading": "Calling Innovators and multidisciplinary teams to advance whole-person data integration, AI-ready research, and innovative analytics"
+  },
+  "objective_id": "o-reduce",
+  "support": "source"
+ }
+]
