@@ -1,6 +1,6 @@
 # Builds the study app as a static site and publishes it to GitHub Pages.
 # Course content comes from the course library (LIBRARY_REF, where new courses land). The backend's
-# export script (from BACKEND_REF) writes every finished course to JSON, and the event list is
+# export script (from BACKEND_REF, also main) writes every finished course to JSON, and the event list is
 # regenerated from it, so a new course appears on the next deploy with no code change.
 # Progress stays in each visitor's browser.
 # Runs on every push to this branch, when a workflow on main dispatches it after a course change,
@@ -24,8 +24,8 @@ concurrency:
 env:
   # The branch holding the finished courses (events/*/curriculum and curriculum_status.csv).
   LIBRARY_REF: main
-  # The branch holding backend/. Switch to main once the backend is merged there.
-  BACKEND_REF: claude/elegant-wozniak-ma3y0l
+  # The branch holding backend/ (its export script).
+  BACKEND_REF: main
 
 jobs:
   build:
